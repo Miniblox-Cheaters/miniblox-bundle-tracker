@@ -3,59 +3,59 @@ const __vite__mapDeps = (
 	m = __vite__mapDeps,
 	d = m.f ||
 		(m.f = [
-			"assets/GuiToast-1OZmwR3J.js",
-			"assets/rolldown-runtime-dTgWe0uM.js",
-			"assets/preload-helper-16_eC58D.js",
-			"assets/three-DzV6cwCI.js",
-			"assets/en-D6L-SiGh.js",
-			"assets/decompress-CUqSwMF4.js",
-			"assets/output-Bms1p5R6.js",
-			"assets/PlanetsModal-CsVJp4gu.js",
-			"assets/CreatePlanet-Gqvs14wU.js",
-			"assets/ArrowStepperRow-1ypvNgxs.js",
-			"assets/index.esm-DaYqL2i4.js",
-			"assets/communityInstall-O4LH_YCd.js",
-			"assets/CommunityMods-Ts25kuu5.js",
-			"assets/PlanetSettingsFields-Dr8ivd2s.js",
-			"assets/ToggleSwitch-Bbye4NEA.js",
-			"assets/SidebarNav-DbGbWB84.js",
-			"assets/useVisitedTabs-jmiaA8oV.js",
-			"assets/PlanetSettingsModal-CAN1uNKx.js",
-			"assets/SearchDropdown-ColdCaD_.js",
-			"assets/LiveWorldPreview-DRGJvr57.js",
-			"assets/newScriptTemplate-B4quvzFb.js",
-			"assets/PlanetList-aEkH1eYy.js",
-			"assets/SandboxPlanetModal-C2tGWplz.js",
-			"assets/AccountAvatarHead-679wlBF3.js",
-			"assets/Leaderboards-Bu8R5zjE.js",
-			"assets/ReportsModal-BnuTnFAN.js",
-			"assets/ImageLightbox-DK9xsfdD.js",
-			"assets/NewsModal-BRlXo6Xl.js",
-			"assets/useAsync-INzpFo1k.js",
-			"assets/MirrorsModal-B3T41KTk.js",
-			"assets/Account-av6H4bu8.js",
-			"assets/CollapsibleSection-ChMpREH7.js",
-			"assets/TabBar-MO9ySbIW.js",
-			"assets/CosmeticPreviewAvatar-Dpyg5pV1.js",
-			"assets/Shop-CTaXW45r.js",
-			"assets/Friends-DZWUundF.js",
-			"assets/SettingsModal-CnXEz4i7.js",
-			"assets/Keybinds-C_p4mJO1.js",
-			"assets/AchievementsModal-CyR293iK.js",
-			"assets/ModShareModal-CKWqO9o9.js",
-			"assets/GuiHud-DB8Ic9U2.js",
-			"assets/GuiItemStack-UwxwbH8j.js",
-			"assets/movementScriptRuntime-CFEf_Mdu.js",
-			"assets/ReferralInvite-BQ0rAKcZ.js",
-			"assets/EULA-DquHqCDQ.js",
-			"assets/Privacy-DObgPo4v.js",
-			"assets/Rules-H5zEFMdR.js",
-			"assets/ScriptingDocs-BU4UjkrZ.js",
-			"assets/Tutorial-Cb2VsiVI.js",
-			"assets/bootEngine-Co4jDijC.js",
-			"assets/spritesheet-9I-Fpi6g.js",
-			"assets/blockmodels-CvVYf56-.js",
-			"assets/recipes-DQEPDtRp.js",
+			"assets/GuiToast-7GNQc8DD.js",
+			"assets/rolldown-runtime-FMh0vtUO.js",
+			"assets/preload-helper-WUb0CSE_.js",
+			"assets/three-B0hNyVqQ.js",
+			"assets/en-Dv6nHnQ-.js",
+			"assets/decompress-BlO-lhSi.js",
+			"assets/output-DwCsaM_y.js",
+			"assets/PlanetsModal-Cg9Vpa9-.js",
+			"assets/CreatePlanet-B-LKi65Q.js",
+			"assets/ArrowStepperRow-CBW7lR10.js",
+			"assets/index.esm-BTh1uYbY.js",
+			"assets/communityInstall-Bt4lnRcw.js",
+			"assets/CommunityMods-BS2uL9fj.js",
+			"assets/PlanetSettingsFields-CFoHiPGJ.js",
+			"assets/ToggleSwitch-BLNkaovq.js",
+			"assets/SidebarNav-DveHXQo9.js",
+			"assets/useVisitedTabs-CFG_zFhT.js",
+			"assets/PlanetSettingsModal-B4rWiU3L.js",
+			"assets/SearchDropdown-BiqRXEXP.js",
+			"assets/LiveWorldPreview-Bv-1WIbk.js",
+			"assets/newScriptTemplate-VlMVYFTe.js",
+			"assets/PlanetList-D5r_rXZm.js",
+			"assets/SandboxPlanetModal-CcxbVFPp.js",
+			"assets/AccountAvatarHead-AxNiuupB.js",
+			"assets/Leaderboards-CPAjIi4I.js",
+			"assets/ReportsModal-Cp2GOhEP.js",
+			"assets/ImageLightbox-Or2N_eKW.js",
+			"assets/NewsModal-3TfJzv12.js",
+			"assets/useAsync-Bvh3eO9h.js",
+			"assets/MirrorsModal-ehVmacyn.js",
+			"assets/Account-DmDGdJE1.js",
+			"assets/CollapsibleSection-lepRD1ml.js",
+			"assets/TabBar-CouFa6OI.js",
+			"assets/CosmeticPreviewAvatar-BHKrQuzH.js",
+			"assets/Shop-D21dUDds.js",
+			"assets/Friends-B2fZxEV9.js",
+			"assets/SettingsModal-CsG3oedJ.js",
+			"assets/Keybinds-DbxmlvHs.js",
+			"assets/AchievementsModal-X3TztLWN.js",
+			"assets/ModShareModal-CFKSNzG5.js",
+			"assets/GuiHud-CcN8K8Hs.js",
+			"assets/GuiItemStack-DurUzLsr.js",
+			"assets/movementScriptRuntime-BGkLd5TS.js",
+			"assets/ReferralInvite-p5sb5CGe.js",
+			"assets/EULA-jhzYFBwt.js",
+			"assets/Privacy-CqoEW2E_.js",
+			"assets/Rules-DWLZCYlg.js",
+			"assets/ScriptingDocs-QS4I0Z70.js",
+			"assets/Tutorial-pUQ7PIt2.js",
+			"assets/bootEngine-DaBTd2MD.js",
+			"assets/spritesheet-DtyoBFV-.js",
+			"assets/blockmodels-CHRwEMhQ.js",
+			"assets/recipes-BpGbCibW.js",
 		]),
 ) => i.map((i) => d[i]);
 (function () {
@@ -70,15 +70,15 @@ const __vite__mapDeps = (
 						: typeof self < `u`
 							? self
 							: {};
-		e.SENTRY_RELEASE = { id: `3.47.14` };
+		e.SENTRY_RELEASE = { id: `3.47.15` };
 		var t = new e.Error().stack;
 		t &&
 			((e._sentryDebugIds = e._sentryDebugIds || {}),
-			(e._sentryDebugIds[t] = `a0123f24-d891-4847-96ee-bced4155a016`),
-			(e._sentryDebugIdIdentifier = `sentry-dbid-a0123f24-d891-4847-96ee-bced4155a016`));
+			(e._sentryDebugIds[t] = `2f53f206-f3ff-4b3f-b0f8-24d4b2486e4e`),
+			(e._sentryDebugIdIdentifier = `sentry-dbid-2f53f206-f3ff-4b3f-b0f8-24d4b2486e4e`));
 	} catch {}
 })();
-import { a as e, i as t, n, r, t as i } from "./rolldown-runtime-dTgWe0uM.js";
+import { a as e, i as t, n, r, t as i } from "./rolldown-runtime-FMh0vtUO.js";
 import {
 	$n as a,
 	$t as o,
@@ -252,65 +252,65 @@ import {
 	zn as fn,
 	zr as Oee,
 	zt as pn,
-} from "./GuiToast-1OZmwR3J.js";
-import { n as kee, t as Aee } from "./gamedata-KRdBRzZ9.js";
+} from "./GuiToast-7GNQc8DD.js";
+import { n as mn, t as kee } from "./gamedata-DTZoiQHc.js";
 import {
-	$ as mn,
-	A as hn,
-	B as jee,
-	C as Mee,
-	Ct as gn,
-	D as _n,
-	Dt as vn,
-	E as yn,
-	Et as D,
-	F as bn,
-	G as xn,
-	H as Sn,
-	I as Cn,
-	J as wn,
-	K as Tn,
+	$ as hn,
+	A as gn,
+	B as _n,
+	C as Aee,
+	Ct as vn,
+	D as yn,
+	Dt as bn,
+	E as xn,
+	Et as Sn,
+	F as Cn,
+	G as wn,
+	H as jee,
+	I as Mee,
+	J as Tn,
+	K as En,
 	L as Nee,
-	M as En,
-	N as Dn,
-	O as On,
-	Ot as kn,
-	P as An,
-	Q as Pee,
-	R as jn,
-	S as Mn,
-	St as Fee,
-	T as Nn,
-	Tt as Pn,
-	U as Fn,
-	V as Iee,
-	W as Lee,
-	X as In,
-	Y as Ln,
-	Z as Ree,
-	_ as Rn,
-	_t as zee,
-	a as Bee,
-	at as zn,
-	b as Bn,
-	bt as Vn,
-	c as Hn,
-	ct as Un,
-	d as Wn,
-	dt as Gn,
-	et as Kn,
-	f as Vee,
-	ft as qn,
-	g as Jn,
-	gt as Hee,
-	h as Yn,
-	ht as Xn,
-	i as Uee,
-	it as Zn,
-	j as Qn,
-	k as Wee,
-	l as $n,
-	lt as er,
+	M as Dn,
+	N as On,
+	O as kn,
+	Ot as An,
+	P as jn,
+	Q as Mn,
+	R as Pee,
+	S as Nn,
+	St as Pn,
+	T as Fn,
+	Tt as D,
+	U as In,
+	V as Ln,
+	W as Rn,
+	X as Fee,
+	Y as Iee,
+	Z as zn,
+	_ as Bn,
+	_t as Lee,
+	a as Ree,
+	at as Vn,
+	b as Hn,
+	bt as Un,
+	c as Wn,
+	ct as Gn,
+	d as Kn,
+	dt as qn,
+	et as Jn,
+	f as zee,
+	ft as Yn,
+	g as Xn,
+	gt as Bee,
+	h as Zn,
+	ht as Vee,
+	i as Hee,
+	it as Qn,
+	j as $n,
+	k as Uee,
+	l as er,
+	lt as Wee,
 	m as Gee,
 	mt as tr,
 	n as Kee,
@@ -327,18 +327,18 @@ import {
 	t as Jee,
 	tt as dr,
 	u as fr,
-	ut as Yee,
-	v as pr,
-	vt as Xee,
-	w as mr,
-	wt as hr,
-	x as Zee,
-	xt as gr,
-	y as _r,
-	yt as vr,
-	z as Qee,
-} from "./three-DzV6cwCI.js";
-import { t as yr } from "./preload-helper-16_eC58D.js";
+	ut as pr,
+	v as mr,
+	vt as hr,
+	w as gr,
+	wt as _r,
+	x as Yee,
+	xt as Xee,
+	y as vr,
+	yt as yr,
+	z as Zee,
+} from "./three-B0hNyVqQ.js";
+import { t as br } from "./preload-helper-WUb0CSE_.js";
 (function () {
 	let e = document.createElement(`link`).relList;
 	if (e && e.supports && e.supports(`modulepreload`)) return;
@@ -369,27 +369,27 @@ import { t as yr } from "./preload-helper-16_eC58D.js";
 		fetch(e.href, n);
 	}
 })();
-var br = !1;
-function $ee() {
+var xr = !1;
+function Qee() {
 	return { rangeMin: 127, rangeMax: 127, precision: 23 };
 }
-function xr(e) {
+function Sr(e) {
 	let t = e?.getShaderPrecisionFormat;
 	if (!e || typeof t != `function` || t.__minibloxGuarded) return;
 	let n = function (e, n) {
-		return t.call(this, e, n) ?? $ee();
+		return t.call(this, e, n) ?? Qee();
 	};
 	(n.__minibloxGuarded = !0), (e.getShaderPrecisionFormat = n);
 }
-function ete() {
-	br ||
-		((br = !0),
-		typeof WebGLRenderingContext < `u` && xr(WebGLRenderingContext.prototype),
+function $ee() {
+	xr ||
+		((xr = !0),
+		typeof WebGLRenderingContext < `u` && Sr(WebGLRenderingContext.prototype),
 		typeof WebGL2RenderingContext < `u` &&
-			xr(WebGL2RenderingContext.prototype));
+			Sr(WebGL2RenderingContext.prototype));
 }
-ete();
-function Sr(e, t) {
+$ee();
+function Cr(e, t) {
 	if (typeof e != `object` || !e) return e;
 	let n = t.get(e);
 	if (n !== void 0) return n;
@@ -402,26 +402,26 @@ function Sr(e, t) {
 			: e.slice();
 	if (e instanceof Map) {
 		let n = new Map();
-		return t.set(e, n), e.forEach((e, r) => n.set(Sr(r, t), Sr(e, t))), n;
+		return t.set(e, n), e.forEach((e, r) => n.set(Cr(r, t), Cr(e, t))), n;
 	}
 	if (e instanceof Set) {
 		let n = new Set();
-		return t.set(e, n), e.forEach((e) => n.add(Sr(e, t))), n;
+		return t.set(e, n), e.forEach((e) => n.add(Cr(e, t))), n;
 	}
 	if (Array.isArray(e)) {
 		let n = [];
 		t.set(e, n);
-		for (let r = 0; r < e.length; r++) n[r] = Sr(e[r], t);
+		for (let r = 0; r < e.length; r++) n[r] = Cr(e[r], t);
 		return n;
 	}
 	let r = {};
 	t.set(e, r);
-	for (let n of Object.keys(e)) r[n] = Sr(e[n], t);
+	for (let n of Object.keys(e)) r[n] = Cr(e[n], t);
 	return r;
 }
 typeof globalThis.structuredClone != `function` &&
-	(globalThis.structuredClone = (e) => Sr(e, new Map()));
-var Cr = i((e) => {
+	(globalThis.structuredClone = (e) => Cr(e, new Map()));
+var wr = i((e) => {
 		(e.byteLength = c), (e.toByteArray = u), (e.fromByteArray = p);
 		for (
 			var t = [],
@@ -516,7 +516,7 @@ var Cr = i((e) => {
 			);
 		}
 	}),
-	tte = i((e) => {
+	ete = i((e) => {
 		(e.read = function (e, t, n, r, i) {
 			var a,
 				o,
@@ -577,9 +577,9 @@ var Cr = i((e) => {
 				e[n + p - m] |= h * 128;
 			});
 	}),
-	nte = i((e) => {
-		var t = Cr(),
-			n = tte(),
+	tte = i((e) => {
+		var t = wr(),
+			n = ete(),
 			r =
 				typeof Symbol == `function` && typeof Symbol.for == `function`
 					? Symbol.for(`nodejs.util.inspect.custom`)
@@ -1966,7 +1966,7 @@ var Cr = i((e) => {
 			throw Error(`BigInt not supported`);
 		}
 	}),
-	rte = i((e, t) => {
+	nte = i((e, t) => {
 		var n = (t.exports = {}),
 			r,
 			i;
@@ -2080,68 +2080,68 @@ var Cr = i((e) => {
 				return 0;
 			});
 	}),
-	ite = nte(),
-	ate = e(rte(), 1),
-	wr = `https://api.adinplay.com/libs/aiptag/pub/BLC/miniblox.io/tag.min.js`,
-	ote = `miniblox.io_preroll`,
-	ste = `"pages":{"known":{"default":{`,
-	cte = `"placementType":"video pre-roll"`,
-	lte = `"placementType":"video"`;
-function ute(e) {
+	rte = tte(),
+	ite = e(nte(), 1),
+	Tr = `https://api.adinplay.com/libs/aiptag/pub/BLC/miniblox.io/tag.min.js`,
+	ate = `miniblox.io_preroll`,
+	ote = `"pages":{"known":{"default":{`,
+	ste = `"placementType":"video pre-roll"`,
+	cte = `"placementType":"video"`;
+function lte(e) {
 	return e.replace(/[.*+?^${}()|[\]\\]/g, `\\$&`);
 }
-function Tr(e) {
+function Er(e) {
 	let t = e.match(/"settings":\{[^{}]*"preroll":"([^"]+)"/);
 	return t ? t[1] : null;
 }
-function dte(e, t) {
+function ute(e, t) {
 	let n = e.match(
-		RegExp(`"${ute(t)}":\\{"placementId":\\d+,"placementType":"([^"]+)"`),
+		RegExp(`"${lte(t)}":\\{"placementId":\\d+,"placementType":"([^"]+)"`),
 	);
 	return n ? n[1] : null;
 }
-function Er(e) {
-	let t = Tr(e);
-	return t != null && dte(e, t) === `video`;
+function Dr(e) {
+	let t = Er(e);
+	return t != null && ute(e, t) === `video`;
 }
-function fte(e) {
-	if (Er(e)) return null;
+function dte(e) {
+	if (Dr(e)) return null;
 	let t = e;
-	if (((t = t.split(cte).join(lte)), Tr(t) == null)) {
-		let e = t.indexOf(ste);
+	if (((t = t.split(ste).join(cte)), Er(t) == null)) {
+		let e = t.indexOf(ote);
 		if (e < 0) return null;
-		let n = `"settings":{"preroll":"${ote}"},`;
+		let n = `"settings":{"preroll":"${ate}"},`;
 		t = t.slice(0, e + 29) + n + t.slice(e + 29);
 	}
-	return Er(t) ? t : null;
+	return Dr(t) ? t : null;
 }
-var Dr = window;
-Dr.__VM = Dr.__VM || [];
-function Or(e) {
-	Dr.requestIdleCallback
-		? Dr.requestIdleCallback(e, { timeout: 5e3 })
+var Or = window;
+Or.__VM = Or.__VM || [];
+function kr(e) {
+	Or.requestIdleCallback
+		? Or.requestIdleCallback(e, { timeout: 5e3 })
 		: window.addEventListener(`load`, () => window.setTimeout(e, 2e3));
 }
-(Dr.aiptag = Dr.aiptag || {}),
-	(Dr.aiptag.cmd = Dr.aiptag.cmd || []),
-	(Dr.aiptag.cmd.display = Dr.aiptag.cmd.display || []),
-	(Dr.aiptag.cmd.player = Dr.aiptag.cmd.player || []),
-	(Dr.aiptag.cmp = {
+(Or.aiptag = Or.aiptag || {}),
+	(Or.aiptag.cmd = Or.aiptag.cmd || []),
+	(Or.aiptag.cmd.display = Or.aiptag.cmd.display || []),
+	(Or.aiptag.cmd.player = Or.aiptag.cmd.player || []),
+	(Or.aiptag.cmp = {
 		show: !1,
 		position: `centered`,
 		button: !1,
 		buttonText: `Privacy settings`,
 		buttonPosition: `bottom-left`,
 	}),
-	Or(async () => {
-		(Dr.tempConsoleLog = window.console.log), (window.console.log = () => {});
+	kr(async () => {
+		(Or.tempConsoleLog = window.console.log), (window.console.log = () => {});
 		let e = () => {
-			window.console.log = Dr.tempConsoleLog;
+			window.console.log = Or.tempConsoleLog;
 		};
 		try {
-			let t = await fetch(wr, { credentials: `omit` });
+			let t = await fetch(Tr, { credentials: `omit` });
 			if (t.ok) {
-				let n = fte(await t.text());
+				let n = dte(await t.text());
 				if (n) {
 					let t = document.createElement(`script`);
 					(t.textContent = n), document.head.appendChild(t), e();
@@ -2150,14 +2150,14 @@ function Or(e) {
 			}
 		} catch {}
 		let t = document.createElement(`script`);
-		(t.src = wr),
+		(t.src = Tr),
 			(t.async = !0),
 			(t.onload = e),
 			(t.onerror = e),
 			document.head.appendChild(t);
 	}),
-	Dr.aiptag.cmd.player.push(() => {
-		Dr.aiptag.adplayer = new Dr.aipPlayer({
+	Or.aiptag.cmd.player.push(() => {
+		Or.aiptag.adplayer = new Or.aipPlayer({
 			AD_WIDTH: 240,
 			AD_HEIGHT: 135,
 			AD_FULLSCREEN: !1,
@@ -2170,20 +2170,20 @@ function Or(e) {
 			AIP_REMOVE: () => {},
 		});
 	}),
-	(Dr.dataLayer = Dr.dataLayer || []);
-var kr = function () {
-	Dr.dataLayer.push(arguments);
+	(Or.dataLayer = Or.dataLayer || []);
+var Ar = function () {
+	Or.dataLayer.push(arguments);
 };
-(Dr.gtag = kr),
-	kr(`js`, new Date()),
-	kr(`config`, `G-HJ760XE436`),
-	Or(() => {
+(Or.gtag = Ar),
+	Ar(`js`, new Date()),
+	Ar(`config`, `G-HJ760XE436`),
+	kr(() => {
 		let e = document.createElement(`script`);
 		(e.src = `https://www.googletagmanager.com/gtag/js?id=G-HJ760XE436`),
 			(e.async = !0),
 			document.head.appendChild(e);
 	});
-function pte() {
+function fte() {
 	let e = window.googlefc;
 	if (e)
 		try {
@@ -2194,7 +2194,7 @@ function pte() {
 			});
 		} catch {}
 }
-function Ar(e) {
+function jr(e) {
 	var t = [...arguments].slice(1);
 	throw Error(
 		typeof e == `number`
@@ -2205,8 +2205,8 @@ function Ar(e) {
 			: `[MobX] ` + e,
 	);
 }
-var mte = {};
-function jr() {
+var pte = {};
+function Mr() {
 	return typeof globalThis < `u`
 		? globalThis
 		: typeof window < `u`
@@ -2215,32 +2215,32 @@ function jr() {
 				? global
 				: typeof self < `u`
 					? self
-					: mte;
+					: pte;
 }
-var Mr = Object.assign,
-	Nr = Object.getOwnPropertyDescriptor,
-	Pr = Object.defineProperty,
-	Fr = Object.prototype,
-	Ir = [];
-Object.freeze(Ir);
-var Lr = {};
+var Nr = Object.assign,
+	Pr = Object.getOwnPropertyDescriptor,
+	Fr = Object.defineProperty,
+	Ir = Object.prototype,
+	Lr = [];
 Object.freeze(Lr);
-var hte = typeof Proxy < `u`,
-	gte = Object.toString();
-function Rr() {
-	hte || Ar(`Proxy not available`);
+var Rr = {};
+Object.freeze(Rr);
+var mte = typeof Proxy < `u`,
+	hte = Object.toString();
+function zr() {
+	mte || jr(`Proxy not available`);
 }
-function zr(e) {
+function Br(e) {
 	var t = !1;
 	return function () {
 		if (!t) return (t = !0), e.apply(this, arguments);
 	};
 }
-var Br = function () {};
-function Vr(e) {
+var Vr = function () {};
+function Hr(e) {
 	return typeof e == `function`;
 }
-function Hr(e) {
+function Ur(e) {
 	switch (typeof e) {
 		case `string`:
 		case `symbol`:
@@ -2249,104 +2249,104 @@ function Hr(e) {
 	}
 	return !1;
 }
-function Ur(e) {
+function Wr(e) {
 	return typeof e == `object` && !!e;
 }
-function Wr(e) {
-	if (!Ur(e)) return !1;
+function Gr(e) {
+	if (!Wr(e)) return !1;
 	var t = Object.getPrototypeOf(e);
 	if (t == null) return !0;
 	var n = Object.hasOwnProperty.call(t, `constructor`) && t.constructor;
-	return typeof n == `function` && n.toString() === gte;
+	return typeof n == `function` && n.toString() === hte;
 }
-function Gr(e) {
+function Kr(e) {
 	var t = e?.constructor;
 	return t
 		? t.name === `GeneratorFunction` || t.displayName === `GeneratorFunction`
 		: !1;
 }
-function Kr(e, t, n) {
-	Pr(e, t, { enumerable: !1, writable: !0, configurable: !0, value: n });
-}
 function qr(e, t, n) {
-	Pr(e, t, { enumerable: !1, writable: !1, configurable: !0, value: n });
+	Fr(e, t, { enumerable: !1, writable: !0, configurable: !0, value: n });
 }
-function Jr(e, t) {
+function Jr(e, t, n) {
+	Fr(e, t, { enumerable: !1, writable: !1, configurable: !0, value: n });
+}
+function Yr(e, t) {
 	var n = `isMobX` + e;
 	return (
 		(t.prototype[n] = !0),
 		function (e) {
-			return Ur(e) && e[n] === !0;
+			return Wr(e) && e[n] === !0;
 		}
 	);
 }
-function Yr(e) {
+function Xr(e) {
 	return e instanceof Map;
 }
-function Xr(e) {
+function Zr(e) {
 	return e instanceof Set;
 }
-var Zr = Object.getOwnPropertySymbols !== void 0;
-function _te(e) {
+var Qr = Object.getOwnPropertySymbols !== void 0;
+function gte(e) {
 	var t = Object.keys(e);
-	if (!Zr) return t;
+	if (!Qr) return t;
 	var n = Object.getOwnPropertySymbols(e);
 	return n.length
 		? [].concat(
 				t,
 				n.filter(function (t) {
-					return Fr.propertyIsEnumerable.call(e, t);
+					return Ir.propertyIsEnumerable.call(e, t);
 				}),
 			)
 		: t;
 }
-var Qr =
+var $r =
 	typeof Reflect < `u` && Reflect.ownKeys
 		? Reflect.ownKeys
-		: Zr
+		: Qr
 			? function (e) {
 					return Object.getOwnPropertyNames(e).concat(
 						Object.getOwnPropertySymbols(e),
 					);
 				}
 			: Object.getOwnPropertyNames;
-function $r(e) {
+function ei(e) {
 	return e === null ? null : typeof e == `object` ? `` + e : e;
 }
-function ei(e, t) {
-	return Fr.hasOwnProperty.call(e, t);
+function ti(e, t) {
+	return Ir.hasOwnProperty.call(e, t);
 }
-var vte =
+var _te =
 	Object.getOwnPropertyDescriptors ||
 	function (e) {
 		var t = {};
 		return (
-			Qr(e).forEach(function (n) {
-				t[n] = Nr(e, n);
+			$r(e).forEach(function (n) {
+				t[n] = Pr(e, n);
 			}),
 			t
 		);
 	};
-function ti(e, t) {
+function ni(e, t) {
 	for (var n = 0; n < t.length; n++) {
 		var r = t[n];
 		(r.enumerable = r.enumerable || !1),
 			(r.configurable = !0),
 			`value` in r && (r.writable = !0),
-			Object.defineProperty(e, xte(r.key), r);
+			Object.defineProperty(e, bte(r.key), r);
 	}
 }
-function ni(e, t, n) {
+function ri(e, t, n) {
 	return (
-		t && ti(e.prototype, t),
-		n && ti(e, n),
+		t && ni(e.prototype, t),
+		n && ni(e, n),
 		Object.defineProperty(e, "prototype", { writable: !1 }),
 		e
 	);
 }
-function ri() {
+function ii() {
 	return (
-		(ri = Object.assign
+		(ii = Object.assign
 			? Object.assign.bind()
 			: function (e) {
 					for (var t = 1; t < arguments.length; t++) {
@@ -2356,34 +2356,34 @@ function ri() {
 					}
 					return e;
 				}),
-		ri.apply(this, arguments)
+		ii.apply(this, arguments)
 	);
 }
-function ii(e, t) {
+function ai(e, t) {
 	(e.prototype = Object.create(t.prototype)),
 		(e.prototype.constructor = e),
-		ai(e, t);
+		oi(e, t);
 }
-function ai(e, t) {
+function oi(e, t) {
 	return (
-		(ai = Object.setPrototypeOf
+		(oi = Object.setPrototypeOf
 			? Object.setPrototypeOf.bind()
 			: function (e, t) {
 					return (e.__proto__ = t), e;
 				}),
-		ai(e, t)
+		oi(e, t)
 	);
 }
-function oi(e) {
+function si(e) {
 	if (e === void 0)
 		throw ReferenceError(
 			`this hasn't been initialised - super() hasn't been called`,
 		);
 	return e;
 }
-function yte(e, t) {
+function vte(e, t) {
 	if (e) {
-		if (typeof e == `string`) return si(e, t);
+		if (typeof e == `string`) return ci(e, t);
 		var n = Object.prototype.toString.call(e).slice(8, -1);
 		if (
 			(n === `Object` && e.constructor && (n = e.constructor.name),
@@ -2391,20 +2391,20 @@ function yte(e, t) {
 		)
 			return Array.from(e);
 		if (n === `Arguments` || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n))
-			return si(e, t);
+			return ci(e, t);
 	}
 }
-function si(e, t) {
+function ci(e, t) {
 	(t == null || t > e.length) && (t = e.length);
 	for (var n = 0, r = Array(t); n < t; n++) r[n] = e[n];
 	return r;
 }
-function ci(e, t) {
+function li(e, t) {
 	var n = (typeof Symbol < `u` && e[Symbol.iterator]) || e[`@@iterator`];
 	if (n) return (n = n.call(e)).next.bind(n);
 	if (
 		Array.isArray(e) ||
-		(n = yte(e)) ||
+		(n = vte(e)) ||
 		(t && e && typeof e.length == `number`)
 	) {
 		n && (e = n);
@@ -2416,7 +2416,7 @@ function ci(e, t) {
 	throw TypeError(`Invalid attempt to iterate non-iterable instance.
 In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`);
 }
-function bte(e, t) {
+function yte(e, t) {
 	if (typeof e != `object` || !e) return e;
 	var n = e[Symbol.toPrimitive];
 	if (n !== void 0) {
@@ -2426,25 +2426,25 @@ function bte(e, t) {
 	}
 	return (t === `string` ? String : Number)(e);
 }
-function xte(e) {
-	var t = bte(e, `string`);
+function bte(e) {
+	var t = yte(e, `string`);
 	return typeof t == `symbol` ? t : String(t);
 }
-var li = Symbol(`mobx-stored-annotations`);
-function ui(e) {
+var ui = Symbol(`mobx-stored-annotations`);
+function di(e) {
 	function t(t, n) {
-		di(t, n, e);
+		fi(t, n, e);
 	}
 	return Object.assign(t, e);
 }
-function di(e, t, n) {
-	ei(e, li) || Kr(e, li, ri({}, e[li])), Ate(n) || (e[li][t] = n);
+function fi(e, t, n) {
+	ti(e, ui) || qr(e, ui, ii({}, e[ui])), kte(n) || (e[ui][t] = n);
 }
-function Ste(e) {
-	return ei(e, li) || Kr(e, li, ri({}, e[li])), e[li];
+function xte(e) {
+	return ti(e, ui) || qr(e, ui, ii({}, e[ui])), e[ui];
 }
-var fi = Symbol(`mobx administration`),
-	pi = (function () {
+var pi = Symbol(`mobx administration`),
+	mi = (function () {
 		function e(e) {
 			e === void 0 && (e = `Atom`),
 				(this.name_ = void 0),
@@ -2454,11 +2454,11 @@ var fi = Symbol(`mobx administration`),
 				(this.batchId_ = void 0),
 				(this.diffValue_ = 0),
 				(this.lastAccessedBy_ = 0),
-				(this.lowestObserverState_ = Gi.NOT_TRACKING_),
+				(this.lowestObserverState_ = Ki.NOT_TRACKING_),
 				(this.onBOL = void 0),
 				(this.onBUOL = void 0),
 				(this.name_ = e),
-				(this.batchId_ = sa.inBatch ? sa.batchId : NaN);
+				(this.batchId_ = ca.inBatch ? ca.batchId : NaN);
 		}
 		var t = e.prototype;
 		return (
@@ -2475,18 +2475,18 @@ var fi = Symbol(`mobx administration`),
 					});
 			}),
 			(t.reportObserved = function () {
-				return da(this);
+				return fa(this);
 			}),
 			(t.reportChanged = function () {
-				(!sa.inBatch || this.batchId_ !== sa.batchId) &&
-					((sa.stateVersion =
-						sa.stateVersion < 2 ** 53 - 1
-							? sa.stateVersion + 1
+				(!ca.inBatch || this.batchId_ !== ca.batchId) &&
+					((ca.stateVersion =
+						ca.stateVersion < 2 ** 53 - 1
+							? ca.stateVersion + 1
 							: -(2 ** 53 - 1)),
 					(this.batchId_ = NaN)),
-					la(),
-					fa(this),
-					ua();
+					ua(),
+					pa(this),
+					da();
 			}),
 			(t.toString = function () {
 				return this.name_;
@@ -2494,67 +2494,67 @@ var fi = Symbol(`mobx administration`),
 			e
 		);
 	})(),
-	mi = Jr(`Atom`, pi);
-function hi(e, t, n) {
-	t === void 0 && (t = Br), n === void 0 && (n = Br);
-	var r = new pi(e);
-	return t !== Br && Ane(r, t), n !== Br && Oa(r, n), r;
+	hi = Yr(`Atom`, mi);
+function gi(e, t, n) {
+	t === void 0 && (t = Vr), n === void 0 && (n = Vr);
+	var r = new mi(e);
+	return t !== Vr && kne(r, t), n !== Vr && ka(r, n), r;
 }
-function Cte(e, t) {
+function Ste(e, t) {
 	return e === t;
 }
+function Cte(e, t) {
+	return Lo(e, t);
+}
 function wte(e, t) {
-	return Io(e, t);
+	return Lo(e, t, 1);
 }
 function Tte(e, t) {
-	return Io(e, t, 1);
-}
-function Ete(e, t) {
 	return Object.is
 		? Object.is(e, t)
 		: e === t
 			? e !== 0 || 1 / e == 1 / t
 			: e !== e && t !== t;
 }
-var gi = { identity: Cte, structural: wte, default: Ete, shallow: Tte };
-function _i(e, t, n) {
-	return za(e)
+var _i = { identity: Ste, structural: Cte, default: Tte, shallow: wte };
+function vi(e, t, n) {
+	return Ba(e)
 		? e
 		: Array.isArray(e)
-			? Mi.array(e, { name: n })
-			: Wr(e)
-				? Mi.object(e, void 0, { name: n })
-				: Yr(e)
-					? Mi.map(e, { name: n })
-					: Xr(e)
-						? Mi.set(e, { name: n })
-						: typeof e == `function` && !Da(e) && !Ra(e)
-							? Gr(e)
-								? Ia(e)
-								: Ta(n, e)
+			? Ni.array(e, { name: n })
+			: Gr(e)
+				? Ni.object(e, void 0, { name: n })
+				: Xr(e)
+					? Ni.map(e, { name: n })
+					: Zr(e)
+						? Ni.set(e, { name: n })
+						: typeof e == `function` && !Oa(e) && !za(e)
+							? Kr(e)
+								? La(e)
+								: Ea(n, e)
 							: e;
 }
-function Dte(e, t, n) {
-	if (e == null || wo(e) || so(e) || mo(e) || vo(e)) return e;
-	if (Array.isArray(e)) return Mi.array(e, { name: n, deep: !1 });
-	if (Wr(e)) return Mi.object(e, void 0, { name: n, deep: !1 });
-	if (Yr(e)) return Mi.map(e, { name: n, deep: !1 });
-	if (Xr(e)) return Mi.set(e, { name: n, deep: !1 });
+function Ete(e, t, n) {
+	if (e == null || To(e) || co(e) || ho(e) || yo(e)) return e;
+	if (Array.isArray(e)) return Ni.array(e, { name: n, deep: !1 });
+	if (Gr(e)) return Ni.object(e, void 0, { name: n, deep: !1 });
+	if (Xr(e)) return Ni.map(e, { name: n, deep: !1 });
+	if (Zr(e)) return Ni.set(e, { name: n, deep: !1 });
 }
-function vi(e) {
+function yi(e) {
 	return e;
 }
-function Ote(e, t) {
-	return Io(e, t) ? t : e;
+function Dte(e, t) {
+	return Lo(e, t) ? t : e;
 }
-var kte = `override`;
-function Ate(e) {
-	return e.annotationType_ === kte;
+var Ote = `override`;
+function kte(e) {
+	return e.annotationType_ === Ote;
 }
-function yi(e, t) {
-	return { annotationType_: e, options_: t, make_: jte, extend_: Mte };
+function bi(e, t) {
+	return { annotationType_: e, options_: t, make_: Ate, extend_: jte };
 }
-function jte(e, t, n, r) {
+function Ate(e, t, n, r) {
 	var i;
 	return (i = this.options_) != null && i.bound
 		? this.extend_(e, t, n, !1) === null
@@ -2564,25 +2564,25 @@ function jte(e, t, n, r) {
 			? this.extend_(e, t, n, !1) === null
 				? 0
 				: 2
-			: Da(n.value)
+			: Oa(n.value)
 				? 1
-				: (Pr(r, t, bi(e, this, t, n, !1)), 2);
+				: (Fr(r, t, xi(e, this, t, n, !1)), 2);
 }
-function Mte(e, t, n, r) {
-	var i = bi(e, this, t, n);
+function jte(e, t, n, r) {
+	var i = xi(e, this, t, n);
 	return e.defineProperty_(t, i, r);
 }
-function Nte(e, t, n, r) {
+function Mte(e, t, n, r) {
 	t.annotationType_, r.value;
 }
-function bi(e, t, n, r, i) {
+function xi(e, t, n, r, i) {
 	var a, o;
-	i === void 0 && (i = sa.safeDescriptors), Nte(e, t, n, r);
+	i === void 0 && (i = ca.safeDescriptors), Mte(e, t, n, r);
 	var s = r.value;
 	return (
 		(a = t.options_) != null && a.bound && (s = s.bind(e.proxy_ ?? e.target_)),
 		{
-			value: Ri(
+			value: zi(
 				t.options_?.name ?? n.toString(),
 				s,
 				t.options_?.autoAction ?? !1,
@@ -2594,10 +2594,10 @@ function bi(e, t, n, r, i) {
 		}
 	);
 }
-function xi(e, t) {
-	return { annotationType_: e, options_: t, make_: Pte, extend_: Fte };
+function Si(e, t) {
+	return { annotationType_: e, options_: t, make_: Nte, extend_: Pte };
 }
-function Pte(e, t, n, r) {
+function Nte(e, t, n, r) {
 	var i;
 	return r === e.target_
 		? this.extend_(e, t, n, !1) === null
@@ -2605,25 +2605,25 @@ function Pte(e, t, n, r) {
 			: 2
 		: (i = this.options_) != null &&
 				i.bound &&
-				(!ei(e.target_, t) || !Ra(e.target_[t])) &&
+				(!ti(e.target_, t) || !za(e.target_[t])) &&
 				this.extend_(e, t, n, !1) === null
 			? 0
-			: Ra(n.value)
+			: za(n.value)
 				? 1
-				: (Pr(r, t, Si(e, this, t, n, !1, !1)), 2);
+				: (Fr(r, t, Ci(e, this, t, n, !1, !1)), 2);
 }
-function Fte(e, t, n, r) {
-	var i = Si(e, this, t, n, this.options_?.bound);
+function Pte(e, t, n, r) {
+	var i = Ci(e, this, t, n, this.options_?.bound);
 	return e.defineProperty_(t, i, r);
 }
-function Ite(e, t, n, r) {
+function Fte(e, t, n, r) {
 	t.annotationType_, r.value;
 }
-function Si(e, t, n, r, i, a) {
-	a === void 0 && (a = sa.safeDescriptors), Ite(e, t, n, r);
+function Ci(e, t, n, r, i, a) {
+	a === void 0 && (a = ca.safeDescriptors), Fte(e, t, n, r);
 	var o = r.value;
 	return (
-		Ra(o) || (o = Ia(o)),
+		za(o) || (o = La(o)),
 		i && ((o = o.bind(e.proxy_ ?? e.target_)), (o.isMobXFlow = !0)),
 		{
 			value: o,
@@ -2633,78 +2633,78 @@ function Si(e, t, n, r, i, a) {
 		}
 	);
 }
-function Ci(e, t) {
-	return { annotationType_: e, options_: t, make_: Lte, extend_: Rte };
+function wi(e, t) {
+	return { annotationType_: e, options_: t, make_: Ite, extend_: Lte };
 }
-function Lte(e, t, n) {
+function Ite(e, t, n) {
 	return this.extend_(e, t, n, !1) === null ? 0 : 1;
 }
-function Rte(e, t, n, r) {
+function Lte(e, t, n, r) {
 	return (
-		zte(e, this, t, n),
+		Rte(e, this, t, n),
 		e.defineComputedProperty_(
 			t,
-			ri({}, this.options_, { get: n.get, set: n.set }),
+			ii({}, this.options_, { get: n.get, set: n.set }),
 			r,
 		)
 	);
 }
-function zte(e, t, n, r) {
+function Rte(e, t, n, r) {
 	t.annotationType_, r.get;
 }
-function wi(e, t) {
-	return { annotationType_: e, options_: t, make_: Bte, extend_: Vte };
+function Ti(e, t) {
+	return { annotationType_: e, options_: t, make_: zte, extend_: Bte };
 }
-function Bte(e, t, n) {
+function zte(e, t, n) {
 	return this.extend_(e, t, n, !1) === null ? 0 : 1;
 }
-function Vte(e, t, n, r) {
+function Bte(e, t, n, r) {
 	return (
-		Hte(e, this, t, n),
-		e.defineObservableProperty_(t, n.value, this.options_?.enhancer ?? _i, r)
+		Vte(e, this, t, n),
+		e.defineObservableProperty_(t, n.value, this.options_?.enhancer ?? vi, r)
 	);
 }
-function Hte(e, t, n, r) {
+function Vte(e, t, n, r) {
 	t.annotationType_;
 }
-var Ute = `true`,
-	Wte = Ti();
-function Ti(e) {
-	return { annotationType_: Ute, options_: e, make_: Gte, extend_: Kte };
+var Hte = `true`,
+	Ute = Ei();
+function Ei(e) {
+	return { annotationType_: Hte, options_: e, make_: Wte, extend_: Gte };
 }
-function Gte(e, t, n, r) {
+function Wte(e, t, n, r) {
 	var i;
-	if (n.get) return Fi.make_(e, t, n, r);
+	if (n.get) return Ii.make_(e, t, n, r);
 	if (n.set) {
-		var a = Ri(t.toString(), n.set);
+		var a = zi(t.toString(), n.set);
 		return r === e.target_
 			? e.defineProperty_(t, {
-					configurable: sa.safeDescriptors ? e.isPlainObject_ : !0,
+					configurable: ca.safeDescriptors ? e.isPlainObject_ : !0,
 					set: a,
 				}) === null
 				? 0
 				: 2
-			: (Pr(r, t, { configurable: !0, set: a }), 2);
+			: (Fr(r, t, { configurable: !0, set: a }), 2);
 	}
 	if (r !== e.target_ && typeof n.value == `function`) {
 		var o;
-		if (Gr(n.value)) {
+		if (Kr(n.value)) {
 			var s;
-			return ((s = this.options_) != null && s.autoBind ? Ia.bound : Ia).make_(
+			return ((s = this.options_) != null && s.autoBind ? La.bound : La).make_(
 				e,
 				t,
 				n,
 				r,
 			);
 		}
-		return ((o = this.options_) != null && o.autoBind ? Ta.bound : Ta).make_(
+		return ((o = this.options_) != null && o.autoBind ? Ea.bound : Ea).make_(
 			e,
 			t,
 			n,
 			r,
 		);
 	}
-	var c = this.options_?.deep === !1 ? Mi.ref : Mi;
+	var c = this.options_?.deep === !1 ? Ni.ref : Ni;
 	return (
 		typeof n.value == `function` &&
 			(i = this.options_) != null &&
@@ -2713,16 +2713,16 @@ function Gte(e, t, n, r) {
 		c.make_(e, t, n, r)
 	);
 }
-function Kte(e, t, n, r) {
+function Gte(e, t, n, r) {
 	var i;
 	return n.get
-		? Fi.extend_(e, t, n, r)
+		? Ii.extend_(e, t, n, r)
 		: n.set
 			? e.defineProperty_(
 					t,
 					{
-						configurable: sa.safeDescriptors ? e.isPlainObject_ : !0,
-						set: Ri(t.toString(), n.set),
+						configurable: ca.safeDescriptors ? e.isPlainObject_ : !0,
+						set: zi(t.toString(), n.set),
 					},
 					r,
 				)
@@ -2730,127 +2730,127 @@ function Kte(e, t, n, r) {
 					(i = this.options_) != null &&
 					i.autoBind &&
 					(n.value = n.value.bind(e.proxy_ ?? e.target_)),
-				(this.options_?.deep === !1 ? Mi.ref : Mi).extend_(e, t, n, r));
+				(this.options_?.deep === !1 ? Ni.ref : Ni).extend_(e, t, n, r));
 }
-var qte = `observable`,
-	Jte = `observable.ref`,
-	Yte = `observable.shallow`,
-	Xte = `observable.struct`,
-	Ei = { deep: !0, name: void 0, defaultDecorator: void 0, proxy: !0 };
-Object.freeze(Ei);
-function Di(e) {
-	return e || Ei;
+var Kte = `observable`,
+	qte = `observable.ref`,
+	Jte = `observable.shallow`,
+	Yte = `observable.struct`,
+	Di = { deep: !0, name: void 0, defaultDecorator: void 0, proxy: !0 };
+Object.freeze(Di);
+function Oi(e) {
+	return e || Di;
 }
-var Oi = wi(qte),
-	Zte = wi(Jte, { enhancer: vi }),
-	Qte = wi(Yte, { enhancer: Dte }),
-	$te = wi(Xte, { enhancer: Ote }),
-	ki = ui(Oi);
-function Ai(e) {
-	return e.deep === !0 ? _i : e.deep === !1 ? vi : tne(e.defaultDecorator);
+var ki = Ti(Kte),
+	Xte = Ti(qte, { enhancer: yi }),
+	Zte = Ti(Jte, { enhancer: Ete }),
+	Qte = Ti(Yte, { enhancer: Dte }),
+	Ai = di(ki);
+function ji(e) {
+	return e.deep === !0 ? vi : e.deep === !1 ? yi : ene(e.defaultDecorator);
+}
+function $te(e) {
+	return e ? (e.defaultDecorator ?? Ei(e)) : void 0;
 }
 function ene(e) {
-	return e ? (e.defaultDecorator ?? Ti(e)) : void 0;
+	return e ? (e.options_?.enhancer ?? vi) : vi;
 }
-function tne(e) {
-	return e ? (e.options_?.enhancer ?? _i) : _i;
-}
-function ji(e, t, n) {
-	if (Hr(t)) {
-		di(e, t, Oi);
+function Mi(e, t, n) {
+	if (Ur(t)) {
+		fi(e, t, ki);
 		return;
 	}
-	return za(e)
+	return Ba(e)
 		? e
-		: Wr(e)
-			? Mi.object(e, t, n)
+		: Gr(e)
+			? Ni.object(e, t, n)
 			: Array.isArray(e)
-				? Mi.array(e, t)
-				: Yr(e)
-					? Mi.map(e, t)
-					: Xr(e)
-						? Mi.set(e, t)
+				? Ni.array(e, t)
+				: Xr(e)
+					? Ni.map(e, t)
+					: Zr(e)
+						? Ni.set(e, t)
 						: typeof e == `object` && e
 							? e
-							: Mi.box(e, t);
+							: Ni.box(e, t);
 }
-Mr(ji, ki);
-var Mi = Mr(ji, {
+Nr(Mi, Ai);
+var Ni = Nr(Mi, {
 		box: function (e, t) {
-			var n = Di(t);
-			return new Hi(e, Ai(n), n.name, !0, n.equals);
+			var n = Oi(t);
+			return new Ui(e, ji(n), n.name, !0, n.equals);
 		},
 		array: function (e, t) {
-			var n = Di(t);
-			return (sa.useProxies === !1 || n.proxy === !1 ? ere : Wne)(
+			var n = Oi(t);
+			return (ca.useProxies === !1 || n.proxy === !1 ? $ne : Une)(
 				e,
-				Ai(n),
+				ji(n),
 				n.name,
 			);
 		},
 		map: function (e, t) {
-			var n = Di(t);
-			return new po(e, Ai(n), n.name);
+			var n = Oi(t);
+			return new mo(e, ji(n), n.name);
 		},
 		set: function (e, t) {
-			var n = Di(t);
-			return new _o(e, Ai(n), n.name);
+			var n = Oi(t);
+			return new vo(e, ji(n), n.name);
 		},
 		object: function (e, t, n) {
-			return Po(function () {
-				return Ma(
-					sa.useProxies === !1 || n?.proxy === !1 ? So({}, n) : Vne({}, n),
+			return Fo(function () {
+				return Na(
+					ca.useProxies === !1 || n?.proxy === !1 ? Co({}, n) : Bne({}, n),
 					e,
 					t,
 				);
 			});
 		},
-		ref: ui(Zte),
-		shallow: ui(Qte),
-		deep: ki,
-		struct: ui($te),
+		ref: di(Xte),
+		shallow: di(Zte),
+		deep: Ai,
+		struct: di(Qte),
 	}),
-	Ni = `computed`,
-	nne = `computed.struct`,
-	Pi = Ci(Ni),
-	rne = Ci(nne, { equals: gi.structural }),
-	Fi = function (e, t) {
-		if (Hr(t)) return di(e, t, Pi);
-		if (Wr(e)) return ui(Ci(Ni, e));
-		var n = Wr(t) ? t : {};
-		return (n.get = e), (n.name ||= e.name || ``), new Ui(n);
+	Pi = `computed`,
+	tne = `computed.struct`,
+	Fi = wi(Pi),
+	nne = wi(tne, { equals: _i.structural }),
+	Ii = function (e, t) {
+		if (Ur(t)) return fi(e, t, Fi);
+		if (Gr(e)) return di(wi(Pi, e));
+		var n = Gr(t) ? t : {};
+		return (n.get = e), (n.name ||= e.name || ``), new Wi(n);
 	};
-Object.assign(Fi, Pi), (Fi.struct = ui(rne));
-var Ii = 0,
-	ine = 1,
-	ane = Nr(function () {}, `name`)?.configurable ?? !1,
-	Li = { value: `action`, configurable: !0, writable: !1, enumerable: !1 };
-function Ri(e, t, n, r) {
+Object.assign(Ii, Fi), (Ii.struct = di(nne));
+var Li = 0,
+	rne = 1,
+	ine = Pr(function () {}, `name`)?.configurable ?? !1,
+	Ri = { value: `action`, configurable: !0, writable: !1, enumerable: !1 };
+function zi(e, t, n, r) {
 	n === void 0 && (n = !1);
 	function i() {
-		return zi(e, n, t, r || this, arguments);
+		return Bi(e, n, t, r || this, arguments);
 	}
-	return (i.isMobxAction = !0), ane && ((Li.value = e), Pr(i, `name`, Li)), i;
+	return (i.isMobxAction = !0), ine && ((Ri.value = e), Fr(i, `name`, Ri)), i;
 }
-function zi(e, t, n, r, i) {
-	var a = one(e, t, r, i);
+function Bi(e, t, n, r, i) {
+	var a = ane(e, t, r, i);
 	try {
 		return n.apply(r, i);
 	} catch (e) {
 		throw ((a.error_ = e), e);
 	} finally {
-		sne(a);
+		one(a);
 	}
 }
-function one(e, t, n, r) {
+function ane(e, t, n, r) {
 	var i = !1,
 		a = 0,
-		o = sa.trackingDerivation,
+		o = ca.trackingDerivation,
 		s = !t || !o;
-	la();
-	var c = sa.allowStateChanges;
-	s && ($i(), (c = Bi(!0)));
-	var l = ta(!0),
+	ua();
+	var c = ca.allowStateChanges;
+	s && (ea(), (c = Vi(!0)));
+	var l = na(!0),
 		u = {
 			runAsAction_: s,
 			prevDerivation_: o,
@@ -2858,37 +2858,37 @@ function one(e, t, n, r) {
 			prevAllowStateReads_: l,
 			notifySpy_: i,
 			startTime_: a,
-			actionId_: ine++,
-			parentActionId_: Ii,
+			actionId_: rne++,
+			parentActionId_: Li,
 		};
-	return (Ii = u.actionId_), u;
+	return (Li = u.actionId_), u;
 }
-function sne(e) {
-	Ii !== e.actionId_ && Ar(30),
-		(Ii = e.parentActionId_),
-		e.error_ !== void 0 && (sa.suppressReactionErrors = !0),
-		Vi(e.prevAllowStateChanges_),
-		na(e.prevAllowStateReads_),
-		ua(),
-		e.runAsAction_ && ea(e.prevDerivation_),
-		(sa.suppressReactionErrors = !1);
-}
-function Bi(e) {
-	var t = sa.allowStateChanges;
-	return (sa.allowStateChanges = e), t;
+function one(e) {
+	Li !== e.actionId_ && jr(30),
+		(Li = e.parentActionId_),
+		e.error_ !== void 0 && (ca.suppressReactionErrors = !0),
+		Hi(e.prevAllowStateChanges_),
+		ra(e.prevAllowStateReads_),
+		da(),
+		e.runAsAction_ && ta(e.prevDerivation_),
+		(ca.suppressReactionErrors = !1);
 }
 function Vi(e) {
-	sa.allowStateChanges = e;
+	var t = ca.allowStateChanges;
+	return (ca.allowStateChanges = e), t;
 }
-var cne = Symbol.toPrimitive,
-	Hi = (function (e) {
-		ii(t, e);
+function Hi(e) {
+	ca.allowStateChanges = e;
+}
+var sne = Symbol.toPrimitive,
+	Ui = (function (e) {
+		ai(t, e);
 		function t(t, n, r, i, a) {
 			var o;
 			return (
 				r === void 0 && (r = `ObservableValue`),
 				i === void 0 && (i = !0),
-				a === void 0 && (a = gi.default),
+				a === void 0 && (a = _i.default),
 				(o = e.call(this, r) || this),
 				(o.enhancer = void 0),
 				(o.name_ = void 0),
@@ -2913,31 +2913,31 @@ var cne = Symbol.toPrimitive,
 			(n.set = function (e) {
 				this.value_,
 					(e = this.prepareNewValue_(e)),
-					e !== sa.UNCHANGED && this.setNewValue_(e);
+					e !== ca.UNCHANGED && this.setNewValue_(e);
 			}),
 			(n.prepareNewValue_ = function (e) {
-				if (Wa(this)) {
-					var t = Ka(this, { object: this, type: eo, newValue: e });
-					if (!t) return sa.UNCHANGED;
+				if (Ga(this)) {
+					var t = qa(this, { object: this, type: to, newValue: e });
+					if (!t) return ca.UNCHANGED;
 					e = t.newValue;
 				}
 				return (
 					(e = this.enhancer(e, this.value_, this.name_)),
-					this.equals(this.value_, e) ? sa.UNCHANGED : e
+					this.equals(this.value_, e) ? ca.UNCHANGED : e
 				);
 			}),
 			(n.setNewValue_ = function (e) {
 				var t = this.value_;
 				(this.value_ = e),
 					this.reportChanged(),
-					qa(this) &&
-						Ya(this, { type: eo, object: this, newValue: e, oldValue: t });
+					Ja(this) &&
+						Xa(this, { type: to, object: this, newValue: e, oldValue: t });
 			}),
 			(n.get = function () {
 				return this.reportObserved(), this.dehanceValue(this.value_);
 			}),
 			(n.intercept_ = function (e) {
-				return Ga(this, e);
+				return Ka(this, e);
 			}),
 			(n.observe_ = function (e, t) {
 				return (
@@ -2946,11 +2946,11 @@ var cne = Symbol.toPrimitive,
 							observableKind: `value`,
 							debugObjectName: this.name_,
 							object: this,
-							type: eo,
+							type: to,
 							newValue: this.value_,
 							oldValue: void 0,
 						}),
-					Ja(this, e)
+					Ya(this, e)
 				);
 			}),
 			(n.raw = function () {
@@ -2963,19 +2963,19 @@ var cne = Symbol.toPrimitive,
 				return this.name_ + `[` + this.value_ + `]`;
 			}),
 			(n.valueOf = function () {
-				return $r(this.get());
+				return ei(this.get());
 			}),
-			(n[cne] = function () {
+			(n[sne] = function () {
 				return this.valueOf();
 			}),
 			t
 		);
-	})(pi),
-	lne = Jr(`ObservableValue`, Hi),
-	une = Symbol.toPrimitive,
-	Ui = (function () {
+	})(mi),
+	cne = Yr(`ObservableValue`, Ui),
+	lne = Symbol.toPrimitive,
+	Wi = (function () {
 		function e(e) {
-			(this.dependenciesState_ = Gi.NOT_TRACKING_),
+			(this.dependenciesState_ = Ki.NOT_TRACKING_),
 				(this.observing_ = []),
 				(this.newObserving_ = null),
 				(this.isBeingObserved_ = !1),
@@ -2984,29 +2984,29 @@ var cne = Symbol.toPrimitive,
 				(this.diffValue_ = 0),
 				(this.runId_ = 0),
 				(this.lastAccessedBy_ = 0),
-				(this.lowestObserverState_ = Gi.UP_TO_DATE_),
+				(this.lowestObserverState_ = Ki.UP_TO_DATE_),
 				(this.unboundDepsCount_ = 0),
-				(this.value_ = new qi(null)),
+				(this.value_ = new Ji(null)),
 				(this.name_ = void 0),
 				(this.triggeredBy_ = void 0),
 				(this.isComputing_ = !1),
 				(this.isRunningSetter_ = !1),
 				(this.derivation = void 0),
 				(this.setter_ = void 0),
-				(this.isTracing_ = Ki.NONE),
+				(this.isTracing_ = qi.NONE),
 				(this.scope_ = void 0),
 				(this.equals_ = void 0),
 				(this.requiresReaction_ = void 0),
 				(this.keepAlive_ = void 0),
 				(this.onBOL = void 0),
 				(this.onBUOL = void 0),
-				e.get || Ar(31),
+				e.get || jr(31),
 				(this.derivation = e.get),
 				(this.name_ = e.name || `ComputedValue`),
-				e.set && (this.setter_ = Ri(`ComputedValue-setter`, e.set)),
+				e.set && (this.setter_ = zi(`ComputedValue-setter`, e.set)),
 				(this.equals_ =
 					e.equals ||
-					(e.compareStructural || e.struct ? gi.structural : gi.default)),
+					(e.compareStructural || e.struct ? _i.structural : _i.default)),
 				(this.scope_ = e.context),
 				(this.requiresReaction_ = e.requiresReaction),
 				(this.keepAlive_ = !!e.keepAlive);
@@ -3014,7 +3014,7 @@ var cne = Symbol.toPrimitive,
 		var t = e.prototype;
 		return (
 			(t.onBecomeStale_ = function () {
-				gne(this);
+				hne(this);
 			}),
 			(t.onBO = function () {
 				this.onBOL &&
@@ -3030,77 +3030,77 @@ var cne = Symbol.toPrimitive,
 			}),
 			(t.get = function () {
 				if (
-					(this.isComputing_ && Ar(32, this.name_, this.derivation),
-					sa.inBatch === 0 && this.observers_.size === 0 && !this.keepAlive_)
+					(this.isComputing_ && jr(32, this.name_, this.derivation),
+					ca.inBatch === 0 && this.observers_.size === 0 && !this.keepAlive_)
 				)
-					Yi(this) &&
+					Xi(this) &&
 						(this.warnAboutUntrackedRead_(),
-						la(),
+						ua(),
 						(this.value_ = this.computeValue_(!1)),
-						ua());
-				else if ((da(this), Yi(this))) {
-					var e = sa.trackingContext;
-					this.keepAlive_ && !e && (sa.trackingContext = this),
-						this.trackAndCompute() && hne(this),
-						(sa.trackingContext = e);
+						da());
+				else if ((fa(this), Xi(this))) {
+					var e = ca.trackingContext;
+					this.keepAlive_ && !e && (ca.trackingContext = this),
+						this.trackAndCompute() && mne(this),
+						(ca.trackingContext = e);
 				}
 				var t = this.value_;
-				if (Ji(t)) throw t.cause;
+				if (Yi(t)) throw t.cause;
 				return t;
 			}),
 			(t.set = function (e) {
 				if (this.setter_) {
-					this.isRunningSetter_ && Ar(33, this.name_),
+					this.isRunningSetter_ && jr(33, this.name_),
 						(this.isRunningSetter_ = !0);
 					try {
 						this.setter_.call(this.scope_, e);
 					} finally {
 						this.isRunningSetter_ = !1;
 					}
-				} else Ar(34, this.name_);
+				} else jr(34, this.name_);
 			}),
 			(t.trackAndCompute = function () {
 				var e = this.value_,
-					t = this.dependenciesState_ === Gi.NOT_TRACKING_,
+					t = this.dependenciesState_ === Ki.NOT_TRACKING_,
 					n = this.computeValue_(!0),
-					r = t || Ji(e) || Ji(n) || !this.equals_(e, n);
+					r = t || Yi(e) || Yi(n) || !this.equals_(e, n);
 				return r && (this.value_ = n), r;
 			}),
 			(t.computeValue_ = function (e) {
 				this.isComputing_ = !0;
-				var t = Bi(!1),
+				var t = Vi(!1),
 					n;
-				if (e) n = Xi(this, this.derivation, this.scope_);
-				else if (sa.disableErrorBoundaries === !0)
+				if (e) n = Zi(this, this.derivation, this.scope_);
+				else if (ca.disableErrorBoundaries === !0)
 					n = this.derivation.call(this.scope_);
 				else
 					try {
 						n = this.derivation.call(this.scope_);
 					} catch (e) {
-						n = new qi(e);
+						n = new Ji(e);
 					}
-				return Vi(t), (this.isComputing_ = !1), n;
+				return Hi(t), (this.isComputing_ = !1), n;
 			}),
 			(t.suspend_ = function () {
-				this.keepAlive_ || (Zi(this), (this.value_ = void 0));
+				this.keepAlive_ || (Qi(this), (this.value_ = void 0));
 			}),
 			(t.observe_ = function (e, t) {
 				var n = this,
 					r = !0,
 					i = void 0;
-				return Tne(function () {
+				return wne(function () {
 					var a = n.get();
 					if (!r || t) {
-						var o = $i();
+						var o = ea();
 						e({
 							observableKind: `computed`,
 							debugObjectName: n.name_,
-							type: eo,
+							type: to,
 							object: n,
 							newValue: a,
 							oldValue: i,
 						}),
-							ea(o);
+							ta(o);
 					}
 					(r = !1), (i = a);
 				});
@@ -3110,85 +3110,85 @@ var cne = Symbol.toPrimitive,
 				return this.name_ + `[` + this.derivation.toString() + `]`;
 			}),
 			(t.valueOf = function () {
-				return $r(this.get());
+				return ei(this.get());
 			}),
-			(t[une] = function () {
+			(t[lne] = function () {
 				return this.valueOf();
 			}),
 			e
 		);
 	})(),
-	Wi = Jr(`ComputedValue`, Ui),
-	Gi;
+	Gi = Yr(`ComputedValue`, Wi),
+	Ki;
 (function (e) {
 	(e[(e.NOT_TRACKING_ = -1)] = `NOT_TRACKING_`),
 		(e[(e.UP_TO_DATE_ = 0)] = `UP_TO_DATE_`),
 		(e[(e.POSSIBLY_STALE_ = 1)] = `POSSIBLY_STALE_`),
 		(e[(e.STALE_ = 2)] = `STALE_`);
-})((Gi ||= {}));
-var Ki;
+})((Ki ||= {}));
+var qi;
 (function (e) {
 	(e[(e.NONE = 0)] = `NONE`),
 		(e[(e.LOG = 1)] = `LOG`),
 		(e[(e.BREAK = 2)] = `BREAK`);
-})((Ki ||= {}));
-var qi = function (e) {
+})((qi ||= {}));
+var Ji = function (e) {
 	(this.cause = void 0), (this.cause = e);
 };
-function Ji(e) {
-	return e instanceof qi;
-}
 function Yi(e) {
+	return e instanceof Ji;
+}
+function Xi(e) {
 	switch (e.dependenciesState_) {
-		case Gi.UP_TO_DATE_:
+		case Ki.UP_TO_DATE_:
 			return !1;
-		case Gi.NOT_TRACKING_:
-		case Gi.STALE_:
+		case Ki.NOT_TRACKING_:
+		case Ki.STALE_:
 			return !0;
-		case Gi.POSSIBLY_STALE_:
+		case Ki.POSSIBLY_STALE_:
 			for (
-				var t = ta(!0), n = $i(), r = e.observing_, i = r.length, a = 0;
+				var t = na(!0), n = ea(), r = e.observing_, i = r.length, a = 0;
 				a < i;
 				a++
 			) {
 				var o = r[a];
-				if (Wi(o)) {
-					if (sa.disableErrorBoundaries) o.get();
+				if (Gi(o)) {
+					if (ca.disableErrorBoundaries) o.get();
 					else
 						try {
 							o.get();
 						} catch {
-							return ea(n), na(t), !0;
+							return ta(n), ra(t), !0;
 						}
-					if (e.dependenciesState_ === Gi.STALE_) return ea(n), na(t), !0;
+					if (e.dependenciesState_ === Ki.STALE_) return ta(n), ra(t), !0;
 				}
 			}
-			return ra(e), ea(n), na(t), !1;
+			return ia(e), ta(n), ra(t), !1;
 	}
 }
-function Xi(e, t, n) {
-	var r = ta(!0);
-	ra(e),
+function Zi(e, t, n) {
+	var r = na(!0);
+	ia(e),
 		(e.newObserving_ = Array(e.observing_.length + 100)),
 		(e.unboundDepsCount_ = 0),
-		(e.runId_ = ++sa.runId);
-	var i = sa.trackingDerivation;
-	(sa.trackingDerivation = e), sa.inBatch++;
+		(e.runId_ = ++ca.runId);
+	var i = ca.trackingDerivation;
+	(ca.trackingDerivation = e), ca.inBatch++;
 	var a;
-	if (sa.disableErrorBoundaries === !0) a = t.call(n);
+	if (ca.disableErrorBoundaries === !0) a = t.call(n);
 	else
 		try {
 			a = t.call(n);
 		} catch (e) {
-			a = new qi(e);
+			a = new Ji(e);
 		}
-	return sa.inBatch--, (sa.trackingDerivation = i), dne(e), na(r), a;
+	return ca.inBatch--, (ca.trackingDerivation = i), une(e), ra(r), a;
 }
-function dne(e) {
+function une(e) {
 	for (
 		var t = e.observing_,
 			n = (e.observing_ = e.newObserving_),
-			r = Gi.UP_TO_DATE_,
+			r = Ki.UP_TO_DATE_,
 			i = 0,
 			a = e.unboundDepsCount_,
 			o = 0;
@@ -3201,50 +3201,50 @@ function dne(e) {
 	}
 	for (n.length = i, e.newObserving_ = null, a = t.length; a--; ) {
 		var c = t[a];
-		c.diffValue_ === 0 && mne(c, e), (c.diffValue_ = 0);
+		c.diffValue_ === 0 && pne(c, e), (c.diffValue_ = 0);
 	}
 	for (; i--; ) {
 		var l = n[i];
-		l.diffValue_ === 1 && ((l.diffValue_ = 0), pne(l, e));
+		l.diffValue_ === 1 && ((l.diffValue_ = 0), fne(l, e));
 	}
-	r !== Gi.UP_TO_DATE_ && ((e.dependenciesState_ = r), e.onBecomeStale_());
-}
-function Zi(e) {
-	var t = e.observing_;
-	e.observing_ = [];
-	for (var n = t.length; n--; ) mne(t[n], e);
-	e.dependenciesState_ = Gi.NOT_TRACKING_;
+	r !== Ki.UP_TO_DATE_ && ((e.dependenciesState_ = r), e.onBecomeStale_());
 }
 function Qi(e) {
-	var t = $i();
+	var t = e.observing_;
+	e.observing_ = [];
+	for (var n = t.length; n--; ) pne(t[n], e);
+	e.dependenciesState_ = Ki.NOT_TRACKING_;
+}
+function $i(e) {
+	var t = ea();
 	try {
 		return e();
 	} finally {
-		ea(t);
+		ta(t);
 	}
 }
-function $i() {
-	var e = sa.trackingDerivation;
-	return (sa.trackingDerivation = null), e;
-}
-function ea(e) {
-	sa.trackingDerivation = e;
+function ea() {
+	var e = ca.trackingDerivation;
+	return (ca.trackingDerivation = null), e;
 }
 function ta(e) {
-	var t = sa.allowStateReads;
-	return (sa.allowStateReads = e), t;
+	ca.trackingDerivation = e;
 }
 function na(e) {
-	sa.allowStateReads = e;
+	var t = ca.allowStateReads;
+	return (ca.allowStateReads = e), t;
 }
 function ra(e) {
-	if (e.dependenciesState_ !== Gi.UP_TO_DATE_) {
-		e.dependenciesState_ = Gi.UP_TO_DATE_;
+	ca.allowStateReads = e;
+}
+function ia(e) {
+	if (e.dependenciesState_ !== Ki.UP_TO_DATE_) {
+		e.dependenciesState_ = Ki.UP_TO_DATE_;
 		for (var t = e.observing_, n = t.length; n--; )
-			t[n].lowestObserverState_ = Gi.UP_TO_DATE_;
+			t[n].lowestObserverState_ = Ki.UP_TO_DATE_;
 	}
 }
-var ia = function () {
+var aa = function () {
 		(this.version = 6),
 			(this.UNCHANGED = {}),
 			(this.trackingDerivation = null),
@@ -3271,108 +3271,108 @@ var ia = function () {
 			(this.safeDescriptors = !0),
 			(this.stateVersion = -(2 ** 53 - 1));
 	},
-	aa = !0,
-	oa = !1,
-	sa = (function () {
-		var e = jr();
+	oa = !0,
+	sa = !1,
+	ca = (function () {
+		var e = Mr();
 		return (
-			e.__mobxInstanceCount > 0 && !e.__mobxGlobals && (aa = !1),
+			e.__mobxInstanceCount > 0 && !e.__mobxGlobals && (oa = !1),
 			e.__mobxGlobals &&
-				e.__mobxGlobals.version !== new ia().version &&
-				(aa = !1),
-			aa
+				e.__mobxGlobals.version !== new aa().version &&
+				(oa = !1),
+			oa
 				? e.__mobxGlobals
 					? ((e.__mobxInstanceCount += 1),
 						e.__mobxGlobals.UNCHANGED || (e.__mobxGlobals.UNCHANGED = {}),
 						e.__mobxGlobals)
-					: ((e.__mobxInstanceCount = 1), (e.__mobxGlobals = new ia()))
+					: ((e.__mobxInstanceCount = 1), (e.__mobxGlobals = new aa()))
 				: (setTimeout(function () {
-						oa || Ar(35);
+						sa || jr(35);
 					}, 1),
-					new ia())
+					new aa())
 		);
 	})();
-function fne() {
+function dne() {
 	if (
-		((sa.pendingReactions.length || sa.inBatch || sa.isRunningReactions) &&
-			Ar(36),
-		(oa = !0),
-		aa)
+		((ca.pendingReactions.length || ca.inBatch || ca.isRunningReactions) &&
+			jr(36),
+		(sa = !0),
+		oa)
 	) {
-		var e = jr();
+		var e = Mr();
 		--e.__mobxInstanceCount === 0 && (e.__mobxGlobals = void 0),
-			(sa = new ia());
+			(ca = new aa());
 	}
 }
-function pne(e, t) {
+function fne(e, t) {
 	e.observers_.add(t),
 		e.lowestObserverState_ > t.dependenciesState_ &&
 			(e.lowestObserverState_ = t.dependenciesState_);
 }
-function mne(e, t) {
-	e.observers_.delete(t), e.observers_.size === 0 && ca(e);
+function pne(e, t) {
+	e.observers_.delete(t), e.observers_.size === 0 && la(e);
 }
-function ca(e) {
+function la(e) {
 	e.isPendingUnobservation_ === !1 &&
-		((e.isPendingUnobservation_ = !0), sa.pendingUnobservations.push(e));
-}
-function la() {
-	sa.inBatch === 0 &&
-		(sa.batchId = sa.batchId < 2 ** 53 - 1 ? sa.batchId + 1 : -(2 ** 53 - 1)),
-		sa.inBatch++;
+		((e.isPendingUnobservation_ = !0), ca.pendingUnobservations.push(e));
 }
 function ua() {
-	if (--sa.inBatch === 0) {
-		ha();
-		for (var e = sa.pendingUnobservations, t = 0; t < e.length; t++) {
+	ca.inBatch === 0 &&
+		(ca.batchId = ca.batchId < 2 ** 53 - 1 ? ca.batchId + 1 : -(2 ** 53 - 1)),
+		ca.inBatch++;
+}
+function da() {
+	if (--ca.inBatch === 0) {
+		ga();
+		for (var e = ca.pendingUnobservations, t = 0; t < e.length; t++) {
 			var n = e[t];
 			(n.isPendingUnobservation_ = !1),
 				n.observers_.size === 0 &&
 					(n.isBeingObserved_ && ((n.isBeingObserved_ = !1), n.onBUO()),
-					n instanceof Ui && n.suspend_());
+					n instanceof Wi && n.suspend_());
 		}
-		sa.pendingUnobservations = [];
+		ca.pendingUnobservations = [];
 	}
 }
-function da(e) {
-	var t = sa.trackingDerivation;
+function fa(e) {
+	var t = ca.trackingDerivation;
 	return t === null
-		? (e.observers_.size === 0 && sa.inBatch > 0 && ca(e), !1)
+		? (e.observers_.size === 0 && ca.inBatch > 0 && la(e), !1)
 		: (t.runId_ !== e.lastAccessedBy_ &&
 				((e.lastAccessedBy_ = t.runId_),
 				(t.newObserving_[t.unboundDepsCount_++] = e),
 				!e.isBeingObserved_ &&
-					sa.trackingContext &&
+					ca.trackingContext &&
 					((e.isBeingObserved_ = !0), e.onBO())),
 			e.isBeingObserved_);
 }
-function fa(e) {
-	e.lowestObserverState_ !== Gi.STALE_ &&
-		((e.lowestObserverState_ = Gi.STALE_),
+function pa(e) {
+	e.lowestObserverState_ !== Ki.STALE_ &&
+		((e.lowestObserverState_ = Ki.STALE_),
 		e.observers_.forEach(function (e) {
-			e.dependenciesState_ === Gi.UP_TO_DATE_ && e.onBecomeStale_(),
-				(e.dependenciesState_ = Gi.STALE_);
+			e.dependenciesState_ === Ki.UP_TO_DATE_ && e.onBecomeStale_(),
+				(e.dependenciesState_ = Ki.STALE_);
+		}));
+}
+function mne(e) {
+	e.lowestObserverState_ !== Ki.STALE_ &&
+		((e.lowestObserverState_ = Ki.STALE_),
+		e.observers_.forEach(function (t) {
+			t.dependenciesState_ === Ki.POSSIBLY_STALE_
+				? (t.dependenciesState_ = Ki.STALE_)
+				: t.dependenciesState_ === Ki.UP_TO_DATE_ &&
+					(e.lowestObserverState_ = Ki.UP_TO_DATE_);
 		}));
 }
 function hne(e) {
-	e.lowestObserverState_ !== Gi.STALE_ &&
-		((e.lowestObserverState_ = Gi.STALE_),
-		e.observers_.forEach(function (t) {
-			t.dependenciesState_ === Gi.POSSIBLY_STALE_
-				? (t.dependenciesState_ = Gi.STALE_)
-				: t.dependenciesState_ === Gi.UP_TO_DATE_ &&
-					(e.lowestObserverState_ = Gi.UP_TO_DATE_);
-		}));
-}
-function gne(e) {
-	e.lowestObserverState_ === Gi.UP_TO_DATE_ &&
-		((e.lowestObserverState_ = Gi.POSSIBLY_STALE_),
+	e.lowestObserverState_ === Ki.UP_TO_DATE_ &&
+		((e.lowestObserverState_ = Ki.POSSIBLY_STALE_),
 		e.observers_.forEach(function (e) {
-			e.dependenciesState_ === Gi.UP_TO_DATE_ &&
-				((e.dependenciesState_ = Gi.POSSIBLY_STALE_), e.onBecomeStale_());
+			e.dependenciesState_ === Ki.UP_TO_DATE_ &&
+				((e.dependenciesState_ = Ki.POSSIBLY_STALE_), e.onBecomeStale_());
 		}));
 }
-var pa = (function () {
+var ma = (function () {
 		function e(e, t, n, r) {
 			e === void 0 && (e = `Reaction`),
 				(this.name_ = void 0),
@@ -3381,7 +3381,7 @@ var pa = (function () {
 				(this.requiresObservable_ = void 0),
 				(this.observing_ = []),
 				(this.newObserving_ = []),
-				(this.dependenciesState_ = Gi.NOT_TRACKING_),
+				(this.dependenciesState_ = Ki.NOT_TRACKING_),
 				(this.diffValue_ = 0),
 				(this.runId_ = 0),
 				(this.unboundDepsCount_ = 0),
@@ -3389,7 +3389,7 @@ var pa = (function () {
 				(this.isScheduled_ = !1),
 				(this.isTrackPending_ = !1),
 				(this.isRunning_ = !1),
-				(this.isTracing_ = Ki.NONE),
+				(this.isTracing_ = qi.NONE),
 				(this.name_ = e),
 				(this.onInvalidate_ = t),
 				(this.errorHandler_ = n),
@@ -3402,16 +3402,16 @@ var pa = (function () {
 			}),
 			(t.schedule_ = function () {
 				this.isScheduled_ ||
-					((this.isScheduled_ = !0), sa.pendingReactions.push(this), ha());
+					((this.isScheduled_ = !0), ca.pendingReactions.push(this), ga());
 			}),
 			(t.isScheduled = function () {
 				return this.isScheduled_;
 			}),
 			(t.runReaction_ = function () {
 				if (!this.isDisposed_) {
-					la(), (this.isScheduled_ = !1);
-					var e = sa.trackingContext;
-					if (((sa.trackingContext = this), Yi(this))) {
+					ua(), (this.isScheduled_ = !1);
+					var e = ca.trackingContext;
+					if (((ca.trackingContext = this), Xi(this))) {
 						this.isTrackPending_ = !0;
 						try {
 							this.onInvalidate_();
@@ -3419,21 +3419,21 @@ var pa = (function () {
 							this.reportExceptionInDerivation_(e);
 						}
 					}
-					(sa.trackingContext = e), ua();
+					(ca.trackingContext = e), da();
 				}
 			}),
 			(t.track = function (e) {
 				if (!this.isDisposed_) {
-					la(), (this.isRunning_ = !0);
-					var t = sa.trackingContext;
-					sa.trackingContext = this;
-					var n = Xi(this, e, void 0);
-					(sa.trackingContext = t),
+					ua(), (this.isRunning_ = !0);
+					var t = ca.trackingContext;
+					ca.trackingContext = this;
+					var n = Zi(this, e, void 0);
+					(ca.trackingContext = t),
 						(this.isRunning_ = !1),
 						(this.isTrackPending_ = !1),
-						this.isDisposed_ && Zi(this),
-						Ji(n) && this.reportExceptionInDerivation_(n.cause),
-						ua();
+						this.isDisposed_ && Qi(this),
+						Yi(n) && this.reportExceptionInDerivation_(n.cause),
+						da();
 				}
 			}),
 			(t.reportExceptionInDerivation_ = function (e) {
@@ -3442,16 +3442,16 @@ var pa = (function () {
 					this.errorHandler_(e, this);
 					return;
 				}
-				if (sa.disableErrorBoundaries) throw e;
+				if (ca.disableErrorBoundaries) throw e;
 				var n = `[mobx] uncaught error in '` + this + `'`;
-				sa.suppressReactionErrors || console.error(n, e),
-					sa.globalReactionErrorHandlers.forEach(function (n) {
+				ca.suppressReactionErrors || console.error(n, e),
+					ca.globalReactionErrorHandlers.forEach(function (n) {
 						return n(e, t);
 					});
 			}),
 			(t.dispose = function () {
 				this.isDisposed_ ||
-					((this.isDisposed_ = !0), this.isRunning_ || (la(), Zi(this), ua()));
+					((this.isDisposed_ = !0), this.isRunning_ || (ua(), Qi(this), da()));
 			}),
 			(t.getDisposer_ = function (e) {
 				var t = this,
@@ -3465,7 +3465,7 @@ var pa = (function () {
 					e == null ||
 						e.addEventListener == null ||
 						e.addEventListener(`abort`, n),
-					(n[fi] = this),
+					(n[pi] = this),
 					n
 				);
 			}),
@@ -3478,75 +3478,75 @@ var pa = (function () {
 			e
 		);
 	})(),
-	_ne = 100,
-	ma = function (e) {
+	gne = 100,
+	ha = function (e) {
 		return e();
 	};
-function ha() {
-	sa.inBatch > 0 || sa.isRunningReactions || ma(vne);
+function ga() {
+	ca.inBatch > 0 || ca.isRunningReactions || ha(_ne);
 }
-function vne() {
-	sa.isRunningReactions = !0;
-	for (var e = sa.pendingReactions, t = 0; e.length > 0; ) {
-		++t === _ne &&
+function _ne() {
+	ca.isRunningReactions = !0;
+	for (var e = ca.pendingReactions, t = 0; e.length > 0; ) {
+		++t === gne &&
 			(console.error(`[mobx] cycle in reaction: ` + e[0]), e.splice(0));
 		for (var n = e.splice(0), r = 0, i = n.length; r < i; r++)
 			n[r].runReaction_();
 	}
-	sa.isRunningReactions = !1;
+	ca.isRunningReactions = !1;
 }
-var ga = Jr(`Reaction`, pa);
-function yne(e) {
-	var t = ma;
-	ma = function (n) {
+var _a = Yr(`Reaction`, ma);
+function vne(e) {
+	var t = ha;
+	ha = function (n) {
 		return e(function () {
 			return t(n);
 		});
 	};
 }
-function _a() {
+function va() {
 	return !1;
 }
-function bne(e) {
+function yne(e) {
 	return (
 		console.warn(`[mobx.spy] Is a no-op in production builds`), function () {}
 	);
 }
-var va = `action`,
-	xne = `action.bound`,
-	ya = `autoAction`,
-	Sne = `autoAction.bound`,
-	ba = `<unnamed action>`,
-	xa = yi(va),
-	Cne = yi(xne, { bound: !0 }),
-	Sa = yi(ya, { autoAction: !0 }),
-	wne = yi(Sne, { autoAction: !0, bound: !0 });
-function Ca(e) {
+var ya = `action`,
+	bne = `action.bound`,
+	ba = `autoAction`,
+	xne = `autoAction.bound`,
+	xa = `<unnamed action>`,
+	Sa = bi(ya),
+	Sne = bi(bne, { bound: !0 }),
+	Ca = bi(ba, { autoAction: !0 }),
+	Cne = bi(xne, { autoAction: !0, bound: !0 });
+function wa(e) {
 	return function (t, n) {
-		if (Vr(t)) return Ri(t.name || ba, t, e);
-		if (Vr(n)) return Ri(t, n, e);
-		if (Hr(n)) return di(t, n, e ? Sa : xa);
-		if (Hr(t)) return ui(yi(e ? ya : va, { name: t, autoAction: e }));
+		if (Hr(t)) return zi(t.name || xa, t, e);
+		if (Hr(n)) return zi(t, n, e);
+		if (Ur(n)) return fi(t, n, e ? Ca : Sa);
+		if (Ur(t)) return di(bi(e ? ba : ya, { name: t, autoAction: e }));
 	};
 }
-var wa = Ca(!1);
-Object.assign(wa, xa);
-var Ta = Ca(!0);
-Object.assign(Ta, Sa), (wa.bound = ui(Cne)), (Ta.bound = ui(wne));
-function Ea(e) {
-	return zi(e.name || ba, !1, e, this, void 0);
-}
+var Ta = wa(!1);
+Object.assign(Ta, Sa);
+var Ea = wa(!0);
+Object.assign(Ea, Ca), (Ta.bound = di(Sne)), (Ea.bound = di(Cne));
 function Da(e) {
-	return Vr(e) && e.isMobxAction === !0;
+	return Bi(e.name || xa, !1, e, this, void 0);
 }
-function Tne(e, t) {
+function Oa(e) {
+	return Hr(e) && e.isMobxAction === !0;
+}
+function wne(e, t) {
 	var n, r;
-	t === void 0 && (t = Lr);
+	t === void 0 && (t = Rr);
 	var i = t?.name ?? `Autorun`,
 		a = !t.scheduler && !t.delay,
 		o;
 	if (a)
-		o = new pa(
+		o = new ma(
 			i,
 			function () {
 				this.track(l);
@@ -3555,9 +3555,9 @@ function Tne(e, t) {
 			t.requiresObservable,
 		);
 	else {
-		var s = Dne(t),
+		var s = Ene(t),
 			c = !1;
-		o = new pa(
+		o = new ma(
 			i,
 			function () {
 				c ||
@@ -3578,29 +3578,29 @@ function Tne(e, t) {
 		o.getDisposer_(t?.signal)
 	);
 }
-var Ene = function (e) {
+var Tne = function (e) {
 	return e();
 };
-function Dne(e) {
+function Ene(e) {
 	return e.scheduler
 		? e.scheduler
 		: e.delay
 			? function (t) {
 					return setTimeout(t, e.delay);
 				}
-			: Ene;
+			: Tne;
 }
-var One = `onBO`,
-	kne = `onBUO`;
-function Ane(e, t, n) {
-	return ka(One, e, t, n);
+var Dne = `onBO`,
+	One = `onBUO`;
+function kne(e, t, n) {
+	return Aa(Dne, e, t, n);
 }
-function Oa(e, t, n) {
-	return ka(kne, e, t, n);
+function ka(e, t, n) {
+	return Aa(One, e, t, n);
 }
-function ka(e, t, n, r) {
-	var i = typeof r == `function` ? jo(t, n) : jo(t),
-		a = Vr(r) ? r : n,
+function Aa(e, t, n, r) {
+	var i = typeof r == `function` ? Mo(t, n) : Mo(t),
+		a = Hr(r) ? r : n,
 		o = e + `L`;
 	return (
 		i[o] ? i[o].add(a) : (i[o] = new Set([a])),
@@ -3610,21 +3610,21 @@ function ka(e, t, n, r) {
 		}
 	);
 }
-var jne = `never`,
-	Aa = `always`,
-	Mne = `observed`;
-function ja(e) {
-	e.isolateGlobalState === !0 && fne();
+var Ane = `never`,
+	ja = `always`,
+	jne = `observed`;
+function Ma(e) {
+	e.isolateGlobalState === !0 && dne();
 	var t = e.useProxies,
 		n = e.enforceActions;
 	if (
 		(t !== void 0 &&
-			(sa.useProxies = t === Aa ? !0 : t === jne ? !1 : typeof Proxy < `u`),
-		t === `ifavailable` && (sa.verifyProxies = !0),
+			(ca.useProxies = t === ja ? !0 : t === Ane ? !1 : typeof Proxy < `u`),
+		t === `ifavailable` && (ca.verifyProxies = !0),
 		n !== void 0)
 	) {
-		var r = n === Aa ? Aa : n === Mne;
-		(sa.enforceActions = r), (sa.allowStateChanges = !(r === !0 || r === Aa));
+		var r = n === ja ? ja : n === jne;
+		(ca.enforceActions = r), (ca.allowStateChanges = !(r === !0 || r === ja));
 	}
 	[
 		`computedRequiresReaction`,
@@ -3633,54 +3633,54 @@ function ja(e) {
 		`disableErrorBoundaries`,
 		`safeDescriptors`,
 	].forEach(function (t) {
-		t in e && (sa[t] = !!e[t]);
+		t in e && (ca[t] = !!e[t]);
 	}),
-		(sa.allowStateReads = !sa.observableRequiresReaction),
-		e.reactionScheduler && yne(e.reactionScheduler);
+		(ca.allowStateReads = !ca.observableRequiresReaction),
+		e.reactionScheduler && vne(e.reactionScheduler);
 }
-function Ma(e, t, n, r) {
-	var i = vte(t);
+function Na(e, t, n, r) {
+	var i = _te(t);
 	return (
-		Po(function () {
-			var t = So(e, r)[fi];
-			Qr(i).forEach(function (e) {
+		Fo(function () {
+			var t = Co(e, r)[pi];
+			$r(i).forEach(function (e) {
 				t.extend_(e, i[e], n && e in n ? n[e] : !0);
 			});
 		}),
 		e
 	);
 }
-function Nne(e, t) {
-	return Na(jo(e, t));
+function Mne(e, t) {
+	return Pa(Mo(e, t));
 }
-function Na(e) {
+function Pa(e) {
 	var t = { name: e.name_ };
 	return (
 		e.observing_ &&
 			e.observing_.length > 0 &&
-			(t.dependencies = Pne(e.observing_).map(Na)),
+			(t.dependencies = Nne(e.observing_).map(Pa)),
 		t
 	);
 }
-function Pne(e) {
+function Nne(e) {
 	return Array.from(new Set(e));
 }
-var Fne = 0;
-function Pa() {
+var Pne = 0;
+function Fa() {
 	this.message = `FLOW_CANCELLED`;
 }
-Pa.prototype = Object.create(Error.prototype);
-var Fa = xi(`flow`),
-	Ine = xi(`flow.bound`, { bound: !0 }),
-	Ia = Object.assign(function (e, t) {
-		if (Hr(t)) return di(e, t, Fa);
+Fa.prototype = Object.create(Error.prototype);
+var Ia = Si(`flow`),
+	Fne = Si(`flow.bound`, { bound: !0 }),
+	La = Object.assign(function (e, t) {
+		if (Ur(t)) return fi(e, t, Ia);
 		var n = e,
 			r = n.name || `<unnamed flow>`,
 			i = function () {
 				var e = this,
 					t = arguments,
-					i = ++Fne,
-					a = wa(r + ` - runid: ` + i + ` - init`, n).apply(e, t),
+					i = ++Pne,
+					a = Ta(r + ` - runid: ` + i + ` - init`, n).apply(e, t),
 					o,
 					s = void 0,
 					c = new Promise(function (e, t) {
@@ -3690,7 +3690,7 @@ var Fa = xi(`flow`),
 							s = void 0;
 							var o;
 							try {
-								o = wa(r + ` - runid: ` + i + ` - yield ` + n++, a.next).call(
+								o = Ta(r + ` - runid: ` + i + ` - yield ` + n++, a.next).call(
 									a,
 									e,
 								);
@@ -3703,7 +3703,7 @@ var Fa = xi(`flow`),
 							s = void 0;
 							var o;
 							try {
-								o = wa(r + ` - runid: ` + i + ` - yield ` + n++, a.throw).call(
+								o = Ta(r + ` - runid: ` + i + ` - yield ` + n++, a.throw).call(
 									a,
 									e,
 								);
@@ -3713,7 +3713,7 @@ var Fa = xi(`flow`),
 							u(o);
 						}
 						function u(n) {
-							if (Vr(n?.then)) {
+							if (Hr(n?.then)) {
 								n.then(u, t);
 								return;
 							}
@@ -3724,12 +3724,12 @@ var Fa = xi(`flow`),
 						c(void 0);
 					});
 				return (
-					(c.cancel = wa(r + ` - runid: ` + i + ` - cancel`, function () {
+					(c.cancel = Ta(r + ` - runid: ` + i + ` - cancel`, function () {
 						try {
-							s && La(s);
+							s && Ra(s);
 							var e = a.return(void 0),
 								t = Promise.resolve(e.value);
-							t.then(Br, Br), La(t), o(new Pa());
+							t.then(Vr, Vr), Ra(t), o(new Fa());
 						} catch (e) {
 							o(e);
 						}
@@ -3738,211 +3738,211 @@ var Fa = xi(`flow`),
 				);
 			};
 		return (i.isMobXFlow = !0), i;
-	}, Fa);
-Ia.bound = ui(Ine);
-function La(e) {
-	Vr(e.cancel) && e.cancel();
-}
+	}, Ia);
+La.bound = di(Fne);
 function Ra(e) {
+	Hr(e.cancel) && e.cancel();
+}
+function za(e) {
 	return e?.isMobXFlow === !0;
 }
-function Lne(e, t) {
+function Ine(e, t) {
 	return e
 		? t === void 0
-			? wo(e) || !!e[fi] || mi(e) || ga(e) || Wi(e)
-			: wo(e)
-				? e[fi].values_.has(t)
+			? To(e) || !!e[pi] || hi(e) || _a(e) || Gi(e)
+			: To(e)
+				? e[pi].values_.has(t)
 				: !1
 		: !1;
 }
-function za(e) {
-	return Lne(e);
+function Ba(e) {
+	return Ine(e);
 }
-function Rne(e) {
-	if (wo(e)) return e[fi].ownKeys_();
-	Ar(38);
+function Lne(e) {
+	if (To(e)) return e[pi].ownKeys_();
+	jr(38);
 }
-function Ba(e, t, n) {
+function Va(e, t, n) {
 	return e.set(t, n), n;
 }
-function Va(e, t) {
-	if (typeof e != `object` || !e || e instanceof Date || !za(e)) return e;
-	if (lne(e) || Wi(e)) return Va(e.get(), t);
+function Ha(e, t) {
+	if (typeof e != `object` || !e || e instanceof Date || !Ba(e)) return e;
+	if (cne(e) || Gi(e)) return Ha(e.get(), t);
 	if (t.has(e)) return t.get(e);
-	if (so(e)) {
-		var n = Ba(t, e, Array(e.length));
+	if (co(e)) {
+		var n = Va(t, e, Array(e.length));
 		return (
 			e.forEach(function (e, r) {
-				n[r] = Va(e, t);
+				n[r] = Ha(e, t);
 			}),
 			n
 		);
 	}
-	if (vo(e)) {
-		var r = Ba(t, e, new Set());
+	if (yo(e)) {
+		var r = Va(t, e, new Set());
 		return (
 			e.forEach(function (e) {
-				r.add(Va(e, t));
+				r.add(Ha(e, t));
 			}),
 			r
 		);
 	}
-	if (mo(e)) {
-		var i = Ba(t, e, new Map());
+	if (ho(e)) {
+		var i = Va(t, e, new Map());
 		return (
 			e.forEach(function (e, n) {
-				i.set(n, Va(e, t));
+				i.set(n, Ha(e, t));
 			}),
 			i
 		);
 	} else {
-		var a = Ba(t, e, {});
+		var a = Va(t, e, {});
 		return (
-			Rne(e).forEach(function (n) {
-				Fr.propertyIsEnumerable.call(e, n) && (a[n] = Va(e[n], t));
+			Lne(e).forEach(function (n) {
+				Ir.propertyIsEnumerable.call(e, n) && (a[n] = Ha(e[n], t));
 			}),
 			a
 		);
 	}
 }
-function zne(e, t) {
-	return Va(e, new Map());
+function Rne(e, t) {
+	return Ha(e, new Map());
 }
-function Ha(e, t) {
-	t === void 0 && (t = void 0), la();
+function Ua(e, t) {
+	t === void 0 && (t = void 0), ua();
 	try {
 		return e.apply(t);
 	} finally {
-		ua();
+		da();
 	}
 }
-function Ua(e) {
-	return e[fi];
+function Wa(e) {
+	return e[pi];
 }
-var Bne = {
+var zne = {
 	has: function (e, t) {
-		return Ua(e).has_(t);
+		return Wa(e).has_(t);
 	},
 	get: function (e, t) {
-		return Ua(e).get_(t);
+		return Wa(e).get_(t);
 	},
 	set: function (e, t, n) {
-		return Hr(t) ? (Ua(e).set_(t, n, !0) ?? !0) : !1;
+		return Ur(t) ? (Wa(e).set_(t, n, !0) ?? !0) : !1;
 	},
 	deleteProperty: function (e, t) {
-		return Hr(t) ? (Ua(e).delete_(t, !0) ?? !0) : !1;
+		return Ur(t) ? (Wa(e).delete_(t, !0) ?? !0) : !1;
 	},
 	defineProperty: function (e, t, n) {
-		return Ua(e).defineProperty_(t, n) ?? !0;
+		return Wa(e).defineProperty_(t, n) ?? !0;
 	},
 	ownKeys: function (e) {
-		return Ua(e).ownKeys_();
+		return Wa(e).ownKeys_();
 	},
 	preventExtensions: function (e) {
-		Ar(13);
+		jr(13);
 	},
 };
-function Vne(e, t) {
+function Bne(e, t) {
 	var n;
 	return (
-		Rr(), (e = So(e, t)), (n = e[fi]).proxy_ ?? (n.proxy_ = new Proxy(e, Bne))
+		zr(), (e = Co(e, t)), (n = e[pi]).proxy_ ?? (n.proxy_ = new Proxy(e, zne))
 	);
 }
-function Wa(e) {
+function Ga(e) {
 	return e.interceptors_ !== void 0 && e.interceptors_.length > 0;
 }
-function Ga(e, t) {
+function Ka(e, t) {
 	var n = (e.interceptors_ ||= []);
 	return (
 		n.push(t),
-		zr(function () {
+		Br(function () {
 			var e = n.indexOf(t);
 			e !== -1 && n.splice(e, 1);
 		})
 	);
 }
-function Ka(e, t) {
-	var n = $i();
+function qa(e, t) {
+	var n = ea();
 	try {
 		for (
 			var r = [].concat(e.interceptors_ || []), i = 0, a = r.length;
-			i < a && ((t = r[i](t)), t && !t.type && Ar(14), t);
+			i < a && ((t = r[i](t)), t && !t.type && jr(14), t);
 			i++
 		);
 		return t;
 	} finally {
-		ea(n);
+		ta(n);
 	}
 }
-function qa(e) {
+function Ja(e) {
 	return e.changeListeners_ !== void 0 && e.changeListeners_.length > 0;
 }
-function Ja(e, t) {
+function Ya(e, t) {
 	var n = (e.changeListeners_ ||= []);
 	return (
 		n.push(t),
-		zr(function () {
+		Br(function () {
 			var e = n.indexOf(t);
 			e !== -1 && n.splice(e, 1);
 		})
 	);
 }
-function Ya(e, t) {
-	var n = $i(),
+function Xa(e, t) {
+	var n = ea(),
 		r = e.changeListeners_;
 	if (r) {
 		r = r.slice();
 		for (var i = 0, a = r.length; i < a; i++) r[i](t);
-		ea(n);
+		ta(n);
 	}
 }
-function Xa(e, t, n) {
+function Za(e, t, n) {
 	return (
-		Po(function () {
-			var r = So(e, n)[fi];
-			(t ??= Ste(e)),
-				Qr(t).forEach(function (e) {
+		Fo(function () {
+			var r = Co(e, n)[pi];
+			(t ??= xte(e)),
+				$r(t).forEach(function (e) {
 					return r.make_(e, t[e]);
 				});
 		}),
 		e
 	);
 }
-var Za = Symbol(`mobx-keys`);
-function Qa(e, t, n) {
-	return Wr(e)
-		? Ma(e, e, t, n)
-		: (Po(function () {
-				var r = So(e, n)[fi];
-				if (!e[Za]) {
+var Qa = Symbol(`mobx-keys`);
+function $a(e, t, n) {
+	return Gr(e)
+		? Na(e, e, t, n)
+		: (Fo(function () {
+				var r = Co(e, n)[pi];
+				if (!e[Qa]) {
 					var i = Object.getPrototypeOf(e),
-						a = new Set([].concat(Qr(e), Qr(i)));
-					a.delete(`constructor`), a.delete(fi), Kr(i, Za, a);
+						a = new Set([].concat($r(e), $r(i)));
+					a.delete(`constructor`), a.delete(pi), qr(i, Qa, a);
 				}
-				e[Za].forEach(function (e) {
+				e[Qa].forEach(function (e) {
 					return r.make_(e, t && e in t ? t[e] : !0);
 				});
 			}),
 			e);
 }
-var $a = `splice`,
-	eo = `update`,
-	Hne = 1e4,
-	Une = {
+var eo = `splice`,
+	to = `update`,
+	Vne = 1e4,
+	Hne = {
 		get: function (e, t) {
-			var n = e[fi];
-			return t === fi
+			var n = e[pi];
+			return t === pi
 				? n
 				: t === `length`
 					? n.getArrayLength_()
 					: typeof t == `string` && !isNaN(t)
 						? n.get_(parseInt(t))
-						: ei(no, t)
-							? no[t]
+						: ti(ro, t)
+							? ro[t]
 							: e[t];
 		},
 		set: function (e, t, n) {
-			var r = e[fi];
+			var r = e[pi];
 			return (
 				t === `length` && r.setArrayLength_(n),
 				typeof t == `symbol` || isNaN(t) ? (e[t] = n) : r.set_(parseInt(t), n),
@@ -3950,10 +3950,10 @@ var $a = `splice`,
 			);
 		},
 		preventExtensions: function () {
-			Ar(15);
+			jr(15);
 		},
 	},
-	to = (function () {
+	no = (function () {
 		function e(e, t, n, r) {
 			e === void 0 && (e = `ObservableArray`),
 				(this.owned_ = void 0),
@@ -3968,7 +3968,7 @@ var $a = `splice`,
 				(this.lastKnownLength_ = 0),
 				(this.owned_ = n),
 				(this.legacyMode_ = r),
-				(this.atom_ = new pi(e)),
+				(this.atom_ = new mi(e)),
 				(this.enhancer_ = function (e, n) {
 					return t(e, n, `ObservableArray[..]`);
 				});
@@ -3984,7 +3984,7 @@ var $a = `splice`,
 					: e;
 			}),
 			(t.intercept_ = function (e) {
-				return Ga(this, e);
+				return Ka(this, e);
 			}),
 			(t.observe_ = function (e, t) {
 				return (
@@ -4001,14 +4001,14 @@ var $a = `splice`,
 							removed: [],
 							removedCount: 0,
 						}),
-					Ja(this, e)
+					Ya(this, e)
 				);
 			}),
 			(t.getArrayLength_ = function () {
 				return this.atom_.reportObserved(), this.values_.length;
 			}),
 			(t.setArrayLength_ = function (e) {
-				(typeof e != `number` || isNaN(e) || e < 0) && Ar(`Out of range: ` + e);
+				(typeof e != `number` || isNaN(e) || e < 0) && jr(`Out of range: ` + e);
 				var t = this.values_.length;
 				if (e !== t)
 					if (e > t) {
@@ -4017,9 +4017,9 @@ var $a = `splice`,
 					} else this.spliceWithArray_(e, t - e);
 			}),
 			(t.updateArrayLength_ = function (e, t) {
-				e !== this.lastKnownLength_ && Ar(16),
+				e !== this.lastKnownLength_ && jr(16),
 					(this.lastKnownLength_ += t),
-					this.legacyMode_ && t > 0 && Ao(e + t + 1);
+					this.legacyMode_ && t > 0 && jo(e + t + 1);
 			}),
 			(t.spliceWithArray_ = function (e, t, n) {
 				var r = this;
@@ -4037,17 +4037,17 @@ var $a = `splice`,
 							: t == null
 								? 0
 								: Math.max(0, Math.min(t, i - e))),
-					n === void 0 && (n = Ir),
-					Wa(this))
+					n === void 0 && (n = Lr),
+					Ga(this))
 				) {
-					var a = Ka(this, {
+					var a = qa(this, {
 						object: this.proxy_,
-						type: $a,
+						type: eo,
 						index: e,
 						removedCount: t,
 						added: n,
 					});
-					if (!a) return Ir;
+					if (!a) return Lr;
 					(t = a.removedCount), (n = a.added);
 				}
 				if (
@@ -4069,7 +4069,7 @@ var $a = `splice`,
 				);
 			}),
 			(t.spliceItemsIntoValues_ = function (e, t, n) {
-				if (n.length < Hne) {
+				if (n.length < Vne) {
 					var r;
 					return (r = this.values_).splice.apply(r, [e, t].concat(n));
 				} else {
@@ -4083,32 +4083,32 @@ var $a = `splice`,
 				}
 			}),
 			(t.notifyArrayChildUpdate_ = function (e, t, n) {
-				var r = !this.owned_ && _a(),
-					i = qa(this),
+				var r = !this.owned_ && va(),
+					i = Ja(this),
 					a =
 						i || r
 							? {
 									observableKind: `array`,
 									object: this.proxy_,
-									type: eo,
+									type: to,
 									debugObjectName: this.atom_.name_,
 									index: e,
 									newValue: t,
 									oldValue: n,
 								}
 							: null;
-				this.atom_.reportChanged(), i && Ya(this, a);
+				this.atom_.reportChanged(), i && Xa(this, a);
 			}),
 			(t.notifyArraySplice_ = function (e, t, n) {
-				var r = !this.owned_ && _a(),
-					i = qa(this),
+				var r = !this.owned_ && va(),
+					i = Ja(this),
 					a =
 						i || r
 							? {
 									observableKind: `array`,
 									object: this.proxy_,
 									debugObjectName: this.atom_.name_,
-									type: $a,
+									type: eo,
 									index: e,
 									removed: n,
 									added: t,
@@ -4116,7 +4116,7 @@ var $a = `splice`,
 									addedCount: t.length,
 								}
 							: null;
-				this.atom_.reportChanged(), i && Ya(this, a);
+				this.atom_.reportChanged(), i && Xa(this, a);
 			}),
 			(t.get_ = function (e) {
 				if (this.legacyMode_ && e >= this.values_.length) {
@@ -4128,14 +4128,14 @@ var $a = `splice`,
 			(t.set_ = function (e, t) {
 				var n = this.values_;
 				if (
-					(this.legacyMode_ && e > n.length && Ar(17, e, n.length),
+					(this.legacyMode_ && e > n.length && jr(17, e, n.length),
 					e < n.length)
 				) {
 					this.atom_;
 					var r = n[e];
-					if (Wa(this)) {
-						var i = Ka(this, {
-							type: eo,
+					if (Ga(this)) {
+						var i = qa(this, {
+							type: to,
 							object: this.proxy_,
 							index: e,
 							newValue: t,
@@ -4154,25 +4154,25 @@ var $a = `splice`,
 			e
 		);
 	})();
-function Wne(e, t, n, r) {
+function Une(e, t, n, r) {
 	return (
 		n === void 0 && (n = `ObservableArray`),
 		r === void 0 && (r = !1),
-		Rr(),
-		Po(function () {
-			var i = new to(n, t, r, !1);
-			qr(i.values_, fi, i);
-			var a = new Proxy(i.values_, Une);
+		zr(),
+		Fo(function () {
+			var i = new no(n, t, r, !1);
+			Jr(i.values_, pi, i);
+			var a = new Proxy(i.values_, Hne);
 			return (i.proxy_ = a), e && e.length && i.spliceWithArray_(0, 0, e), a;
 		})
 	);
 }
-var no = {
+var ro = {
 	clear: function () {
 		return this.splice(0);
 	},
 	replace: function (e) {
-		var t = this[fi];
+		var t = this[pi];
 		return t.spliceWithArray_(0, t.values_.length, e);
 	},
 	toJSON: function () {
@@ -4180,7 +4180,7 @@ var no = {
 	},
 	splice: function (e, t) {
 		var n = [...arguments].slice(2),
-			r = this[fi];
+			r = this[pi];
 		switch (arguments.length) {
 			case 0:
 				return [];
@@ -4192,76 +4192,76 @@ var no = {
 		return r.spliceWithArray_(e, t, n);
 	},
 	spliceWithArray: function (e, t, n) {
-		return this[fi].spliceWithArray_(e, t, n);
+		return this[pi].spliceWithArray_(e, t, n);
 	},
 	push: function () {
-		var e = this[fi],
+		var e = this[pi],
 			t = [...arguments];
 		return e.spliceWithArray_(e.values_.length, 0, t), e.values_.length;
 	},
 	pop: function () {
-		return this.splice(Math.max(this[fi].values_.length - 1, 0), 1)[0];
+		return this.splice(Math.max(this[pi].values_.length - 1, 0), 1)[0];
 	},
 	shift: function () {
 		return this.splice(0, 1)[0];
 	},
 	unshift: function () {
-		var e = this[fi],
+		var e = this[pi],
 			t = [...arguments];
 		return e.spliceWithArray_(0, 0, t), e.values_.length;
 	},
 	reverse: function () {
 		return (
-			sa.trackingDerivation && Ar(37, `reverse`),
+			ca.trackingDerivation && jr(37, `reverse`),
 			this.replace(this.slice().reverse()),
 			this
 		);
 	},
 	sort: function () {
-		sa.trackingDerivation && Ar(37, `sort`);
+		ca.trackingDerivation && jr(37, `sort`);
 		var e = this.slice();
 		return e.sort.apply(e, arguments), this.replace(e), this;
 	},
 	remove: function (e) {
-		var t = this[fi],
+		var t = this[pi],
 			n = t.dehanceValues_(t.values_).indexOf(e);
 		return n > -1 ? (this.splice(n, 1), !0) : !1;
 	},
 };
-ro(`concat`, io),
-	ro(`flat`, io),
-	ro(`includes`, io),
-	ro(`indexOf`, io),
-	ro(`join`, io),
-	ro(`lastIndexOf`, io),
-	ro(`slice`, io),
-	ro(`toString`, io),
-	ro(`toLocaleString`, io),
-	ro(`every`, ao),
-	ro(`filter`, ao),
-	ro(`find`, ao),
-	ro(`findIndex`, ao),
-	ro(`flatMap`, ao),
-	ro(`forEach`, ao),
-	ro(`map`, ao),
-	ro(`some`, ao),
-	ro(`reduce`, oo),
-	ro(`reduceRight`, oo);
-function ro(e, t) {
-	typeof Array.prototype[e] == `function` && (no[e] = t(e));
+io(`concat`, ao),
+	io(`flat`, ao),
+	io(`includes`, ao),
+	io(`indexOf`, ao),
+	io(`join`, ao),
+	io(`lastIndexOf`, ao),
+	io(`slice`, ao),
+	io(`toString`, ao),
+	io(`toLocaleString`, ao),
+	io(`every`, oo),
+	io(`filter`, oo),
+	io(`find`, oo),
+	io(`findIndex`, oo),
+	io(`flatMap`, oo),
+	io(`forEach`, oo),
+	io(`map`, oo),
+	io(`some`, oo),
+	io(`reduce`, so),
+	io(`reduceRight`, so);
+function io(e, t) {
+	typeof Array.prototype[e] == `function` && (ro[e] = t(e));
 }
-function io(e) {
+function ao(e) {
 	return function () {
-		var t = this[fi];
+		var t = this[pi];
 		t.atom_.reportObserved();
 		var n = t.dehanceValues_(t.values_);
 		return n[e].apply(n, arguments);
 	};
 }
-function ao(e) {
+function oo(e) {
 	return function (t, n) {
 		var r = this,
-			i = this[fi];
+			i = this[pi];
 		return (
 			i.atom_.reportObserved(),
 			i.dehanceValues_(i.values_)[e](function (e, i) {
@@ -4270,10 +4270,10 @@ function ao(e) {
 		);
 	};
 }
-function oo(e) {
+function so(e) {
 	return function () {
 		var t = this,
-			n = this[fi];
+			n = this[pi];
 		n.atom_.reportObserved();
 		var r = n.dehanceValues_(n.values_),
 			i = arguments[0];
@@ -4285,24 +4285,24 @@ function oo(e) {
 		);
 	};
 }
-var Gne = Jr(`ObservableArrayAdministration`, to);
-function so(e) {
-	return Ur(e) && Gne(e[fi]);
+var Wne = Yr(`ObservableArrayAdministration`, no);
+function co(e) {
+	return Wr(e) && Wne(e[pi]);
 }
-var co,
-	lo,
-	Kne = {},
-	uo = `add`,
-	fo = `delete`;
-(co = Symbol.iterator), (lo = Symbol.toStringTag);
-var po = (function () {
+var lo,
+	uo,
+	Gne = {},
+	fo = `add`,
+	po = `delete`;
+(lo = Symbol.iterator), (uo = Symbol.toStringTag);
+var mo = (function () {
 		function e(e, t, n) {
 			var r = this;
-			t === void 0 && (t = _i),
+			t === void 0 && (t = vi),
 				n === void 0 && (n = `ObservableMap`),
 				(this.enhancer_ = void 0),
 				(this.name_ = void 0),
-				(this[fi] = Kne),
+				(this[pi] = Gne),
 				(this.data_ = void 0),
 				(this.hasMap_ = void 0),
 				(this.keysAtom_ = void 0),
@@ -4311,9 +4311,9 @@ var po = (function () {
 				(this.dehancer = void 0),
 				(this.enhancer_ = t),
 				(this.name_ = n),
-				Vr(Map) || Ar(18),
-				Po(function () {
-					(r.keysAtom_ = hi(`ObservableMap.keys()`)),
+				Hr(Map) || jr(18),
+				Fo(function () {
+					(r.keysAtom_ = gi(`ObservableMap.keys()`)),
 						(r.data_ = new Map()),
 						(r.hasMap_ = new Map()),
 						e && r.merge(e);
@@ -4326,12 +4326,12 @@ var po = (function () {
 			}),
 			(t.has = function (e) {
 				var t = this;
-				if (!sa.trackingDerivation) return this.has_(e);
+				if (!ca.trackingDerivation) return this.has_(e);
 				var n = this.hasMap_.get(e);
 				if (!n) {
-					var r = (n = new Hi(this.has_(e), vi, `ObservableMap.key?`, !1));
+					var r = (n = new Ui(this.has_(e), yi, `ObservableMap.key?`, !1));
 					this.hasMap_.set(e, r),
-						Oa(r, function () {
+						ka(r, function () {
 							return t.hasMap_.delete(e);
 						});
 				}
@@ -4339,9 +4339,9 @@ var po = (function () {
 			}),
 			(t.set = function (e, t) {
 				var n = this.has_(e);
-				if (Wa(this)) {
-					var r = Ka(this, {
-						type: n ? eo : uo,
+				if (Ga(this)) {
+					var r = qa(this, {
+						type: n ? to : fo,
 						object: this,
 						newValue: t,
 						name: e,
@@ -4355,32 +4355,32 @@ var po = (function () {
 				var t = this;
 				if (
 					(this.keysAtom_,
-					Wa(this) && !Ka(this, { type: fo, object: this, name: e }))
+					Ga(this) && !qa(this, { type: po, object: this, name: e }))
 				)
 					return !1;
 				if (this.has_(e)) {
-					var n = _a(),
-						r = qa(this),
+					var n = va(),
+						r = Ja(this),
 						i =
 							r || n
 								? {
 										observableKind: `map`,
 										debugObjectName: this.name_,
-										type: fo,
+										type: po,
 										object: this,
 										oldValue: this.data_.get(e).value_,
 										name: e,
 									}
 								: null;
 					return (
-						Ha(function () {
+						Ua(function () {
 							var n;
 							t.keysAtom_.reportChanged(),
 								(n = t.hasMap_.get(e)) == null || n.setNewValue_(!1),
 								t.data_.get(e).setNewValue_(void 0),
 								t.data_.delete(e);
 						}),
-						r && Ya(this, i),
+						r && Xa(this, i),
 						!0
 					);
 				}
@@ -4388,49 +4388,49 @@ var po = (function () {
 			}),
 			(t.updateValue_ = function (e, t) {
 				var n = this.data_.get(e);
-				if (((t = n.prepareNewValue_(t)), t !== sa.UNCHANGED)) {
-					var r = _a(),
-						i = qa(this),
+				if (((t = n.prepareNewValue_(t)), t !== ca.UNCHANGED)) {
+					var r = va(),
+						i = Ja(this),
 						a =
 							i || r
 								? {
 										observableKind: `map`,
 										debugObjectName: this.name_,
-										type: eo,
+										type: to,
 										object: this,
 										oldValue: n.value_,
 										name: e,
 										newValue: t,
 									}
 								: null;
-					n.setNewValue_(t), i && Ya(this, a);
+					n.setNewValue_(t), i && Xa(this, a);
 				}
 			}),
 			(t.addValue_ = function (e, t) {
 				var n = this;
 				this.keysAtom_,
-					Ha(function () {
+					Ua(function () {
 						var r,
-							i = new Hi(t, n.enhancer_, `ObservableMap.key`, !1);
+							i = new Ui(t, n.enhancer_, `ObservableMap.key`, !1);
 						n.data_.set(e, i),
 							(t = i.value_),
 							(r = n.hasMap_.get(e)) == null || r.setNewValue_(!0),
 							n.keysAtom_.reportChanged();
 					});
-				var r = _a(),
-					i = qa(this),
+				var r = va(),
+					i = Ja(this),
 					a =
 						i || r
 							? {
 									observableKind: `map`,
 									debugObjectName: this.name_,
-									type: uo,
+									type: fo,
 									object: this,
 									name: e,
 									newValue: t,
 								}
 							: null;
-				i && Ya(this, a);
+				i && Xa(this, a);
 			}),
 			(t.get = function (e) {
 				return this.has(e)
@@ -4446,7 +4446,7 @@ var po = (function () {
 			(t.values = function () {
 				var e = this,
 					t = this.keys();
-				return zo({
+				return Bo({
 					next: function () {
 						var n = t.next(),
 							r = n.done,
@@ -4458,7 +4458,7 @@ var po = (function () {
 			(t.entries = function () {
 				var e = this,
 					t = this.keys();
-				return zo({
+				return Bo({
 					next: function () {
 						var n = t.next(),
 							r = n.done,
@@ -4467,11 +4467,11 @@ var po = (function () {
 					},
 				});
 			}),
-			(t[co] = function () {
+			(t[lo] = function () {
 				return this.entries();
 			}),
 			(t.forEach = function (e, t) {
-				for (var n = ci(this), r; !(r = n()).done; ) {
+				for (var n = li(this), r; !(r = n()).done; ) {
 					var i = r.value,
 						a = i[0],
 						o = i[1];
@@ -4481,10 +4481,10 @@ var po = (function () {
 			(t.merge = function (e) {
 				var t = this;
 				return (
-					mo(e) && (e = new Map(e)),
-					Ha(function () {
-						Wr(e)
-							? _te(e).forEach(function (n) {
+					ho(e) && (e = new Map(e)),
+					Ua(function () {
+						Gr(e)
+							? gte(e).forEach(function (n) {
 									return t.set(n, e[n]);
 								})
 							: Array.isArray(e)
@@ -4493,21 +4493,21 @@ var po = (function () {
 											r = e[1];
 										return t.set(n, r);
 									})
-								: Yr(e)
-									? (e.constructor !== Map && Ar(19, e),
+								: Xr(e)
+									? (e.constructor !== Map && jr(19, e),
 										e.forEach(function (e, n) {
 											return t.set(n, e);
 										}))
-									: e != null && Ar(20, e);
+									: e != null && jr(20, e);
 					}),
 					this
 				);
 			}),
 			(t.clear = function () {
 				var e = this;
-				Ha(function () {
-					Qi(function () {
-						for (var t = ci(e.keys()), n; !(n = t()).done; ) {
+				Ua(function () {
+					$i(function () {
+						for (var t = li(e.keys()), n; !(n = t()).done; ) {
 							var r = n.value;
 							e.delete(r);
 						}
@@ -4517,9 +4517,9 @@ var po = (function () {
 			(t.replace = function (e) {
 				var t = this;
 				return (
-					Ha(function () {
+					Ua(function () {
 						for (
-							var n = qne(e), r = new Map(), i = !1, a = ci(t.data_.keys()), o;
+							var n = Kne(e), r = new Map(), i = !1, a = li(t.data_.keys()), o;
 							!(o = a()).done;
 						) {
 							var s = o.value;
@@ -4530,7 +4530,7 @@ var po = (function () {
 									r.set(s, c);
 								}
 						}
-						for (var l = ci(n.entries()), u; !(u = l()).done; ) {
+						for (var l = li(n.entries()), u; !(u = l()).done; ) {
 							var d = u.value,
 								f = d[0],
 								p = d[1],
@@ -4568,12 +4568,12 @@ var po = (function () {
 				return Array.from(this);
 			}),
 			(t.observe_ = function (e, t) {
-				return Ja(this, e);
+				return Ya(this, e);
 			}),
 			(t.intercept_ = function (e) {
-				return Ga(this, e);
+				return Ka(this, e);
 			}),
-			ni(e, [
+			ri(e, [
 				{
 					key: `size`,
 					get: function () {
@@ -4581,7 +4581,7 @@ var po = (function () {
 					},
 				},
 				{
-					key: lo,
+					key: uo,
 					get: function () {
 						return `Map`;
 					},
@@ -4590,27 +4590,27 @@ var po = (function () {
 			e
 		);
 	})(),
-	mo = Jr(`ObservableMap`, po);
-function qne(e) {
-	if (Yr(e) || mo(e)) return e;
+	ho = Yr(`ObservableMap`, mo);
+function Kne(e) {
+	if (Xr(e) || ho(e)) return e;
 	if (Array.isArray(e)) return new Map(e);
-	if (Wr(e)) {
+	if (Gr(e)) {
 		var t = new Map();
 		for (var n in e) t.set(n, e[n]);
 		return t;
-	} else return Ar(21, e);
+	} else return jr(21, e);
 }
-var ho,
-	go,
-	Jne = {};
-(ho = Symbol.iterator), (go = Symbol.toStringTag);
-var _o = (function () {
+var go,
+	_o,
+	qne = {};
+(go = Symbol.iterator), (_o = Symbol.toStringTag);
+var vo = (function () {
 		function e(e, t, n) {
 			var r = this;
-			t === void 0 && (t = _i),
+			t === void 0 && (t = vi),
 				n === void 0 && (n = `ObservableSet`),
 				(this.name_ = void 0),
-				(this[fi] = Jne),
+				(this[pi] = qne),
 				(this.data_ = new Set()),
 				(this.atom_ = void 0),
 				(this.changeListeners_ = void 0),
@@ -4618,12 +4618,12 @@ var _o = (function () {
 				(this.dehancer = void 0),
 				(this.enhancer_ = void 0),
 				(this.name_ = n),
-				Vr(Set) || Ar(22),
+				Hr(Set) || jr(22),
 				(this.enhancer_ = function (e, r) {
 					return t(e, r, n);
 				}),
-				Po(function () {
-					(r.atom_ = hi(r.name_)), e && r.replace(e);
+				Fo(function () {
+					(r.atom_ = gi(r.name_)), e && r.replace(e);
 				});
 		}
 		var t = e.prototype;
@@ -4633,9 +4633,9 @@ var _o = (function () {
 			}),
 			(t.clear = function () {
 				var e = this;
-				Ha(function () {
-					Qi(function () {
-						for (var t = ci(e.data_.values()), n; !(n = t()).done; ) {
+				Ua(function () {
+					$i(function () {
+						for (var t = li(e.data_.values()), n; !(n = t()).done; ) {
 							var r = n.value;
 							e.delete(r);
 						}
@@ -4643,7 +4643,7 @@ var _o = (function () {
 				});
 			}),
 			(t.forEach = function (e, t) {
-				for (var n = ci(this), r; !(r = n()).done; ) {
+				for (var n = li(this), r; !(r = n()).done; ) {
 					var i = r.value;
 					e.call(t, i, i, this);
 				}
@@ -4652,36 +4652,15 @@ var _o = (function () {
 				var t = this;
 				if (
 					(this.atom_,
-					Wa(this) && !Ka(this, { type: uo, object: this, newValue: e }))
+					Ga(this) && !qa(this, { type: fo, object: this, newValue: e }))
 				)
 					return this;
 				if (!this.has(e)) {
-					Ha(function () {
+					Ua(function () {
 						t.data_.add(t.enhancer_(e, void 0)), t.atom_.reportChanged();
 					});
 					var n = !1,
-						r = qa(this),
-						i =
-							r || n
-								? {
-										observableKind: `set`,
-										debugObjectName: this.name_,
-										type: uo,
-										object: this,
-										newValue: e,
-									}
-								: null;
-					r && Ya(this, i);
-				}
-				return this;
-			}),
-			(t.delete = function (e) {
-				var t = this;
-				if (Wa(this) && !Ka(this, { type: fo, object: this, oldValue: e }))
-					return !1;
-				if (this.has(e)) {
-					var n = !1,
-						r = qa(this),
+						r = Ja(this),
 						i =
 							r || n
 								? {
@@ -4689,14 +4668,35 @@ var _o = (function () {
 										debugObjectName: this.name_,
 										type: fo,
 										object: this,
+										newValue: e,
+									}
+								: null;
+					r && Xa(this, i);
+				}
+				return this;
+			}),
+			(t.delete = function (e) {
+				var t = this;
+				if (Ga(this) && !qa(this, { type: po, object: this, oldValue: e }))
+					return !1;
+				if (this.has(e)) {
+					var n = !1,
+						r = Ja(this),
+						i =
+							r || n
+								? {
+										observableKind: `set`,
+										debugObjectName: this.name_,
+										type: po,
+										object: this,
 										oldValue: e,
 									}
 								: null;
 					return (
-						Ha(function () {
+						Ua(function () {
 							t.atom_.reportChanged(), t.data_.delete(e);
 						}),
-						r && Ya(this, i),
+						r && Xa(this, i),
 						!0
 					);
 				}
@@ -4711,7 +4711,7 @@ var _o = (function () {
 				var e = 0,
 					t = Array.from(this.keys()),
 					n = Array.from(this.values());
-				return zo({
+				return Bo({
 					next: function () {
 						var r = e;
 						return (
@@ -4729,7 +4729,7 @@ var _o = (function () {
 				var e = this,
 					t = 0,
 					n = Array.from(this.data_.values());
-				return zo({
+				return Bo({
 					next: function () {
 						return t < n.length
 							? { value: e.dehanceValue_(n[t++]), done: !1 }
@@ -4740,23 +4740,23 @@ var _o = (function () {
 			(t.replace = function (e) {
 				var t = this;
 				return (
-					vo(e) && (e = new Set(e)),
-					Ha(function () {
-						Array.isArray(e) || Xr(e)
+					yo(e) && (e = new Set(e)),
+					Ua(function () {
+						Array.isArray(e) || Zr(e)
 							? (t.clear(),
 								e.forEach(function (e) {
 									return t.add(e);
 								}))
-							: e != null && Ar(`Cannot initialize set from ` + e);
+							: e != null && jr(`Cannot initialize set from ` + e);
 					}),
 					this
 				);
 			}),
 			(t.observe_ = function (e, t) {
-				return Ja(this, e);
+				return Ya(this, e);
 			}),
 			(t.intercept_ = function (e) {
-				return Ga(this, e);
+				return Ka(this, e);
 			}),
 			(t.toJSON = function () {
 				return Array.from(this);
@@ -4764,10 +4764,10 @@ var _o = (function () {
 			(t.toString = function () {
 				return `[object ObservableSet]`;
 			}),
-			(t[ho] = function () {
+			(t[go] = function () {
 				return this.values();
 			}),
-			ni(e, [
+			ri(e, [
 				{
 					key: `size`,
 					get: function () {
@@ -4775,7 +4775,7 @@ var _o = (function () {
 					},
 				},
 				{
-					key: go,
+					key: _o,
 					get: function () {
 						return `Set`;
 					},
@@ -4784,13 +4784,13 @@ var _o = (function () {
 			e
 		);
 	})(),
-	vo = Jr(`ObservableSet`, _o),
-	yo = Object.create(null),
-	bo = `remove`,
-	xo = (function () {
+	yo = Yr(`ObservableSet`, vo),
+	bo = Object.create(null),
+	xo = `remove`,
+	So = (function () {
 		function e(e, t, n, r) {
 			t === void 0 && (t = new Map()),
-				r === void 0 && (r = Wte),
+				r === void 0 && (r = Ute),
 				(this.target_ = void 0),
 				(this.values_ = void 0),
 				(this.name_ = void 0),
@@ -4806,8 +4806,8 @@ var _o = (function () {
 				(this.values_ = t),
 				(this.name_ = n),
 				(this.defaultAnnotation_ = r),
-				(this.keysAtom_ = new pi(`ObservableObject.keys`)),
-				(this.isPlainObject_ = Wr(this.target_));
+				(this.keysAtom_ = new mi(`ObservableObject.keys`)),
+				(this.isPlainObject_ = Gr(this.target_));
 		}
 		var t = e.prototype;
 		return (
@@ -4816,10 +4816,10 @@ var _o = (function () {
 			}),
 			(t.setObservablePropValue_ = function (e, t) {
 				var n = this.values_.get(e);
-				if (n instanceof Ui) return n.set(t), !0;
-				if (Wa(this)) {
-					var r = Ka(this, {
-						type: eo,
+				if (n instanceof Wi) return n.set(t), !0;
+				if (Ga(this)) {
+					var r = qa(this, {
+						type: to,
 						object: this.proxy_ || this.target_,
 						name: e,
 						newValue: t,
@@ -4827,11 +4827,11 @@ var _o = (function () {
 					if (!r) return null;
 					t = r.newValue;
 				}
-				if (((t = n.prepareNewValue_(t)), t !== sa.UNCHANGED)) {
-					var i = qa(this),
+				if (((t = n.prepareNewValue_(t)), t !== ca.UNCHANGED)) {
+					var i = Ja(this),
 						a = i
 							? {
-									type: eo,
+									type: to,
 									observableKind: `object`,
 									debugObjectName: this.name_,
 									object: this.proxy_ || this.target_,
@@ -4840,20 +4840,20 @@ var _o = (function () {
 									newValue: t,
 								}
 							: null;
-					n.setNewValue_(t), i && Ya(this, a);
+					n.setNewValue_(t), i && Xa(this, a);
 				}
 				return !0;
 			}),
 			(t.get_ = function (e) {
 				return (
-					sa.trackingDerivation && !ei(this.target_, e) && this.has_(e),
+					ca.trackingDerivation && !ti(this.target_, e) && this.has_(e),
 					this.target_[e]
 				);
 			}),
 			(t.set_ = function (e, t, n) {
 				return (
 					n === void 0 && (n = !1),
-					ei(this.target_, e)
+					ti(this.target_, e)
 						? this.values_.has(e)
 							? this.setObservablePropValue_(e, t)
 							: n
@@ -4868,12 +4868,12 @@ var _o = (function () {
 				);
 			}),
 			(t.has_ = function (e) {
-				if (!sa.trackingDerivation) return e in this.target_;
+				if (!ca.trackingDerivation) return e in this.target_;
 				this.pendingKeys_ ||= new Map();
 				var t = this.pendingKeys_.get(e);
 				return (
 					t ||
-						((t = new Hi(e in this.target_, vi, `ObservableObject.key?`, !1)),
+						((t = new Ui(e in this.target_, yi, `ObservableObject.key?`, !1)),
 						this.pendingKeys_.set(e, t)),
 					t.get()
 				);
@@ -4882,11 +4882,11 @@ var _o = (function () {
 				if ((t === !0 && (t = this.defaultAnnotation_), t !== !1)) {
 					if (!(e in this.target_)) {
 						var n;
-						if ((n = this.target_[li]) != null && n[e]) return;
-						Ar(1, t.annotationType_, this.name_ + `.` + e.toString());
+						if ((n = this.target_[ui]) != null && n[e]) return;
+						jr(1, t.annotationType_, this.name_ + `.` + e.toString());
 					}
-					for (var r = this.target_; r && r !== Fr; ) {
-						var i = Nr(r, e);
+					for (var r = this.target_; r && r !== Ir; ) {
+						var i = Pr(r, e);
 						if (i) {
 							var a = t.make_(this, e, i, r);
 							if (a === 0) return;
@@ -4894,7 +4894,7 @@ var _o = (function () {
 						}
 						r = Object.getPrototypeOf(r);
 					}
-					To(this, t, e);
+					Eo(this, t, e);
 				}
 			}),
 			(t.extend_ = function (e, t, n, r) {
@@ -4905,125 +4905,125 @@ var _o = (function () {
 				)
 					return this.defineProperty_(e, t, r);
 				var i = n.extend_(this, e, t, r);
-				return i && To(this, n, e), i;
+				return i && Eo(this, n, e), i;
 			}),
 			(t.defineProperty_ = function (e, t, n) {
 				n === void 0 && (n = !1), this.keysAtom_;
 				try {
-					la();
+					ua();
 					var r = this.delete_(e);
 					if (!r) return r;
-					if (Wa(this)) {
-						var i = Ka(this, {
+					if (Ga(this)) {
+						var i = qa(this, {
 							object: this.proxy_ || this.target_,
 							name: e,
-							type: uo,
+							type: fo,
 							newValue: t.value,
 						});
 						if (!i) return null;
 						var a = i.newValue;
-						t.value !== a && (t = ri({}, t, { value: a }));
+						t.value !== a && (t = ii({}, t, { value: a }));
 					}
 					if (n) {
 						if (!Reflect.defineProperty(this.target_, e, t)) return !1;
-					} else Pr(this.target_, e, t);
+					} else Fr(this.target_, e, t);
 					this.notifyPropertyAddition_(e, t.value);
 				} finally {
-					ua();
+					da();
 				}
 				return !0;
 			}),
 			(t.defineObservableProperty_ = function (e, t, n, r) {
 				r === void 0 && (r = !1), this.keysAtom_;
 				try {
-					la();
+					ua();
 					var i = this.delete_(e);
 					if (!i) return i;
-					if (Wa(this)) {
-						var a = Ka(this, {
+					if (Ga(this)) {
+						var a = qa(this, {
 							object: this.proxy_ || this.target_,
 							name: e,
-							type: uo,
+							type: fo,
 							newValue: t,
 						});
 						if (!a) return null;
 						t = a.newValue;
 					}
-					var o = Co(e),
+					var o = wo(e),
 						s = {
-							configurable: sa.safeDescriptors ? this.isPlainObject_ : !0,
+							configurable: ca.safeDescriptors ? this.isPlainObject_ : !0,
 							enumerable: !0,
 							get: o.get,
 							set: o.set,
 						};
 					if (r) {
 						if (!Reflect.defineProperty(this.target_, e, s)) return !1;
-					} else Pr(this.target_, e, s);
-					var c = new Hi(t, n, `ObservableObject.key`, !1);
+					} else Fr(this.target_, e, s);
+					var c = new Ui(t, n, `ObservableObject.key`, !1);
 					this.values_.set(e, c), this.notifyPropertyAddition_(e, c.value_);
 				} finally {
-					ua();
+					da();
 				}
 				return !0;
 			}),
 			(t.defineComputedProperty_ = function (e, t, n) {
 				n === void 0 && (n = !1), this.keysAtom_;
 				try {
-					la();
+					ua();
 					var r = this.delete_(e);
 					if (!r) return r;
 					if (
-						Wa(this) &&
-						!Ka(this, {
+						Ga(this) &&
+						!qa(this, {
 							object: this.proxy_ || this.target_,
 							name: e,
-							type: uo,
+							type: fo,
 							newValue: void 0,
 						})
 					)
 						return null;
 					(t.name ||= `ObservableObject.key`),
 						(t.context = this.proxy_ || this.target_);
-					var i = Co(e),
+					var i = wo(e),
 						a = {
-							configurable: sa.safeDescriptors ? this.isPlainObject_ : !0,
+							configurable: ca.safeDescriptors ? this.isPlainObject_ : !0,
 							enumerable: !1,
 							get: i.get,
 							set: i.set,
 						};
 					if (n) {
 						if (!Reflect.defineProperty(this.target_, e, a)) return !1;
-					} else Pr(this.target_, e, a);
-					this.values_.set(e, new Ui(t)),
+					} else Fr(this.target_, e, a);
+					this.values_.set(e, new Wi(t)),
 						this.notifyPropertyAddition_(e, void 0);
 				} finally {
-					ua();
+					da();
 				}
 				return !0;
 			}),
 			(t.delete_ = function (e, t) {
-				if ((t === void 0 && (t = !1), this.keysAtom_, !ei(this.target_, e)))
+				if ((t === void 0 && (t = !1), this.keysAtom_, !ti(this.target_, e)))
 					return !0;
 				if (
-					Wa(this) &&
-					!Ka(this, { object: this.proxy_ || this.target_, name: e, type: bo })
+					Ga(this) &&
+					!qa(this, { object: this.proxy_ || this.target_, name: e, type: xo })
 				)
 					return null;
 				try {
 					var n, r;
-					la();
-					var i = qa(this),
+					ua();
+					var i = Ja(this),
 						a = !1,
 						o = this.values_.get(e),
 						s = void 0;
-					if ((!o && (i || a) && (s = Nr(this.target_, e)?.value), t)) {
+					if ((!o && (i || a) && (s = Pr(this.target_, e)?.value), t)) {
 						if (!Reflect.deleteProperty(this.target_, e)) return !1;
 					} else delete this.target_[e];
 					if (
 						(o &&
 							(this.values_.delete(e),
-							o instanceof Hi && (s = o.value_),
-							fa(o)),
+							o instanceof Ui && (s = o.value_),
+							pa(o)),
 						this.keysAtom_.reportChanged(),
 						(n = this.pendingKeys_) == null ||
 							(r = n.get(e)) == null ||
@@ -5031,36 +5031,36 @@ var _o = (function () {
 						i || a)
 					) {
 						var c = {
-							type: bo,
+							type: xo,
 							observableKind: `object`,
 							object: this.proxy_ || this.target_,
 							debugObjectName: this.name_,
 							oldValue: s,
 							name: e,
 						};
-						i && Ya(this, c);
+						i && Xa(this, c);
 					}
 				} finally {
-					ua();
+					da();
 				}
 				return !0;
 			}),
 			(t.observe_ = function (e, t) {
-				return Ja(this, e);
+				return Ya(this, e);
 			}),
 			(t.intercept_ = function (e) {
-				return Ga(this, e);
+				return Ka(this, e);
 			}),
 			(t.notifyPropertyAddition_ = function (e, t) {
 				var n,
 					r,
-					i = qa(this),
+					i = Ja(this),
 					a = !1;
 				if (i || a) {
 					var o =
 						i || a
 							? {
-									type: uo,
+									type: fo,
 									observableKind: `object`,
 									debugObjectName: this.name_,
 									object: this.proxy_ || this.target_,
@@ -5068,13 +5068,13 @@ var _o = (function () {
 									newValue: t,
 								}
 							: null;
-					i && Ya(this, o);
+					i && Xa(this, o);
 				}
 				(n = this.pendingKeys_) == null || (r = n.get(e)) == null || r.set(!0),
 					this.keysAtom_.reportChanged();
 			}),
 			(t.ownKeys_ = function () {
-				return this.keysAtom_.reportObserved(), Qr(this.target_);
+				return this.keysAtom_.reportObserved(), $r(this.target_);
 			}),
 			(t.keys_ = function () {
 				return this.keysAtom_.reportObserved(), Object.keys(this.target_);
@@ -5082,34 +5082,34 @@ var _o = (function () {
 			e
 		);
 	})();
-function So(e, t) {
-	if (ei(e, fi)) return e;
+function Co(e, t) {
+	if (ti(e, pi)) return e;
 	var n = t?.name ?? `ObservableObject`;
-	return Kr(e, fi, new xo(e, new Map(), String(n), ene(t))), e;
+	return qr(e, pi, new So(e, new Map(), String(n), $te(t))), e;
 }
-var Yne = Jr(`ObservableObjectAdministration`, xo);
-function Co(e) {
+var Jne = Yr(`ObservableObjectAdministration`, So);
+function wo(e) {
 	return (
-		yo[e] ||
-		(yo[e] = {
+		bo[e] ||
+		(bo[e] = {
 			get: function () {
-				return this[fi].getObservablePropValue_(e);
+				return this[pi].getObservablePropValue_(e);
 			},
 			set: function (t) {
-				return this[fi].setObservablePropValue_(e, t);
+				return this[pi].setObservablePropValue_(e, t);
 			},
 		})
 	);
 }
-function wo(e) {
-	return Ur(e) ? Yne(e[fi]) : !1;
+function To(e) {
+	return Wr(e) ? Jne(e[pi]) : !1;
 }
-function To(e, t, n) {
+function Eo(e, t, n) {
 	var r;
-	(r = e.target_[li]) == null || delete r[n];
+	(r = e.target_[ui]) == null || delete r[n];
 }
-var Xne = ko(0),
-	Zne = (function () {
+var Yne = Ao(0),
+	Xne = (function () {
 		var e = !1,
 			t = {};
 		return (
@@ -5122,30 +5122,30 @@ var Xne = ko(0),
 			e === !1
 		);
 	})(),
-	Eo = 0,
-	Do = function () {};
-function Qne(e, t) {
+	Do = 0,
+	Oo = function () {};
+function Zne(e, t) {
 	Object.setPrototypeOf
 		? Object.setPrototypeOf(e.prototype, t)
 		: e.prototype.__proto__ === void 0
 			? (e.prototype = t)
 			: (e.prototype.__proto__ = t);
 }
-Qne(Do, Array.prototype);
-var Oo = (function (e, t, n) {
-	ii(r, e);
+Zne(Oo, Array.prototype);
+var ko = (function (e, t, n) {
+	ai(r, e);
 	function r(t, n, r, i) {
 		var a;
 		return (
 			r === void 0 && (r = `ObservableArray`),
 			i === void 0 && (i = !1),
 			(a = e.call(this) || this),
-			Po(function () {
-				var e = new to(r, n, i, !0);
-				(e.proxy_ = oi(a)),
-					qr(oi(a), fi, e),
+			Fo(function () {
+				var e = new no(r, n, i, !0);
+				(e.proxy_ = si(a)),
+					Jr(si(a), pi, e),
 					t && t.length && a.spliceWithArray(0, 0, t),
-					Zne && Object.defineProperty(oi(a), "0", Xne);
+					Xne && Object.defineProperty(si(a), "0", Yne);
 			}),
 			a
 		);
@@ -5153,19 +5153,19 @@ var Oo = (function (e, t, n) {
 	var i = r.prototype;
 	return (
 		(i.concat = function () {
-			this[fi].atom_.reportObserved();
+			this[pi].atom_.reportObserved();
 			var e = [...arguments];
 			return Array.prototype.concat.apply(
 				this.slice(),
 				e.map(function (e) {
-					return so(e) ? e.slice() : e;
+					return co(e) ? e.slice() : e;
 				}),
 			);
 		}),
 		(i[n] = function () {
 			var e = this,
 				t = 0;
-			return zo({
+			return Bo({
 				next: function () {
 					return t < e.length
 						? { value: e[t++], done: !1 }
@@ -5173,14 +5173,14 @@ var Oo = (function (e, t, n) {
 				},
 			});
 		}),
-		ni(r, [
+		ri(r, [
 			{
 				key: `length`,
 				get: function () {
-					return this[fi].getArrayLength_();
+					return this[pi].getArrayLength_();
 				},
 				set: function (e) {
-					this[fi].setArrayLength_(e);
+					this[pi].setArrayLength_(e);
 				},
 			},
 			{
@@ -5192,90 +5192,90 @@ var Oo = (function (e, t, n) {
 		]),
 		r
 	);
-})(Do, Symbol.toStringTag, Symbol.iterator);
-Object.entries(no).forEach(function (e) {
+})(Oo, Symbol.toStringTag, Symbol.iterator);
+Object.entries(ro).forEach(function (e) {
 	var t = e[0],
 		n = e[1];
-	t !== `concat` && Kr(Oo.prototype, t, n);
+	t !== `concat` && qr(ko.prototype, t, n);
 });
-function ko(e) {
+function Ao(e) {
 	return {
 		enumerable: !1,
 		configurable: !0,
 		get: function () {
-			return this[fi].get_(e);
+			return this[pi].get_(e);
 		},
 		set: function (t) {
-			this[fi].set_(e, t);
+			this[pi].set_(e, t);
 		},
 	};
 }
-function $ne(e) {
-	Pr(Oo.prototype, `` + e, ko(e));
+function Qne(e) {
+	Fr(ko.prototype, `` + e, Ao(e));
 }
-function Ao(e) {
-	if (e > Eo) {
-		for (var t = Eo; t < e + 100; t++) $ne(t);
-		Eo = e;
+function jo(e) {
+	if (e > Do) {
+		for (var t = Do; t < e + 100; t++) Qne(t);
+		Do = e;
 	}
 }
-Ao(1e3);
-function ere(e, t, n) {
-	return new Oo(e, t, n);
-}
-function jo(e, t) {
-	if (typeof e == `object` && e) {
-		if (so(e)) return t !== void 0 && Ar(23), e[fi].atom_;
-		if (vo(e)) return e.atom_;
-		if (mo(e)) {
-			if (t === void 0) return e.keysAtom_;
-			var n = e.data_.get(t) || e.hasMap_.get(t);
-			return n || Ar(25, t, No(e)), n;
-		}
-		if (wo(e)) {
-			if (!t) return Ar(26);
-			var r = e[fi].values_.get(t);
-			return r || Ar(27, t, No(e)), r;
-		}
-		if (mi(e) || Wi(e) || ga(e)) return e;
-	} else if (Vr(e) && ga(e[fi])) return e[fi];
-	Ar(28);
+jo(1e3);
+function $ne(e, t, n) {
+	return new ko(e, t, n);
 }
 function Mo(e, t) {
-	if ((e || Ar(29), t !== void 0)) return Mo(jo(e, t));
-	if (mi(e) || Wi(e) || ga(e) || mo(e) || vo(e)) return e;
-	if (e[fi]) return e[fi];
-	Ar(24, e);
+	if (typeof e == `object` && e) {
+		if (co(e)) return t !== void 0 && jr(23), e[pi].atom_;
+		if (yo(e)) return e.atom_;
+		if (ho(e)) {
+			if (t === void 0) return e.keysAtom_;
+			var n = e.data_.get(t) || e.hasMap_.get(t);
+			return n || jr(25, t, Po(e)), n;
+		}
+		if (To(e)) {
+			if (!t) return jr(26);
+			var r = e[pi].values_.get(t);
+			return r || jr(27, t, Po(e)), r;
+		}
+		if (hi(e) || Gi(e) || _a(e)) return e;
+	} else if (Hr(e) && _a(e[pi])) return e[pi];
+	jr(28);
 }
 function No(e, t) {
+	if ((e || jr(29), t !== void 0)) return No(Mo(e, t));
+	if (hi(e) || Gi(e) || _a(e) || ho(e) || yo(e)) return e;
+	if (e[pi]) return e[pi];
+	jr(24, e);
+}
+function Po(e, t) {
 	var n;
-	if (t !== void 0) n = jo(e, t);
-	else if (Da(e)) return e.name;
-	else n = wo(e) || mo(e) || vo(e) ? Mo(e) : jo(e);
+	if (t !== void 0) n = Mo(e, t);
+	else if (Oa(e)) return e.name;
+	else n = To(e) || ho(e) || yo(e) ? No(e) : Mo(e);
 	return n.name_;
 }
-function Po(e) {
-	var t = $i(),
-		n = Bi(!0);
-	la();
+function Fo(e) {
+	var t = ea(),
+		n = Vi(!0);
+	ua();
 	try {
 		return e();
 	} finally {
-		ua(), Vi(n), ea(t);
+		da(), Hi(n), ta(t);
 	}
 }
-var Fo = Fr.toString;
-function Io(e, t, n) {
-	return n === void 0 && (n = -1), Lo(e, t, n);
+var Io = Ir.toString;
+function Lo(e, t, n) {
+	return n === void 0 && (n = -1), Ro(e, t, n);
 }
-function Lo(e, t, n, r, i) {
+function Ro(e, t, n, r, i) {
 	if (e === t) return e !== 0 || 1 / e == 1 / t;
 	if (e == null || t == null) return !1;
 	if (e !== e) return t !== t;
 	var a = typeof e;
 	if (a !== `function` && a !== `object` && typeof t != `object`) return !1;
-	var o = Fo.call(e);
-	if (o !== Fo.call(t)) return !1;
+	var o = Io.call(e);
+	if (o !== Io.call(t)) return !1;
 	switch (o) {
 		case `[object RegExp]`:
 		case `[object String]`:
@@ -5294,7 +5294,7 @@ function Lo(e, t, n, r, i) {
 			n >= 0 && n++;
 			break;
 	}
-	(e = Ro(e)), (t = Ro(t));
+	(e = zo(e)), (t = zo(t));
 	var s = o === `[object Array]`;
 	if (!s) {
 		if (typeof e != `object` || typeof t != `object`) return !1;
@@ -5302,7 +5302,7 @@ function Lo(e, t, n, r, i) {
 			l = t.constructor;
 		if (
 			c !== l &&
-			!(Vr(c) && c instanceof c && Vr(l) && l instanceof l) &&
+			!(Hr(c) && c instanceof c && Hr(l) && l instanceof l) &&
 			`constructor` in e &&
 			`constructor` in t
 		)
@@ -5313,44 +5313,44 @@ function Lo(e, t, n, r, i) {
 	for (var u = r.length; u--; ) if (r[u] === e) return i[u] === t;
 	if ((r.push(e), i.push(t), s)) {
 		if (((u = e.length), u !== t.length)) return !1;
-		for (; u--; ) if (!Lo(e[u], t[u], n - 1, r, i)) return !1;
+		for (; u--; ) if (!Ro(e[u], t[u], n - 1, r, i)) return !1;
 	} else {
 		var d = Object.keys(e),
 			f;
 		if (((u = d.length), Object.keys(t).length !== u)) return !1;
 		for (; u--; )
-			if (((f = d[u]), !(ei(t, f) && Lo(e[f], t[f], n - 1, r, i)))) return !1;
+			if (((f = d[u]), !(ti(t, f) && Ro(e[f], t[f], n - 1, r, i)))) return !1;
 	}
 	return r.pop(), i.pop(), !0;
 }
-function Ro(e) {
-	return so(e)
+function zo(e) {
+	return co(e)
 		? e.slice()
-		: Yr(e) || mo(e) || Xr(e) || vo(e)
+		: Xr(e) || ho(e) || Zr(e) || yo(e)
 			? Array.from(e.entries())
 			: e;
 }
-function zo(e) {
-	return (e[Symbol.iterator] = tre), e;
+function Bo(e) {
+	return (e[Symbol.iterator] = ere), e;
 }
-function tre() {
+function ere() {
 	return this;
 }
 [`Symbol`, `Map`, `Set`].forEach(function (e) {
-	jr()[e] === void 0 &&
-		Ar(`MobX requires global '` + e + `' to be available or polyfilled`);
+	Mr()[e] === void 0 &&
+		jr(`MobX requires global '` + e + `' to be available or polyfilled`);
 }),
 	typeof __MOBX_DEVTOOLS_GLOBAL_HOOK__ == `object` &&
 		__MOBX_DEVTOOLS_GLOBAL_HOOK__.injectMobx({
-			spy: bne,
-			extras: { getDebugName: No },
-			$mobx: fi,
+			spy: yne,
+			extras: { getDebugName: Po },
+			$mobx: pi,
 		});
-var Bo = null;
-function Vo() {
-	return (Bo ||= nre()), Bo;
+var Vo = null;
+function Ho() {
+	return (Vo ||= tre()), Vo;
 }
-function nre() {
+function tre() {
 	return new Promise((e) => {
 		try {
 			if (typeof document > `u` || !document.body) {
@@ -5384,11 +5384,11 @@ function nre() {
 		}
 	});
 }
-var rre = 6,
-	ire = 2,
-	are = 16,
-	ore = 12,
-	Ho = {
+var nre = 6,
+	rre = 2,
+	ire = 16,
+	are = 12,
+	Uo = {
 		desc: null,
 		startMs: 0,
 		fromPose: null,
@@ -5398,96 +5398,96 @@ var rre = 6,
 		lastFrameMs: 0,
 		followPos: null,
 	};
+function ore() {
+	return Uo.desc != null;
+}
 function sre() {
-	return Ho.desc != null;
+	return Uo.desc?.targetEntityId ?? 0;
 }
 function cre() {
-	return Ho.desc?.targetEntityId ?? 0;
+	let e = Uo.desc;
+	return e && !Uo.releasing && e.fov ? e.fov : 0;
 }
-function lre() {
-	let e = Ho.desc;
-	return e && !Ho.releasing && e.fov ? e.fov : 0;
-}
-function ure(e, t, n) {
+function lre(e, t, n) {
 	let r = Math.max(0, e.transitionMs ?? 0);
 	if (e.mode === 0) {
-		if (!Ho.desc) return;
+		if (!Uo.desc) return;
 		if (r <= 0) {
-			Uo();
+			Wo();
 			return;
 		}
-		(Ho.releasing = !0),
-			(Ho.fromPose = Ho.lastPose ?? n),
-			(Ho.startMs = t),
-			(Ho.transitionMs = r);
+		(Uo.releasing = !0),
+			(Uo.fromPose = Uo.lastPose ?? n),
+			(Uo.startMs = t),
+			(Uo.transitionMs = r);
 		return;
 	}
-	let i = Ho.desc ? (Ho.lastPose ?? n) : n;
-	(Ho.desc = {
+	let i = Uo.desc ? (Uo.lastPose ?? n) : n;
+	(Uo.desc = {
 		...e,
 		keyframes: e.keyframes
 			? [...e.keyframes].sort((e, t) => e.timeMs - t.timeMs)
 			: [],
 	}),
-		(Ho.releasing = !1),
-		(Ho.startMs = t),
-		(Ho.transitionMs = r),
-		(Ho.fromPose = r > 0 ? i : null),
-		(Ho.lastPose = i),
-		(Ho.followPos = null),
-		(Ho.lastFrameMs = t);
+		(Uo.releasing = !1),
+		(Uo.startMs = t),
+		(Uo.transitionMs = r),
+		(Uo.fromPose = r > 0 ? i : null),
+		(Uo.lastPose = i),
+		(Uo.followPos = null),
+		(Uo.lastFrameMs = t);
 }
-function Uo() {
-	(Ho.desc = null),
-		(Ho.releasing = !1),
-		(Ho.fromPose = null),
-		(Ho.lastPose = null),
-		(Ho.followPos = null),
-		(Ho.transitionMs = 0);
+function Wo() {
+	(Uo.desc = null),
+		(Uo.releasing = !1),
+		(Uo.fromPose = null),
+		(Uo.lastPose = null),
+		(Uo.followPos = null),
+		(Uo.transitionMs = 0);
 }
-function dre(e, t) {
-	let n = Ho.desc;
+function ure(e, t) {
+	let n = Uo.desc;
 	if (!n) return null;
-	let r = Math.min(0.25, Math.max(0, (e - Ho.lastFrameMs) / 1e3));
-	if (((Ho.lastFrameMs = e), Ho.releasing)) {
-		let n = Ho.transitionMs > 0 ? (e - Ho.startMs) / Ho.transitionMs : 1;
-		if (n >= 1 || !Ho.fromPose) return Uo(), null;
-		let r = Ko(Ho.fromPose, t.eye, Yo(n));
-		return (Ho.lastPose = r), r;
+	let r = Math.min(0.25, Math.max(0, (e - Uo.lastFrameMs) / 1e3));
+	if (((Uo.lastFrameMs = e), Uo.releasing)) {
+		let n = Uo.transitionMs > 0 ? (e - Uo.startMs) / Uo.transitionMs : 1;
+		if (n >= 1 || !Uo.fromPose) return Wo(), null;
+		let r = qo(Uo.fromPose, t.eye, Xo(n));
+		return (Uo.lastPose = r), r;
 	}
-	let i = fre(n, e - Ho.startMs, t, r);
-	if (Ho.fromPose && Ho.transitionMs > 0) {
-		let t = (e - Ho.startMs) / Ho.transitionMs;
-		t < 1 ? (i = Ko(Ho.fromPose, i, Yo(Math.max(0, t)))) : (Ho.fromPose = null);
+	let i = dre(n, e - Uo.startMs, t, r);
+	if (Uo.fromPose && Uo.transitionMs > 0) {
+		let t = (e - Uo.startMs) / Uo.transitionMs;
+		t < 1 ? (i = qo(Uo.fromPose, i, Xo(Math.max(0, t)))) : (Uo.fromPose = null);
 	}
-	return (Ho.lastPose = i), i;
+	return (Uo.lastPose = i), i;
 }
-function fre(e, t, n, r) {
+function dre(e, t, n, r) {
 	switch (e.mode) {
 		case 1: {
 			let t = e.pos ?? n.eye;
-			return Wo(t.x, t.y, t.z, e.lookAt, e.yaw ?? n.eye.yaw, e.pitch ?? 0);
+			return Go(t.x, t.y, t.z, e.lookAt, e.yaw ?? n.eye.yaw, e.pitch ?? 0);
 		}
 		case 2: {
 			let t = n.target ?? n.eye,
-				i = e.distance ?? rre,
-				a = e.height ?? ire,
+				i = e.distance ?? nre,
+				a = e.height ?? rre,
 				o = e.followFacing === !1 ? (e.yaw ?? 0) : t.yaw + (e.yaw ?? 0),
 				s = { x: t.x + Math.sin(o) * i, y: t.y + a, z: t.z + Math.cos(o) * i };
 			n.clampToTerrain && (s = n.clampToTerrain(t, s));
-			let c = Ho.followPos,
-				l = c ? 1 - Math.exp(-r * ore) : 1,
+			let c = Uo.followPos,
+				l = c ? 1 - Math.exp(-r * are) : 1,
 				u = c ? c.x + (s.x - c.x) * l : s.x,
 				d = c ? c.y + (s.y - c.y) * l : s.y,
 				f = c ? c.z + (s.z - c.z) * l : s.z;
 			return (
-				(Ho.followPos = { x: u, y: d, z: f }), Wo(u, d, f, e.lookAt ?? t, o, 0)
+				(Uo.followPos = { x: u, y: d, z: f }), Go(u, d, f, e.lookAt ?? t, o, 0)
 			);
 		}
 		case 3: {
 			let t = n.target ?? n.eye,
-				r = e.height ?? are,
-				i = Zo(e.pitch ?? -Math.PI / 2, -Math.PI / 2, -0.1),
+				r = e.height ?? ire,
+				i = Qo(e.pitch ?? -Math.PI / 2, -Math.PI / 2, -0.1),
 				a = e.yaw ?? 0,
 				o = r / Math.sin(-i),
 				s = Math.cos(i),
@@ -5496,19 +5496,19 @@ function fre(e, t, n, r) {
 			return { x: c, y: t.y + r, z: l, yaw: a, pitch: i };
 		}
 		case 4:
-			return mre(e, t, n.eye);
+			return pre(e, t, n.eye);
 		default:
 			return n.eye;
 	}
 }
-function Wo(e, t, n, r, i, a) {
+function Go(e, t, n, r, i, a) {
 	if (r) {
-		let i = pre(e, t, n, r.x, r.y, r.z);
+		let i = fre(e, t, n, r.x, r.y, r.z);
 		if (i) return { x: e, y: t, z: n, yaw: i.yaw, pitch: i.pitch };
 	}
 	return { x: e, y: t, z: n, yaw: i, pitch: a };
 }
-function pre(e, t, n, r, i, a) {
+function fre(e, t, n, r, i, a) {
 	let o = r - e,
 		s = i - t,
 		c = a - n,
@@ -5517,66 +5517,66 @@ function pre(e, t, n, r, i, a) {
 		? null
 		: {
 				yaw: Math.atan2(-o, -c),
-				pitch: Zo(Math.atan2(s, l), -Math.PI / 2, Math.PI / 2),
+				pitch: Qo(Math.atan2(s, l), -Math.PI / 2, Math.PI / 2),
 			};
 }
-function mre(e, t, n) {
+function pre(e, t, n) {
 	let r = e.keyframes ?? [];
 	if (r.length === 0) return n;
-	if (r.length === 1) return Go(r[0], r[0].x, r[0].y, r[0].z, n);
+	if (r.length === 1) return Ko(r[0], r[0].x, r[0].y, r[0].z, n);
 	let i = r[0].timeMs,
 		a = r[r.length - 1].timeMs,
 		o = Math.max(1, a - i),
 		s = i + t;
-	e.loop && (s = i + (((t % o) + o) % o)), (s = Zo(s, i, a));
+	e.loop && (s = i + (((t % o) + o) % o)), (s = Qo(s, i, a));
 	let c = 0;
 	for (; c < r.length - 2 && s > r[c + 1].timeMs; ) c++;
 	let l = r[c],
 		u = r[c + 1],
 		d = Math.max(1, u.timeMs - l.timeMs),
-		f = Zo((s - l.timeMs) / d, 0, 1),
+		f = Qo((s - l.timeMs) / d, 0, 1),
 		p = c > 0 ? r[c - 1] : e.loop ? r[r.length - 2] : l,
 		m = c + 2 < r.length ? r[c + 2] : e.loop ? r[1] : u,
-		h = qo(p.x, l.x, u.x, m.x, f),
-		g = qo(p.y, l.y, u.y, m.y, f),
-		_ = qo(p.z, l.z, u.z, m.z, f);
+		h = Jo(p.x, l.x, u.x, m.x, f),
+		g = Jo(p.y, l.y, u.y, m.y, f),
+		_ = Jo(p.z, l.z, u.z, m.z, f);
 	if (l.lookAt && u.lookAt)
-		return Wo(
+		return Go(
 			h,
 			g,
 			_,
 			{
-				x: Xo(l.lookAt.x, u.lookAt.x, f),
-				y: Xo(l.lookAt.y, u.lookAt.y, f),
-				z: Xo(l.lookAt.z, u.lookAt.z, f),
+				x: Zo(l.lookAt.x, u.lookAt.x, f),
+				y: Zo(l.lookAt.y, u.lookAt.y, f),
+				z: Zo(l.lookAt.z, u.lookAt.z, f),
 			},
 			n.yaw,
 			n.pitch,
 		);
-	let v = Go(l, l.x, l.y, l.z, n),
-		y = Go(u, u.x, u.y, u.z, v),
-		b = Yo(f);
+	let v = Ko(l, l.x, l.y, l.z, n),
+		y = Ko(u, u.x, u.y, u.z, v),
+		b = Xo(f);
 	return {
 		x: h,
 		y: g,
 		z: _,
-		yaw: v.yaw + Jo(v.yaw, y.yaw) * b,
-		pitch: Xo(v.pitch, y.pitch, b),
+		yaw: v.yaw + Yo(v.yaw, y.yaw) * b,
+		pitch: Zo(v.pitch, y.pitch, b),
 	};
 }
-function Go(e, t, n, r, i) {
-	return Wo(t, n, r, e.lookAt, e.yaw ?? i.yaw, e.pitch ?? i.pitch);
+function Ko(e, t, n, r, i) {
+	return Go(t, n, r, e.lookAt, e.yaw ?? i.yaw, e.pitch ?? i.pitch);
 }
-function Ko(e, t, n) {
+function qo(e, t, n) {
 	return {
-		x: Xo(e.x, t.x, n),
-		y: Xo(e.y, t.y, n),
-		z: Xo(e.z, t.z, n),
-		yaw: e.yaw + Jo(e.yaw, t.yaw) * n,
-		pitch: Xo(e.pitch, t.pitch, n),
+		x: Zo(e.x, t.x, n),
+		y: Zo(e.y, t.y, n),
+		z: Zo(e.z, t.z, n),
+		yaw: e.yaw + Yo(e.yaw, t.yaw) * n,
+		pitch: Zo(e.pitch, t.pitch, n),
 	};
 }
-function qo(e, t, n, r, i) {
+function Jo(e, t, n, r, i) {
 	let a = i * i,
 		o = a * i;
 	return (
@@ -5587,23 +5587,23 @@ function qo(e, t, n, r, i) {
 			(-e + 3 * t - 3 * n + r) * o)
 	);
 }
-function Jo(e, t) {
+function Yo(e, t) {
 	let n = (t - e) % (Math.PI * 2);
 	return (
 		n > Math.PI && (n -= Math.PI * 2), n < -Math.PI && (n += Math.PI * 2), n
 	);
 }
-function Yo(e) {
-	let t = Zo(e, 0, 1);
+function Xo(e) {
+	let t = Qo(e, 0, 1);
 	return t * t * (3 - 2 * t);
 }
-function Xo(e, t, n) {
+function Zo(e, t, n) {
 	return e + (t - e) * n;
 }
-function Zo(e, t, n) {
+function Qo(e, t, n) {
 	return e < t ? t : e > n ? n : e;
 }
-var Qo = new (class {
+var $o = new (class {
 	letterbox = 0;
 	letterboxMs = 500;
 	hideHud = !1;
@@ -5612,15 +5612,15 @@ var Qo = new (class {
 	fadeMs = 0;
 	dialogue = null;
 	constructor() {
-		Qa(this);
+		$a(this);
 	}
 	applyScreen(e) {
 		e.letterbox != null &&
-			((this.letterbox = $o(e.letterbox, 0, 0.4)),
+			((this.letterbox = es(e.letterbox, 0, 0.4)),
 			(this.letterboxMs = Math.max(0, e.letterboxMs ?? 500))),
 			e.hideHud != null && (this.hideHud = e.hideHud),
 			e.fadeAlpha != null &&
-				((this.fadeAlpha = $o(e.fadeAlpha, 0, 1)),
+				((this.fadeAlpha = es(e.fadeAlpha, 0, 1)),
 				e.fadeColor != null && (this.fadeColor = e.fadeColor & 16777215),
 				(this.fadeMs = Math.max(0, e.fadeMs ?? 0)));
 	}
@@ -5641,50 +5641,50 @@ var Qo = new (class {
 			(this.dialogue = null);
 	}
 })();
-function $o(e, t, n) {
+function es(e, t, n) {
 	return Number.isFinite(e) ? (e < t ? t : e > n ? n : e) : t;
 }
-function es(e, t) {
+function ts(e, t) {
 	if (!e) throw Error(t);
 }
-var hre = 34028234663852886e22,
-	gre = -34028234663852886e22,
-	_re = 4294967295,
-	vre = 2147483647,
-	yre = -2147483648;
-function ts(e) {
+var mre = 34028234663852886e22,
+	hre = -34028234663852886e22,
+	gre = 4294967295,
+	_re = 2147483647,
+	vre = -2147483648;
+function ns(e) {
 	if (typeof e != `number`) throw Error(`invalid int 32: ` + typeof e);
-	if (!Number.isInteger(e) || e > vre || e < yre)
+	if (!Number.isInteger(e) || e > _re || e < vre)
 		throw Error(`invalid int 32: ` + e);
 }
-function ns(e) {
+function rs(e) {
 	if (typeof e != `number`) throw Error(`invalid uint 32: ` + typeof e);
-	if (!Number.isInteger(e) || e > _re || e < 0)
+	if (!Number.isInteger(e) || e > gre || e < 0)
 		throw Error(`invalid uint 32: ` + e);
 }
-function rs(e) {
+function is(e) {
 	if (typeof e != `number`) throw Error(`invalid float 32: ` + typeof e);
-	if (Number.isFinite(e) && (e > hre || e < gre))
+	if (Number.isFinite(e) && (e > mre || e < hre))
 		throw Error(`invalid float 32: ` + e);
 }
-var is = Symbol(`@bufbuild/protobuf/enum-type`);
-function bre(e) {
-	let t = e[is];
-	return es(t, `missing enum type on enum object`), t;
+var as = Symbol(`@bufbuild/protobuf/enum-type`);
+function yre(e) {
+	let t = e[as];
+	return ts(t, `missing enum type on enum object`), t;
 }
-function as(e, t, n, r) {
-	e[is] = os(
+function os(e, t, n, r) {
+	e[as] = ss(
 		t,
 		n.map((t) => ({ no: t.no, name: t.name, localName: e[t.no] })),
 		r,
 	);
 }
-function os(e, t, n) {
+function ss(e, t, n) {
 	let r = Object.create(null),
 		i = Object.create(null),
 		a = [];
 	for (let e of t) {
-		let t = ss(e);
+		let t = cs(e);
 		a.push(t), (r[e.name] = t), (i[e.no] = t);
 	}
 	return {
@@ -5698,15 +5698,15 @@ function os(e, t, n) {
 		},
 	};
 }
-function xre(e, t, n) {
+function bre(e, t, n) {
 	let r = {};
 	for (let e of t) {
-		let t = ss(e);
+		let t = cs(e);
 		(r[t.localName] = t.no), (r[t.no] = t.localName);
 	}
-	return as(r, e, t, n), r;
+	return os(r, e, t, n), r;
 }
-function ss(e) {
+function cs(e) {
 	return `localName` in e
 		? e
 		: Object.assign(Object.assign({}, e), { localName: e.name });
@@ -5762,7 +5762,7 @@ var O = class {
 		return Object.getPrototypeOf(this).constructor;
 	}
 };
-function Sre(e, t, n, r) {
+function xre(e, t, n, r) {
 	let i = r?.localName ?? t.substring(t.lastIndexOf(`.`) + 1),
 		a = {
 			[i]: function (t) {
@@ -5791,21 +5791,21 @@ function Sre(e, t, n, r) {
 		a
 	);
 }
-function cs(e, t, n, r) {
+function ls(e, t, n, r) {
 	return {
 		syntax: e,
 		json: t,
 		bin: n,
 		util: r,
 		makeMessageType(e, t, n) {
-			return Sre(this, e, t, n);
+			return xre(this, e, t, n);
 		},
-		makeEnum: xre,
-		makeEnumType: os,
-		getEnumType: bre,
+		makeEnum: bre,
+		makeEnumType: ss,
+		getEnumType: yre,
 	};
 }
-var ls;
+var us;
 (function (e) {
 	(e[(e.DOUBLE = 1)] = `DOUBLE`),
 		(e[(e.FLOAT = 2)] = `FLOAT`),
@@ -5822,8 +5822,8 @@ var ls;
 		(e[(e.SFIXED64 = 16)] = `SFIXED64`),
 		(e[(e.SINT32 = 17)] = `SINT32`),
 		(e[(e.SINT64 = 18)] = `SINT64`);
-})((ls ||= {}));
-function Cre() {
+})((us ||= {}));
+function Sre() {
 	let e = 0,
 		t = 0;
 	for (let n = 0; n < 28; n += 7) {
@@ -5839,7 +5839,7 @@ function Cre() {
 	}
 	throw Error(`invalid varint`);
 }
-function us(e, t, n) {
+function ds(e, t, n) {
 	for (let r = 0; r < 28; r += 7) {
 		let i = e >>> r,
 			a = !(!(i >>> 7) && t == 0),
@@ -5858,8 +5858,8 @@ function us(e, t, n) {
 		n.push((t >>> 31) & 1);
 	}
 }
-var ds = 4294967296;
-function fs(e) {
+var fs = 4294967296;
+function ps(e) {
 	let t = e[0] === `-`;
 	t && (e = e.slice(1));
 	let n = 1e6,
@@ -5867,19 +5867,19 @@ function fs(e) {
 		i = 0;
 	function a(t, a) {
 		let o = Number(e.slice(t, a));
-		(i *= n), (r = r * n + o), r >= ds && ((i += (r / ds) | 0), (r %= ds));
+		(i *= n), (r = r * n + o), r >= fs && ((i += (r / fs) | 0), (r %= fs));
 	}
-	return a(-24, -18), a(-18, -12), a(-12, -6), a(-6), t ? hs(r, i) : ms(r, i);
+	return a(-24, -18), a(-18, -12), a(-12, -6), a(-6), t ? gs(r, i) : hs(r, i);
 }
-function wre(e, t) {
-	let n = ms(e, t),
+function Cre(e, t) {
+	let n = hs(e, t),
 		r = n.hi & 2147483648;
-	r && (n = hs(n.lo, n.hi));
-	let i = ps(n.lo, n.hi);
+	r && (n = gs(n.lo, n.hi));
+	let i = ms(n.lo, n.hi);
 	return r ? `-` + i : i;
 }
-function ps(e, t) {
-	if ((({ lo: e, hi: t } = Tre(e, t)), t <= 2097151)) return String(ds * t + e);
+function ms(e, t) {
+	if ((({ lo: e, hi: t } = wre(e, t)), t <= 2097151)) return String(fs * t + e);
 	let n = e & 16777215,
 		r = ((e >>> 24) | (t << 8)) & 16777215,
 		i = (t >> 16) & 65535,
@@ -5890,23 +5890,23 @@ function ps(e, t) {
 	return (
 		a >= c && ((o += Math.floor(a / c)), (a %= c)),
 		o >= c && ((s += Math.floor(o / c)), (o %= c)),
-		s.toString() + gs(o) + gs(a)
+		s.toString() + _s(o) + _s(a)
 	);
 }
-function Tre(e, t) {
+function wre(e, t) {
 	return { lo: e >>> 0, hi: t >>> 0 };
 }
-function ms(e, t) {
+function hs(e, t) {
 	return { lo: e | 0, hi: t | 0 };
 }
-function hs(e, t) {
-	return (t = ~t), e ? (e = ~e + 1) : (t += 1), ms(e, t);
+function gs(e, t) {
+	return (t = ~t), e ? (e = ~e + 1) : (t += 1), hs(e, t);
 }
-var gs = (e) => {
+var _s = (e) => {
 	let t = String(e);
 	return `0000000`.slice(t.length) + t;
 };
-function _s(e, t) {
+function vs(e, t) {
 	if (e >= 0) {
 		for (; e > 127; ) t.push((e & 127) | 128), (e >>>= 7);
 		t.push(e);
@@ -5915,7 +5915,7 @@ function _s(e, t) {
 		t.push(1);
 	}
 }
-function Ere() {
+function Tre() {
 	let e = this.buf[this.pos++],
 		t = e & 127;
 	if (
@@ -5930,7 +5930,7 @@ function Ere() {
 	if (e & 128) throw Error(`invalid varint`);
 	return this.assertBounds(), t >>> 0;
 }
-function Dre() {
+function Ere() {
 	let e = new DataView(new ArrayBuffer(8));
 	if (
 		typeof BigInt == `function` &&
@@ -5979,8 +5979,8 @@ function Dre() {
 			},
 		};
 	}
-	let t = (e) => es(/^-?[0-9]+$/.test(e), `int64 invalid: ${e}`),
-		n = (e) => es(/^[0-9]+$/.test(e), `uint64 invalid: ${e}`);
+	let t = (e) => ts(/^-?[0-9]+$/.test(e), `int64 invalid: ${e}`),
+		n = (e) => ts(/^[0-9]+$/.test(e), `uint64 invalid: ${e}`);
 	return {
 		zero: `0`,
 		supported: !1,
@@ -5991,21 +5991,21 @@ function Dre() {
 			return typeof e != `string` && (e = e.toString()), n(e), e;
 		},
 		enc(e) {
-			return typeof e != `string` && (e = e.toString()), t(e), fs(e);
+			return typeof e != `string` && (e = e.toString()), t(e), ps(e);
 		},
 		uEnc(e) {
-			return typeof e != `string` && (e = e.toString()), n(e), fs(e);
+			return typeof e != `string` && (e = e.toString()), n(e), ps(e);
 		},
 		dec(e, t) {
-			return wre(e, t);
+			return Cre(e, t);
 		},
 		uDec(e, t) {
-			return ps(e, t);
+			return ms(e, t);
 		},
 	};
 }
-var vs = Dre(),
-	ys;
+var ys = Ere(),
+	bs;
 (function (e) {
 	(e[(e.Varint = 0)] = `Varint`),
 		(e[(e.Bit64 = 1)] = `Bit64`),
@@ -6013,8 +6013,8 @@ var vs = Dre(),
 		(e[(e.StartGroup = 3)] = `StartGroup`),
 		(e[(e.EndGroup = 4)] = `EndGroup`),
 		(e[(e.Bit32 = 5)] = `Bit32`);
-})((ys ||= {}));
-var Ore = class {
+})((bs ||= {}));
+var Dre = class {
 		constructor(e) {
 			(this.stack = []),
 				(this.textEncoder = e ?? new TextEncoder()),
@@ -6062,11 +6062,11 @@ var Ore = class {
 			);
 		}
 		uint32(e) {
-			for (ns(e); e > 127; ) this.buf.push((e & 127) | 128), (e >>>= 7);
+			for (rs(e); e > 127; ) this.buf.push((e & 127) | 128), (e >>>= 7);
 			return this.buf.push(e), this;
 		}
 		int32(e) {
-			return ts(e), _s(e, this.buf), this;
+			return ns(e), vs(e, this.buf), this;
 		}
 		bool(e) {
 			return this.buf.push(+!!e), this;
@@ -6079,7 +6079,7 @@ var Ore = class {
 			return this.uint32(t.byteLength), this.raw(t);
 		}
 		float(e) {
-			rs(e);
+			is(e);
 			let t = new Uint8Array(4);
 			return new DataView(t.buffer).setFloat32(0, e, !0), this.raw(t);
 		}
@@ -6088,50 +6088,50 @@ var Ore = class {
 			return new DataView(t.buffer).setFloat64(0, e, !0), this.raw(t);
 		}
 		fixed32(e) {
-			ns(e);
+			rs(e);
 			let t = new Uint8Array(4);
 			return new DataView(t.buffer).setUint32(0, e, !0), this.raw(t);
 		}
 		sfixed32(e) {
-			ts(e);
+			ns(e);
 			let t = new Uint8Array(4);
 			return new DataView(t.buffer).setInt32(0, e, !0), this.raw(t);
 		}
 		sint32(e) {
-			return ts(e), (e = ((e << 1) ^ (e >> 31)) >>> 0), _s(e, this.buf), this;
+			return ns(e), (e = ((e << 1) ^ (e >> 31)) >>> 0), vs(e, this.buf), this;
 		}
 		sfixed64(e) {
 			let t = new Uint8Array(8),
 				n = new DataView(t.buffer),
-				r = vs.enc(e);
+				r = ys.enc(e);
 			return n.setInt32(0, r.lo, !0), n.setInt32(4, r.hi, !0), this.raw(t);
 		}
 		fixed64(e) {
 			let t = new Uint8Array(8),
 				n = new DataView(t.buffer),
-				r = vs.uEnc(e);
+				r = ys.uEnc(e);
 			return n.setInt32(0, r.lo, !0), n.setInt32(4, r.hi, !0), this.raw(t);
 		}
 		int64(e) {
-			let t = vs.enc(e);
-			return us(t.lo, t.hi, this.buf), this;
+			let t = ys.enc(e);
+			return ds(t.lo, t.hi, this.buf), this;
 		}
 		sint64(e) {
-			let t = vs.enc(e),
+			let t = ys.enc(e),
 				n = t.hi >> 31;
 			return (
-				us((t.lo << 1) ^ n, ((t.hi << 1) | (t.lo >>> 31)) ^ n, this.buf), this
+				ds((t.lo << 1) ^ n, ((t.hi << 1) | (t.lo >>> 31)) ^ n, this.buf), this
 			);
 		}
 		uint64(e) {
-			let t = vs.uEnc(e);
-			return us(t.lo, t.hi, this.buf), this;
+			let t = ys.uEnc(e);
+			return ds(t.lo, t.hi, this.buf), this;
 		}
 	},
-	kre = class {
+	Ore = class {
 		constructor(e, t) {
-			(this.varint64 = Cre),
-				(this.uint32 = Ere),
+			(this.varint64 = Sre),
+				(this.uint32 = Tre),
 				(this.buf = e),
 				(this.len = e.length),
 				(this.pos = 0),
@@ -6149,21 +6149,21 @@ var Ore = class {
 		skip(e) {
 			let t = this.pos;
 			switch (e) {
-				case ys.Varint:
+				case bs.Varint:
 					for (; this.buf[this.pos++] & 128; );
 					break;
-				case ys.Bit64:
+				case bs.Bit64:
 					this.pos += 4;
-				case ys.Bit32:
+				case bs.Bit32:
 					this.pos += 4;
 					break;
-				case ys.LengthDelimited:
+				case bs.LengthDelimited:
 					let t = this.uint32();
 					this.pos += t;
 					break;
-				case ys.StartGroup:
+				case bs.StartGroup:
 					let n;
-					for (; (n = this.tag()[1]) !== ys.EndGroup; ) this.skip(n);
+					for (; (n = this.tag()[1]) !== bs.EndGroup; ) this.skip(n);
 					break;
 				default:
 					throw Error(`cant skip wire type ` + e);
@@ -6181,10 +6181,10 @@ var Ore = class {
 			return (e >>> 1) ^ -(e & 1);
 		}
 		int64() {
-			return vs.dec(...this.varint64());
+			return ys.dec(...this.varint64());
 		}
 		uint64() {
-			return vs.uDec(...this.varint64());
+			return ys.uDec(...this.varint64());
 		}
 		sint64() {
 			let [e, t] = this.varint64(),
@@ -6192,7 +6192,7 @@ var Ore = class {
 			return (
 				(e = ((e >>> 1) | ((t & 1) << 31)) ^ n),
 				(t = (t >>> 1) ^ n),
-				vs.dec(e, t)
+				ys.dec(e, t)
 			);
 		}
 		bool() {
@@ -6206,10 +6206,10 @@ var Ore = class {
 			return this.view.getInt32((this.pos += 4) - 4, !0);
 		}
 		fixed64() {
-			return vs.uDec(this.sfixed32(), this.sfixed32());
+			return ys.uDec(this.sfixed32(), this.sfixed32());
 		}
 		sfixed64() {
-			return vs.dec(this.sfixed32(), this.sfixed32());
+			return ys.dec(this.sfixed32(), this.sfixed32());
 		}
 		float() {
 			return this.view.getFloat32((this.pos += 4) - 4, !0);
@@ -6226,21 +6226,21 @@ var Ore = class {
 			return this.textDecoder.decode(this.bytes());
 		}
 	};
-function bs(e, t) {
+function xs(e, t) {
 	return t instanceof O || !e.fieldWrapper ? t : e.fieldWrapper.wrapField(t);
 }
-ls.DOUBLE,
-	ls.FLOAT,
-	ls.INT64,
-	ls.UINT64,
-	ls.INT32,
-	ls.UINT32,
-	ls.BOOL,
-	ls.STRING,
-	ls.BYTES;
-function xs(e, t, n) {
+us.DOUBLE,
+	us.FLOAT,
+	us.INT64,
+	us.UINT64,
+	us.INT32,
+	us.UINT32,
+	us.BOOL,
+	us.STRING,
+	us.BYTES;
+function Ss(e, t, n) {
 	if (t === n) return !0;
-	if (e == ls.BYTES) {
+	if (e == us.BYTES) {
 		if (
 			!(t instanceof Uint8Array) ||
 			!(n instanceof Uint8Array) ||
@@ -6251,108 +6251,108 @@ function xs(e, t, n) {
 		return !0;
 	}
 	switch (e) {
-		case ls.UINT64:
-		case ls.FIXED64:
-		case ls.INT64:
-		case ls.SFIXED64:
-		case ls.SINT64:
+		case us.UINT64:
+		case us.FIXED64:
+		case us.INT64:
+		case us.SFIXED64:
+		case us.SINT64:
 			return t == n;
 	}
 	return !1;
 }
-function Ss(e) {
+function Cs(e) {
 	switch (e) {
-		case ls.BOOL:
+		case us.BOOL:
 			return !1;
-		case ls.UINT64:
-		case ls.FIXED64:
-		case ls.INT64:
-		case ls.SFIXED64:
-		case ls.SINT64:
-			return vs.zero;
-		case ls.DOUBLE:
-		case ls.FLOAT:
+		case us.UINT64:
+		case us.FIXED64:
+		case us.INT64:
+		case us.SFIXED64:
+		case us.SINT64:
+			return ys.zero;
+		case us.DOUBLE:
+		case us.FLOAT:
 			return 0;
-		case ls.BYTES:
+		case us.BYTES:
 			return new Uint8Array();
-		case ls.STRING:
+		case us.STRING:
 			return ``;
 		default:
 			return 0;
 	}
 }
-function Cs(e, t) {
+function ws(e, t) {
 	let n = t === void 0,
-		r = ys.Varint,
+		r = bs.Varint,
 		i = t === 0;
 	switch (e) {
-		case ls.STRING:
-			(i = n || !t.length), (r = ys.LengthDelimited);
+		case us.STRING:
+			(i = n || !t.length), (r = bs.LengthDelimited);
 			break;
-		case ls.BOOL:
+		case us.BOOL:
 			i = t === !1;
 			break;
-		case ls.DOUBLE:
-			r = ys.Bit64;
+		case us.DOUBLE:
+			r = bs.Bit64;
 			break;
-		case ls.FLOAT:
-			r = ys.Bit32;
+		case us.FLOAT:
+			r = bs.Bit32;
 			break;
-		case ls.INT64:
+		case us.INT64:
 			i = n || t == 0;
 			break;
-		case ls.UINT64:
+		case us.UINT64:
 			i = n || t == 0;
 			break;
-		case ls.FIXED64:
-			(i = n || t == 0), (r = ys.Bit64);
+		case us.FIXED64:
+			(i = n || t == 0), (r = bs.Bit64);
 			break;
-		case ls.BYTES:
-			(i = n || !t.byteLength), (r = ys.LengthDelimited);
+		case us.BYTES:
+			(i = n || !t.byteLength), (r = bs.LengthDelimited);
 			break;
-		case ls.FIXED32:
-			r = ys.Bit32;
+		case us.FIXED32:
+			r = bs.Bit32;
 			break;
-		case ls.SFIXED32:
-			r = ys.Bit32;
+		case us.SFIXED32:
+			r = bs.Bit32;
 			break;
-		case ls.SFIXED64:
-			(i = n || t == 0), (r = ys.Bit64);
+		case us.SFIXED64:
+			(i = n || t == 0), (r = bs.Bit64);
 			break;
-		case ls.SINT64:
+		case us.SINT64:
 			i = n || t == 0;
 			break;
 	}
-	let a = ls[e].toLowerCase();
+	let a = us[e].toLowerCase();
 	return [r, a, n || i];
 }
-var ws = Symbol(`@bufbuild/protobuf/unknown-fields`),
-	Ts = { readUnknownFields: !0, readerFactory: (e) => new kre(e) },
-	Es = { writeUnknownFields: !0, writerFactory: () => new Ore() };
-function Are(e) {
-	return e ? Object.assign(Object.assign({}, Ts), e) : Ts;
-}
-function jre(e) {
+var Ts = Symbol(`@bufbuild/protobuf/unknown-fields`),
+	Es = { readUnknownFields: !0, readerFactory: (e) => new Ore(e) },
+	Ds = { writeUnknownFields: !0, writerFactory: () => new Dre() };
+function kre(e) {
 	return e ? Object.assign(Object.assign({}, Es), e) : Es;
 }
-function Ds() {
+function Are(e) {
+	return e ? Object.assign(Object.assign({}, Ds), e) : Ds;
+}
+function Os() {
 	return {
-		makeReadOptions: Are,
-		makeWriteOptions: jre,
+		makeReadOptions: kre,
+		makeWriteOptions: Are,
 		listUnknownFields(e) {
-			return e[ws] ?? [];
+			return e[Ts] ?? [];
 		},
 		discardUnknownFields(e) {
-			delete e[ws];
+			delete e[Ts];
 		},
 		writeUnknownFields(e, t) {
-			let n = e[ws];
+			let n = e[Ts];
 			if (n) for (let e of n) t.tag(e.no, e.wireType).raw(e.data);
 		},
 		onUnknownField(e, t, n, r) {
 			let i = e;
-			Array.isArray(i[ws]) || (i[ws] = []),
-				i[ws].push({ no: t, wireType: n, data: r });
+			Array.isArray(i[Ts]) || (i[Ts] = []),
+				i[Ts].push({ no: t, wireType: n, data: r });
 		},
 		readMessage(e, t, n, r) {
 			let i = e.getType(),
@@ -6378,29 +6378,29 @@ function Ds() {
 				) {
 					case `scalar`:
 					case `enum`:
-						let e = o.kind == `enum` ? ls.INT32 : o.T;
+						let e = o.kind == `enum` ? us.INT32 : o.T;
 						if (c) {
 							let n = s[l];
-							if (a == ys.LengthDelimited && e != ls.STRING && e != ls.BYTES) {
+							if (a == bs.LengthDelimited && e != us.STRING && e != us.BYTES) {
 								let r = t.uint32() + t.pos;
-								for (; t.pos < r; ) n.push(ks(t, e));
-							} else n.push(ks(t, e));
-						} else s[l] = ks(t, e);
+								for (; t.pos < r; ) n.push(As(t, e));
+							} else n.push(As(t, e));
+						} else s[l] = As(t, e);
 						break;
 					case `message`:
 						let n = o.T;
 						c
-							? s[l].push(Os(t, new n(), r))
+							? s[l].push(ks(t, new n(), r))
 							: s[l] instanceof O
-								? Os(t, s[l], r)
-								: ((s[l] = Os(t, new n(), r)),
+								? ks(t, s[l], r)
+								: ((s[l] = ks(t, new n(), r)),
 									n.fieldWrapper &&
 										!o.oneof &&
 										!o.repeated &&
 										(s[l] = n.fieldWrapper.unwrapField(s[l])));
 						break;
 					case `map`:
-						let [i, u] = Mre(o, t, r);
+						let [i, u] = jre(o, t, r);
 						s[l][i] = u;
 						break;
 				}
@@ -6408,10 +6408,10 @@ function Ds() {
 		},
 	};
 }
-function Os(e, t, n) {
+function ks(e, t, n) {
 	return t.getType().runtime.bin.readMessage(t, e, e.uint32(), n), t;
 }
-function Mre(e, t, n) {
+function jre(e, t, n) {
 	let r = t.uint32(),
 		i = t.pos + r,
 		a,
@@ -6420,26 +6420,26 @@ function Mre(e, t, n) {
 		let [r] = t.tag();
 		switch (r) {
 			case 1:
-				a = ks(t, e.K);
+				a = As(t, e.K);
 				break;
 			case 2:
 				switch (e.V.kind) {
 					case `scalar`:
-						o = ks(t, e.V.T);
+						o = As(t, e.V.T);
 						break;
 					case `enum`:
 						o = t.int32();
 						break;
 					case `message`:
-						o = Os(t, new e.V.T(), n);
+						o = ks(t, new e.V.T(), n);
 						break;
 				}
 				break;
 		}
 	}
 	if (a === void 0) {
-		let t = Ss(e.K);
-		a = e.K == ls.BOOL ? t.toString() : t;
+		let t = Cs(e.K);
+		a = e.K == us.BOOL ? t.toString() : t;
 	}
 	if (
 		(typeof a != `string` && typeof a != `number` && (a = a.toString()),
@@ -6447,7 +6447,7 @@ function Mre(e, t, n) {
 	)
 		switch (e.V.kind) {
 			case `scalar`:
-				o = Ss(e.V.T);
+				o = Cs(e.V.T);
 				break;
 			case `enum`:
 				o = 0;
@@ -6458,87 +6458,87 @@ function Mre(e, t, n) {
 		}
 	return [a, o];
 }
-function ks(e, t) {
+function As(e, t) {
 	switch (t) {
-		case ls.STRING:
+		case us.STRING:
 			return e.string();
-		case ls.BOOL:
+		case us.BOOL:
 			return e.bool();
-		case ls.DOUBLE:
+		case us.DOUBLE:
 			return e.double();
-		case ls.FLOAT:
+		case us.FLOAT:
 			return e.float();
-		case ls.INT32:
+		case us.INT32:
 			return e.int32();
-		case ls.INT64:
+		case us.INT64:
 			return e.int64();
-		case ls.UINT64:
+		case us.UINT64:
 			return e.uint64();
-		case ls.FIXED64:
+		case us.FIXED64:
 			return e.fixed64();
-		case ls.BYTES:
+		case us.BYTES:
 			return e.bytes();
-		case ls.FIXED32:
+		case us.FIXED32:
 			return e.fixed32();
-		case ls.SFIXED32:
+		case us.SFIXED32:
 			return e.sfixed32();
-		case ls.SFIXED64:
+		case us.SFIXED64:
 			return e.sfixed64();
-		case ls.SINT64:
+		case us.SINT64:
 			return e.sint64();
-		case ls.UINT32:
+		case us.UINT32:
 			return e.uint32();
-		case ls.SINT32:
+		case us.SINT32:
 			return e.sint32();
 	}
 }
-function As(e, t, n, r, i) {
-	e.tag(n.no, ys.LengthDelimited), e.fork();
+function js(e, t, n, r, i) {
+	e.tag(n.no, bs.LengthDelimited), e.fork();
 	let a = r;
 	switch (n.K) {
-		case ls.INT32:
-		case ls.FIXED32:
-		case ls.UINT32:
-		case ls.SFIXED32:
-		case ls.SINT32:
+		case us.INT32:
+		case us.FIXED32:
+		case us.UINT32:
+		case us.SFIXED32:
+		case us.SINT32:
 			a = Number.parseInt(r);
 			break;
-		case ls.BOOL:
-			es(r == `true` || r == `false`), (a = r == `true`);
+		case us.BOOL:
+			ts(r == `true` || r == `false`), (a = r == `true`);
 			break;
 	}
-	switch ((Ms(e, n.K, 1, a, !0), n.V.kind)) {
+	switch ((Ns(e, n.K, 1, a, !0), n.V.kind)) {
 		case `scalar`:
-			Ms(e, n.V.T, 2, i, !0);
+			Ns(e, n.V.T, 2, i, !0);
 			break;
 		case `enum`:
-			Ms(e, ls.INT32, 2, i, !0);
+			Ns(e, us.INT32, 2, i, !0);
 			break;
 		case `message`:
-			js(e, t, n.V.T, 2, i);
+			Ms(e, t, n.V.T, 2, i);
 			break;
 	}
 	e.join();
 }
-function js(e, t, n, r, i) {
+function Ms(e, t, n, r, i) {
 	if (i !== void 0) {
-		let a = bs(n, i);
-		e.tag(r, ys.LengthDelimited).bytes(a.toBinary(t));
+		let a = xs(n, i);
+		e.tag(r, bs.LengthDelimited).bytes(a.toBinary(t));
 	}
 }
-function Ms(e, t, n, r, i) {
-	let [a, o, s] = Cs(t, r);
+function Ns(e, t, n, r, i) {
+	let [a, o, s] = ws(t, r);
 	(!s || i) && e.tag(n, a)[o](r);
 }
-function Ns(e, t, n, r) {
+function Ps(e, t, n, r) {
 	if (!r.length) return;
-	e.tag(n, ys.LengthDelimited).fork();
-	let [, i] = Cs(t);
+	e.tag(n, bs.LengthDelimited).fork();
+	let [, i] = ws(t);
 	for (let t = 0; t < r.length; t++) e[i](r[t]);
 	e.join();
 }
-function Nre() {
-	return Object.assign(Object.assign({}, Ds()), {
+function Mre() {
+	return Object.assign(Object.assign({}, Os()), {
 		writeMessage(e, t, n) {
 			let r = e.getType();
 			for (let i of r.fields.byNumber()) {
@@ -6553,18 +6553,18 @@ function Nre() {
 				switch (i.kind) {
 					case `scalar`:
 					case `enum`:
-						let e = i.kind == `enum` ? ls.INT32 : i.T;
+						let e = i.kind == `enum` ? us.INT32 : i.T;
 						if (a)
-							if (i.packed) Ns(t, e, i.no, r);
-							else for (let n of r) Ms(t, e, i.no, n, !0);
-						else r !== void 0 && Ms(t, e, i.no, r, !!i.oneof || i.opt);
+							if (i.packed) Ps(t, e, i.no, r);
+							else for (let n of r) Ns(t, e, i.no, n, !0);
+						else r !== void 0 && Ns(t, e, i.no, r, !!i.oneof || i.opt);
 						break;
 					case `message`:
-						if (a) for (let e of r) js(t, n, i.T, i.no, e);
-						else js(t, n, i.T, i.no, r);
+						if (a) for (let e of r) Ms(t, n, i.T, i.no, e);
+						else Ms(t, n, i.T, i.no, r);
 						break;
 					case `map`:
-						for (let [e, a] of Object.entries(r)) As(t, n, i, e, a);
+						for (let [e, a] of Object.entries(r)) js(t, n, i, e, a);
 						break;
 				}
 			}
@@ -6572,14 +6572,14 @@ function Nre() {
 		},
 	});
 }
-var Ps =
+var Fs =
 		`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`.split(
 			``,
 		),
-	Fs = [];
-for (let e = 0; e < Ps.length; e++) Fs[Ps[e].charCodeAt(0)] = e;
-(Fs[45] = Ps.indexOf(`+`)), (Fs[95] = Ps.indexOf(`/`));
-var Is = {
+	Is = [];
+for (let e = 0; e < Fs.length; e++) Is[Fs[e].charCodeAt(0)] = e;
+(Is[45] = Fs.indexOf(`+`)), (Is[95] = Fs.indexOf(`/`));
+var Ls = {
 		dec(e) {
 			let t = (e.length * 3) / 4;
 			e[e.length - 2] == `=` ? (t -= 2) : e[e.length - 1] == `=` && --t;
@@ -6589,7 +6589,7 @@ var Is = {
 				a,
 				o = 0;
 			for (let t = 0; t < e.length; t++) {
-				if (((a = Fs[e.charCodeAt(t)]), a === void 0))
+				if (((a = Is[e.charCodeAt(t)]), a === void 0))
 					switch (e[t]) {
 						case `=`:
 							i = 0;
@@ -6628,36 +6628,36 @@ var Is = {
 			for (let a = 0; a < e.length; a++)
 				switch (((r = e[a]), n)) {
 					case 0:
-						(t += Ps[r >> 2]), (i = (r & 3) << 4), (n = 1);
+						(t += Fs[r >> 2]), (i = (r & 3) << 4), (n = 1);
 						break;
 					case 1:
-						(t += Ps[i | (r >> 4)]), (i = (r & 15) << 2), (n = 2);
+						(t += Fs[i | (r >> 4)]), (i = (r & 15) << 2), (n = 2);
 						break;
 					case 2:
-						(t += Ps[i | (r >> 6)]), (t += Ps[r & 63]), (n = 0);
+						(t += Fs[i | (r >> 6)]), (t += Fs[r & 63]), (n = 0);
 						break;
 				}
-			return n && ((t += Ps[i]), (t += `=`), n == 1 && (t += `=`)), t;
+			return n && ((t += Fs[i]), (t += `=`), n == 1 && (t += `=`)), t;
 		},
 	},
-	Ls = { ignoreUnknownFields: !1 },
-	Rs = {
+	Rs = { ignoreUnknownFields: !1 },
+	zs = {
 		emitDefaultValues: !1,
 		enumAsInteger: !1,
 		useProtoFieldName: !1,
 		prettySpaces: 0,
 	};
-function Pre(e) {
-	return e ? Object.assign(Object.assign({}, Ls), e) : Ls;
-}
-function Fre(e) {
+function Nre(e) {
 	return e ? Object.assign(Object.assign({}, Rs), e) : Rs;
 }
-function zs(e) {
-	let t = e(Ire, Us);
+function Pre(e) {
+	return e ? Object.assign(Object.assign({}, zs), e) : zs;
+}
+function Bs(e) {
+	let t = e(Fre, Ws);
 	return {
-		makeReadOptions: Pre,
-		makeWriteOptions: Fre,
+		makeReadOptions: Nre,
+		makeWriteOptions: Pre,
 		readMessage(e, t, n, r) {
 			if (t == null || Array.isArray(t) || typeof t != `object`)
 				throw Error(
@@ -6705,12 +6705,12 @@ function zs(e) {
 								a = t.T.fromJson(i, n);
 								break;
 							case `enum`:
-								if (((a = Hs(t.T, i, n.ignoreUnknownFields)), a === void 0))
+								if (((a = Us(t.T, i, n.ignoreUnknownFields)), a === void 0))
 									continue;
 								break;
 							case `scalar`:
 								try {
-									a = Vs(t.T, i);
+									a = Hs(t.T, i);
 								} catch (n) {
 									let r = `cannot decode field ${e.typeName}.${t.name} from JSON: ${this.debug(i)}`;
 									throw (
@@ -6742,12 +6742,12 @@ function zs(e) {
 								s = t.V.T.fromJson(a, n);
 								break;
 							case `enum`:
-								if (((s = Hs(t.V.T, a, n.ignoreUnknownFields)), s === void 0))
+								if (((s = Us(t.V.T, a, n.ignoreUnknownFields)), s === void 0))
 									continue;
 								break;
 							case `scalar`:
 								try {
-									s = Vs(t.V.T, a);
+									s = Hs(t.V.T, a);
 								} catch (n) {
 									let r = `cannot decode map value for field ${e.typeName}.${t.name} from JSON: ${this.debug(o)}`;
 									throw (
@@ -6761,9 +6761,9 @@ function zs(e) {
 						}
 						try {
 							r[
-								Vs(
+								Hs(
 									t.K,
-									t.K == ls.BOOL
+									t.K == us.BOOL
 										? i == `true`
 											? !0
 											: i == `false`
@@ -6801,12 +6801,12 @@ function zs(e) {
 										(c[s] = r.fieldWrapper.unwrapField(c[s])));
 							break;
 						case `enum`:
-							let i = Hs(t.T, o, n.ignoreUnknownFields);
+							let i = Us(t.T, o, n.ignoreUnknownFields);
 							i !== void 0 && (c[s] = i);
 							break;
 						case `scalar`:
 							try {
-								c[s] = Vs(t.T, o);
+								c[s] = Hs(t.T, o);
 							} catch (n) {
 								let r = `cannot decode field ${e.typeName}.${t.name} from JSON: ${this.debug(o)}`;
 								throw (
@@ -6846,12 +6846,12 @@ function zs(e) {
 			}
 			return i;
 		},
-		readScalar: Vs,
-		writeScalar: Us,
-		debug: Bs,
+		readScalar: Hs,
+		writeScalar: Ws,
+		debug: Vs,
 	};
 }
-function Bs(e) {
+function Vs(e) {
 	if (e === null) return `null`;
 	switch (typeof e) {
 		case `object`:
@@ -6862,10 +6862,10 @@ function Bs(e) {
 			return String(e);
 	}
 }
-function Vs(e, t) {
+function Hs(e, t) {
 	switch (e) {
-		case ls.DOUBLE:
-		case ls.FLOAT:
+		case us.DOUBLE:
+		case us.FLOAT:
 			if (t === null) return 0;
 			if (t === `NaN`) return NaN;
 			if (t === `Infinity`) return 1 / 0;
@@ -6878,12 +6878,12 @@ function Vs(e, t) {
 				break;
 			let n = Number(t);
 			if (Number.isNaN(n) || !Number.isFinite(n)) break;
-			return e == ls.FLOAT && rs(n), n;
-		case ls.INT32:
-		case ls.FIXED32:
-		case ls.SFIXED32:
-		case ls.SINT32:
-		case ls.UINT32:
+			return e == us.FLOAT && is(n), n;
+		case us.INT32:
+		case us.FIXED32:
+		case us.SFIXED32:
+		case us.SINT32:
+		case us.UINT32:
 			if (t === null) return 0;
 			let r;
 			if (
@@ -6896,34 +6896,34 @@ function Vs(e, t) {
 				r === void 0)
 			)
 				break;
-			return e == ls.UINT32 ? ns(r) : ts(r), r;
-		case ls.INT64:
-		case ls.SFIXED64:
-		case ls.SINT64:
-			if (t === null) return vs.zero;
+			return e == us.UINT32 ? rs(r) : ns(r), r;
+		case us.INT64:
+		case us.SFIXED64:
+		case us.SINT64:
+			if (t === null) return ys.zero;
 			if (typeof t != `number` && typeof t != `string`) break;
-			return vs.parse(t);
-		case ls.FIXED64:
-		case ls.UINT64:
-			if (t === null) return vs.zero;
+			return ys.parse(t);
+		case us.FIXED64:
+		case us.UINT64:
+			if (t === null) return ys.zero;
 			if (typeof t != `number` && typeof t != `string`) break;
-			return vs.uParse(t);
-		case ls.BOOL:
+			return ys.uParse(t);
+		case us.BOOL:
 			if (t === null) return !1;
 			if (typeof t != `boolean`) break;
 			return t;
-		case ls.STRING:
+		case us.STRING:
 			if (t === null) return ``;
 			if (typeof t != `string`) break;
 			return t;
-		case ls.BYTES:
+		case us.BYTES:
 			if (t === null || t === ``) return new Uint8Array();
 			if (typeof t != `string`) break;
-			return Is.dec(t);
+			return Ls.dec(t);
 	}
 	throw Error();
 }
-function Hs(e, t, n) {
+function Us(e, t, n) {
 	if (t === null) return 0;
 	switch (typeof t) {
 		case `number`:
@@ -6934,9 +6934,9 @@ function Hs(e, t, n) {
 			if (r || n) return r?.no;
 			break;
 	}
-	throw Error(`cannot decode enum ${e.typeName} from JSON: ${Bs(t)}`);
+	throw Error(`cannot decode enum ${e.typeName} from JSON: ${Vs(t)}`);
 }
-function Ire(e, t, n, r) {
+function Fre(e, t, n, r) {
 	return t === void 0
 		? t
 		: t === 0 && !n
@@ -6947,19 +6947,19 @@ function Ire(e, t, n, r) {
 					? null
 					: (e.findNumber(t)?.name ?? t);
 }
-function Us(e, t, n) {
+function Ws(e, t, n) {
 	if (t !== void 0)
 		switch (e) {
-			case ls.INT32:
-			case ls.SFIXED32:
-			case ls.SINT32:
-			case ls.FIXED32:
-			case ls.UINT32:
-				return es(typeof t == `number`), t != 0 || n ? t : void 0;
-			case ls.FLOAT:
-			case ls.DOUBLE:
+			case us.INT32:
+			case us.SFIXED32:
+			case us.SINT32:
+			case us.FIXED32:
+			case us.UINT32:
+				return ts(typeof t == `number`), t != 0 || n ? t : void 0;
+			case us.FLOAT:
+			case us.DOUBLE:
 				return (
-					es(typeof t == `number`),
+					ts(typeof t == `number`),
 					Number.isNaN(t)
 						? `NaN`
 						: t === 1 / 0
@@ -6970,32 +6970,32 @@ function Us(e, t, n) {
 									? t
 									: void 0
 				);
-			case ls.STRING:
-				return es(typeof t == `string`), t.length > 0 || n ? t : void 0;
-			case ls.BOOL:
-				return es(typeof t == `boolean`), t || n ? t : void 0;
-			case ls.UINT64:
-			case ls.FIXED64:
-			case ls.INT64:
-			case ls.SFIXED64:
-			case ls.SINT64:
+			case us.STRING:
+				return ts(typeof t == `string`), t.length > 0 || n ? t : void 0;
+			case us.BOOL:
+				return ts(typeof t == `boolean`), t || n ? t : void 0;
+			case us.UINT64:
+			case us.FIXED64:
+			case us.INT64:
+			case us.SFIXED64:
+			case us.SINT64:
 				return (
-					es(
+					ts(
 						typeof t == `bigint` ||
 							typeof t == `string` ||
 							typeof t == `number`,
 					),
 					n || t != 0 ? t.toString(10) : void 0
 				);
-			case ls.BYTES:
+			case us.BYTES:
 				return (
-					es(t instanceof Uint8Array),
-					n || t.byteLength > 0 ? Is.enc(t) : void 0
+					ts(t instanceof Uint8Array),
+					n || t.byteLength > 0 ? Ls.enc(t) : void 0
 				);
 		}
 }
-function Lre() {
-	return zs(
+function Ire() {
+	return Bs(
 		(e, t) =>
 			function (n, r, i) {
 				if (n.kind == `map`) {
@@ -7004,7 +7004,7 @@ function Lre() {
 						case `scalar`:
 							for (let [e, i] of Object.entries(r)) {
 								let r = t(n.V.T, i, !0);
-								es(r !== void 0), (a[e.toString()] = r);
+								ts(r !== void 0), (a[e.toString()] = r);
 							}
 							break;
 						case `message`:
@@ -7014,9 +7014,9 @@ function Lre() {
 						case `enum`:
 							let o = n.V.T;
 							for (let [t, n] of Object.entries(r)) {
-								es(n === void 0 || typeof n == `number`);
+								ts(n === void 0 || typeof n == `number`);
 								let r = e(o, n, !0, i.enumAsInteger);
-								es(r !== void 0), (a[t.toString()] = r);
+								ts(r !== void 0), (a[t.toString()] = r);
 							}
 							break;
 					}
@@ -7033,7 +7033,7 @@ function Lre() {
 							break;
 						case `message`:
 							for (let e = 0; e < r.length; e++)
-								a.push(bs(n.T, r[e]).toJson(i));
+								a.push(xs(n.T, r[e]).toJson(i));
 							break;
 					}
 					return i.emitDefaultValues || a.length > 0 ? a : void 0;
@@ -7049,14 +7049,14 @@ function Lre() {
 								i.enumAsInteger,
 							);
 						case `message`:
-							return r === void 0 ? void 0 : bs(n.T, r).toJson(i);
+							return r === void 0 ? void 0 : xs(n.T, r).toJson(i);
 					}
 			},
 	);
 }
-function Ws() {
+function Gs() {
 	return {
-		setEnumType: as,
+		setEnumType: os,
 		initPartial(e, t) {
 			if (e === void 0) return;
 			let n = t.getType();
@@ -7073,21 +7073,21 @@ function Ws() {
 								o = a[n].value;
 							t && t.kind == `message` && !(o instanceof t.T)
 								? (o = new t.T(o))
-								: t && t.kind === `scalar` && t.T === ls.BYTES && (o = Ks(o)),
+								: t && t.kind === `scalar` && t.T === us.BYTES && (o = qs(o)),
 								(i[n] = { case: e, value: o });
 							break;
 						case `scalar`:
 						case `enum`:
 							let s = a[n];
-							r.T === ls.BYTES && (s = r.repeated ? s.map(Ks) : Ks(s)),
+							r.T === us.BYTES && (s = r.repeated ? s.map(qs) : qs(s)),
 								(i[n] = s);
 							break;
 						case `map`:
 							switch (r.V.kind) {
 								case `scalar`:
 								case `enum`:
-									if (r.V.T === ls.BYTES)
-										for (let [e, t] of Object.entries(a[n])) i[n][e] = Ks(t);
+									if (r.V.T === us.BYTES)
+										for (let [e, t] of Object.entries(a[n])) i[n][e] = qs(t);
 									else Object.assign(i[n], a[n]);
 									break;
 								case `message`:
@@ -7107,7 +7107,7 @@ function Ws() {
 								let e = a[n];
 								c.fieldWrapper
 									? c.typeName === `google.protobuf.BytesValue`
-										? (i[n] = Ks(e))
+										? (i[n] = qs(e))
 										: (i[n] = e)
 									: (i[n] = e instanceof c ? e : new c(e));
 							}
@@ -7129,9 +7129,9 @@ function Ws() {
 									case `message`:
 										return r.every((t, n) => e.T.equals(t, i[n]));
 									case `scalar`:
-										return r.every((t, n) => xs(e.T, t, i[n]));
+										return r.every((t, n) => Ss(e.T, t, i[n]));
 									case `enum`:
-										return r.every((e, t) => xs(ls.INT32, e, i[t]));
+										return r.every((e, t) => Ss(us.INT32, e, i[t]));
 								}
 								throw Error(`repeated cannot contain ${e.kind}`);
 							}
@@ -7139,9 +7139,9 @@ function Ws() {
 								case `message`:
 									return e.T.equals(r, i);
 								case `enum`:
-									return xs(ls.INT32, r, i);
+									return Ss(us.INT32, r, i);
 								case `scalar`:
-									return xs(e.T, r, i);
+									return Ss(e.T, r, i);
 								case `oneof`:
 									if (r.case !== i.case) return !1;
 									let t = e.findField(r.case);
@@ -7150,9 +7150,9 @@ function Ws() {
 										case `message`:
 											return t.T.equals(r.value, i.value);
 										case `enum`:
-											return xs(ls.INT32, r.value, i.value);
+											return Ss(us.INT32, r.value, i.value);
 										case `scalar`:
-											return xs(t.T, r.value, i.value);
+											return Ss(t.T, r.value, i.value);
 									}
 									throw Error(`oneof cannot contain ${t.kind}`);
 								case `map`:
@@ -7162,10 +7162,10 @@ function Ws() {
 											let t = e.V.T;
 											return n.every((e) => t.equals(r[e], i[e]));
 										case `enum`:
-											return n.every((e) => xs(ls.INT32, r[e], i[e]));
+											return n.every((e) => Ss(us.INT32, r[e], i[e]));
 										case `scalar`:
 											let a = e.V.T;
-											return n.every((e) => xs(a, r[e], i[e]));
+											return n.every((e) => Ss(a, r[e], i[e]));
 									}
 									break;
 							}
@@ -7178,24 +7178,24 @@ function Ws() {
 			for (let n of t.fields.byMember()) {
 				let t = e[n.localName],
 					i;
-				if (n.repeated) i = t.map(Gs);
+				if (n.repeated) i = t.map(Ks);
 				else if (n.kind == `map`) {
 					i = r[n.localName];
-					for (let [e, n] of Object.entries(t)) i[e] = Gs(n);
+					for (let [e, n] of Object.entries(t)) i[e] = Ks(n);
 				} else
 					i =
 						n.kind == `oneof`
 							? n.findField(t.case)
-								? { case: t.case, value: Gs(t.value) }
+								? { case: t.case, value: Ks(t.value) }
 								: { case: void 0 }
-							: Gs(t);
+							: Ks(t);
 				r[n.localName] = i;
 			}
 			return n;
 		},
 	};
 }
-function Gs(e) {
+function Ks(e) {
 	if (e === void 0) return e;
 	if (e instanceof O) return e.clone();
 	if (e instanceof Uint8Array) {
@@ -7204,10 +7204,10 @@ function Gs(e) {
 	}
 	return e;
 }
-function Ks(e) {
+function qs(e) {
 	return e instanceof Uint8Array ? e : new Uint8Array(e);
 }
-var qs = class {
+var Js = class {
 	constructor(e, t) {
 		(this._fields = e), (this._normalizer = t);
 	}
@@ -7249,15 +7249,15 @@ var qs = class {
 		return this.members;
 	}
 };
-function Js(e, t) {
-	let n = Xs(e);
-	return t ? n : Hre(Vre(n));
+function Ys(e, t) {
+	let n = Zs(e);
+	return t ? n : Vre(Bre(n));
 }
-function Rre(e) {
-	return Js(e, !1);
+function Lre(e) {
+	return Ys(e, !1);
 }
-var Ys = Xs;
-function Xs(e) {
+var Xs = Zs;
+function Zs(e) {
 	let t = !1,
 		n = [];
 	for (let r = 0; r < e.length; r++) {
@@ -7285,8 +7285,8 @@ function Xs(e) {
 	}
 	return n.join(``);
 }
-var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
-	Bre = new Set([
+var Rre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
+	zre = new Set([
 		`getType`,
 		`clone`,
 		`equals`,
@@ -7298,10 +7298,10 @@ var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
 		`toJsonString`,
 		`toObject`,
 	]),
-	Zs = (e) => `${e}$`,
-	Vre = (e) => (Bre.has(e) ? Zs(e) : e),
-	Hre = (e) => (zre.has(e) ? Zs(e) : e),
-	Qs = class {
+	Qs = (e) => `${e}$`,
+	Bre = (e) => (zre.has(e) ? Qs(e) : e),
+	Vre = (e) => (Rre.has(e) ? Qs(e) : e),
+	$s = class {
 		constructor(e) {
 			(this.kind = `oneof`),
 				(this.repeated = !1),
@@ -7310,10 +7310,10 @@ var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
 				(this.default = void 0),
 				(this.fields = []),
 				(this.name = e),
-				(this.localName = Rre(e));
+				(this.localName = Lre(e));
 		}
 		addField(e) {
-			es(e.oneof === this, `field ${e.name} not one of ${this.name}`),
+			ts(e.oneof === this, `field ${e.name} not one of ${this.name}`),
 				this.fields.push(e);
 		}
 		findField(e) {
@@ -7325,13 +7325,13 @@ var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
 			return this._lookup[e];
 		}
 	},
-	$s = cs(
+	ec = ls(
 		`proto3`,
-		Lre(),
-		Nre(),
-		Object.assign(Object.assign({}, Ws()), {
+		Ire(),
+		Mre(),
+		Object.assign(Object.assign({}, Gs()), {
 			newFieldList(e) {
-				return new qs(e, Ure);
+				return new Js(e, Hre);
 			},
 			initFields(e) {
 				for (let t of e.getType().fields.byMember()) {
@@ -7353,7 +7353,7 @@ var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
 							r[n] = {};
 							break;
 						case `scalar`:
-							r[n] = Ss(t.T);
+							r[n] = Cs(t.T);
 							break;
 						case `message`:
 							break;
@@ -7362,30 +7362,30 @@ var zre = new Set([`constructor`, `toString`, `toJSON`, `valueOf`]),
 			},
 		}),
 	);
-function Ure(e) {
+function Hre(e) {
 	let t = [],
 		n;
 	for (let r of typeof e == `function` ? e() : e) {
 		let e = r;
 		if (
-			((e.localName = Js(r.name, r.oneof !== void 0)),
-			(e.jsonName = r.jsonName ?? Ys(r.name)),
+			((e.localName = Ys(r.name, r.oneof !== void 0)),
+			(e.jsonName = r.jsonName ?? Xs(r.name)),
 			(e.repeated = r.repeated ?? !1),
 			(e.packed =
 				r.packed ??
 				(r.kind == `enum` ||
-					(r.kind == `scalar` && r.T != ls.BYTES && r.T != ls.STRING))),
+					(r.kind == `scalar` && r.T != us.BYTES && r.T != us.STRING))),
 			r.oneof !== void 0)
 		) {
 			let t = typeof r.oneof == `string` ? r.oneof : r.oneof.name;
-			(!n || n.name != t) && (n = new Qs(t)), (e.oneof = n), n.addField(e);
+			(!n || n.name != t) && (n = new $s(t)), (e.oneof = n), n.addField(e);
 		}
 		t.push(e);
 	}
 	return t;
 }
-function Wre() {
-	return Object.assign(Object.assign({}, Ds()), {
+function Ure() {
+	return Object.assign(Object.assign({}, Os()), {
 		writeMessage(e, t, n) {
 			let r = e.getType(),
 				i;
@@ -7405,18 +7405,18 @@ function Wre() {
 					switch (i.kind) {
 						case `scalar`:
 						case `enum`:
-							let e = i.kind == `enum` ? ls.INT32 : i.T;
+							let e = i.kind == `enum` ? us.INT32 : i.T;
 							if (o)
-								if (i.packed) Ns(t, e, i.no, a);
-								else for (let n of a) Ms(t, e, i.no, n, !0);
-							else a !== void 0 && Ms(t, e, i.no, a, !0);
+								if (i.packed) Ps(t, e, i.no, a);
+								else for (let n of a) Ns(t, e, i.no, n, !0);
+							else a !== void 0 && Ns(t, e, i.no, a, !0);
 							break;
 						case `message`:
-							if (o) for (let e of a) js(t, n, i.T, i.no, e);
-							else js(t, n, i.T, i.no, a);
+							if (o) for (let e of a) Ms(t, n, i.T, i.no, e);
+							else Ms(t, n, i.T, i.no, a);
 							break;
 						case `map`:
-							for (let [e, r] of Object.entries(a)) As(t, n, i, e, r);
+							for (let [e, r] of Object.entries(a)) js(t, n, i, e, r);
 							break;
 					}
 				}
@@ -7431,8 +7431,8 @@ function Wre() {
 		},
 	});
 }
-function Gre() {
-	return zs(
+function Wre() {
+	return Bs(
 		(e, t) =>
 			function (n, r, i) {
 				if (n.kind == `map`) {
@@ -7441,7 +7441,7 @@ function Gre() {
 						case `scalar`:
 							for (let [e, i] of Object.entries(r)) {
 								let r = t(n.V.T, i, !0);
-								es(r !== void 0), (a[e.toString()] = r);
+								ts(r !== void 0), (a[e.toString()] = r);
 							}
 							break;
 						case `message`:
@@ -7451,9 +7451,9 @@ function Gre() {
 						case `enum`:
 							let o = n.V.T;
 							for (let [t, n] of Object.entries(r)) {
-								es(n === void 0 || typeof n == `number`);
+								ts(n === void 0 || typeof n == `number`);
 								let r = e(o, n, !0, i.enumAsInteger);
-								es(r !== void 0), (a[t.toString()] = r);
+								ts(r !== void 0), (a[t.toString()] = r);
 							}
 							break;
 					}
@@ -7484,19 +7484,19 @@ function Gre() {
 						case `enum`:
 							return e(n.T, r, !0, i.enumAsInteger);
 						case `message`:
-							return bs(n.T, r).toJson(i);
+							return xs(n.T, r).toJson(i);
 					}
 				}
 			},
 	);
 }
-var k = cs(
+var k = ls(
 	`proto2`,
-	Gre(),
 	Wre(),
-	Object.assign(Object.assign({}, Ws()), {
+	Ure(),
+	Object.assign(Object.assign({}, Gs()), {
 		newFieldList(e) {
-			return new qs(e, Kre);
+			return new Js(e, Gre);
 		},
 		initFields(e) {
 			for (let t of e.getType().fields.byMember()) {
@@ -7522,26 +7522,26 @@ var k = cs(
 		},
 	}),
 );
-function Kre(e) {
+function Gre(e) {
 	let t = [],
 		n;
 	for (let r of typeof e == `function` ? e() : e) {
 		let e = r;
 		if (
-			((e.localName = Js(r.name, r.oneof !== void 0)),
-			(e.jsonName = r.jsonName ?? Ys(r.name)),
+			((e.localName = Ys(r.name, r.oneof !== void 0)),
+			(e.jsonName = r.jsonName ?? Xs(r.name)),
 			(e.repeated = r.repeated ?? !1),
 			(e.packed = r.packed ?? !1),
 			r.oneof !== void 0)
 		) {
 			let t = typeof r.oneof == `string` ? r.oneof : r.oneof.name;
-			(!n || n.name != t) && (n = new Qs(t)), (e.oneof = n), n.addField(e);
+			(!n || n.name != t) && (n = new $s(t)), (e.oneof = n), n.addField(e);
 		}
 		t.push(e);
 	}
 	return t;
 }
-var ec = class e extends O {
+var tc = class e extends O {
 		constructor(e) {
 			super(), k.util.initPartial(e, this);
 		}
@@ -7575,31 +7575,31 @@ var ec = class e extends O {
 			return k.util.equals(e, t, n);
 		}
 	},
-	qre = {};
-function Jre(e, ...t) {
-	(qre[e] || []).map((e) => e(...t));
+	Kre = {};
+function qre(e, ...t) {
+	(Kre[e] || []).map((e) => e(...t));
 }
-var tc, nc;
-function rc() {
-	return tc;
-}
+var nc, rc;
 function ic() {
 	return nc;
 }
-function Yre(e) {
+function ac() {
+	return rc;
+}
+function Jre(e) {
 	if (
-		((tc = document.getElementById(e) || e || document.querySelector(`canvas`)),
-		!tc)
+		((nc = document.getElementById(e) || e || document.querySelector(`canvas`)),
+		!nc)
 	)
 		throw Error(`You must provide a canvas element for the game`);
 	return (
-		(nc = tc.getContext(`2d`)),
-		(nc.imageSmoothingEnabled = !1),
-		Jre(`init`),
-		{ canvas: tc, context: nc }
+		(rc = nc.getContext(`2d`)),
+		(rc.imageSmoothingEnabled = !1),
+		qre(`init`),
+		{ canvas: nc, context: rc }
 	);
 }
-var ac = class e {
+var oc = class e {
 	constructor({ spriteSheet: e, frames: t, frameRate: n, loop: r = !0 }) {
 		(this.spriteSheet = e),
 			(this.frames = t),
@@ -7629,7 +7629,7 @@ var ac = class e {
 		y: t,
 		width: n = this.width,
 		height: r = this.height,
-		context: i = ic(),
+		context: i = ac(),
 	}) {
 		let a = (this.frames[this._f] / this.spriteSheet._f) | 0,
 			o = (this.frames[this._f] % this.spriteSheet._f) | 0;
@@ -7646,28 +7646,28 @@ var ac = class e {
 		);
 	}
 };
-function oc() {
-	return new ac(...arguments);
+function sc() {
+	return new oc(...arguments);
 }
-(oc.prototype = ac.prototype), (oc.class = ac);
-function Xre(e, t) {
+(sc.prototype = oc.prototype), (sc.class = oc);
+function Yre(e, t) {
 	let n = Math.sin(t),
 		r = Math.cos(t);
 	return { x: e.x * r - e.y * n, y: e.x * n + e.y * r };
 }
-function sc(e, t, n) {
+function cc(e, t, n) {
 	return Math.min(Math.max(e, n), t);
 }
-function Zre(e, t) {
+function Xre(e, t) {
 	return e.rotation || t.rotation
 		? null
-		: (([e, t] = [e, t].map((e) => cc(e))),
+		: (([e, t] = [e, t].map((e) => lc(e))),
 			e.x < t.x + t.width &&
 				e.x + e.width > t.x &&
 				e.y < t.y + t.height &&
 				e.y + e.height > t.y);
 }
-function cc(e) {
+function lc(e) {
 	let { x: t = 0, y: n = 0, width: r, height: i } = e.world || e;
 	return (
 		e.mapwidth && ((r = e.mapwidth), (i = e.mapheight)),
@@ -7677,7 +7677,7 @@ function cc(e) {
 		{ x: t, y: n, width: r, height: i }
 	);
 }
-var lc = class e {
+var uc = class e {
 	constructor(e = 0, t = 0, n = {}) {
 		(this.x = e),
 			(this.y = t),
@@ -7717,24 +7717,24 @@ var lc = class e {
 		return this._y;
 	}
 	set x(e) {
-		this._x = this._c ? sc(this._a, this._d, e) : e;
+		this._x = this._c ? cc(this._a, this._d, e) : e;
 	}
 	set y(e) {
-		this._y = this._c ? sc(this._b, this._e, e) : e;
+		this._y = this._c ? cc(this._b, this._e, e) : e;
 	}
 };
-function uc() {
-	return new lc(...arguments);
+function dc() {
+	return new uc(...arguments);
 }
-(uc.prototype = lc.prototype), (uc.class = lc);
-var Qre = class {
+(dc.prototype = uc.prototype), (dc.class = uc);
+var Zre = class {
 		constructor(e) {
 			return this.init(e);
 		}
 		init(e = {}) {
-			(this.position = uc()),
-				(this.velocity = uc()),
-				(this.acceleration = uc()),
+			(this.position = dc()),
+				(this.velocity = dc()),
+				(this.acceleration = dc()),
 				(this.ttl = 1 / 0),
 				Object.assign(this, e);
 		}
@@ -7779,20 +7779,20 @@ var Qre = class {
 		}
 		_pc() {}
 	},
-	dc = () => {},
-	fc = `position:absolute;width:1px;height:1px;overflow:hidden;`;
-function pc(e, t) {
+	fc = () => {},
+	pc = `position:absolute;width:1px;height:1px;overflow:hidden;`;
+function mc(e, t) {
 	let n = t.parentNode;
 	if ((e.setAttribute(`data-kontra`, ``), n)) {
 		let r = n.querySelector(`[data-kontra]:last-of-type`) || t;
 		n.insertBefore(e, r.nextSibling);
 	} else document.body.appendChild(e);
 }
-var mc = class extends Qre {
+var hc = class extends Zre {
 	init({
 		width: e = 0,
 		height: t = 0,
-		context: n = ic(),
+		context: n = ac(),
 		render: r = this.draw,
 		update: i = this.advance,
 		children: a = [],
@@ -7889,7 +7889,7 @@ var mc = class extends Qre {
 			(this._wh = this.height),
 			(this._wo = n * this.opacity),
 			(this._wr = r + this.rotation);
-		let { x: o, y: s } = Xre({ x: this.x, y: this.y }, r);
+		let { x: o, y: s } = Yre({ x: this.x, y: this.y }, r);
 		(this._wx = o),
 			(this._wy = s),
 			(this._wsx = i * this.scaleX),
@@ -7914,7 +7914,7 @@ var mc = class extends Qre {
 		};
 	}
 	addChild(e, { absolute: t = !1 } = {}) {
-		this.children.push(e), (e.parent = this), (e._pc = e._pc || dc), e._pc();
+		this.children.push(e), (e.parent = this), (e._pc = e._pc || fc), e._pc();
 	}
 	removeChild(e) {
 		let t = this.children.indexOf(e);
@@ -7948,11 +7948,11 @@ var mc = class extends Qre {
 		(this._scy = e), this._pc();
 	}
 };
-function hc() {
-	return new mc(...arguments);
+function gc() {
+	return new hc(...arguments);
 }
-(hc.prototype = mc.prototype), (hc.class = mc);
-var gc = class extends hc.class {
+(gc.prototype = hc.prototype), (gc.class = hc);
+var _c = class extends gc.class {
 	init({
 		image: e,
 		width: t = e ? e.width : void 0,
@@ -8001,22 +8001,22 @@ var gc = class extends hc.class {
 				this.context.fillRect(0, 0, this.width, this.height));
 	}
 };
-function _c() {
-	return new gc(...arguments);
+function vc() {
+	return new _c(...arguments);
 }
-(_c.prototype = gc.prototype), (_c.class = gc);
-var $re = /(\d+)(\w+)/;
-function eie(e) {
-	let t = e.match($re),
+(vc.prototype = _c.prototype), (vc.class = _c);
+var Qre = /(\d+)(\w+)/;
+function $re(e) {
+	let t = e.match(Qre),
 		n = +t[1];
 	return { size: n, unit: t[2], computed: n };
 }
-var vc = class extends hc.class {
+var yc = class extends gc.class {
 	init({
 		text: e = ``,
 		textAlign: t = ``,
 		lineHeight: n = 1,
-		font: r = ic().font,
+		font: r = ac().font,
 		...i
 	} = {}) {
 		(e = `` + e),
@@ -8039,7 +8039,7 @@ var vc = class extends hc.class {
 		return this._f;
 	}
 	set font(e) {
-		(this._d = !0), (this._f = e), (this._fs = eie(e).computed);
+		(this._d = !0), (this._f = e), (this._fs = $re(e).computed);
 	}
 	get lineHeight() {
 		return this._lh;
@@ -8101,15 +8101,15 @@ var vc = class extends hc.class {
 			});
 	}
 };
-function yc() {
-	return new vc(...arguments);
+function bc() {
+	return new yc(...arguments);
 }
-(yc.prototype = vc.prototype), (yc.class = vc);
-var tie = new WeakMap();
-function nie(...e) {
+(bc.prototype = yc.prototype), (bc.class = yc);
+var eie = new WeakMap();
+function tie(...e) {
 	e.map((e) => {
-		let t = e.context ? e.context.canvas : rc(),
-			n = tie.get(t);
+		let t = e.context ? e.context.canvas : ic(),
+			n = eie.get(t);
 		if (!n)
 			throw ReferenceError(
 				`Pointer events not initialized for the objects canvas`,
@@ -8122,25 +8122,25 @@ function nie(...e) {
 			n._o.push(e));
 	});
 }
-var bc = class extends _c.class {
+var xc = class extends vc.class {
 	init({ padX: e = 0, padY: t = 0, text: n, onDown: r, onUp: i, ...a } = {}) {
 		super.init({ padX: e, padY: t, ...a }),
-			(this.textNode = yc({ ...n, context: this.context })),
+			(this.textNode = bc({ ...n, context: this.context })),
 			this.width ||
 				((this.width = this.textNode.width),
 				(this.height = this.textNode.height)),
-			nie(this),
+			tie(this),
 			this.addChild(this.textNode),
-			(this._od = r || dc),
-			(this._ou = i || dc);
+			(this._od = r || fc),
+			(this._ou = i || fc);
 		let o = (this._dn = document.createElement(`button`));
-		(o.style = fc),
+		(o.style = pc),
 			(o.textContent = this.text),
 			o.addEventListener(`focus`, () => this.focus()),
 			o.addEventListener(`blur`, () => this.blur()),
 			o.addEventListener(`keydown`, (e) => this._kd(e)),
 			o.addEventListener(`keyup`, (e) => this._ku(e)),
-			pc(o, this.context.canvas),
+			mc(o, this.context.canvas),
 			this._uw(),
 			this._p();
 	}
@@ -8205,16 +8205,16 @@ var bc = class extends _c.class {
 		(e.code == `Enter` || e.code == `Space`) && this.onUp();
 	}
 };
-function xc() {
-	return new bc(...arguments);
+function Sc() {
+	return new xc(...arguments);
 }
-(xc.prototype = bc.prototype), (xc.class = bc);
-var rie = {
+(Sc.prototype = xc.prototype), (Sc.class = xc);
+var nie = {
 		set(e, t, n) {
 			return t.startsWith(`_`) || (e._d = !0), Reflect.set(e, t, n);
 		},
 	},
-	Sc = {
+	Cc = {
 		start(e) {
 			return +!!e;
 		},
@@ -8225,7 +8225,7 @@ var rie = {
 			return +!e;
 		},
 	},
-	Cc = class extends hc.class {
+	wc = class extends gc.class {
 		init({
 			flow: e = `column`,
 			align: t = `start`,
@@ -8250,7 +8250,7 @@ var rie = {
 					...c,
 				}),
 				this._p(),
-				new Proxy(this, rie)
+				new Proxy(this, nie)
 			);
 		}
 		addChild(e) {
@@ -8317,8 +8317,8 @@ var rie = {
 				e.map((e, a) => {
 					if (e && !f.includes(e)) {
 						f.push(e);
-						let o = Sc[e.justifySelf || this.justify](this._rtl),
-							s = Sc[e.alignSelf || this.align](),
+						let o = Cc[e.justifySelf || this.justify](this._rtl),
+							s = Cc[e.alignSelf || this.align](),
 							l = e.colSpan || 1,
 							u = t[a];
 						if (l > 1 && a + l <= this._nc)
@@ -8348,14 +8348,14 @@ var rie = {
 			});
 		}
 	};
-function wc() {
-	return new Cc(...arguments);
+function Tc() {
+	return new wc(...arguments);
 }
-(wc.prototype = Cc.prototype), (wc.class = Cc);
-var Tc = {},
-	Ec = {},
+(Tc.prototype = wc.prototype), (Tc.class = wc);
+var Ec = {},
 	Dc = {},
-	Oc = {
+	Oc = {},
+	kc = {
 		Enter: `enter`,
 		Escape: `esc`,
 		Space: `space`,
@@ -8364,41 +8364,41 @@ var Tc = {},
 		ArrowRight: `right`,
 		ArrowDown: `down`,
 	};
-function kc(e = dc, t) {
+function Ac(e = fc, t) {
 	e._pd && t.preventDefault(), e(t);
 }
-function iie(e) {
-	let t = Oc[e.code],
-		n = Tc[t];
-	(Dc[t] = !0), kc(n, e);
-}
-function aie(e) {
-	let t = Oc[e.code],
+function rie(e) {
+	let t = kc[e.code],
 		n = Ec[t];
-	(Dc[t] = !1), kc(n, e);
+	(Oc[t] = !0), Ac(n, e);
+}
+function iie(e) {
+	let t = kc[e.code],
+		n = Dc[t];
+	(Oc[t] = !1), Ac(n, e);
+}
+function aie() {
+	Oc = {};
 }
 function oie() {
-	Dc = {};
-}
-function sie() {
 	let e;
 	for (e = 0; e < 26; e++)
-		Oc[e + 65] = Oc[`Key` + String.fromCharCode(e + 65)] = String.fromCharCode(
+		kc[e + 65] = kc[`Key` + String.fromCharCode(e + 65)] = String.fromCharCode(
 			e + 97,
 		);
-	for (e = 0; e < 10; e++) Oc[48 + e] = Oc[`Digit` + e] = `` + e;
-	window.addEventListener(`keydown`, iie),
-		window.addEventListener(`keyup`, aie),
-		window.addEventListener(`blur`, oie);
+	for (e = 0; e < 10; e++) kc[48 + e] = kc[`Digit` + e] = `` + e;
+	window.addEventListener(`keydown`, rie),
+		window.addEventListener(`keyup`, iie),
+		window.addEventListener(`blur`, aie);
 }
-function Ac(e, t, { handler: n = `keydown`, preventDefault: r = !0 } = {}) {
-	let i = n == `keydown` ? Tc : Ec;
+function jc(e, t, { handler: n = `keydown`, preventDefault: r = !0 } = {}) {
+	let i = n == `keydown` ? Ec : Dc;
 	(t._pd = r), [].concat(e).map((e) => (i[e] = t));
 }
-function jc(e) {
-	return !!Dc[e];
+function Mc(e) {
+	return !!Oc[e];
 }
-var Mc = class {
+var Nc = class {
 	constructor({ create: e, maxSize: t = 1024 } = {}) {
 		let n;
 		if (!e || !(n = e()) || !(n.update && n.init && n.isAlive && n.render))
@@ -8435,15 +8435,15 @@ var Mc = class {
 		for (let e = this.size; e--; ) this.objects[e].render();
 	}
 };
-function Nc() {
-	return new Mc(...arguments);
+function Pc() {
+	return new Nc(...arguments);
 }
-(Nc.prototype = Mc.prototype), (Nc.class = Mc);
-function Pc(e, t) {
+(Pc.prototype = Nc.prototype), (Pc.class = Nc);
+function Fc(e, t) {
 	let n = [],
 		r = t.x + t.width / 2,
 		i = t.y + t.height / 2,
-		{ x: a, y: o, width: s, height: c } = cc(e),
+		{ x: a, y: o, width: s, height: c } = lc(e),
 		l = e.y < i,
 		u = e.y + e.height >= i;
 	return (
@@ -8452,10 +8452,10 @@ function Pc(e, t) {
 		n
 	);
 }
-var Fc = class e {
+var Ic = class e {
 	constructor({ maxDepth: e = 3, maxObjects: t = 25, bounds: n } = {}) {
 		(this.maxDepth = e), (this.maxObjects = t);
-		let r = rc();
+		let r = ic();
 		(this.bounds = n || { x: 0, y: 0, width: r.width, height: r.height }),
 			(this._b = !1),
 			(this._d = 0),
@@ -8474,7 +8474,7 @@ var Fc = class e {
 		let t = new Set();
 		for (; this._s.length && this._b; )
 			return (
-				Pc(e, this.bounds).map((n) => {
+				Fc(e, this.bounds).map((n) => {
 					this._s[n].get(e).map((e) => t.add(e));
 				}),
 				Array.from(t)
@@ -8498,7 +8498,7 @@ var Fc = class e {
 		});
 	}
 	_a(e) {
-		Pc(e, this.bounds).map((t) => {
+		Fc(e, this.bounds).map((t) => {
 			this._s[t].add(e);
 		});
 	}
@@ -8525,39 +8525,39 @@ var Fc = class e {
 					(this._s[r]._p = this);
 	}
 };
-function Ic() {
-	return new Fc(...arguments);
+function Lc() {
+	return new Ic(...arguments);
 }
-(Ic.prototype = Fc.prototype), (Ic.class = Fc);
-function Lc(e) {
+(Lc.prototype = Ic.prototype), (Lc.class = Ic);
+function Rc(e) {
 	let t = [];
 	return (
 		e._dn
 			? t.push(e._dn)
 			: e.children &&
 				e.children.map((e) => {
-					t = t.concat(Lc(e));
+					t = t.concat(Rc(e));
 				}),
 		t
 	);
 }
-var Rc = class extends hc.class {
+var zc = class extends gc.class {
 	init({
 		id: e,
 		name: t = e,
 		cullObjects: n = !0,
-		cullFunction: r = Zre,
+		cullFunction: r = Xre,
 		...i
 	}) {
 		let a = (this._dn = document.createElement(`section`));
 		(a.tabIndex = -1),
-			(a.style = fc),
+			(a.style = pc),
 			(a.id = e),
 			a.setAttribute(`aria-label`, t),
 			super.init({ id: e, name: t, cullObjects: n, cullFunction: r, ...i }),
-			pc(a, this.context.canvas);
+			mc(a, this.context.canvas);
 		let o = this.context.canvas;
-		(this.camera = hc({
+		(this.camera = gc({
 			x: o.width / 2,
 			y: o.height / 2,
 			width: o.width,
@@ -8581,14 +8581,14 @@ var Rc = class extends hc.class {
 	}
 	addChild(e, t) {
 		super.addChild(e, t),
-			Lc(e).map((e) => {
+			Rc(e).map((e) => {
 				this._dn.appendChild(e);
 			});
 	}
 	removeChild(e) {
 		super.removeChild(e),
-			Lc(e).map((e) => {
-				pc(e, this.context.canvas);
+			Rc(e).map((e) => {
+				mc(e, this.context.canvas);
 			});
 	}
 	destroy() {
@@ -8621,11 +8621,11 @@ var Rc = class extends hc.class {
 	onShow() {}
 	onHide() {}
 };
-function zc() {
-	return new Rc(...arguments);
+function Bc() {
+	return new zc(...arguments);
 }
-(zc.prototype = Rc.prototype), (zc.class = Rc);
-function cie(e) {
+(Bc.prototype = zc.prototype), (Bc.class = zc);
+function sie(e) {
 	if (+e === e) return e;
 	let t = [],
 		n = e.split(`..`),
@@ -8636,7 +8636,7 @@ function cie(e) {
 	else for (; a >= i; a--) t.push(a);
 	return t;
 }
-var Bc = class {
+var Vc = class {
 	constructor({
 		image: e,
 		frameWidth: t,
@@ -8658,9 +8658,9 @@ var Bc = class {
 			if (((t = []), r === void 0))
 				throw Error(`Animation ` + n + ` must provide a frames property`);
 			[].concat(r).map((e) => {
-				t = t.concat(cie(e));
+				t = t.concat(sie(e));
 			}),
-				(this.animations[n] = oc({
+				(this.animations[n] = sc({
 					spriteSheet: this,
 					frames: t,
 					frameRate: i,
@@ -8669,17 +8669,17 @@ var Bc = class {
 		}
 	}
 };
-function Vc() {
-	return new Bc(...arguments);
+function Hc() {
+	return new Vc(...arguments);
 }
-(Vc.prototype = Bc.prototype), (Vc.class = Bc);
-var lie = i((e) => {
+(Hc.prototype = Vc.prototype), (Hc.class = Vc);
+var cie = i((e) => {
 		var t = f();
 		(e.createRoot = t.createRoot), (e.hydrateRoot = t.hydrateRoot);
 	}),
 	A = e(Ge(), 1),
-	uie = lie(),
-	Hc = class {
+	lie = cie(),
+	Uc = class {
 		constructor() {
 			(this.map = new Map()), (this.map = new Map());
 		}
@@ -8723,7 +8723,7 @@ var lie = i((e) => {
 			return this.map.entries();
 		}
 	},
-	Uc = (function (e) {
+	Wc = (function (e) {
 		return (
 			(e[(e.NONE = 0)] = `NONE`),
 			(e[(e.EAT = 1)] = `EAT`),
@@ -8733,23 +8733,23 @@ var lie = i((e) => {
 			(e[(e.CHARGE = 5)] = `CHARGE`),
 			e
 		);
-	})(Uc || {}),
-	Wc = new Map();
-for (let e of kee) Wc.set(e.name, e);
-function Gc(e) {
-	if (Wc.has(e.name))
-		throw Error(`Item data for ${e.name} is already registered`);
-	Wc.set(e.name, e);
-}
+	})(Wc || {}),
+	Gc = new Map();
+for (let e of mn) Gc.set(e.name, e);
 function Kc(e) {
-	Wc.delete(e);
+	if (Gc.has(e.name))
+		throw Error(`Item data for ${e.name} is already registered`);
+	Gc.set(e.name, e);
 }
-var qc = class {
+function qc(e) {
+	Gc.delete(e);
+}
+var Jc = class {
 		constructor(e) {
 			(this.hasSubtypes = !1),
 				(this.itemModifierUUID = `CB3F55D3-645C-4F38-A497-9C13A33DB5CF`),
 				(this.name = e);
-			let t = Wc.get(e);
+			let t = Gc.get(e);
 			if (!t) throw Error(`Item data for ${e} does not exist in items.json`);
 			(this.displayName = t.displayName),
 				(this.maxStackSize = t.stackSize),
@@ -8765,7 +8765,7 @@ var qc = class {
 				: this.repairWith.includes(t.getItem().name);
 		}
 		getItemAttributeModifiers() {
-			return new Hc();
+			return new Uc();
 		}
 		getItemEnchantability() {
 			return 0;
@@ -8868,7 +8868,7 @@ var qc = class {
 			return this.maxStackSize;
 		}
 		getItemUseAction(e) {
-			return Uc.NONE;
+			return Wc.NONE;
 		}
 		showInCreativeMenu(e = !1) {
 			return !0;
@@ -8914,10 +8914,10 @@ var qc = class {
 		}
 		getSubItems(e, t) {}
 	},
-	die = i((e, t) => {
+	uie = i((e, t) => {
 		t.exports = {};
 	}),
-	Jc = i((e, t) => {
+	Yc = i((e, t) => {
 		function n(e, t) {
 			let n = e.split(`/`),
 				r = 0;
@@ -9001,37 +9001,36 @@ var qc = class {
 			},
 		};
 	}),
-	Yc = r({
-		default: () => Cl,
-		f32: () => nl,
-		f64: () => rl,
-		i16: () => Qc,
-		i32: () => el,
-		i64: () => fl,
-		i8: () => Xc,
-		int: () => xl,
-		lf32: () => ul,
-		lf64: () => dl,
-		li16: () => ol,
-		li32: () => cl,
-		li64: () => pl,
-		li8: () => il,
-		lint: () => Sl,
-		lu16: () => sl,
-		lu32: () => ll,
-		lu64: () => hl,
-		lu8: () => al,
-		u16: () => $c,
-		u32: () => tl,
-		u64: () => ml,
-		u8: () => Zc,
-		varint: () => gl,
-		varint128: () => vl,
-		varint64: () => _l,
-		zigzag32: () => yl,
-		zigzag64: () => bl,
+	Xc = r({
+		default: () => wl,
+		f32: () => rl,
+		f64: () => il,
+		i16: () => $c,
+		i32: () => tl,
+		i64: () => pl,
+		i8: () => Zc,
+		int: () => Sl,
+		lf32: () => dl,
+		lf64: () => fl,
+		li16: () => sl,
+		li32: () => ll,
+		li64: () => ml,
+		li8: () => al,
+		lint: () => Cl,
+		lu16: () => cl,
+		lu32: () => ul,
+		lu64: () => gl,
+		lu8: () => ol,
+		u16: () => el,
+		u32: () => nl,
+		u64: () => hl,
+		u8: () => Qc,
+		varint: () => _l,
+		varint128: () => yl,
+		varint64: () => vl,
+		zigzag32: () => bl,
+		zigzag64: () => xl,
 	}),
-	Xc,
 	Zc,
 	Qc,
 	$c,
@@ -9059,33 +9058,34 @@ var qc = class {
 	xl,
 	Sl,
 	Cl,
-	wl = n(() => {
-		(Xc = { enum: [`i8`] }),
-			(Zc = { enum: [`u8`] }),
-			(Qc = { enum: [`i16`] }),
-			($c = { enum: [`u16`] }),
-			(el = { enum: [`i32`] }),
-			(tl = { enum: [`u32`] }),
-			(nl = { enum: [`f32`] }),
-			(rl = { enum: [`f64`] }),
-			(il = { enum: [`li8`] }),
-			(al = { enum: [`lu8`] }),
-			(ol = { enum: [`li16`] }),
-			(sl = { enum: [`lu16`] }),
-			(cl = { enum: [`li32`] }),
-			(ll = { enum: [`lu32`] }),
-			(ul = { enum: [`lf32`] }),
-			(dl = { enum: [`lf64`] }),
-			(fl = { enum: [`i64`] }),
-			(pl = { enum: [`li64`] }),
-			(ml = { enum: [`u64`] }),
-			(hl = { enum: [`lu64`] }),
-			(gl = { enum: [`varint`] }),
-			(_l = { enum: [`varint64`] }),
-			(vl = { enum: [`varint128`] }),
-			(yl = { enum: [`zigzag32`] }),
-			(bl = { enum: [`zigzag64`] }),
-			(xl = {
+	wl,
+	Tl = n(() => {
+		(Zc = { enum: [`i8`] }),
+			(Qc = { enum: [`u8`] }),
+			($c = { enum: [`i16`] }),
+			(el = { enum: [`u16`] }),
+			(tl = { enum: [`i32`] }),
+			(nl = { enum: [`u32`] }),
+			(rl = { enum: [`f32`] }),
+			(il = { enum: [`f64`] }),
+			(al = { enum: [`li8`] }),
+			(ol = { enum: [`lu8`] }),
+			(sl = { enum: [`li16`] }),
+			(cl = { enum: [`lu16`] }),
+			(ll = { enum: [`li32`] }),
+			(ul = { enum: [`lu32`] }),
+			(dl = { enum: [`lf32`] }),
+			(fl = { enum: [`lf64`] }),
+			(pl = { enum: [`i64`] }),
+			(ml = { enum: [`li64`] }),
+			(hl = { enum: [`u64`] }),
+			(gl = { enum: [`lu64`] }),
+			(_l = { enum: [`varint`] }),
+			(vl = { enum: [`varint64`] }),
+			(yl = { enum: [`varint128`] }),
+			(bl = { enum: [`zigzag32`] }),
+			(xl = { enum: [`zigzag64`] }),
+			(Sl = {
 				title: `int`,
 				type: `array`,
 				items: [
@@ -9103,7 +9103,7 @@ var qc = class {
 				],
 				additionalItems: !1,
 			}),
-			(Sl = {
+			(Cl = {
 				title: `lint`,
 				type: `array`,
 				items: [
@@ -9121,38 +9121,38 @@ var qc = class {
 				],
 				additionalItems: !1,
 			}),
-			(Cl = {
-				i8: Xc,
-				u8: Zc,
-				i16: Qc,
-				u16: $c,
-				i32: el,
-				u32: tl,
-				f32: nl,
-				f64: rl,
-				li8: il,
-				lu8: al,
-				li16: ol,
-				lu16: sl,
-				li32: cl,
-				lu32: ll,
-				lf32: ul,
-				lf64: dl,
-				i64: fl,
-				li64: pl,
-				u64: ml,
-				lu64: hl,
-				varint: gl,
-				varint64: _l,
-				varint128: vl,
-				zigzag32: yl,
-				zigzag64: bl,
-				int: xl,
-				lint: Sl,
+			(wl = {
+				i8: Zc,
+				u8: Qc,
+				i16: $c,
+				u16: el,
+				i32: tl,
+				u32: nl,
+				f32: rl,
+				f64: il,
+				li8: al,
+				lu8: ol,
+				li16: sl,
+				lu16: cl,
+				li32: ll,
+				lu32: ul,
+				lf32: dl,
+				lf64: fl,
+				i64: pl,
+				li64: ml,
+				u64: hl,
+				lu64: gl,
+				varint: _l,
+				varint64: vl,
+				varint128: yl,
+				zigzag32: bl,
+				zigzag64: xl,
+				int: Sl,
+				lint: Cl,
 			});
 	}),
-	fie = i((e, n) => {
-		var { PartialReadError: r } = Jc(),
+	die = i((e, n) => {
+		var { PartialReadError: r } = Yc(),
 			i = class extends Array {
 				valueOf() {
 					return (
@@ -9266,32 +9266,32 @@ var qc = class {
 			},
 			g = Object.keys(h).reduce(
 				(e, n) => (
-					(e[n] = m(h[n][0], h[n][1], h[n][2], (wl(), t(Yc).default)[n])), e
+					(e[n] = m(h[n][0], h[n][1], h[n][2], (Tl(), t(Xc).default)[n])), e
 				),
 				{},
 			);
-		(g.i64 = [o, s, 8, (wl(), t(Yc).default).i64]),
-			(g.li64 = [c, l, 8, (wl(), t(Yc).default).li64]),
-			(g.u64 = [u, d, 8, (wl(), t(Yc).default).u64]),
-			(g.lu64 = [f, p, 8, (wl(), t(Yc).default).lu64]),
+		(g.i64 = [o, s, 8, (Tl(), t(Xc).default).i64]),
+			(g.li64 = [c, l, 8, (Tl(), t(Xc).default).li64]),
+			(g.u64 = [u, d, 8, (Tl(), t(Xc).default).u64]),
+			(g.lu64 = [f, p, 8, (Tl(), t(Xc).default).lu64]),
 			(n.exports = g);
 	}),
-	Tl = r({
-		bitfield: () => Ol,
-		bitflags: () => kl,
-		buffer: () => Dl,
-		default: () => jl,
-		mapper: () => Al,
-		pstring: () => El,
+	El = r({
+		bitfield: () => kl,
+		bitflags: () => Al,
+		buffer: () => Ol,
+		default: () => Ml,
+		mapper: () => jl,
+		pstring: () => Dl,
 	}),
-	El,
 	Dl,
 	Ol,
 	kl,
 	Al,
 	jl,
-	Ml = n(() => {
-		(El = {
+	Ml,
+	Nl = n(() => {
+		(Dl = {
 			title: `pstring`,
 			type: `array`,
 			items: [
@@ -9321,7 +9321,7 @@ var qc = class {
 			],
 			additionalItems: !1,
 		}),
-			(Dl = {
+			(Ol = {
 				title: `buffer`,
 				type: `array`,
 				items: [
@@ -9346,7 +9346,7 @@ var qc = class {
 					},
 				],
 			}),
-			(Ol = {
+			(kl = {
 				title: `bitfield`,
 				type: `array`,
 				items: [
@@ -9368,7 +9368,7 @@ var qc = class {
 				],
 				additionalItems: !1,
 			}),
-			(kl = {
+			(Al = {
 				title: `bitflags`,
 				type: `array`,
 				items: [
@@ -9377,7 +9377,7 @@ var qc = class {
 				],
 				additionalItems: !1,
 			}),
-			(Al = {
+			(jl = {
 				title: `mapper`,
 				type: `array`,
 				items: [
@@ -9398,22 +9398,22 @@ var qc = class {
 				],
 				additionalItems: !1,
 			}),
-			(jl = {
-				pstring: El,
-				buffer: Dl,
-				bitfield: Ol,
-				bitflags: kl,
-				mapper: Al,
+			(Ml = {
+				pstring: Dl,
+				buffer: Ol,
+				bitfield: kl,
+				bitflags: Al,
+				mapper: jl,
 			});
 	}),
-	pie = i((e, n) => {
-		var { PartialReadError: r } = Jc();
+	fie = i((e, n) => {
+		var { PartialReadError: r } = Yc();
 		n.exports = {
-			varint: [i, o, a, (wl(), t(Yc).default).varint],
-			varint64: [s, u, l, (wl(), t(Yc).default).varint64],
-			varint128: [c, u, l, (wl(), t(Yc).default).varint128],
-			zigzag32: [d, p, f, (wl(), t(Yc).default).zigzag32],
-			zigzag64: [m, g, h, (wl(), t(Yc).default).zigzag64],
+			varint: [i, o, a, (Tl(), t(Xc).default).varint],
+			varint64: [s, u, l, (Tl(), t(Xc).default).varint64],
+			varint128: [c, u, l, (Tl(), t(Xc).default).varint128],
+			zigzag32: [d, p, f, (Tl(), t(Xc).default).zigzag32],
+			zigzag64: [m, g, h, (Tl(), t(Xc).default).zigzag64],
 		};
 		function i(e, t) {
 			let n = 0,
@@ -9501,18 +9501,18 @@ var qc = class {
 			return u((BigInt(e) << 1n) ^ (BigInt(e) >> 63n), t, n);
 		}
 	}),
-	mie = i((e, n) => {
-		var { getCount: r, sendCount: i, calcCount: a, PartialReadError: o } = Jc();
+	pie = i((e, n) => {
+		var { getCount: r, sendCount: i, calcCount: a, PartialReadError: o } = Yc();
 		n.exports = {
-			bool: [m, h, 1, (Ml(), t(Tl).default).bool],
-			pstring: [d, f, p, (Ml(), t(Tl).default).pstring],
-			buffer: [g, _, v, (Ml(), t(Tl).default).buffer],
-			void: [y, b, 0, (Ml(), t(Tl).default).void],
-			bitfield: [x, te, S, (Ml(), t(Tl).default).bitfield],
-			bitflags: [ie, ae, w, (Ml(), t(Tl).default).bitflags],
-			cstring: [C, ne, re, (Ml(), t(Tl).default).cstring],
-			mapper: [c, l, u, (Ml(), t(Tl).default).mapper],
-			...pie(),
+			bool: [m, h, 1, (Nl(), t(El).default).bool],
+			pstring: [d, f, p, (Nl(), t(El).default).pstring],
+			buffer: [g, _, v, (Nl(), t(El).default).buffer],
+			void: [y, b, 0, (Nl(), t(El).default).void],
+			bitfield: [x, te, S, (Nl(), t(El).default).bitfield],
+			bitflags: [ie, ae, w, (Nl(), t(El).default).bitflags],
+			cstring: [C, ne, re, (Nl(), t(El).default).cstring],
+			mapper: [c, l, u, (Nl(), t(El).default).mapper],
+			...fie(),
 		};
 		function s(e, t) {
 			return e === t || parseInt(e) === parseInt(t);
@@ -9716,7 +9716,7 @@ var qc = class {
 			return this.sizeOf(s, t, a);
 		}
 	}),
-	hie = i((e, t) => {
+	mie = i((e, t) => {
 		function n(e) {
 			e = (e << 1) ^ (e >> 63);
 			let t = 0;
@@ -9794,7 +9794,7 @@ var qc = class {
 			SizeOf: { zigzag64: [`native`, r], zigzag32: [`native`, n] },
 		};
 	}),
-	gie = i((e, t) => {
+	hie = i((e, t) => {
 		t.exports = {
 			Byte: `byte`,
 			Short: `short`,
@@ -9810,13 +9810,13 @@ var qc = class {
 			LongArray: `longArray`,
 		};
 	}),
-	_ie = e(die(), 1),
-	vie = e(Jc(), 1),
-	Nl = e(fie(), 1),
-	Pl = e(mie(), 1),
-	Fl = e(hie(), 1),
-	yie = e(gie(), 1);
-function bie(e, t) {
+	gie = e(uie(), 1),
+	_ie = e(Yc(), 1),
+	Pl = e(die(), 1),
+	Fl = e(pie(), 1),
+	Il = e(mie(), 1),
+	vie = e(hie(), 1);
+function yie(e, t) {
 	let n = {
 		compound: (e) => {
 			let t = 1;
@@ -9952,7 +9952,7 @@ function bie(e, t) {
 	};
 	return n;
 }
-function xie(e, t) {
+function bie(e, t) {
 	let n = {
 		compound: (e, t, r) => {
 			for (let i in e)
@@ -10086,7 +10086,7 @@ function xie(e, t) {
 	};
 	return n;
 }
-function Sie(e, t) {
+function xie(e, t) {
 	let n = {
 		compound: (e, t) => {
 			let r = { value: {}, size: 0 };
@@ -10268,7 +10268,7 @@ function Sie(e, t) {
 	};
 	return n;
 }
-function Cie(e, t) {
+function Sie(e, t) {
 	let n = {
 		compound: (e) => {
 			let t = 1;
@@ -10404,7 +10404,7 @@ function Cie(e, t) {
 	};
 	return n;
 }
-function wie(e, t) {
+function Cie(e, t) {
 	let n = {
 		compound: (e, t, r) => {
 			for (let i in e)
@@ -10538,7 +10538,7 @@ function wie(e, t) {
 	};
 	return n;
 }
-function Tie(e, t) {
+function wie(e, t) {
 	let n = {
 		compound: (e, t) => {
 			let r = { value: {}, size: 0 };
@@ -10720,7 +10720,7 @@ function Tie(e, t) {
 	};
 	return n;
 }
-function Eie(e, t) {
+function Tie(e, t) {
 	let n = {
 		compound: (e) => {
 			let t = 1;
@@ -10858,7 +10858,7 @@ function Eie(e, t) {
 	};
 	return n;
 }
-function Die(e, t) {
+function Eie(e, t) {
 	let n = {
 		compound: (e, t, r) => {
 			for (let i in e)
@@ -10994,7 +10994,7 @@ function Die(e, t) {
 	};
 	return n;
 }
-function Oie(e, t) {
+function Die(e, t) {
 	let n = {
 		compound: (e, t) => {
 			let r = { value: {}, size: 0 };
@@ -11178,38 +11178,38 @@ function Oie(e, t) {
 	};
 	return n;
 }
-var kie = {
-		big: { sizeOf: bie, write: xie, read: Sie },
-		little: { sizeOf: Cie, write: wie, read: Tie },
-		littleVarint: { sizeOf: Eie, write: Die, read: Oie },
+var Oie = {
+		big: { sizeOf: yie, write: bie, read: xie },
+		little: { sizeOf: Sie, write: Cie, read: wie },
+		littleVarint: { sizeOf: Tie, write: Eie, read: Die },
 	},
-	{ PartialReadError: Il } = vie.default;
-function Ll(e, t, n) {
+	{ PartialReadError: Ll } = _ie.default;
+function Rl(e, t, n) {
 	let r = {},
 		i = (e, n) => {
 			r[e] = t && !isNaN(n) ? () => n : n;
 		};
-	for (let t in Nl.default) i(t, Nl.default[t][e]);
 	for (let t in Pl.default) i(t, Pl.default[t][e]);
+	for (let t in Fl.default) i(t, Fl.default[t][e]);
 	if (n) {
 		let t =
 			e === 0
-				? Fl.default.Read
+				? Il.default.Read
 				: e === 1
-					? Fl.default.Write
-					: Fl.default.SizeOf;
+					? Il.default.Write
+					: Il.default.SizeOf;
 		for (let e in t) i(e, t[e][1]);
 	}
 	return r;
 }
-function Rl(e, t) {
+function zl(e, t) {
 	try {
 		return e();
 	} catch (e) {
 		t(e);
 	}
 }
-var Aie = class {
+var kie = class {
 	constructor(e, t, n) {
 		(this.sizeOfCtx = e), (this.writeCtx = t), (this.readCtx = n);
 	}
@@ -11229,7 +11229,7 @@ var Aie = class {
 		return typeof n == `function` ? n(e) : n;
 	}
 	createPacketBuffer(e, t) {
-		let n = Rl(
+		let n = zl(
 				() => this.sizeOf(t, e),
 				(e) => {
 					throw ((e.message = `SizeOf error for ${e.field} : ${e.message}`), e);
@@ -11237,7 +11237,7 @@ var Aie = class {
 			),
 			r = Buffer.allocUnsafe(n);
 		return (
-			Rl(
+			zl(
 				() => this.write(t, r, 0, e),
 				(e) => {
 					throw ((e.message = `Write error for ${e.field} : ${e.message}`), e);
@@ -11247,7 +11247,7 @@ var Aie = class {
 		);
 	}
 	parsePacketBuffer(e, t, n = 0) {
-		let { value: r, size: i } = Rl(
+		let { value: r, size: i } = zl(
 			() => this.read(t, n, e),
 			(e) => {
 				throw ((e.message = `Read error for ${e.field} : ${e.message}`), e);
@@ -11261,43 +11261,43 @@ var Aie = class {
 		};
 	}
 };
-function zl(e) {
+function Bl(e) {
 	let t = e === `littleVarint`,
-		n = kie[e];
-	return new Aie(
-		n.sizeOf(Ll(2, !0, t), Il),
-		n.write(Ll(1, !1, t), Il),
-		n.read(Ll(0, !1, t), Il),
+		n = Oie[e];
+	return new kie(
+		n.sizeOf(Rl(2, !0, t), Ll),
+		n.write(Rl(1, !1, t), Ll),
+		n.read(Rl(0, !1, t), Ll),
 	);
 }
-var Bl = zl(`big`),
-	Vl = zl(`little`),
-	Hl = { big: Bl, little: Vl, littleVarint: zl(`littleVarint`) };
-function Ul(e, t = `big`) {
-	return t === !0 && (t = `little`), Hl[t].createPacketBuffer(`nbt`, e);
-}
+var Vl = Bl(`big`),
+	Hl = Bl(`little`),
+	Ul = { big: Vl, little: Hl, littleVarint: Bl(`littleVarint`) };
 function Wl(e, t = `big`) {
+	return t === !0 && (t = `little`), Ul[t].createPacketBuffer(`nbt`, e);
+}
+function Gl(e, t = `big`) {
 	return (
 		t === !0 && (t = `little`),
-		Hl[t].parsePacketBuffer(`nbt`, e, e.startOffset).data
+		Ul[t].parsePacketBuffer(`nbt`, e, e.startOffset).data
 	);
 }
-var jie = function (e) {
+var Aie = function (e) {
 		let t = !0;
 		return e[0] !== 31 && (t = !1), e[1] !== 139 && (t = !1), t;
 	},
-	Gl = (e) => e[1] === 0 && e[2] === 0 && e[3] === 0;
-async function Kl(e, t) {
-	jie(e) &&
+	Kl = (e) => e[1] === 0 && e[2] === 0 && e[3] === 0;
+async function ql(e, t) {
+	Aie(e) &&
 		(e = await new Promise((t, n) => {
-			_ie.default.gunzip(e, (e, r) => {
+			gie.default.gunzip(e, (e, r) => {
 				e ? n(e) : t(r);
 			});
 		}));
-	let n = Hl[t].parsePacketBuffer(`nbt`, e, e.startOffset);
+	let n = Ul[t].parsePacketBuffer(`nbt`, e, e.startOffset);
 	return (n.metadata.buffer = e), (n.type = t), n;
 }
-async function Mie(e, t, n) {
+async function jie(e, t, n) {
 	let r = null;
 	if (typeof t == `function`) n = t;
 	else if (t === !0 || t === `little`) r = `little`;
@@ -11306,11 +11306,11 @@ async function Mie(e, t, n) {
 	else if (t) throw Error(`Unrecognized format: ` + t);
 	if (
 		((e.startOffset = e.startOffset || 0),
-		!r && !e.startOffset && Gl(e) && ((e.startOffset += 8), (r = `little`)),
+		!r && !e.startOffset && Kl(e) && ((e.startOffset += 8), (r = `little`)),
 		r)
 	)
 		try {
-			let t = await Kl(e, r);
+			let t = await ql(e, r);
 			return (
 				n && n(null, t.data, t.type, t.metadata),
 				{ parsed: t.data, type: t.type, metadata: t.metadata }
@@ -11330,13 +11330,13 @@ async function Mie(e, t, n) {
 		},
 		a = null;
 	try {
-		(a = await Kl(e, `big`)), i(a.metadata);
+		(a = await ql(e, `big`)), i(a.metadata);
 	} catch (t) {
 		try {
-			(a = await Kl(e, `little`)), i(a.metadata);
+			(a = await ql(e, `little`)), i(a.metadata);
 		} catch {
 			try {
-				(a = await Kl(e, `littleVarint`)), i(a.metadata);
+				(a = await ql(e, `littleVarint`)), i(a.metadata);
 			} catch {
 				if (n) return n(t);
 				throw t;
@@ -11348,11 +11348,11 @@ async function Mie(e, t, n) {
 		{ parsed: a.data, type: a.type, metadata: a.metadata }
 	);
 }
-function ql(e) {
+function Jl(e) {
 	function t(e, n) {
 		return n === `compound`
 			? Object.keys(e).reduce(function (t, n) {
-					return (t[n] = ql(e[n])), t;
+					return (t[n] = Jl(e[n])), t;
 				}, {})
 			: n === `list`
 				? e.value.map(function (n) {
@@ -11362,7 +11362,7 @@ function ql(e) {
 	}
 	return t(e.value, e.type);
 }
-var Jl = {
+var Yl = {
 		bool(e = !1) {
 			return { type: `bool`, value: e };
 		},
@@ -11409,38 +11409,38 @@ var Jl = {
 			return { type: `longArray`, value: e };
 		},
 	},
-	Nie = yie.default,
+	Mie = vie.default,
 	{
-		bool: Pie,
-		short: Fie,
-		byte: Iie,
-		string: Lie,
-		comp: Rie,
-		int: zie,
-		float: Bie,
-		double: Vie,
-		long: Hie,
-		list: Uie,
-		byteArray: Wie,
-		shortArray: Gie,
-		intArray: Kie,
-		longArray: qie,
-	} = Jl,
+		bool: Nie,
+		short: Pie,
+		byte: Fie,
+		string: Iie,
+		comp: Lie,
+		int: Rie,
+		float: zie,
+		double: Bie,
+		long: Vie,
+		list: Hie,
+		byteArray: Uie,
+		shortArray: Wie,
+		intArray: Gie,
+		longArray: Kie,
+	} = Yl,
 	j = {
-		writeUncompressed: Ul,
-		parseUncompressed: Wl,
-		simplify: ql,
-		hasBedrockLevelHeader: Gl,
-		parse: Mie,
-		parseAs: Kl,
-		proto: Bl,
-		protoLE: Vl,
-		protos: Hl,
-		TagType: Nie,
-		...Jl,
+		writeUncompressed: Wl,
+		parseUncompressed: Gl,
+		simplify: Jl,
+		hasBedrockLevelHeader: Kl,
+		parse: jie,
+		parseAs: ql,
+		proto: Vl,
+		protoLE: Hl,
+		protos: Ul,
+		TagType: Mie,
+		...Yl,
 	},
 	M = e(Oee()),
-	Yl = class {
+	Xl = class {
 		constructor(e, t, n, r) {
 			(this.id = e || M.default.uniqueId()),
 				(this.name = t),
@@ -11453,13 +11453,13 @@ var Jl = {
 		getName() {
 			return this.name;
 		}
-		FZKnzbITyGxj() {
+		PqYfKjbADSMR() {
 			return this.operation;
 		}
-		uGrrguAki() {
+		iVgNxLzLe() {
 			return this.amount;
 		}
-		shpVmkqf(e) {
+		UppftDyx(e) {
 			return (this.isSaved = e), this;
 		}
 		equals(e) {
@@ -11488,7 +11488,7 @@ var Jl = {
 			);
 		}
 	},
-	Xl = class e {
+	Zl = class e {
 		static {
 			this.potionTypes = Array(32);
 		}
@@ -11562,7 +11562,7 @@ var Jl = {
 			return this.liquidColor;
 		}
 		registerPotionAttributeModifier(e, t, n, r) {
-			let i = new Yl(t, this.getName(), n, r);
+			let i = new Xl(t, this.getName(), n, r);
 			return this.attributeModifierMap.set(e, i), this;
 		}
 		getAttributeModifierMap() {
@@ -11570,30 +11570,30 @@ var Jl = {
 		}
 		removeAttributesModifiersFromEntity(e, t, n) {
 			for (let [e, n] of this.attributeModifierMap.entries())
-				t.BnrzqmofhdgUYwRxawSG(e)?.removeModifier(n.getID());
+				t.qUGDRFBKZdBXAJMbqwWO(e)?.removeModifier(n.getID());
 		}
 		applyAttributesModifiersToEntity(e, t, n) {
 			for (let [e, r] of this.attributeModifierMap.entries()) {
-				let i = t.BnrzqmofhdgUYwRxawSG(e);
+				let i = t.qUGDRFBKZdBXAJMbqwWO(e);
 				if (i != null) {
 					let e = r;
 					i.removeModifier(r.getID()),
 						i.applyModifier(
-							new Yl(
+							new Xl(
 								e.getID(),
 								this.getName() + ` ` + n,
 								this.getAttributeModifierAmount(n, e),
-								e.FZKnzbITyGxj(),
+								e.PqYfKjbADSMR(),
 							),
 						);
 				}
 			}
 		}
 		getAttributeModifierAmount(e, t) {
-			return t.uGrrguAki() * (e + 1);
+			return t.iVgNxLzLe() * (e + 1);
 		}
 	},
-	Jie = {
+	qie = {
 		none: `No Effects`,
 		speed: `Swiftness`,
 		slowness: `Slowness`,
@@ -11628,7 +11628,7 @@ var Jl = {
 		bad_omen: `Bad Omen`,
 		hero_of_the_village: `Hero of the Village`,
 	},
-	Zl = class e {
+	Ql = class e {
 		constructor(t, n, r = 0, i = !1, a = !0) {
 			(this.potionID = t),
 				(this.duration = e.toUint(n)),
@@ -11687,7 +11687,7 @@ var Jl = {
 		onUpdate(e) {
 			return (
 				this.duration > 0 &&
-					(Xl.potionTypes[this.potionID].isReady(
+					(Zl.potionTypes[this.potionID].isReady(
 						this.duration,
 						this.amplifier,
 					) && this.performEffect(e),
@@ -11700,10 +11700,10 @@ var Jl = {
 		}
 		performEffect(e) {
 			this.duration > 0 &&
-				Xl.potionTypes[this.potionID].performEffect(e, this.amplifier);
+				Zl.potionTypes[this.potionID].performEffect(e, this.amplifier);
 		}
 		getEffectName() {
-			return Jie[Xl.potionTypes[this.potionID].location] ?? `Unknown Effect`;
+			return qie[Zl.potionTypes[this.potionID].location] ?? `Unknown Effect`;
 		}
 		hashCode() {
 			return this.potionID;
@@ -11721,7 +11721,7 @@ var Jl = {
 						: this.getEffectName() + `, Duration: ` + this.getDuration()),
 				this.isSplashPotion && (e += `, Splash: true`),
 				this.showParticles || (e += `, Particles: false`),
-				Xl.potionTypes[this.potionID].isUsable() ? `(` + e + `)` : e
+				Zl.potionTypes[this.potionID].isUsable() ? `(` + e + `)` : e
 			);
 		}
 		equals(t) {
@@ -11749,7 +11749,7 @@ var Jl = {
 		}
 		static readCustomPotionEffectFromNBT(t) {
 			let n = t.Id;
-			if (n >= 0 && n < Xl.potionTypes.length && Xl.potionTypes[n] != null) {
+			if (n >= 0 && n < Zl.potionTypes.length && Zl.potionTypes[n] != null) {
 				let r = t.Amplifier,
 					i = t.Duration,
 					a = t.Ambient,
@@ -11766,7 +11766,7 @@ var Jl = {
 			return this.isPotionDurationMax;
 		}
 	},
-	Ql = class extends qc {
+	$l = class extends Jc {
 		constructor(e, t, n) {
 			super(e),
 				(this.healAmount = t),
@@ -11788,18 +11788,18 @@ var Jl = {
 				this.potionId > 0 &&
 				Math.random() < this.potionEffectProbability &&
 				n.addPotionEffect(
-					new Zl(this.potionId, this.potionDuration * 20, this.potionAmplifier),
+					new Ql(this.potionId, this.potionDuration * 20, this.potionAmplifier),
 				);
 		}
 		getMaxItemUseDuration(e) {
 			return 32;
 		}
 		getItemUseAction(e) {
-			return Uc.EAT;
+			return Wc.EAT;
 		}
 		onItemRightClick(e, t, n) {
 			return (
-				n.xmkNlu(this.alwaysEdible) &&
+				n.oxAGvq(this.alwaysEdible) &&
 					n.setItemInUse(e, this.getMaxItemUseDuration(e)),
 				e
 			);
@@ -11823,7 +11823,7 @@ var Jl = {
 			);
 		}
 	},
-	Yie = class e extends qc {
+	Jie = class e extends Jc {
 		static {
 			this.HEAL = 2;
 		}
@@ -11842,25 +11842,25 @@ var Jl = {
 					t);
 		}
 	},
-	Xie = class extends qc {
+	Yie = class extends Jc {
 		constructor() {
 			super(`cloud_parachute`), (this.maxStackSize = 1);
 		}
 	},
-	Zie = 19,
-	Qie = class extends Ql {
+	Xie = 19,
+	Zie = class extends $l {
 		constructor() {
 			super(`pale_apple`, 4, 0.3), (this.alwaysEdible = !0);
 		}
 		onFoodEaten(e, t, n) {
-			super.onFoodEaten(e, t, n), t.isServer && n.GKXxBDvOYlhOmUnluC(Zie);
+			super.onFoodEaten(e, t, n), t.isServer && n.yrRWnRPVrmsmFEJUkZ(Xie);
 		}
 	},
-	$l = null;
-function $ie(e) {
-	$l = e;
+	eu = null;
+function Qie(e) {
+	eu = e;
 }
-var eae = class extends qc {
+var $ie = class extends Jc {
 		constructor() {
 			super(`sky_horn`);
 		}
@@ -11869,7 +11869,7 @@ var eae = class extends qc {
 		}
 		onItemRightClick(e, t, n) {
 			return t.isServer
-				? $l == null || !$l(t, n)
+				? eu == null || !eu(t, n)
 					? (t.playSoundAtEntity(n, `note.bassattack`, 1, 0.5),
 						n.sendMessage(
 							`\\gray\\The horn echoes, but nothing answers. Blow it in the open sky of the Aether.`,
@@ -11881,7 +11881,7 @@ var eae = class extends qc {
 				: e;
 		}
 	},
-	eu = class e {
+	tu = class e {
 		static {
 			this.POSITIVE = new e(1, `Towards positive`);
 		}
@@ -11895,7 +11895,7 @@ var eae = class extends qc {
 				(this.description = t);
 		}
 	},
-	tu = class e {
+	nu = class e {
 		static {
 			this.HORIZONTAL = new e(`horizontal`);
 		}
@@ -11928,13 +11928,13 @@ var eae = class extends qc {
 	},
 	N = class e {
 		static {
-			this.X = new e(`x`, tu.HORIZONTAL, 0);
+			this.X = new e(`x`, nu.HORIZONTAL, 0);
 		}
 		static {
-			this.Y = new e(`y`, tu.VERTICAL, 1);
+			this.Y = new e(`y`, nu.VERTICAL, 1);
 		}
 		static {
-			this.Z = new e(`z`, tu.HORIZONTAL, 2);
+			this.Z = new e(`z`, nu.HORIZONTAL, 2);
 		}
 		static {
 			this.VALUES = [this.X, this.Y, this.Z];
@@ -11969,10 +11969,10 @@ var eae = class extends qc {
 			return this.name;
 		}
 		isVertical() {
-			return this.plane.equals(tu.VERTICAL);
+			return this.plane.equals(nu.VERTICAL);
 		}
 		isHorizontal() {
-			return this.plane.equals(tu.HORIZONTAL);
+			return this.plane.equals(nu.HORIZONTAL);
 		}
 		getPlane() {
 			return this.plane;
@@ -11980,22 +11980,22 @@ var eae = class extends qc {
 	},
 	P = class e {
 		static {
-			this.DOWN = new e(0, 1, -1, `down`, eu.NEGATIVE, N.Y, new D(0, -1, 0));
+			this.DOWN = new e(0, 1, -1, `down`, tu.NEGATIVE, N.Y, new D(0, -1, 0));
 		}
 		static {
-			this.UP = new e(1, 0, -1, `up`, eu.POSITIVE, N.Y, new D(0, 1, 0));
+			this.UP = new e(1, 0, -1, `up`, tu.POSITIVE, N.Y, new D(0, 1, 0));
 		}
 		static {
-			this.NORTH = new e(2, 3, 0, `north`, eu.NEGATIVE, N.Z, new D(0, 0, -1));
+			this.NORTH = new e(2, 3, 0, `north`, tu.NEGATIVE, N.Z, new D(0, 0, -1));
 		}
 		static {
-			this.SOUTH = new e(3, 2, 2, `south`, eu.POSITIVE, N.Z, new D(0, 0, 1));
+			this.SOUTH = new e(3, 2, 2, `south`, tu.POSITIVE, N.Z, new D(0, 0, 1));
 		}
 		static {
-			this.WEST = new e(4, 5, 1, `west`, eu.NEGATIVE, N.X, new D(-1, 0, 0));
+			this.WEST = new e(4, 5, 1, `west`, tu.NEGATIVE, N.X, new D(-1, 0, 0));
 		}
 		static {
-			this.EAST = new e(5, 4, 3, `east`, eu.POSITIVE, N.X, new D(1, 0, 0));
+			this.EAST = new e(5, 4, 3, `east`, tu.POSITIVE, N.X, new D(1, 0, 0));
 		}
 		static {
 			this.getByName = {
@@ -12182,7 +12182,7 @@ var eae = class extends qc {
 			return this.horizontalIndex * 0.5 * Math.PI;
 		}
 	},
-	tae = class extends qc {
+	eae = class extends Jc {
 		constructor(e) {
 			super(e.name), (this.block = e);
 		}
@@ -12210,7 +12210,7 @@ var eae = class extends qc {
 			return !1;
 		}
 	},
-	nu = class e extends O {
+	ru = class e extends O {
 		constructor(e) {
 			super(), k.util.initPartial(e, this);
 		}
@@ -12242,8 +12242,8 @@ var eae = class extends qc {
 			return k.util.equals(e, t, n);
 		}
 	},
-	ru = class {},
-	iu = class extends ru {
+	iu = class {},
+	au = class extends iu {
 		constructor(e) {
 			super(), (this.entity = e);
 		}
@@ -12251,7 +12251,7 @@ var eae = class extends qc {
 			return this.entity.world;
 		}
 	},
-	au = class extends iu {
+	tae = class extends au {
 		constructor(e, t, n) {
 			super(e),
 				(this.damagee = e),
@@ -12261,12 +12261,12 @@ var eae = class extends qc {
 				(this.knockbackMultiplier = 1);
 		}
 	},
-	ou = class extends au {
+	ou = class extends tae {
 		constructor(e, t, n, r) {
 			super(t, n, r), (this.damager = e);
 		}
 	},
-	su = class extends ru {
+	su = class extends iu {
 		constructor(e) {
 			super(), (this.who = e);
 		}
@@ -12350,7 +12350,7 @@ var eae = class extends qc {
 			return new e(t.pos.x, t.pos.y, t.pos.z);
 		}
 		toAABB() {
-			return new Dn().setFromCenterAndSize(
+			return new zn().setFromCenterAndSize(
 				new D(this.x + 0.5, this.y + 0.5, this.z + 0.5),
 				new D(0.5, 0.5, 0.5),
 			);
@@ -12427,7 +12427,7 @@ var eae = class extends qc {
 		clone() {
 			return new e(this.x, this.y, this.z);
 		}
-		static ZQWlkvjyXED(e, t) {
+		static pNQaLwcxdxj(e, t) {
 			return { [Symbol.iterator]: () => rae(e, t) };
 		}
 	};
@@ -12562,16 +12562,16 @@ var du = class e extends O {
 				(this.dimension = 0),
 				(this.biomes = []),
 				(this.hash = ``),
-				$s.util.initPartial(e, this);
+				ec.util.initPartial(e, this);
 		}
 		static {
-			this.runtime = $s;
+			this.runtime = ec;
 		}
 		static {
 			this.typeName = `CPacketChunkData`;
 		}
 		static {
-			this.fields = $s.util.newFieldList(() => [
+			this.fields = ec.util.newFieldList(() => [
 				{ no: 1, name: `x`, kind: `scalar`, T: 17 },
 				{ no: 2, name: `z`, kind: `scalar`, T: 17 },
 				{ no: 3, name: `cells`, kind: `message`, T: hu, repeated: !0 },
@@ -12591,7 +12591,7 @@ var du = class e extends O {
 			return new e().fromJsonString(t, n);
 		}
 		static equals(t, n) {
-			return $s.util.equals(e, t, n);
+			return ec.util.equals(e, t, n);
 		}
 	},
 	hu = class e extends O {
@@ -12602,16 +12602,16 @@ var du = class e extends O {
 				(this.palette = []),
 				(this.bitArray = new Uint8Array()),
 				(this.blockRefCount = 0),
-				$s.util.initPartial(e, this);
+				ec.util.initPartial(e, this);
 		}
 		static {
-			this.runtime = $s;
+			this.runtime = ec;
 		}
 		static {
 			this.typeName = `PBCell`;
 		}
 		static {
-			this.fields = $s.util.newFieldList(() => [
+			this.fields = ec.util.newFieldList(() => [
 				{ no: 7, name: `y`, kind: `scalar`, T: 13 },
 				{ no: 2, name: `bitsPerEntry`, kind: `scalar`, T: 13 },
 				{ no: 3, name: `palette`, kind: `scalar`, T: 13, repeated: !0 },
@@ -12629,7 +12629,7 @@ var du = class e extends O {
 			return new e().fromJsonString(t, n);
 		}
 		static equals(t, n) {
-			return $s.util.equals(e, t, n);
+			return ec.util.equals(e, t, n);
 		}
 	},
 	gu = class e extends O {
@@ -12639,16 +12639,16 @@ var du = class e extends O {
 				(this.y = 0),
 				(this.z = 0),
 				(this.nbt = new Uint8Array()),
-				$s.util.initPartial(e, this);
+				ec.util.initPartial(e, this);
 		}
 		static {
-			this.runtime = $s;
+			this.runtime = ec;
 		}
 		static {
 			this.typeName = `PBTileEntity`;
 		}
 		static {
-			this.fields = $s.util.newFieldList(() => [
+			this.fields = ec.util.newFieldList(() => [
 				{ no: 1, name: `x`, kind: `scalar`, T: 17 },
 				{ no: 2, name: `y`, kind: `scalar`, T: 13 },
 				{ no: 3, name: `z`, kind: `scalar`, T: 17 },
@@ -12665,7 +12665,7 @@ var du = class e extends O {
 			return new e().fromJsonString(t, n);
 		}
 		static equals(t, n) {
-			return $s.util.equals(e, t, n);
+			return ec.util.equals(e, t, n);
 		}
 	},
 	_u = class e {
@@ -12746,7 +12746,7 @@ var du = class e extends O {
 			return this.writeToNBT(e), j.comp(e);
 		}
 		toProto() {
-			let e = Ul(this.toNBT());
+			let e = Wl(this.toNBT());
 			return new gu({ x: this.pos.x, y: this.pos.y, z: this.pos.z, nbt: e });
 		}
 	},
@@ -12769,7 +12769,7 @@ var du = class e extends O {
 			return this.pos;
 		}
 	},
-	bu = class extends ru {
+	bu = class extends iu {
 		constructor(e) {
 			super(), (this.block = e);
 		}
@@ -13038,7 +13038,7 @@ var du = class e extends O {
 			return this.name;
 		}
 	},
-	Tu = class extends qc {
+	Tu = class extends Jc {
 		static {
 			this.EMPTY_SLOT_NAMES = [
 				`empty_armor_slot_helmet`,
@@ -13449,13 +13449,13 @@ var du = class e extends O {
 		getAttributeUnlocalizedName() {
 			return this.unlocalizedName;
 		}
-		jcRSjIFvXRvfvIC() {
+		NnMOfCTEaBututK() {
 			return this.defaultValue;
 		}
-		lIqtvzGszEAzLl() {
+		QmtURsoMSdjxFb() {
 			return this.shouldWatch;
 		}
-		OCCodePEANAqJf(e) {
+		eLfWxDRVHZyDkZ(e) {
 			return (this.shouldWatch = e), this;
 		}
 		getAttribute() {
@@ -13480,21 +13480,21 @@ var du = class e extends O {
 			if (n < r) throw `Default value cannot be lower than minimum value!`;
 			if (n > i) throw `Default value cannot be bigger than maximum value!`;
 		}
-		MqBepSmDQbejqQ(e) {
+		fSmZcQkClPCzKP(e) {
 			return (this.description = e), this;
 		}
-		gwqqzUxnJQRayv() {
+		zjHynrMIhvAieD() {
 			return this.description;
 		}
-		KBvvCFxVOe(e) {
+		uJLRweqniK(e) {
 			return (e = (0, M.clamp)(e, this.minimumValue, this.maximumValue)), e;
 		}
 	},
 	Mu = class e {
 		static {
 			this.maxHealth = new ju(null, `generic.maxHealth`, 20, 0, 1024)
-				.MqBepSmDQbejqQ(`Max Health`)
-				.OCCodePEANAqJf(!0);
+				.fSmZcQkClPCzKP(`Max Health`)
+				.eLfWxDRVHZyDkZ(!0);
 		}
 		static {
 			this.followRange = new ju(
@@ -13503,7 +13503,7 @@ var du = class e extends O {
 				32,
 				0,
 				2048,
-			).MqBepSmDQbejqQ(`Follow Range`);
+			).fSmZcQkClPCzKP(`Follow Range`);
 		}
 		static {
 			this.knockbackResistance = new ju(
@@ -13512,77 +13512,77 @@ var du = class e extends O {
 				0,
 				0,
 				1,
-			).MqBepSmDQbejqQ(`Knockback Resistance`);
+			).fSmZcQkClPCzKP(`Knockback Resistance`);
 		}
 		static {
-			this.wvmJRVXmepgde = new ju(null, `generic.movementSpeed`, 0.7, 0, 1024)
-				.MqBepSmDQbejqQ(`Movement Speed`)
-				.OCCodePEANAqJf(!0);
+			this.WqXjPNwiTplFZ = new ju(null, `generic.movementSpeed`, 0.7, 0, 1024)
+				.fSmZcQkClPCzKP(`Movement Speed`)
+				.eLfWxDRVHZyDkZ(!0);
 		}
 		static {
 			this.attackDamage = new ju(null, `generic.attackDamage`, 2, 0, 2048);
 		}
-		static UyUYUaEFkyfYpPPddYqxhTojxI(t) {
+		static TvRFECdDJeZSkIJXXtfptnWzPS(t) {
 			let n = [];
-			for (let r of t.ZHqOQJYADXJAutVO())
-				n.push(e.wbGWksLKXfUjNpkgKTDjQhravgs(r));
+			for (let r of t.YyVmNpUSgHMLEpFo())
+				n.push(e.aCykWPsVHjcmTosqCpGrBCJXOLw(r));
 			return j.list(j.comp(n));
 		}
-		static wbGWksLKXfUjNpkgKTDjQhravgs(t) {
+		static aCykWPsVHjcmTosqCpGrBCJXOLw(t) {
 			let n = {},
 				r = t.getAttribute();
 			(n.Name = j.string(r.getAttributeUnlocalizedName())),
-				(n.Base = j.double(t.jpMJboCdbFzX()));
-			let i = t.WzFeJPRNReywQ();
+				(n.Base = j.double(t.MMbUeEzIVWkE()));
+			let i = t.liEyXqmtXJjFr();
 			if (i != null && i.length > 0) {
 				let t = [];
-				for (let n of i) n.isSaved && t.push(e.sCPMxbWCsGAmHPfRGiSMNsdjtDE(n));
+				for (let n of i) n.isSaved && t.push(e.hdVYshavqSkGRlAeTrfQOXCMMbX(n));
 				n.Modifiers = j.list(j.comp(t));
 			}
 			return n;
 		}
-		static sCPMxbWCsGAmHPfRGiSMNsdjtDE(e) {
+		static hdVYshavqSkGRlAeTrfQOXCMMbX(e) {
 			let t = {};
 			return (
 				(t.Name = j.string(e.getName())),
-				(t.Amount = j.double(e.uGrrguAki())),
-				(t.Operation = j.int(e.FZKnzbITyGxj())),
+				(t.Amount = j.double(e.iVgNxLzLe())),
+				(t.Operation = j.int(e.PqYfKjbADSMR())),
 				(t.UUID = j.string(e.getID())),
 				t
 			);
 		}
-		static VOYsMhsBliQBj(t, n) {
+		static FMMonnvOtsmGK(t, n) {
 			for (let r = 0; r < n.length; ++r) {
 				let i = n[r],
 					a = i.Name.replace(`${Ne}:`, ``),
-					o = t.SrVxBjiWcuJUnDCwUuWojakZsa(a);
+					o = t.bpLDNJjusCqIJGnwNgGaWKfPKh(a);
 				o == null
 					? w.info(`Ignoring unknown attribute '${a}'`)
-					: e.EPVcPOuWrHGUGPozkVuqnXsMqQAfsZyPt(o, i);
+					: e.qCvVFLezexhnSAcTMCYxoJcCNQEZkAHLT(o, i);
 			}
 		}
-		static EPVcPOuWrHGUGPozkVuqnXsMqQAfsZyPt(t, n) {
+		static qCvVFLezexhnSAcTMCYxoJcCNQEZkAHLT(t, n) {
 			if ((t.setBaseValue(n.Base), n.Modifiers)) {
 				let r = n.Modifiers;
 				for (let n = 0; n < r.length; ++n) {
-					let i = e.EMyNItgGWRMUYFhpWXUolNUuYGwS(r[n]);
+					let i = e.LmGiyYhlohCxwudxzjADTJVAZtUp(r[n]);
 					if (i != null) {
-						let e = t.WuVqhHvQfcJ(i.getID());
+						let e = t.VXUkQMxarAs(i.getID());
 						e != null && t.removeModifier(e.getID()), t.applyModifier(i);
 					}
 				}
 			}
 		}
-		static EMyNItgGWRMUYFhpWXUolNUuYGwS(e) {
+		static LmGiyYhlohCxwudxzjADTJVAZtUp(e) {
 			let t = e.UUID;
 			try {
-				return new Yl(t, e.Name, e.Amount, e.Operation);
+				return new Xl(t, e.Name, e.Amount, e.Operation);
 			} catch (e) {
 				return w.warn(`Unable to create attribute: ` + e), null;
 			}
 		}
 	},
-	Nu = class extends qc {
+	Nu = class extends Jc {
 		constructor(e, t) {
 			super(e),
 				(this.material = t),
@@ -13625,7 +13625,7 @@ var du = class e extends O {
 			return 72e3;
 		}
 		getItemUseAction(e) {
-			return Uc.BLOCK;
+			return Wc.BLOCK;
 		}
 		getItemEnchantability() {
 			return this.material.getEnchantability();
@@ -13635,7 +13635,7 @@ var du = class e extends O {
 			return (
 				e.set(
 					Mu.attackDamage.getAttributeUnlocalizedName(),
-					new Yl(
+					new Xl(
 						this.itemModifierUUID,
 						`Weapon modifier`,
 						this.attackDamage,
@@ -13695,7 +13695,7 @@ var du = class e extends O {
 			return this.enchantability;
 		}
 	},
-	Fu = class extends qc {
+	Fu = class extends Jc {
 		constructor(e, t, n, r) {
 			super(e),
 				(this.effectiveBlocks = new Set()),
@@ -13731,7 +13731,7 @@ var du = class e extends O {
 			return (
 				e.set(
 					Mu.attackDamage.getAttributeUnlocalizedName(),
-					new Yl(
+					new Xl(
 						this.itemModifierUUID,
 						`Tool modifier`,
 						this.damageVsEntity,
@@ -14056,7 +14056,7 @@ var pae = class extends Su {
 		static {
 			this.fields = k.util.newFieldList(() => [
 				{ no: 1, name: `slot`, kind: `enum`, T: k.getEnumType(Vu) },
-				{ no: 2, name: `item`, kind: `message`, T: nu },
+				{ no: 2, name: `item`, kind: `message`, T: ru },
 			]);
 		}
 		static fromBinary(t, n) {
@@ -14157,7 +14157,7 @@ var Hu = class e extends O {
 			return k.util.equals(e, t, n);
 		}
 	},
-	vae = class extends iu {
+	vae = class extends au {
 		constructor(e, t, n = 0) {
 			super(e), (this.drops = t), (this.dropExp = n);
 		}
@@ -14174,7 +14174,7 @@ var Hu = class e extends O {
 		getDamageSrc() {
 			return this.damageSrc;
 		}
-		RdoeBeHDy() {
+		mlNyOrpXL() {
 			return this.damage;
 		}
 		isLivingDamageSrc() {
@@ -14255,7 +14255,7 @@ var Hu = class e extends O {
 					((this.field_94552_d = !0),
 					(this.field_152775_d = this.fighter.ticksExisted),
 					(this.field_152776_e = this.field_152775_d),
-					this.fighter.OVenPGbkneifHBu());
+					this.fighter.aSDMpEssCUCnXME());
 		}
 		getDeathMessage() {
 			if (this.combatEntries.length == 0)
@@ -14372,7 +14372,7 @@ var Hu = class e extends O {
 				(this.field_94553_e = !1),
 					(this.field_94552_d = !1),
 					(this.field_152776_e = this.fighter.ticksExisted),
-					e && this.fighter.qAbhmRwjbmBmX(),
+					e && this.fighter.KADjFXVGoBhra(),
 					(this.combatEntries.length = 0);
 			}
 		}
@@ -14510,7 +14510,7 @@ function Ju(e, t, n, r, i, a) {
 	return i ? h : null;
 }
 function Yu(e, t, n, r = !1) {
-	let i = e.keyepiqii();
+	let i = e.EtDIypHvm();
 	return Ju(i, i.clone().add(e.getLook().multiplyScalar(n)), r, !1, !1, t);
 }
 var Xu = 0.001;
@@ -14648,7 +14648,7 @@ function id(e, t, n, r, i) {
 	);
 }
 function ad(e, t, n, r) {
-	return id(e, t, n, r, new Dn(new D(), new D()));
+	return id(e, t, n, r, new zn(new D(), new D()));
 }
 function od(e, t, n, r) {
 	return (
@@ -14668,22 +14668,22 @@ var sd = class e {
 				(this.objectType = e),
 				(this.watched = !0);
 		}
-		xVwNiJhwcaiUbl() {
+		lzyvFdbkHugVKX() {
 			return this.dataValueId;
 		}
-		hVldukuNd(e) {
+		CmisiOnaQ(e) {
 			this.watchedObject = e;
 		}
 		getObject() {
 			return this.watchedObject;
 		}
-		aSkHJdHKrJSjs() {
+		sxtBXCrNgRlZK() {
 			return this.objectType;
 		}
-		FwSieFYsW() {
+		DjAbAkyij() {
 			return this.watched;
 		}
-		ikkirrnfzD(e) {
+		JAnaVmPOJf(e) {
 			this.watched = e;
 		}
 		static fromProto(t) {
@@ -14738,29 +14738,29 @@ var sd = class e {
 				this.watchedObjects.set(e, n), (this.isBlank = !1);
 			}
 		}
-		TTHWSmBqYcCaMYYQcdh(e, t) {
+		uRfpMNpwnDRQkfQPhTy(e, t) {
 			let n = new sd(t, e, null);
 			this.watchedObjects.set(e, n), (this.isBlank = !1);
 		}
 		getWatchableObjectByte(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
-		nAhrpextNRLhNwFjlxuwGrs(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+		hbIEBHvsnIGdDMmJaQbzWLC(e) {
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
-		PRJAAmqQXWgTDHlJKXsGG(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+		ESVSssXWBOvZrbDDgHIcW(e) {
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
 		getWatchableObjectFloat(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
-		FybCrOukMMzFLhurtaPVxkqJ(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+		FkGxWtYPMUjeqWTEKWOyLqPV(e) {
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
-		rlMMcBeXtLCOcQDHzWWxZiiOTyd(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+		rLqSIpGdnwzlCnSXoMszwuLApkn(e) {
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
-		IaOrnOnAnBmsvsTH(e) {
+		veNRJQttAHwyrOnO(e) {
 			let t;
 			try {
 				t = this.watchedObjects.get(e);
@@ -14769,45 +14769,45 @@ var sd = class e {
 			}
 			return t;
 		}
-		xjAYyifuHuFfPQFyNMdhYwqnOgV(e) {
-			return this.IaOrnOnAnBmsvsTH(e).getObject();
+		yPmPBdqGnOCAeowKcGJPxwSEReg(e) {
+			return this.veNRJQttAHwyrOnO(e).getObject();
 		}
 		updateObject(e, t) {
-			let n = this.IaOrnOnAnBmsvsTH(e);
+			let n = this.veNRJQttAHwyrOnO(e);
 			M.default.isEqual(t, n.getObject()) ||
-				(n.hVldukuNd(t),
-				this.owner.vtpFnEQBeCqDbwKAgbh(e),
-				n.ikkirrnfzD(!0),
+				(n.CmisiOnaQ(t),
+				this.owner.GIhVbnXPTkcLbViVnWC(e),
+				n.JAnaVmPOJf(!0),
 				(this.objectChanged = !0));
 		}
-		UYAUUjOjpCCQULNA(e) {
-			(this.IaOrnOnAnBmsvsTH(e).watched = !0), (this.objectChanged = !0);
+		DtKSmILYhYkFVVax(e) {
+			(this.veNRJQttAHwyrOnO(e).watched = !0), (this.objectChanged = !0);
 		}
-		tdBlOwEkdNkXsHox() {
+		VvxolCRcaTcerOSK() {
 			return this.objectChanged;
 		}
-		syNaqfirqS() {
+		TGAGccLQJn() {
 			let e;
 			if (this.objectChanged)
 				for (let t of this.watchedObjects.values())
-					t.FwSieFYsW() && (t.ikkirrnfzD(!1), (e ??= []), e.push(t));
+					t.DjAbAkyij() && (t.JAnaVmPOJf(!1), (e ??= []), e.push(t));
 			return (this.objectChanged = !1), e;
 		}
-		eOGVOYeVxFNoV() {
+		tJdcdOPNhWGZh() {
 			let e;
 			for (let t of this.watchedObjects.values()) (e ??= []), e.push(t);
 			return e;
 		}
-		rvemoSCKFAdfvaJnxpMszrFhgHMp(e) {
+		qaLfJRJxnyagROlEsroXoDwRLSte(e) {
 			for (let t of e) {
-				let e = this.watchedObjects.get(t.xVwNiJhwcaiUbl());
+				let e = this.watchedObjects.get(t.lzyvFdbkHugVKX());
 				e != null &&
-					(e.hVldukuNd(t.getObject()),
-					this.owner.vtpFnEQBeCqDbwKAgbh(t.xVwNiJhwcaiUbl()));
+					(e.CmisiOnaQ(t.getObject()),
+					this.owner.GIhVbnXPTkcLbViVnWC(t.lzyvFdbkHugVKX()));
 			}
 			this.objectChanged = !0;
 		}
-		MWOfxKnWtR() {
+		iPkysAFiTJ() {
 			return this.isBlank;
 		}
 	},
@@ -14931,7 +14931,7 @@ var sd = class e {
 		static {
 			this.uuidCounter = 0;
 		}
-		static OUziOdErocMH() {
+		static axrMNPzdrUDU() {
 			return `${Date.now().toString(36)}-${(e.uuidCounter++).toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
 		}
 		static {
@@ -14947,13 +14947,13 @@ var sd = class e {
 			this.MAX_FIRE_TICKS = 2e3;
 		}
 		constructor(t, n) {
-			(this._queryBox = new Dn(new D(), new D())),
+			(this._queryBox = new zn(new D(), new D())),
 				(this._moveDelta = new D()),
 				(this._moveSaved = new D()),
 				(this._movePrev = new D()),
 				(this._moveDeltaPos = new D()),
 				(this.id = e.nextEntityID++),
-				(this.uuid = e.OUziOdErocMH()),
+				(this.uuid = e.axrMNPzdrUDU()),
 				(this.pos = new D()),
 				(this.prevPos = new D()),
 				(this.serverPos = new D()),
@@ -14966,7 +14966,7 @@ var sd = class e {
 				(this.prevPitch = 0),
 				(this.ticksExisted = 0),
 				(this.dead = !1),
-				(this.boundingBox = new Dn(new D(), new D())),
+				(this.boundingBox = new zn(new D(), new D())),
 				(this.fire = 0),
 				(this.fireResistance = 1),
 				(this.onGround = !1),
@@ -14998,7 +14998,7 @@ var sd = class e {
 				this.dataWatcher.addObject(4, 0),
 				this.entityInit();
 		}
-		YMVYEqiKHVMWW() {
+		YKrYmfeqgGtCV() {
 			this.setDead();
 		}
 		getDisplayName() {
@@ -15010,23 +15010,23 @@ var sd = class e {
 		isInWater() {
 			return this.inWater;
 		}
-		DFpSmgaT() {
+		umUkvsbE() {
 			return this.inLava;
 		}
-		oTYLjJUI() {
-			return this.PffBqsp(4);
+		vCMtQJLC() {
+			return this.aLZoGYM(4);
 		}
-		FXmVpMMiX(e) {
+		WqniMkqPN(e) {
 			this.setFlag(4, e);
 		}
 		isUsingOffHand() {
-			return this.PffBqsp(6);
+			return this.aLZoGYM(6);
 		}
 		setUsingOffHand(e) {
 			this.setFlag(6, e);
 		}
 		isCombatTagged() {
-			return this.PffBqsp(2);
+			return this.aLZoGYM(2);
 		}
 		setCombatTagFlag(e) {
 			this.setFlag(2, e);
@@ -15035,7 +15035,7 @@ var sd = class e {
 		getDataWatcher() {
 			return this.dataWatcher;
 		}
-		PffBqsp(e) {
+		aLZoGYM(e) {
 			return (this.dataWatcher.getWatchableObjectByte(0) & (1 << e)) != 0;
 		}
 		setFlag(e, t) {
@@ -15045,25 +15045,25 @@ var sd = class e {
 				: this.dataWatcher.updateObject(0, n & ~(1 << e));
 		}
 		getCustomNameTag() {
-			return this.dataWatcher.FybCrOukMMzFLhurtaPVxkqJ(2);
+			return this.dataWatcher.FkGxWtYPMUjeqWTEKWOyLqPV(2);
 		}
-		SjcGrNUiEuxlKWXY(e) {
+		huoraPiPVSdgObeX(e) {
 			this.dataWatcher.updateObject(2, e);
 		}
-		LwaaScoVPOfNcIxbROJjUc() {
+		kNEEZzyoPpvJTVIusbTKUY() {
 			return this.dataWatcher.getWatchableObjectByte(3) === 1;
 		}
-		tilOZIxHPydkpJIOYACFbV(e) {
+		AYQSTdCYxbWOuDfZplbYkv(e) {
 			this.dataWatcher.updateObject(3, +!!e);
 		}
-		vtpFnEQBeCqDbwKAgbh(e) {}
+		GIhVbnXPTkcLbViVnWC(e) {}
 		equals(t) {
 			return t instanceof e ? t.id === this.id : !1;
 		}
 		getEntityBoundingBox() {
 			return this.boundingBox;
 		}
-		RuhVNjdJRqpLnvkaOg() {
+		zcMaeweHMGGCpwnCJM() {
 			return this.yaw;
 		}
 		setSize(e, t) {
@@ -15072,9 +15072,9 @@ var sd = class e {
 			let n = this.getEntityBoundingBox(),
 				r = n.min,
 				i = n.min.clone().add(new D(e, t, e));
-			this.fdoEJMxkLwVrmKMLCXnl(new Dn(r, i));
+			this.LidPZOeiRLXVSRkHxivq(new zn(r, i));
 		}
-		bcACWCwQcAw(e, t, n) {
+		jLfIPmwobGc(e, t, n) {
 			this.motion.set(e, t, n);
 		}
 		setPositionAndUpdate(e, t, n) {
@@ -15087,7 +15087,7 @@ var sd = class e {
 			let r = this.width / 2,
 				i = new D(this.pos.x - r, this.pos.y, this.pos.z - r),
 				a = new D(this.pos.x + r, this.pos.y + this.height, this.pos.z + r);
-			this.fdoEJMxkLwVrmKMLCXnl(new Dn(i, a));
+			this.LidPZOeiRLXVSRkHxivq(new zn(i, a));
 		}
 		setPositionAndRotation(e, t, n, r, i) {
 			this.prevPos.set(e, t, n),
@@ -15097,13 +15097,13 @@ var sd = class e {
 				(this.prevYaw = r),
 				(this.prevPitch = i),
 				this.setPosition(this.pos),
-				this.sEEQrSdOdHv(this.yaw, this.pitch);
+				this.PLGSjZBexRx(this.yaw, this.pitch);
 		}
 		static {
 			this.positionOffset = new D(-0.03125, 0, -0.03125);
 		}
 		setPositionAndRotation2(t, n, r, i, a, o, s = !1) {
-			this.setPosition(t, n, r), this.sEEQrSdOdHv(i, a);
+			this.setPosition(t, n, r), this.PLGSjZBexRx(i, a);
 			let c = this.world.getCollidingBoundingBoxes(
 				this,
 				this.getEntityBoundingBox().clone().expandByVector(e.positionOffset),
@@ -15114,7 +15114,7 @@ var sd = class e {
 				(n += e - this.getEntityBoundingBox().min.y), this.setPosition(t, n, r);
 			}
 		}
-		sEEQrSdOdHv(e, t) {
+		PLGSjZBexRx(e, t) {
 			(this.yaw = e), (this.pitch = t);
 		}
 		setLocationAndAngles(e, t, n, r = 0, i = 0) {
@@ -15123,10 +15123,10 @@ var sd = class e {
 				(this.pitch = i),
 				this.setPosition(new D(e, t, n));
 		}
-		qHjYREjCag(e) {
+		NumNbEkVVq(e) {
 			return this.getEntityBoundingBox().clone().translate(e);
 		}
-		gMmAAiFXnhVSOmc(e, t, n) {
+		jWpqHKSQOxkZRin(e, t, n) {
 			let r = this.getEntityBoundingBox();
 			return (
 				this._queryBox.min.set(r.min.x + e, r.min.y + t, r.min.z + n),
@@ -15134,10 +15134,10 @@ var sd = class e {
 				this._queryBox
 			);
 		}
-		fdoEJMxkLwVrmKMLCXnl(e) {
+		LidPZOeiRLXVSRkHxivq(e) {
 			this.boundingBox = e;
 		}
-		wLxfcviBBPMoqVVBW() {
+		flhNVznRDTiLGVamC() {
 			(this.pos.x = (this.boundingBox.min.x + this.boundingBox.max.x) / 2),
 				(this.pos.y = this.boundingBox.min.y),
 				(this.pos.z = (this.boundingBox.min.z + this.boundingBox.max.z) / 2);
@@ -15149,12 +15149,12 @@ var sd = class e {
 			return (performance.now() - this.lastUpdate) / 50;
 		}
 		update() {
-			this.WhajiAREZhCkwL(), (this.lastUpdate = performance.now());
+			this.gZewKXUubQTwhV(), (this.lastUpdate = performance.now());
 		}
 		kill() {
 			this.setDead();
 		}
-		gksrzJROCYCWbqcESabA() {
+		aitOoizjMhxPOgnzAVdl() {
 			if (this.world != null) {
 				for (
 					;
@@ -15170,13 +15170,13 @@ var sd = class e {
 				(this.motion.x = this.motion.y = this.motion.z = 0), (this.pitch = 0);
 			}
 		}
-		FKwFBUqTCSmzdyxMGN() {
+		HafxbmUdTYrXKmpNvn() {
 			return 0;
 		}
-		rZLllpzt(e) {
+		RGPfNtsJ(e) {
 			this.world = e;
 		}
-		nUsIYNELsvbJPfMWM(e) {
+		vCcmXmxPfYLUUfynz(e) {
 			if (this.dead || this.world.isClient) return;
 			let t = this.world.getServer(),
 				n = this.world.getConfigurationManager(),
@@ -15191,13 +15191,13 @@ var sd = class e {
 				i.resetUpdateEntityTick(),
 				a.resetUpdateEntityTick());
 		}
-		IyptdvVCiooxlrE(e) {
+		NXMTBtGBHIoeTQN(e) {
 			let t = {};
 			e.writeToNBT(t),
 				this.readFromNBT(t),
 				(this.timeUntilPortal = e.timeUntilPortal);
 		}
-		WhajiAREZhCkwL() {
+		gZewKXUubQTwhV() {
 			if (
 				(this.ridingEntity != null &&
 					this.ridingEntity.dead &&
@@ -15208,19 +15208,19 @@ var sd = class e {
 				(this.inLava = !1),
 				this.world.isServer)
 			) {
-				let e = this.FKwFBUqTCSmzdyxMGN();
+				let e = this.HafxbmUdTYrXKmpNvn();
 				this.inPortal
 					? (this.ridingEntity == null &&
 							this.portalCounter++ >= e &&
 							((this.portalCounter = e),
-							(this.timeUntilPortal = this.SRUDPDifdjltrUslL()),
-							this.nUsIYNELsvbJPfMWM(this.getPortalDestinationDimension())),
+							(this.timeUntilPortal = this.mKPxGSNMCZZbtUkBW()),
+							this.vCcmXmxPfYLUUfynz(this.getPortalDestinationDimension())),
 						(this.inPortal = !1))
 					: (this.portalCounter > 0 && (this.portalCounter -= 4),
 						this.portalCounter < 0 && (this.portalCounter = 0)),
 					this.timeUntilPortal > 0 && --this.timeUntilPortal;
 			}
-			this.JMRkiekrhfXhWBPlGkz(),
+			this.TefuQdvOuuDtaMXfckV(),
 				this.world.isClient ||
 					(this.fire > 0 &&
 						(this.immuneToFire
@@ -15229,13 +15229,13 @@ var sd = class e {
 								this.fire--))),
 				this.inLava &&
 					((this.fallDistance *= 0.5),
-					this.world.isServer && this.gjccgeamGdcMECrNE()),
+					this.world.isServer && this.gTXJWgZxNyyXTlgzr()),
 				this.pos.y < -64 && this.kill();
 		}
 		setCurrentItemOrArmor(e, t) {}
 		isBurning() {
 			let e = this.world != null && this.world.isClient;
-			return this.fire > 0 || (e && this.PffBqsp(0));
+			return this.fire > 0 || (e && this.aLZoGYM(0));
 		}
 		getInventory() {
 			return null;
@@ -15253,7 +15253,7 @@ var sd = class e {
 				e.pitch && (this.pitch = e.pitch),
 				(this.onGround = e.onGround == 1);
 		}
-		irzgaQHbqKpA(e, t) {
+		vGYGjfTzgRmi(e, t) {
 			let n,
 				r = -this.stepHeight;
 			for (
@@ -15261,7 +15261,7 @@ var sd = class e {
 				t.x != 0 &&
 				this.world.getCollidingBoundingBoxes(
 					this,
-					this.gMmAAiFXnhVSOmc(t.x, r, 0),
+					this.jWpqHKSQOxkZRin(t.x, r, 0),
 				).length == 0;
 				e.x = t.x
 			)
@@ -15271,7 +15271,7 @@ var sd = class e {
 				t.z != 0 &&
 				this.world.getCollidingBoundingBoxes(
 					this,
-					this.gMmAAiFXnhVSOmc(0, r, t.z),
+					this.jWpqHKSQOxkZRin(0, r, t.z),
 				).length == 0;
 				e.z = t.z
 			)
@@ -15282,7 +15282,7 @@ var sd = class e {
 				t.z != 0 &&
 				this.world.getCollidingBoundingBoxes(
 					this,
-					this.gMmAAiFXnhVSOmc(t.x, r, t.z),
+					this.jWpqHKSQOxkZRin(t.x, r, t.z),
 				).length == 0;
 				e.z = t.z
 			)
@@ -15290,10 +15290,10 @@ var sd = class e {
 					(e.x = t.x),
 					t.z < n && t.z >= -n ? (t.z = 0) : t.z > 0 ? (t.z -= n) : (t.z += n);
 		}
-		wvmzsvHqzX(e, t, n) {
+		xNmIklsEsy(e, t, n) {
 			let r = n.clone(),
 				i = this.getEntityBoundingBox();
-			this.fdoEJMxkLwVrmKMLCXnl(e), (n.y = this.stepHeight);
+			this.LidPZOeiRLXVSRkHxivq(e), (n.y = this.stepHeight);
 			let a = this.world.getCollidingBoundingBoxes(
 					this,
 					id(this.getEntityBoundingBox(), t.x, n.y, t.z, this._queryBox),
@@ -15320,18 +15320,18 @@ var sd = class e {
 			for (let e of a) m = $u(e, d, m);
 			od(d, 0, 0, m),
 				l * l + u * u > p * p + m * m
-					? ((n.x = l), (n.z = u), (n.y = -c), this.fdoEJMxkLwVrmKMLCXnl(o))
-					: ((n.x = p), (n.z = m), (n.y = -f), this.fdoEJMxkLwVrmKMLCXnl(d));
+					? ((n.x = l), (n.z = u), (n.y = -c), this.LidPZOeiRLXVSRkHxivq(o))
+					: ((n.x = p), (n.z = m), (n.y = -f), this.LidPZOeiRLXVSRkHxivq(d));
 			for (let e of a) n.y = Qu(e, this.getEntityBoundingBox(), n.y);
 			let h = this.getEntityBoundingBox().clone();
 			return (
 				od(h, 0, n.y, 0),
-				this.fdoEJMxkLwVrmKMLCXnl(h),
+				this.LidPZOeiRLXVSRkHxivq(h),
 				r.x * r.x + r.z * r.z >= n.x * n.x + n.z * n.z
 					? ((n.x = r.x),
 						(n.y = r.y),
 						(n.z = r.z),
-						this.fdoEJMxkLwVrmKMLCXnl(i),
+						this.LidPZOeiRLXVSRkHxivq(i),
 						!1)
 					: !0
 			);
@@ -15343,9 +15343,9 @@ var sd = class e {
 			this.waterOffsetv = new D(0, -0.4, 0);
 		}
 		static {
-			this.waterScratchBox = new Dn();
+			this.waterScratchBox = new zn();
 		}
-		JMRkiekrhfXhWBPlGkz() {
+		TefuQdvOuuDtaMXfckV() {
 			return (
 				this.world &&
 				this.world.handleMaterialAcceleration(
@@ -15356,7 +15356,7 @@ var sd = class e {
 					L.water,
 					this,
 				)
-					? (this.inWater || this.qssdLuYWopM(),
+					? (this.inWater || this.KceRkBfxxDm(),
 						(this.fallDistance = 0),
 						(this.inWater = !0),
 						(this.fire = 0))
@@ -15380,10 +15380,10 @@ var sd = class e {
 				: e < 0 && (this.fallDistance -= e);
 		}
 		handleStatusUpdate(e) {}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !1;
 		}
-		arOSSFaB() {
+		OTvePONW() {
 			return this.dataWatcher.getWatchableObjectByte(4) == 1;
 		}
 		isOnLadder() {
@@ -15392,7 +15392,7 @@ var sd = class e {
 			let n = this.world.getBlockState(t).block;
 			return n === U.ladder || n === U.vine || n === U.iron_ladder;
 		}
-		wGwaJzUzJypxij() {
+		CbbPuEHVIKzRcm() {
 			let t = e.groundScratchPos;
 			return (
 				t.set(this.pos.x, this.getEntityBoundingBox().min.y, this.pos.z),
@@ -15402,16 +15402,16 @@ var sd = class e {
 		canTriggerWalking() {
 			return !0;
 		}
-		LOOYqJGeSrSJfNvdMKImdPNB(e, t, n) {
-			return this.GIPqNmxqlCziGQDJaqPDs(this.gMmAAiFXnhVSOmc(e, t, n));
+		bhAmWmMSFiBpUAmhqEKSuNlg(e, t, n) {
+			return this.fYXOrIcvyCZufcxDyCqJU(this.jWpqHKSQOxkZRin(e, t, n));
 		}
-		GIPqNmxqlCziGQDJaqPDs(e) {
+		fYXOrIcvyCZufcxDyCqJU(e) {
 			return (
 				this.world.getCollidingBoundingBoxes(this, e).length == 0 &&
 				!this.world.isAnyLiquid(e)
 			);
 		}
-		QPCEzjPwol(e, t, n) {
+		lLLcUksjiD(e, t, n) {
 			let r = e * e + t * t;
 			if ((isFinite(n) || (n = 0), r >= 1e-4)) {
 				(r = Math.sqrt(r)), r < 1 && (r = 1), (r = n / r), (e *= r), (t *= r);
@@ -15443,14 +15443,14 @@ var sd = class e {
 					(this.motion.z = Math.max(-32, Math.min(32, this.motion.z)))),
 				this.noPhysics)
 			) {
-				this.fdoEJMxkLwVrmKMLCXnl(
+				this.LidPZOeiRLXVSRkHxivq(
 					this.getEntityBoundingBox().translate(this.motion),
 				),
-					this.wLxfcviBBPMoqVVBW();
+					this.flhNVznRDTiLGVamC();
 				return;
 			}
 			this instanceof dm &&
-				this.BkhuVWnOKZgfHEgskrNXEjsjl() &&
+				this.XSkUSXnQnfONSpUtCzijgwjyB() &&
 				this.ejectFromSolidBlocks();
 			let i = this._moveDelta.set(t, n, r),
 				a = this._movePrev.copy(this.pos);
@@ -15466,7 +15466,7 @@ var sd = class e {
 					((this.inCloud = !1), (i.x *= ud), (i.y *= ud), (i.z *= ud));
 			let o = this._moveSaved.copy(i),
 				s = this.onGround && this.sneak;
-			s && this.irzgaQHbqKpA(o, i);
+			s && this.vGYGjfTzgRmi(o, i);
 			let c = this.getEntityBoundingBox(),
 				l =
 					i.x === 0 && i.y === 0 && i.z === 0
@@ -15477,7 +15477,7 @@ var sd = class e {
 							);
 			for (let e of l) i.y = Qu(e, c, i.y);
 			let u = c.clone();
-			od(u, 0, i.y, 0), this.fdoEJMxkLwVrmKMLCXnl(u);
+			od(u, 0, i.y, 0), this.LidPZOeiRLXVSRkHxivq(u);
 			let d = this.onGround || (o.y != i.y && o.y < 0);
 			for (let e of l) i.x = Zu(e, u, i.x);
 			od(u, i.x, 0, 0);
@@ -15487,8 +15487,8 @@ var sd = class e {
 			this.stepHeight > 0 &&
 				f &&
 				(o.x != i.x || o.z != i.z) &&
-				this.wvmzsvHqzX(c, o, i),
-				this.wLxfcviBBPMoqVVBW(),
+				this.xNmIklsEsy(c, o, i),
+				this.flhNVznRDTiLGVamC(),
 				(this.isCollidedHorizontally = i.x != o.x || i.z != o.z),
 				(this.isCollidedVertically = i.y != o.y),
 				(this.onGround = this.isCollidedVertically && o.y < 0),
@@ -15554,12 +15554,12 @@ var sd = class e {
 								this.onFootstep(p)));
 				}
 			}
-			this.NoBQHPLuoTaXtgbMi();
+			this.PieYSIPvgaAHAumKB();
 			let h = this.inWater;
 			this.world.isFlammableWithin(
 				this.getEntityBoundingBox().clone().expandByVector(e.waterPadding),
 			)
-				? (this.tPMlSyqgmsgoJP(1),
+				? (this.gdupNLwZpOaSlb(1),
 					h ||
 						(++this.fire,
 						this.fire == 0
@@ -15578,7 +15578,7 @@ var sd = class e {
 		playSound(e, t, n) {
 			this.world.playSoundAtEntity(this, e, t, n);
 		}
-		meaOkzffTNweqtZRTgDf(e) {
+		mBsntCrHdHeoNVsLvMar(e) {
 			let t = 0.8;
 			if (
 				e.riddenByEntity !== this &&
@@ -15610,14 +15610,14 @@ var sd = class e {
 				(this.motion.z += n),
 				(this.isAirborne = !0);
 		}
-		tPMlSyqgmsgoJP(e) {
+		gdupNLwZpOaSlb(e) {
 			this.immuneToFire || this.attackEntityFrom(pm.IN_FIRE, e);
 		}
 		setFire(e) {
 			let t = e * 20;
 			this.fire < t && (this.fire = t);
 		}
-		ZhinKaxEBKaDRwlYfNm() {}
+		mCXPZNLqAIjiodbwjmq() {}
 		static boxTouchesWeb(t, n) {
 			let r = Math.floor(n.min.x + 0.001),
 				i = Math.floor(n.min.y + 0.001),
@@ -15636,7 +15636,7 @@ var sd = class e {
 							return !0;
 			return !1;
 		}
-		NoBQHPLuoTaXtgbMi() {
+		PieYSIPvgaAHAumKB() {
 			let t = this.getEntityBoundingBox(),
 				n = Math.floor(t.min.x + 0.001),
 				r = Math.floor(t.min.y + 0.001),
@@ -15655,12 +15655,12 @@ var sd = class e {
 							i.onEntityCollidedWithBlock(this.world, new F(t, n, r), this);
 					}
 		}
-		MnKNwpeXcHTzTlMd(e) {
+		APhMAfBpjcGnfIaC(e) {
 			let t = this.world.getBlockState(e),
 				n = this.world.getBlockState(e.up());
 			return !t.getBlock().isFullCube(t) && !n.getBlock().isFullCube(n);
 		}
-		BkhuVWnOKZgfHEgskrNXEjsjl() {
+		XSkUSXnQnfONSpUtCzijgwjyB() {
 			let e = new F(-(2 ** 53 - 1), -(2 ** 53 - 1), -(2 ** 53 - 1));
 			for (let t = 0; t < 8; ++t) {
 				let n = Math.floor(
@@ -15680,7 +15680,7 @@ var sd = class e {
 			}
 			return !1;
 		}
-		faXvwIktCRNeHoyGss(e) {
+		UcRChnrZkyarQIYKrI(e) {
 			let t = this.pos.y + this.getEyeHeight(),
 				n = new F(this.pos.x, t, this.pos.z);
 			return this.world.getBlockState(n).getBlock().type == `liquid`;
@@ -15725,8 +15725,8 @@ var sd = class e {
 						i.clone().expandByScalar(-n),
 					).length === 0
 				) {
-					this.fdoEJMxkLwVrmKMLCXnl(i),
-						this.wLxfcviBBPMoqVVBW(),
+					this.LidPZOeiRLXVSRkHxivq(i),
+						this.flhNVznRDTiLGVamC(),
 						(this.motion.x = 0),
 						(this.motion.z = 0);
 					return;
@@ -15736,19 +15736,19 @@ var sd = class e {
 		static {
 			this.EJECT_PROBE_SHRINK = 0.001;
 		}
-		HwbymBIxwEaQBoF(e, t, n) {
+		wxfVJHNTsiTvGiq(e, t, n) {
 			let r = new F(e, t, n),
 				i = e - r.x,
 				a = n - r.z;
-			if (!this.MnKNwpeXcHTzTlMd(r)) {
+			if (!this.APhMAfBpjcGnfIaC(r)) {
 				let e = -1,
 					t = 9999;
-				this.MnKNwpeXcHTzTlMd(r.west()) && i < t && ((t = i), (e = 0)),
-					this.MnKNwpeXcHTzTlMd(r.east()) &&
+				this.APhMAfBpjcGnfIaC(r.west()) && i < t && ((t = i), (e = 0)),
+					this.APhMAfBpjcGnfIaC(r.east()) &&
 						1 - i < t &&
 						((t = 1 - i), (e = 1)),
-					this.MnKNwpeXcHTzTlMd(r.north()) && a < t && ((t = a), (e = 4)),
-					this.MnKNwpeXcHTzTlMd(r.south()) &&
+					this.APhMAfBpjcGnfIaC(r.north()) && a < t && ((t = a), (e = 4)),
+					this.APhMAfBpjcGnfIaC(r.south()) &&
 						1 - a < t &&
 						((t = 1 - a), (e = 5));
 				let n = 0.1;
@@ -15774,14 +15774,14 @@ var sd = class e {
 		canCommandSenderUseCommand(e, t) {
 			return !0;
 		}
-		keyepiqii() {
+		EtDIypHvm() {
 			let e = this.pos.clone();
 			return (e.y += this.getEyeHeight()), e;
 		}
-		SqtcLITgunhOoEMhr() {
+		mwNpOJMcLbseNJehf() {
 			return !0;
 		}
-		aiXREcYawmY(e) {
+		bBIFqXxgeSd(e) {
 			return !1;
 		}
 		attackEntityFrom(e, t) {
@@ -15795,8 +15795,8 @@ var sd = class e {
 				this.invulnerable && !e.equals(pm.OUT_OF_WORLD) && !e.isCreativePlayer()
 			);
 		}
-		DiRHMdVoeMnt(e) {}
-		gjccgeamGdcMECrNE() {
+		hBaSvsIZRMaQ(e) {}
+		gTXJWgZxNyyXTlgzr() {
 			this.immuneToFire ||
 				(this.attackEntityFrom(pm.LAVA, 4), this.setFire(15));
 		}
@@ -15813,11 +15813,11 @@ var sd = class e {
 			return !this.dead;
 		}
 		setEntityState(e, t) {}
-		lalMbnAdCSE() {}
+		HGwmfQHYCZX() {}
 		dropItem2(e, t) {
-			return this.rIvRtTtCEBiutUxENL(e, t, 0);
+			return this.EizhaZlVpJNXHmHkTt(e, t, 0);
 		}
-		rIvRtTtCEBiutUxENL(e, t, n) {
+		EizhaZlVpJNXHmHkTt(e, t, n) {
 			return this.entityDropItem(new V(e, t, 0), n);
 		}
 		getDistanceSqToEntity(e) {
@@ -15830,29 +15830,29 @@ var sd = class e {
 			return !1;
 		}
 		isInvisible() {
-			return this.PffBqsp(5);
+			return this.aLZoGYM(5);
 		}
-		frBWwNwSSsEiFgafmpR(e) {
+		KqUDxDpCpMjQqootjDL(e) {
 			return this.isInvisible();
 		}
-		qtRGcSNWgejh(e) {
+		sHMQobXmpViR(e) {
 			this.setFlag(5, e);
 		}
 		entityDropItem(e, t) {
 			if (e.stackSize != 0 && e.getItem() != null) {
 				let n = this.world.getEntityItem(e, this.pos, t);
 				return n
-					? (n.GzWEajkHdzTYStFgJDwlv(),
+					? (n.qnNAJgrfxhpMaJbJqbsLZ(),
 						n.setPosition(new D(this.pos.x, this.pos.y + t, this.pos.z)),
 						this.world.spawnEntityInWorld(n),
 						n)
 					: null;
 			} else return null;
 		}
-		lQHiftstUUJBQpVbzWvlfGVtJYvCPxpvW() {
+		WwpuoOSBgBTRVXyzqGhMjEwknMRjSfBMz() {
 			return !1;
 		}
-		DjfsJEXDZuzbFcQxvwg() {
+		yQNNRDeHnQOytnIBuqJ() {
 			return P.getHorizontal(
 				Math.floor((((this.yaw * 180) / Math.PI) * 4) / 360 + 0.5) & 3,
 			);
@@ -15860,22 +15860,22 @@ var sd = class e {
 		getPosition() {
 			return new F(this.pos.x, this.pos.y + 0.5, this.pos.z);
 		}
-		dLNgdxXDxAPIaBlkHEgpjr(e, t, n, r) {
-			return r.getBlock().dLNgdxXDxAPIaBlkHEgpjr(this);
+		DtHZaibdVCnjfgixMMOPnD(e, t, n, r) {
+			return r.getBlock().DtHZaibdVCnjfgixMMOPnD(this);
 		}
-		hjMuaVLbXNpRawA(e, t, n, r, i) {
+		DsxNLYjIgeMvqBs(e, t, n, r, i) {
 			return !0;
 		}
-		zVwqKKKlEAvSGMGxuMFW() {
+		kavdWTMqNypOrCRdniUW() {
 			return !1;
 		}
-		fyCdbyAfBHS(e, t, n) {
+		IiHHCNFoesq(e, t, n) {
 			let r = this.pos.x - e,
 				i = this.pos.y - t,
 				a = this.pos.z - n;
 			return Math.sqrt(r * r + i * i + a * a);
 		}
-		qssdLuYWopM() {
+		KceRkBfxxDm() {
 			let e =
 				Math.sqrt(
 					this.motion.x * this.motion.x * 0.2 +
@@ -15920,7 +15920,7 @@ var sd = class e {
 					);
 			}
 		}
-		doojyxTzHTsxTwIn() {
+		JfOrmJbdzhIQMDHv() {
 			return 3;
 		}
 		writeEntityToNBT(e) {}
@@ -15938,17 +15938,17 @@ var sd = class e {
 				this.getCustomNameTag() != null &&
 					this.getCustomNameTag().length > 0 &&
 					((e.CustomName = j.string(this.getCustomNameTag())),
-					(e.CustomNameVisible = j.byte(+!!this.LwaaScoVPOfNcIxbROJjUc()))),
+					(e.CustomNameVisible = j.byte(+!!this.kNEEZzyoPpvJTVIusbTKUY()))),
 				(e.Dimension = j.int(this.dimension)),
 				(e.PortalCooldown = j.int(this.timeUntilPortal)),
 				(e.UUID = j.string(this.uuid)),
-				this.sYXhRlGBxBepDcHdR() && (e.RuntimeId = Cae(this.id)),
+				this.QksZrKFNmcYMxtXTU() && (e.RuntimeId = Cae(this.id)),
 				this.writeEntityToNBT(e);
 		}
-		sYXhRlGBxBepDcHdR() {
+		QksZrKFNmcYMxtXTU() {
 			return !0;
 		}
-		gmRuhgJuRaMzQLkGLyoDrN() {
+		pBpspPTFvqlFaCulJnsxlP() {
 			return 0.1;
 		}
 		readFromNBT(t) {
@@ -15965,8 +15965,8 @@ var sd = class e {
 				this.motion.set(r[0], r[1], r[2]),
 				t.CustomName &&
 					t.CustomName.length > 0 &&
-					this.SjcGrNUiEuxlKWXY(t.CustomName),
-				this.tilOZIxHPydkpJIOYACFbV(!!t.CustomNameVisible),
+					this.huoraPiPVSdgObeX(t.CustomName),
+				this.AYQSTdCYxbWOuDfZplbYkv(!!t.CustomNameVisible),
 				(this.yaw = i[0]),
 				(this.pitch = i[1]),
 				(this.prevYaw = this.yaw),
@@ -15977,7 +15977,7 @@ var sd = class e {
 				(this.dimension = c),
 				(this.timeUntilPortal = l),
 				typeof t.UUID == `string` && t.UUID.length > 0 && (this.uuid = t.UUID),
-				this.sYXhRlGBxBepDcHdR())
+				this.QksZrKFNmcYMxtXTU())
 			) {
 				let n = wae(t.RuntimeId);
 				n != null &&
@@ -15987,7 +15987,7 @@ var sd = class e {
 			}
 			this.readEntityFromNBT(t);
 		}
-		aVsnQHiLPPN() {
+		lrZppWwQrSG() {
 			return this.dimension == 0;
 		}
 		hasDaylightSky() {
@@ -15996,42 +15996,42 @@ var sd = class e {
 		interactFirst(e) {
 			return !1;
 		}
-		oKXqAJQgnWoQJhqfywd() {
+		mgtinGMDLJjZAgPnMkB() {
 			return !1;
 		}
 		hasTouchInteraction() {
-			return this.oKXqAJQgnWoQJhqfywd();
+			return this.mgtinGMDLJjZAgPnMkB();
 		}
-		vionaVlqxodHwAoib(e, t) {
+		DEkTEVVwZOElqtvfK(e, t) {
 			t instanceof bd && Od.applyThornEnchantments(t, e),
 				Od.applyArthropodEnchantments(e, t);
 		}
 		isRiding() {
 			return this.ridingEntity != null;
 		}
-		ilpYCQTRdV() {
+		VLtErGInRS() {
 			return 0;
 		}
-		cvEQYjDGOKmHSiQri() {
+		MeYsbFxgHpagFSXar() {
 			return this.height * 0.75;
 		}
-		wSczbtTUTKyZxHOMYtx() {
+		KXGWRvrozDzTWQDDuTW() {
 			this.riddenByEntity?.setPosition(
 				this.pos.x,
 				this.pos.y +
-					this.cvEQYjDGOKmHSiQri() +
-					this.riddenByEntity.ilpYCQTRdV(),
+					this.MeYsbFxgHpagFSXar() +
+					this.riddenByEntity.VLtErGInRS(),
 				this.pos.z,
 			);
 		}
-		KdhOVSvohsdZ() {
+		xmBqGbpDSMtN() {
 			this.ridingEntity?.dead
 				? (this.ridingEntity = null)
 				: ((this.motion.x = 0),
 					(this.motion.y = 0),
 					(this.motion.z = 0),
 					this.update(),
-					this.ridingEntity != null && this.ridingEntity.wSczbtTUTKyZxHOMYtx());
+					this.ridingEntity != null && this.ridingEntity.KXGWRvrozDzTWQDDuTW());
 		}
 		mountEntity(e) {
 			if (e == null)
@@ -16058,15 +16058,15 @@ var sd = class e {
 				(this.ridingEntity = e), (e.riddenByEntity = this);
 			}
 		}
-		jXCcsnAHLlfu(e) {
+		zzcUAAaunaOy(e) {
 			this.timeUntilPortal > 0
-				? (this.timeUntilPortal = this.SRUDPDifdjltrUslL())
+				? (this.timeUntilPortal = this.mKPxGSNMCZZbtUkBW())
 				: (this.world.isServer &&
 						(!this.portalBlock || !e.equals(this.portalBlock)) &&
 						(this.portalBlock = e),
 					(this.inPortal = !0));
 		}
-		SRUDPDifdjltrUslL() {
+		mKPxGSNMCZZbtUkBW() {
 			return 60;
 		}
 		getPortalDestinationDimension() {
@@ -16091,19 +16091,19 @@ var sd = class e {
 		constructor() {
 			(this.attributes = new Map()),
 				(this.attributesByName = new Map()),
-				(this.attributesMap = new Hc());
+				(this.attributesMap = new Uc());
 		}
-		BnrzqmofhdgUYwRxawSG(e) {
+		qUGDRFBKZdBXAJMbqwWO(e) {
 			return this.attributes.get(e);
 		}
-		SrVxBjiWcuJUnDCwUuWojakZsa(e) {
+		bpLDNJjusCqIJGnwNgGaWKfPKh(e) {
 			return this.attributesByName.get(e);
 		}
 		registerAttribute(e) {
 			if (this.attributesByName.has(e.getAttributeUnlocalizedName()))
 				throw `Attribute is already registered!`;
 			{
-				let t = this.ZtAGrWixPJhVFkKycuVnSzS(e);
+				let t = this.vGlKRSkTMMXvgJjaEIpDVcA(e);
 				this.attributesByName.set(e.getAttributeUnlocalizedName(), t),
 					this.attributes.set(e, t);
 				for (let t = e.getAttribute(); t != null; t = t.getAttribute())
@@ -16111,19 +16111,19 @@ var sd = class e {
 				return t;
 			}
 		}
-		ZHqOQJYADXJAutVO() {
+		YyVmNpUSgHMLEpFo() {
 			return this.attributesByName.values();
 		}
-		ADkqRUhymwJHcng(e) {}
-		WRKQbUnPBMJEPBeIneOxJjyF(e) {
+		JTJSCYvxJRWLrsK(e) {}
+		fjznJwKizHdhIRphPVQfjOKh(e) {
 			for (let [t, n] of e.entries)
 				for (let e of n.values())
-					this.SrVxBjiWcuJUnDCwUuWojakZsa(t)?.removeModifier(e.getID());
+					this.bpLDNJjusCqIJGnwNgGaWKfPKh(t)?.removeModifier(e.getID());
 		}
-		wCrGxVStZYYzyLoLDgKGOIw(e) {
+		giovCyTteeoWyrMYMqYwlac(e) {
 			for (let [t, n] of e.entries)
 				for (let e of n.values()) {
-					let n = this.SrVxBjiWcuJUnDCwUuWojakZsa(t);
+					let n = this.bpLDNJjusCqIJGnwNgGaWKfPKh(t);
 					n != null && (n.removeModifier(e.getID()), n.applyModifier(e));
 				}
 		}
@@ -16136,85 +16136,85 @@ var sd = class e {
 				(this.needsUpdate = !0),
 				(this.attributeMap = e),
 				(this.genericAttribute = t),
-				(this.baseValue = t.jcRSjIFvXRvfvIC());
+				(this.baseValue = t.NnMOfCTEaBututK());
 			for (let e = 0; e < 3; ++e) this.mapByOperation.set(e, new Set());
 		}
 		getAttribute() {
 			return this.genericAttribute;
 		}
-		jpMJboCdbFzX() {
+		MMbUeEzIVWkE() {
 			return this.baseValue;
 		}
 		setBaseValue(e) {
-			e != this.jpMJboCdbFzX() && ((this.baseValue = e), this.rATRQolrMwZBI());
+			e != this.MMbUeEzIVWkE() && ((this.baseValue = e), this.rgTdpzzkoVXIC());
 		}
-		QDeXXaKGUMfLNbfzuufbYZr(e) {
+		MikzZDoYdMNdboUAaMXeFfP(e) {
 			return this.mapByOperation.get(e) ?? new Set();
 		}
-		WzFeJPRNReywQ() {
+		liEyXqmtXJjFr() {
 			let e = [];
 			for (let t = 0; t < 3; ++t)
-				e = e.concat(Array.from(this.QDeXXaKGUMfLNbfzuufbYZr(t)));
+				e = e.concat(Array.from(this.MikzZDoYdMNdboUAaMXeFfP(t)));
 			return e;
 		}
-		WuVqhHvQfcJ(e) {
+		VXUkQMxarAs(e) {
 			return this.mapByUUID.get(e);
 		}
-		kyOJHEPgNZW(e) {
+		lUjjivzOqPh(e) {
 			return this.mapByUUID.get(e.getID()) != null;
 		}
 		applyModifier(e) {
-			if (this.WuVqhHvQfcJ(e.getID()) != null)
+			if (this.VXUkQMxarAs(e.getID()) != null)
 				throw `Modifier is already applied on this attribute!`;
 			{
 				let t = this.mapByName.get(e.getName());
 				t ?? ((t = new Set()), this.mapByName.set(e.getName(), t));
-				let n = this.mapByOperation.get(e.FZKnzbITyGxj());
-				if (!n) throw `Operation ${e.FZKnzbITyGxj()} is not valid!`;
+				let n = this.mapByOperation.get(e.PqYfKjbADSMR());
+				if (!n) throw `Operation ${e.PqYfKjbADSMR()} is not valid!`;
 				n.add(e),
 					t.add(e),
 					this.mapByUUID.set(e.getID(), e),
-					this.rATRQolrMwZBI();
+					this.rgTdpzzkoVXIC();
 			}
 		}
-		rATRQolrMwZBI() {
-			(this.needsUpdate = !0), this.attributeMap.ADkqRUhymwJHcng(this);
+		rgTdpzzkoVXIC() {
+			(this.needsUpdate = !0), this.attributeMap.JTJSCYvxJRWLrsK(this);
 		}
 		removeModifier(e) {
 			for (let t = 0; t < 3; ++t)
-				this.mapByOperation.get(t)?.delete(this.WuVqhHvQfcJ(e));
+				this.mapByOperation.get(t)?.delete(this.VXUkQMxarAs(e));
 			let t = this.mapByName.get(e);
 			t != null &&
-				(t.delete(this.WuVqhHvQfcJ(e)), t.size < 1 && this.mapByName.delete(e)),
+				(t.delete(this.VXUkQMxarAs(e)), t.size < 1 && this.mapByName.delete(e)),
 				this.mapByUUID.delete(e),
-				this.rATRQolrMwZBI();
+				this.rgTdpzzkoVXIC();
 		}
-		FWqRYaWYLpBvNmPefe() {
-			let e = this.WzFeJPRNReywQ();
+		AGSgrSUEMrttDjjTMc() {
+			let e = this.liEyXqmtXJjFr();
 			if (e != null) for (let t of e) this.removeModifier(t.getID());
 		}
 		getAttributeValue() {
 			return (
-				(this.needsUpdate &&= ((this.cachedValue = this.tzLbtOMDifcC()), !1)),
+				(this.needsUpdate &&= ((this.cachedValue = this.RTXMDqGowpSj()), !1)),
 				this.cachedValue
 			);
 		}
-		tzLbtOMDifcC() {
-			let e = this.jpMJboCdbFzX();
-			for (let t of this.rqowgDiMjLKvYdbachPqS(0)) e += t.uGrrguAki();
+		RTXMDqGowpSj() {
+			let e = this.MMbUeEzIVWkE();
+			for (let t of this.BtfsoihpeSJHjzzeAjMqn(0)) e += t.iVgNxLzLe();
 			let t = e;
-			for (let n of this.rqowgDiMjLKvYdbachPqS(1)) t += e * n.uGrrguAki();
-			for (let e of this.rqowgDiMjLKvYdbachPqS(2)) t *= 1 + e.uGrrguAki();
-			return this.genericAttribute.KBvvCFxVOe(t);
+			for (let n of this.BtfsoihpeSJHjzzeAjMqn(1)) t += e * n.iVgNxLzLe();
+			for (let e of this.BtfsoihpeSJHjzzeAjMqn(2)) t *= 1 + e.iVgNxLzLe();
+			return this.genericAttribute.uJLRweqniK(t);
 		}
-		rqowgDiMjLKvYdbachPqS(e) {
+		BtfsoihpeSJHjzzeAjMqn(e) {
 			let t = new Set();
-			for (let n of this.QDeXXaKGUMfLNbfzuufbYZr(e)) t.add(n);
+			for (let n of this.MikzZDoYdMNdboUAaMXeFfP(e)) t.add(n);
 			let n = this.genericAttribute.getAttribute();
 			for (; n; ) {
-				let r = this.attributeMap.BnrzqmofhdgUYwRxawSG(n);
+				let r = this.attributeMap.qUGDRFBKZdBXAJMbqwWO(n);
 				if (r) {
-					for (let n of r.QDeXXaKGUMfLNbfzuufbYZr(e)) t.add(n);
+					for (let n of r.MikzZDoYdMNdboUAaMXeFfP(e)) t.add(n);
 					n = n.getAttribute();
 				} else break;
 			}
@@ -16227,37 +16227,37 @@ var sd = class e {
 				(this.attributeInstanceSet = new Set()),
 				(this.descriptionToAttributeInstanceMap = new Map());
 		}
-		BnrzqmofhdgUYwRxawSG(e) {
-			return super.BnrzqmofhdgUYwRxawSG(e);
+		qUGDRFBKZdBXAJMbqwWO(e) {
+			return super.qUGDRFBKZdBXAJMbqwWO(e);
 		}
-		SrVxBjiWcuJUnDCwUuWojakZsa(e) {
-			let t = super.SrVxBjiWcuJUnDCwUuWojakZsa(e);
+		bpLDNJjusCqIJGnwNgGaWKfPKh(e) {
+			let t = super.bpLDNJjusCqIJGnwNgGaWKfPKh(e);
 			return (t ??= this.descriptionToAttributeInstanceMap.get(e)), t;
 		}
 		registerAttribute(e) {
 			let t = super.registerAttribute(e);
 			return (
 				e instanceof ju &&
-					e.gwqqzUxnJQRayv() != null &&
-					this.descriptionToAttributeInstanceMap.set(e.gwqqzUxnJQRayv(), t),
+					e.zjHynrMIhvAieD() != null &&
+					this.descriptionToAttributeInstanceMap.set(e.zjHynrMIhvAieD(), t),
 				t
 			);
 		}
-		ZtAGrWixPJhVFkKycuVnSzS(e) {
+		vGlKRSkTMMXvgJjaEIpDVcA(e) {
 			return new kae(this, e);
 		}
-		ADkqRUhymwJHcng(e) {
-			e.getAttribute().lIqtvzGszEAzLl() && this.attributeInstanceSet.add(e);
+		JTJSCYvxJRWLrsK(e) {
+			e.getAttribute().QmtURsoMSdjxFb() && this.attributeInstanceSet.add(e);
 			for (let t of this.attributesMap.get(e.getAttribute()))
-				this.BnrzqmofhdgUYwRxawSG(t)?.rATRQolrMwZBI();
+				this.qUGDRFBKZdBXAJMbqwWO(t)?.rgTdpzzkoVXIC();
 		}
-		OSIgDTRLuDkGUybuguSGeWL() {
+		tAzymHFhYjnPuNSwaWTDdPP() {
 			return this.attributeInstanceSet;
 		}
-		KULHLqVsPcOAzaOhLrFh() {
+		MGSYecEmkbvhtUfVoYFS() {
 			let e = new Set();
-			for (let t of this.ZHqOQJYADXJAutVO())
-				t.getAttribute().lIqtvzGszEAzLl() && e.add(t);
+			for (let t of this.YyVmNpUSgHMLEpFo())
+				t.getAttribute().QmtURsoMSdjxFb() && e.add(t);
 			return e;
 		}
 	},
@@ -16300,7 +16300,7 @@ var sd = class e {
 					(this.motion.x = (Math.random() - Math.random()) * 0.2),
 					(this.motion.z = (Math.random() - Math.random()) * 0.2),
 					this.playSound(`random.fizz`, 0.4, 2 + Math.random() * 0.4)),
-				this.HwbymBIxwEaQBoF(
+				this.wxfVJHNTsiTvGiq(
 					this.pos.x,
 					(this.getEntityBoundingBox().min.y +
 						this.getEntityBoundingBox().max.y) /
@@ -16353,14 +16353,14 @@ var sd = class e {
 				++this.xpOrbAge,
 				this.xpOrbAge >= 6e3 && this.setDead();
 		}
-		JMRkiekrhfXhWBPlGkz() {
+		TefuQdvOuuDtaMXfckV() {
 			return this.world.handleMaterialAcceleration(
 				this.getEntityBoundingBox(),
 				L.water,
 				this,
 			);
 		}
-		tPMlSyqgmsgoJP(e) {
+		gdupNLwZpOaSlb(e) {
 			this.attackEntityFrom(pm.IN_FIRE, e);
 		}
 		attackEntityFrom(e, t) {
@@ -16394,13 +16394,13 @@ var sd = class e {
 						0.1,
 						0.5 * ((Math.random() - Math.random()) * 0.7 + 1.8),
 					),
-					e.fscuOJHzftKm(this, 1);
+					e.SLSOMafnGYKO(this, 1);
 				let t = this.pickMendingItem(e);
 				if (t != null) {
 					let e = Math.min(this.xpValue * 2, t.itemDamage);
 					(t.itemDamage -= e), (this.xpValue -= Math.floor(e / 2));
 				}
-				this.xpValue > 0 && e.zzUIXKwmSKuVn(this.xpValue), this.setDead();
+				this.xpValue > 0 && e.CRvfsNDewnyBZ(this.xpValue), this.setDead();
 			}
 		}
 		pickMendingItem(e) {
@@ -16412,10 +16412,10 @@ var sd = class e {
 			);
 			return t.length > 0 ? t[Math.floor(Math.random() * t.length)] : null;
 		}
-		VwiyWbFRGj() {
+		wegbrWvKAk() {
 			return this.xpValue;
 		}
-		WRGRYZdxXuSgjR() {
+		LUJFZqlACxXMzs() {
 			return this.xpValue >= 2477
 				? 10
 				: this.xpValue >= 1237
@@ -16459,24 +16459,24 @@ var sd = class e {
 													? 3
 													: 1;
 		}
-		SqtcLITgunhOoEMhr() {
+		mwNpOJMcLbseNJehf() {
 			return !1;
 		}
 	},
-	jae = class extends Xl {
+	jae = class extends Zl {
 		constructor(e, t, n, r) {
 			super(e, t, n, r);
 		}
 		removeAttributesModifiersFromEntity(e, t, n) {
-			e.QaoDnhTLcnZOuPkkHnx(e.NPKPYnddrgorGyFDeJx() - 4 * (n + 1)),
+			e.aOQAcfgVctGKpJlejqR(e.bFZZNUyVWtpILJIXPio() - 4 * (n + 1)),
 				super.removeAttributesModifiersFromEntity(e, t, n);
 		}
 		applyAttributesModifiersToEntity(e, t, n) {
-			e.QaoDnhTLcnZOuPkkHnx(e.NPKPYnddrgorGyFDeJx() + 4 * (n + 1)),
+			e.aOQAcfgVctGKpJlejqR(e.bFZZNUyVWtpILJIXPio() + 4 * (n + 1)),
 				super.applyAttributesModifiersToEntity(e, t, n);
 		}
 	},
-	md = class extends Xl {
+	md = class extends Zl {
 		constructor(e, t, n, r, i = 1.3) {
 			super(e, t, n, r), (this.perLevelAmount = i);
 		}
@@ -16484,7 +16484,7 @@ var sd = class e {
 			return this.perLevelAmount * (e + 1);
 		}
 	},
-	hd = class extends Xl {
+	hd = class extends Zl {
 		constructor(e, t, n, r) {
 			super(e, t, n, r);
 		}
@@ -16497,12 +16497,12 @@ var sd = class e {
 	},
 	Mae = class extends hd {
 		performEffect(e, t) {
-			e.bjegfugebjwjlV()
+			e.WzQbSdTbtaDYAz()
 				? e.heal(Math.max(4 << t, 0))
 				: e.attackEntityFrom(pm.MAGIC, 6 << t);
 		}
 		affectEntity(e, t, n, r, i) {
-			if (n.bjegfugebjwjlV()) {
+			if (n.WzQbSdTbtaDYAz()) {
 				let e = (0, M.toInteger)(i * (4 << r) + 0.5);
 				n.heal(e);
 			} else {
@@ -16515,12 +16515,12 @@ var sd = class e {
 	},
 	Nae = class extends hd {
 		performEffect(e, t) {
-			e.bjegfugebjwjlV()
+			e.WzQbSdTbtaDYAz()
 				? e.attackEntityFrom(pm.MAGIC, 6 << t)
 				: e.heal(Math.max(4 << t, 0));
 		}
 		affectEntity(e, t, n, r, i) {
-			if (n.bjegfugebjwjlV()) {
+			if (n.WzQbSdTbtaDYAz()) {
 				let a = (0, M.toInteger)(i * (6 << r) + 0.5);
 				e == null
 					? n.attackEntityFrom(pm.MAGIC, a)
@@ -16531,12 +16531,12 @@ var sd = class e {
 			}
 		}
 	},
-	Pae = class extends Xl {
+	Pae = class extends Zl {
 		constructor(e, t, n, r) {
 			super(e, t, n, r);
 		}
 	},
-	Fae = class extends Xl {
+	Fae = class extends Zl {
 		isReady(e, t) {
 			return !0;
 		}
@@ -16544,7 +16544,7 @@ var sd = class e {
 			e instanceof dm && e.addExhaustion(0.025 * (t + 1));
 		}
 	},
-	Iae = class extends Xl {
+	Iae = class extends Zl {
 		isReady(e, t) {
 			let n = 25 >> t;
 			return n > 0 ? e % n == 0 : !0;
@@ -16553,7 +16553,7 @@ var sd = class e {
 			e.getHealth() > 1 && e.attackEntityFrom(pm.MAGIC, 1);
 		}
 	},
-	Lae = class extends Xl {
+	Lae = class extends Zl {
 		isReady(e, t) {
 			let n = 50 >> t;
 			return n > 0 ? e % n == 0 : !0;
@@ -16569,7 +16569,7 @@ var sd = class e {
 		}
 		affectEntity(e, t, n, r, i) {}
 	},
-	zae = class extends Xl {
+	zae = class extends Zl {
 		isReady(e, t) {
 			let n = 40 >> t;
 			return n > 0 ? e % n == 0 : !0;
@@ -16664,7 +16664,7 @@ var _d = class e {
 					i = 0;
 				for (let a of e)
 					if (a.getIsShowParticles()) {
-						let e = Xl.potionTypes[a.getPotionID()].getLiquidColor();
+						let e = Zl.potionTypes[a.getPotionID()].getLiquidColor();
 						for (let o = 0; o <= a.getAmplifier(); ++o)
 							(t += ((e >> 16) & 255) / 255),
 								(n += ((e >> 8) & 255) / 255),
@@ -16811,7 +16811,7 @@ var _d = class e {
 		}
 		static getPotionEffects(t, n) {
 			let r = [];
-			for (let i of Xl.potionTypes)
+			for (let i of Zl.potionTypes)
 				if (i != null && (!i.isUsable() || n)) {
 					let n = e.potionRequirements.get(i.getId());
 					if (n != null) {
@@ -16832,7 +16832,7 @@ var _d = class e {
 										t & 16384 &&
 											(a = (0, M.toInteger)(Math.round(a * 0.75 + 0.5)))),
 								(r ??= []);
-							let s = new Zl(i.getId(), a, n);
+							let s = new Ql(i.getId(), a, n);
 							t & 16384 && s.setSplashPotion(!0), r.push(s);
 						}
 					}
@@ -16896,35 +16896,35 @@ var _d = class e {
 	},
 	vd = class {
 		static {
-			this.moveSpeed = new Xl(1, `speed`, !1, 8171462)
+			this.moveSpeed = new Zl(1, `speed`, !1, 8171462)
 				.setPotionName(`potion.moveSpeed`)
 				.setIconIndex(0, 0)
 				.registerPotionAttributeModifier(
-					Mu.wvmJRVXmepgde,
+					Mu.WqXjPNwiTplFZ,
 					`91AEAA56-376B-4498-935B-2F7F68070635`,
 					0.2,
 					2,
 				);
 		}
 		static {
-			this.moveSlowdown = new Xl(2, `slowness`, !0, 5926017)
+			this.moveSlowdown = new Zl(2, `slowness`, !0, 5926017)
 				.setPotionName(`potion.moveSlowdown`)
 				.setIconIndex(1, 0)
 				.registerPotionAttributeModifier(
-					Mu.wvmJRVXmepgde,
+					Mu.WqXjPNwiTplFZ,
 					`7107DE5E-7CE8-4030-940E-514C1F160890`,
 					-0.15,
 					2,
 				);
 		}
 		static {
-			this.digSpeed = new Xl(3, `haste`, !1, 14270531)
+			this.digSpeed = new Zl(3, `haste`, !1, 14270531)
 				.setPotionName(`potion.digSpeed`)
 				.setIconIndex(2, 0)
 				.setEffectiveness(1.5);
 		}
 		static {
-			this.digSlowdown = new Xl(4, `mining_fatigue`, !0, 4866583)
+			this.digSlowdown = new Zl(4, `mining_fatigue`, !0, 4866583)
 				.setPotionName(`potion.digSlowDown`)
 				.setIconIndex(3, 0);
 		}
@@ -16950,12 +16950,12 @@ var _d = class e {
 			);
 		}
 		static {
-			this.jump = new Xl(8, `jump_boost`, !1, 2293580)
+			this.jump = new Zl(8, `jump_boost`, !1, 2293580)
 				.setPotionName(`potion.jump`)
 				.setIconIndex(2, 1);
 		}
 		static {
-			this.confusion = new Xl(9, `nausea`, !0, 5578058)
+			this.confusion = new Zl(9, `nausea`, !0, 5578058)
 				.setPotionName(`potion.confusion`)
 				.setIconIndex(3, 1)
 				.setEffectiveness(0.25);
@@ -16967,33 +16967,33 @@ var _d = class e {
 				.setEffectiveness(0.25);
 		}
 		static {
-			this.resistance = new Xl(11, `resistance`, !1, 10044730)
+			this.resistance = new Zl(11, `resistance`, !1, 10044730)
 				.setPotionName(`potion.resistance`)
 				.setIconIndex(6, 1);
 		}
 		static {
-			this.fireResistance = new Xl(12, `fire_resistance`, !1, 14981690)
+			this.fireResistance = new Zl(12, `fire_resistance`, !1, 14981690)
 				.setPotionName(`potion.fireResistance`)
 				.setIconIndex(7, 1);
 		}
 		static {
-			this.waterBreathing = new Xl(13, `water_breathing`, !1, 3035801)
+			this.waterBreathing = new Zl(13, `water_breathing`, !1, 3035801)
 				.setPotionName(`potion.waterBreathing`)
 				.setIconIndex(0, 2);
 		}
 		static {
-			this.invisibility = new Xl(14, `invisibility`, !1, 8356754)
+			this.invisibility = new Zl(14, `invisibility`, !1, 8356754)
 				.setPotionName(`potion.invisibility`)
 				.setIconIndex(0, 1);
 		}
 		static {
-			this.blindness = new Xl(15, `blindness`, !0, 2039587)
+			this.blindness = new Zl(15, `blindness`, !0, 2039587)
 				.setPotionName(`potion.blindness`)
 				.setIconIndex(5, 1)
 				.setEffectiveness(0.25);
 		}
 		static {
-			this.nightVision = new Xl(16, `night_vision`, !1, 2039713)
+			this.nightVision = new Zl(16, `night_vision`, !1, 2039713)
 				.setPotionName(`potion.nightVision`)
 				.setIconIndex(4, 1);
 		}
@@ -17047,7 +17047,7 @@ var _d = class e {
 			);
 		}
 		static {
-			this.glowing = new Xl(24, `glowing`, !1, 9740385).setPotionName(
+			this.glowing = new Zl(24, `glowing`, !1, 9740385).setPotionName(
 				`potion.glowing`,
 			);
 		}
@@ -17077,12 +17077,12 @@ _d.potionRequirements.set(vd.regeneration.getId(), `0 & !1 & !2 & !3 & 0+6`),
 var yd = 0.91,
 	bd = class e extends dd {
 		static {
-			this.sprintingSpeedBoostModifier = new Yl(
+			this.sprintingSpeedBoostModifier = new Xl(
 				`sprint`,
 				`Sprinting speed boost`,
 				0.3,
 				2,
-			).shpVmkqf(!1);
+			).UppftDyx(!1);
 		}
 		constructor(e) {
 			super(e),
@@ -17090,8 +17090,8 @@ var yd = 0.91,
 				(this.jumping = !1),
 				(this.jumpTicks = 0),
 				(this.initialJumpVelocity = 0.42),
-				(this.nalQLFhXmt = 0),
-				(this.SAiaolPzQzx = 0),
+				(this.mOUOoYUCqt = 0),
+				(this.ncFrHEJfboy = 0),
 				(this.prevLimbSwingAmount = 0),
 				(this.limbSwingAmount = 0),
 				(this.limbSwing = 0),
@@ -17122,7 +17122,7 @@ var yd = 0.91,
 				this.applyEntityAttributes(),
 				this.dataWatcher.updateObject(6, this.getMaxHealth());
 		}
-		YMVYEqiKHVMWW() {
+		YKrYmfeqgGtCV() {
 			this.attackEntityFrom(pm.OUT_OF_WORLD, Number.MAX_VALUE);
 		}
 		entityInit() {
@@ -17134,15 +17134,15 @@ var yd = 0.91,
 		applyEntityAttributes() {
 			this.getAttributeMap().registerAttribute(Mu.maxHealth),
 				this.getAttributeMap().registerAttribute(Mu.knockbackResistance),
-				this.getAttributeMap().registerAttribute(Mu.wvmJRVXmepgde);
+				this.getAttributeMap().registerAttribute(Mu.WqXjPNwiTplFZ);
 		}
 		getEntityAttribute(e) {
-			return this.getAttributeMap().BnrzqmofhdgUYwRxawSG(e);
+			return this.getAttributeMap().qUGDRFBKZdBXAJMbqwWO(e);
 		}
 		getAttributeMap() {
 			return (this.attributeMap ??= new Aae()), this.attributeMap;
 		}
-		PrHMkGBIRiBNYZaL() {
+		FlzOixhMAsZfTMhG() {
 			return this._combatTracker;
 		}
 		lastDamager() {
@@ -17157,30 +17157,30 @@ var yd = 0.91,
 		getHeldItem() {
 			return this.getEquipmentInSlot(0);
 		}
-		WhajiAREZhCkwL() {
-			super.WhajiAREZhCkwL();
+		gZewKXUubQTwhV() {
+			super.gZewKXUubQTwhV();
 			let t = this instanceof dm;
 			this.dead ||
-				(this.BkhuVWnOKZgfHEgskrNXEjsjl() &&
+				(this.XSkUSXnQnfONSpUtCzijgwjyB() &&
 					this.attackEntityFrom(pm.IN_WALL, 1));
 			let n = t && !1;
 			this.dead ||
-				(this.faXvwIktCRNeHoyGss(L.water)
-					? (!this.loSeXfXgmWcJzkbCEsTk() &&
+				(this.UcRChnrZkyarQIYKrI(L.water)
+					? (!this.RZWvCiHrTgwUnOulEDON() &&
 							!n &&
-							(this.lGMTJDdVp(this.dbZhivXpDcqyUClvNTcL(this.yQdcMgevv())),
-							this.yQdcMgevv() == -20 &&
-								(this.lGMTJDdVp(0), this.attackEntityFrom(pm.DROWN, 2))),
+							(this.rTYvzcKEX(this.vegidWskKhltBpgzfjws(this.DjShLoiPp())),
+							this.DjShLoiPp() == -20 &&
+								(this.rTYvzcKEX(0), this.attackEntityFrom(pm.DROWN, 2))),
 						this.world.isServer &&
 							this.isRiding() &&
 							this.ridingEntity instanceof e &&
 							this.mountEntity(null))
-					: this.lGMTJDdVp(300)),
+					: this.rTYvzcKEX(300)),
 				this.hurtTime > 0 && --this.hurtTime,
 				this.hurtResistantTime > 0 &&
 					!this.netHandler &&
 					--this.hurtResistantTime,
-				this.getHealth() <= 0 && this.vPORvGljoIGgU(),
+				this.getHealth() <= 0 && this.TqioupvbMnuYo(),
 				this.recentlyHit > 0
 					? --this.recentlyHit
 					: (this.attackingPlayer = null),
@@ -17190,9 +17190,9 @@ var yd = 0.91,
 				this.entityLivingToAttack != null &&
 					(this.entityLivingToAttack.isEntityAlive()
 						? this.ticksExisted - this.revengeTimer > 100 &&
-							this.GZwqlxImUNZoqQUV(null)
-						: this.GZwqlxImUNZoqQUV(null)),
-				this.cdJAggmPkJdOFLGGmPB(),
+							this.zKXLlHIlxfzprYoz(null)
+						: this.zKXLlHIlxfzprYoz(null)),
+				this.xjsEKFHWnpSlPzpaXUL(),
 				(this.prevRenderYawOffset = this.renderYawOffset),
 				(this.prevRotationYawHead = this.yawHead),
 				(this.prevYaw = this.yaw),
@@ -17201,13 +17201,13 @@ var yd = 0.91,
 		isChild() {
 			return !1;
 		}
-		oQksZiUc() {
+		oxYmYRGs() {
 			return !1;
 		}
 		getExperiencePoints(e) {
 			return 0;
 		}
-		vPORvGljoIGgU() {
+		TqioupvbMnuYo() {
 			if (
 				(++this.deathTime,
 				this.deathTime >= 20 &&
@@ -17220,61 +17220,61 @@ var yd = 0.91,
 			}
 			this.deathTime;
 		}
-		lGMTJDdVp(e) {
+		rTYvzcKEX(e) {
 			this.oxygen = e;
 		}
-		yQdcMgevv() {
+		DjShLoiPp() {
 			return this.oxygen;
 		}
-		dbZhivXpDcqyUClvNTcL(e) {
+		vegidWskKhltBpgzfjws(e) {
 			return e - 1;
 		}
-		loSeXfXgmWcJzkbCEsTk() {
+		RZWvCiHrTgwUnOulEDON() {
 			return !1;
 		}
 		updateFallState(e, t, n, r) {
-			this.inWater || this.JMRkiekrhfXhWBPlGkz(),
+			this.inWater || this.TefuQdvOuuDtaMXfckV(),
 				super.updateFallState(e, t, n, r);
 		}
 		static {
 			this.collidePadding = new D(0.2, 0, 0.2);
 		}
 		static {
-			this.collideScratchBox = new Dn();
+			this.collideScratchBox = new zn();
 		}
-		jgFKTiVkWZKeIfMNbJpKAiwPg() {
+		YSIBPWChKDwdAtRBWNDTSFHCv() {
 			let t = e.collideScratchBox
 					.copy(this.getEntityBoundingBox())
 					.expandByVector(e.collidePadding),
 				n = this.world.getEntitiesInAABBexcluding(this, t);
-			for (let e of n) e.dAcvPOnxrdc() && this.JvVhfahZBhgtbUQwD(e);
+			for (let e of n) e.GBHfckAKAwA() && this.OwVDhxfdVdsDZQhtJ(e);
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return this.getHealth() > 0;
 		}
-		PynwLOkVWZq() {
+		RdNtwpOfaWl() {
 			return this.entityLivingToAttack;
 		}
-		HMVggplBIJgXSfe() {
+		AtGuAxAyMNrTrLV() {
 			return this.revengeTimer;
 		}
-		GZwqlxImUNZoqQUV(e) {
+		zKXLlHIlxfzprYoz(e) {
 			(this.entityLivingToAttack = e), (this.revengeTimer = this.ticksExisted);
 		}
-		iaQBszvxxjgTpeh() {
+		HYBtXgcOWHFpUQB() {
 			return this.lastAttacker;
 		}
-		UpZJHBUdmRtfQObsebu() {
+		XkBxtmnZWeoZhTLwQhw() {
 			return this.lastAttackerTime;
 		}
-		TAvyuiMyjhTkUdq(t) {
+		EXWSEyrnoEFverz(t) {
 			t instanceof e ? (this.lastAttacker = t) : (this.lastAttacker = null),
 				(this.lastAttackerTime = this.ticksExisted);
 		}
-		xWBrIh() {
+		EFSNKD() {
 			return this.entityAge;
 		}
-		JvVhfahZBhgtbUQwD(e) {
+		OwVDhxfdVdsDZQhtJ(e) {
 			if (this.noPhysics || e.noPhysics) return;
 			let t = e.pos.x - this.pos.x,
 				n = e.pos.z - this.pos.z,
@@ -17291,7 +17291,7 @@ var yd = 0.91,
 					(this.motion.z += -n);
 			}
 		}
-		bblzBRropp(e) {
+		ABHVTpeoNp(e) {
 			this.jumping = e;
 		}
 		jump() {
@@ -17307,15 +17307,15 @@ var yd = 0.91,
 		}
 		setSprinting(t) {
 			super.setSprinting(t);
-			let n = this.getEntityAttribute(Mu.wvmJRVXmepgde);
-			n.WuVqhHvQfcJ(`sprint`) != null &&
+			let n = this.getEntityAttribute(Mu.WqXjPNwiTplFZ);
+			n.VXUkQMxarAs(`sprint`) != null &&
 				n.removeModifier(e.sprintingSpeedBoostModifier.getID()),
 				t && n.applyModifier(e.sprintingSpeedBoostModifier);
 		}
-		fscuOJHzftKm(e, t) {
+		SLSOMafnGYKO(e, t) {
 			!e.dead && this.world.isServer;
 		}
-		poXhFxYRcwuEVtt(e) {
+		KxUlJOtjpUEytaj(e) {
 			return (
 				Ju(
 					new D(this.pos.x, this.pos.y + this.getEyeHeight(), this.pos.z),
@@ -17327,25 +17327,25 @@ var yd = 0.91,
 				) == null
 			);
 		}
-		rGbyMdQRdOkUt() {
+		OTFKRQdGIBOvr() {
 			return this.world.isServer;
 		}
-		wpxLSZSyjDUJUmxMa() {
+		qXDtOTkahdQkjUVMM() {
 			return this.getHealth() <= 0;
 		}
-		NeqvwCEEXrJrADYGcwDmqJY() {}
-		lhHogpBXkBuDZKFAHKXbx(e) {
+		kSGkPTaWOmLJFGukLkwrulF() {}
+		iAnsrSgsAvQuyImqVNgHc(e) {
 			this.playSound(`random.break`, 0.8, 0.8 + Math.random() * 0.4);
 			for (let e = 0; e < 5; ++e);
 		}
 		update() {
 			super.update(),
 				this.world.isServer &&
-					(this.TAnoFyQFydOvh(),
-					this.ticksExisted % 20 == 0 && this.PrHMkGBIRiBNYZaL().reset()),
+					(this.BdjuuFNpfpuzv(),
+					this.ticksExisted % 20 == 0 && this.FlzOixhMAsZfTMhG().reset()),
 				this.onLivingUpdate();
 		}
-		TAnoFyQFydOvh() {
+		BdjuuFNpfpuzv() {
 			if (!this.world.isServer) return;
 			let e = [];
 			for (let t = 0; t < 5; ++t) {
@@ -17355,11 +17355,11 @@ var yd = 0.91,
 				let i = t == 0 ? 1 : t + 2;
 				e.push(new Bu({ slot: i, item: r ? r.toProto() : V.PB_EMPTY })),
 					n != null &&
-						this.attributeMap.WRKQbUnPBMJEPBeIneOxJjyF(
+						this.attributeMap.fjznJwKizHdhIRphPVQfjOKh(
 							n.getAttributeModifiers(),
 						),
 					r != null &&
-						this.attributeMap.wCrGxVStZYYzyLoLDgKGOIw(
+						this.attributeMap.giovCyTteeoWyrMYMqYwlac(
 							r.getAttributeModifiers(),
 						),
 					(this.previousEquipment[t] = r == null ? null : r.clone());
@@ -17371,16 +17371,16 @@ var yd = 0.91,
 		}
 		mountEntity(e) {
 			this.ridingEntity != null && e == null
-				? (this.world.isServer && this.cNPMOHPaWtnmfY(this.ridingEntity),
+				? (this.world.isServer && this.JQuHsdMdCcpdtF(this.ridingEntity),
 					this.ridingEntity != null &&
 						(this.ridingEntity.riddenByEntity = null),
 					(this.ridingEntity = null))
 				: super.mountEntity(e);
 		}
-		KdhOVSvohsdZ() {
-			super.KdhOVSvohsdZ(), (this.fallDistance = 0);
+		xmBqGbpDSMtN() {
+			super.xmBqGbpDSMtN(), (this.fallDistance = 0);
 		}
-		cNPMOHPaWtnmfY(e) {
+		JQuHsdMdCcpdtF(e) {
 			let t = this.pos.x,
 				n = this.getEntityBoundingBox().min.y + this.height,
 				r = this.pos.z;
@@ -17449,15 +17449,15 @@ var yd = 0.91,
 						(this.newPitch - this.pitch) / this.newPosRotationIncrements),
 					--this.newPosRotationIncrements,
 					this.setPosition(e, t, n),
-					this.sEEQrSdOdHv(this.yaw, this.pitch);
+					this.PLGSjZBexRx(this.yaw, this.pitch);
 			}
 			if (
 				(Math.abs(this.motion.x) < 0.005 && (this.motion.x = 0),
 				Math.abs(this.motion.y) < 0.005 && (this.motion.y = 0),
 				Math.abs(this.motion.z) < 0.005 && (this.motion.z = 0),
-				this.wpxLSZSyjDUJUmxMa()
-					? ((this.jumping = !1), (this.nalQLFhXmt = 0), (this.SAiaolPzQzx = 0))
-					: this.rGbyMdQRdOkUt() && this.NeqvwCEEXrJrADYGcwDmqJY(),
+				this.qXDtOTkahdQkjUVMM()
+					? ((this.jumping = !1), (this.mOUOoYUCqt = 0), (this.ncFrHEJfboy = 0))
+					: this.OTFKRQdGIBOvr() && this.kSGkPTaWOmLJFGukLkwrulF(),
 				this.jumping
 					? this.inWater || this.inLava
 						? (this.motion.y += 0.05)
@@ -17467,19 +17467,19 @@ var yd = 0.91,
 					: (this.jumpTicks = 0),
 				this.tickEquipmentAbility(),
 				this.isRiding() ||
-					((this.nalQLFhXmt *= 0.98), (this.SAiaolPzQzx *= 0.98)),
-				this.CjEXOSdhIJVdGZvvDLzuJ(this.nalQLFhXmt, this.SAiaolPzQzx),
+					((this.mOUOoYUCqt *= 0.98), (this.ncFrHEJfboy *= 0.98)),
+				this.TInTAwjMtDtWqZcNYoFeY(this.mOUOoYUCqt, this.ncFrHEJfboy),
 				this.world.isServer &&
 					this.doEntityCollision &&
 					this.world.shouldTickEntityCollision(this))
 			) {
 				let e = performance.now();
-				this.jgFKTiVkWZKeIfMNbJpKAiwPg(),
+				this.YSIBPWChKDwdAtRBWNDTSFHCv(),
 					(this.world.collisionTimeThisTick += performance.now() - e);
 			}
 		}
-		CjEXOSdhIJVdGZvvDLzuJ(e, t) {
-			if (this.rGbyMdQRdOkUt())
+		TInTAwjMtDtWqZcNYoFeY(e, t) {
+			if (this.OTFKRQdGIBOvr())
 				if (this.inWater) {
 					let n = this.pos.y,
 						r = 0.8,
@@ -17489,15 +17489,15 @@ var yd = 0.91,
 						this.onGround || (a *= 0.5),
 						a > 0 &&
 							((r += ((0.546 - r) * a) / 3),
-							(i += ((this.DhUmvEkcINeVdQ() * 1 - i) * a) / 3)),
-						this.QPCEzjPwol(e, t, i),
+							(i += ((this.iGxsRcLTEsTJhn() * 1 - i) * a) / 3)),
+						this.lLLcUksjiD(e, t, i),
 						this.moveEntity(this.motion.x, this.motion.y, this.motion.z),
 						(this.motion.x *= r),
 						(this.motion.y *= 0.8),
 						(this.motion.z *= r),
 						(this.motion.y -= 0.02),
 						this.isCollidedHorizontally &&
-							this.LOOYqJGeSrSJfNvdMKImdPNB(
+							this.bhAmWmMSFiBpUAmhqEKSuNlg(
 								this.motion.x,
 								this.motion.y + 0.6 - this.pos.y + n,
 								this.motion.z,
@@ -17514,9 +17514,9 @@ var yd = 0.91,
 					}
 					let a = 0.16277136 / (i * i * i),
 						o = this.onGround
-							? this.DhUmvEkcINeVdQ() * a
+							? this.iGxsRcLTEsTJhn() * a
 							: this.jumpMovementFactor;
-					if ((this.QPCEzjPwol(e, t, o), this.isOnLadder())) {
+					if ((this.lLLcUksjiD(e, t, o), this.isOnLadder())) {
 						let e = 0.15;
 						(this.motion.x = (0, M.clamp)(this.motion.x, -0.15, e)),
 							(this.motion.z = (0, M.clamp)(this.motion.z, -0.15, e)),
@@ -17527,7 +17527,7 @@ var yd = 0.91,
 					this.moveEntity(this.motion.x, this.motion.y, this.motion.z),
 						this.isCollidedHorizontally &&
 							this.isOnLadder() &&
-							(this.motion.y = this.wGwaJzUzJypxij()),
+							(this.motion.y = this.CbbPuEHVIKzRcm()),
 						(this.motion.y -= 0.08),
 						(this.motion.y *= 0.98),
 						!this.onGround &&
@@ -17544,19 +17544,19 @@ var yd = 0.91,
 			(this.limbSwingAmount += (i - this.limbSwingAmount) * 0.4),
 				(this.limbSwing += this.limbSwingAmount);
 		}
-		DhUmvEkcINeVdQ() {
+		iGxsRcLTEsTJhn() {
 			return this.landMovementFactor;
 		}
-		cUVcUvyQOexIZB(e) {
+		darQhcMSqCiiIG(e) {
 			this.landMovementFactor = e;
 		}
 		attackEntityAsMob(e) {
-			return this.TAvyuiMyjhTkUdq(e), !1;
+			return this.EXWSEyrnoEFverz(e), !1;
 		}
 		getEquipmentInSlot(e) {
 			throw Error(`getEquipmentInSlot Method not implemented.`);
 		}
-		fSIgAdwuJKwbokYnkX() {
+		BgNuHpvRVDafHQptvB() {
 			let e = 0;
 			for (let t of this.getInventory()) {
 				let n = t.getItem();
@@ -17567,10 +17567,10 @@ var yd = 0.91,
 			}
 			return e;
 		}
-		XMcUyJxwmVF(e) {}
-		nCbpjVwsBqOWOzpOjbgwxU(t, n) {
+		FqRpSPFMcjg(e) {}
+		LRZTEPTbwTlpjdqUyPMnMv(t, n) {
 			if (!t.isUnblockable()) {
-				this.XMcUyJxwmVF(n);
+				this.FqRpSPFMcjg(n);
 				let r = 0,
 					i = 0;
 				for (let e of this.getInventory().filter(
@@ -17590,7 +17590,7 @@ var yd = 0.91,
 			}
 			return n;
 		}
-		dDOzzxbXMJCGBRFvnSAEtEJyOsMrz(e, t) {
+		AHnZPIofOnDoMZTbdlJTPAtbdlejH(e, t) {
 			if (e.isDamageAbsolute()) return t;
 			if (this.isPotionActive(vd.resistance) && e != pm.OUT_OF_WORLD) {
 				let e =
@@ -17608,26 +17608,26 @@ var yd = 0.91,
 				return t;
 			}
 		}
-		EVjHsOCLhsHt(e, t) {
+		ojiaQJzQoNYv(e, t) {
 			if (this.isEntityInvulnerable(e)) return;
-			(t = this.nCbpjVwsBqOWOzpOjbgwxU(e, t)),
-				(t = this.dDOzzxbXMJCGBRFvnSAEtEJyOsMrz(e, t));
+			(t = this.LRZTEPTbwTlpjdqUyPMnMv(e, t)),
+				(t = this.AHnZPIofOnDoMZTbdlJTPAtbdlejH(e, t));
 			let n = t;
 			if (
-				((t = Math.max(t - this.NPKPYnddrgorGyFDeJx(), 0)),
-				this.QaoDnhTLcnZOuPkkHnx(this.NPKPYnddrgorGyFDeJx() - (n - t)),
+				((t = Math.max(t - this.bFZZNUyVWtpILJIXPio(), 0)),
+				this.aOQAcfgVctGKpJlejqR(this.bFZZNUyVWtpILJIXPio() - (n - t)),
 				t != 0)
 			) {
 				let n = this.getHealth();
 				this.setHealth(this.getHealth() - Math.floor(t)),
-					this.PrHMkGBIRiBNYZaL().trackDamage(e, n, t),
-					this.QaoDnhTLcnZOuPkkHnx(this.NPKPYnddrgorGyFDeJx() - t);
+					this.FlzOixhMAsZfTMhG().trackDamage(e, n, t),
+					this.aOQAcfgVctGKpJlejqR(this.bFZZNUyVWtpILJIXPio() - t);
 			}
 		}
-		NPKPYnddrgorGyFDeJx() {
+		bFZZNUyVWtpILJIXPio() {
 			return this.absorptionAmount;
 		}
-		QaoDnhTLcnZOuPkkHnx(e) {
+		aOQAcfgVctGKpJlejqR(e) {
 			e < 0 && (e = 0), (this.absorptionAmount = e);
 		}
 		knockback(e, t, n, r, i = 1) {
@@ -17647,7 +17647,7 @@ var yd = 0.91,
 					this.motion.y > 0.4 && (this.motion.y = 0.4);
 			}
 		}
-		mzDgBeCRqsACozIaCJAP() {
+		BXTJWJsBpbGSzfuRKTdL() {
 			return fd.UNDEFINED;
 		}
 		setBeenAttacked() {
@@ -17655,7 +17655,7 @@ var yd = 0.91,
 				Math.random() >=
 				this.getEntityAttribute(Mu.knockbackResistance).getAttributeValue();
 		}
-		ZCnojquLPaquAQasU() {
+		afsqdrDXkuBrYcjza() {
 			return !1;
 		}
 		attackEntityFrom(t, n) {
@@ -17665,7 +17665,7 @@ var yd = 0.91,
 					this.getHealth() <= 0 ||
 					(t.isFireDamage() &&
 						(this.isPotionActive(vd.fireResistance) ||
-							this.ZCnojquLPaquAQasU()))
+							this.afsqdrDXkuBrYcjza()))
 				)
 					return !1;
 				t == pm.FALLING_BLOCK &&
@@ -17687,13 +17687,13 @@ var yd = 0.91,
 						(this.hurtResistantTime = this.maxHurtResistantTime),
 						(this.hurtTime = this.maxHurtTime = 10);
 				let a = t.getEntity(),
-					o = a ? new ou(a, this, t, i) : new au(this, t, i);
+					o = a ? new ou(a, this, t, i) : new tae(this, t, i);
 				if ((this.world.handleEvent(o), o.cancelled)) return !1;
-				this.EVjHsOCLhsHt(t, o.damage), (this.attackedAtYaw = 0);
+				this.ojiaQJzQoNYv(t, o.damage), (this.attackedAtYaw = 0);
 				let s = t.getEntity();
 				if (
 					(s &&
-						(s instanceof e && this.GZwqlxImUNZoqQUV(s),
+						(s instanceof e && this.zKXLlHIlxfzprYoz(s),
 						s instanceof dm &&
 							((this.recentlyHit = 100), (this.attackingPlayer = s))),
 					r)
@@ -17716,16 +17716,16 @@ var yd = 0.91,
 						}
 					} else this.attackedAtYaw = Math.random() * 2 * 180;
 				if (this.getHealth() <= 0 && !this.checkTotemDeathProtection(t)) {
-					let e = this.iGcySufrmhsmU();
+					let e = this.OpOcCdAnHWUoW();
 					r &&
 						e != null &&
-						this.playSound(e, this.KbJZqLkCQHfEAV(), this.mxOdlHYIzYmoH()),
+						this.playSound(e, this.NvcrZdSPWLtIFe(), this.gCKNrTiKeBzfi()),
 						this.onDeath(t);
 				} else if (this.getHealth() > 0) {
-					let e = this.DqVGFXiaghDO();
+					let e = this.zLqMHAZAcpHx();
 					r &&
 						e != null &&
-						this.playSound(e, this.KbJZqLkCQHfEAV(), this.mxOdlHYIzYmoH());
+						this.playSound(e, this.NvcrZdSPWLtIFe(), this.gCKNrTiKeBzfi());
 				}
 				return !0;
 			}
@@ -17733,7 +17733,7 @@ var yd = 0.91,
 		checkTotemDeathProtection(e) {
 			return !1;
 		}
-		mxOdlHYIzYmoH() {
+		gCKNrTiKeBzfi() {
 			return this.isChild()
 				? (Math.random() - Math.random()) * 0.2 + 1.5
 				: (Math.random() - Math.random()) * 0.2 + 1;
@@ -17751,26 +17751,26 @@ var yd = 0.91,
 			let t = e.getEntity();
 			if (
 				(this.lastDamager(),
-				t?.DiRHMdVoeMnt(this),
+				t?.hBaSvsIZRMaQ(this),
 				this.setDead(),
 				this.world.isServer &&
 					!(this instanceof dm) &&
 					this.world.handleEvent(new vae(this, [])),
-				this.PrHMkGBIRiBNYZaL().reset(),
+				this.FlzOixhMAsZfTMhG().reset(),
 				this.world.isServer)
 			) {
 				let e = 0;
 				t instanceof dm && (e = Od.getLootingModifier(t)),
-					this.UQkYdBMPTDU() &&
+					this.JsSrpvWlQpz() &&
 						(this.dropFewItems(this.recentlyHit > 0, e),
 						this.recentlyHit > 0 &&
 							Math.random() < 0.025 + e * 0.01 &&
-							this.uWBdxcrqisXgV());
+							this.IzgSXciMtUUil());
 			}
 			if (
 				this.world.isServer &&
-				(this.recentlyHit > 0 || this.oQksZiUc()) &&
-				this.UQkYdBMPTDU()
+				(this.recentlyHit > 0 || this.oxYmYRGs()) &&
+				this.JsSrpvWlQpz()
 			) {
 				let e = this.getExperiencePoints(this.attackingPlayer);
 				for (; e > 0; ) {
@@ -17792,7 +17792,7 @@ var yd = 0.91,
 			let a = this.attackEntityFrom(pm.FALL, i);
 			if (this.world.isServer) {
 				if (!a) return;
-				this.world.playSoundAtEntity(this, this.wgRdXapLnZYhDJfqNI(i), 1, 1);
+				this.world.playSoundAtEntity(this, this.SwMzIWGaIVRfMveDiA(i), 1, 1);
 			}
 			let o = Math.floor(this.pos.x),
 				s = Math.floor(this.pos.y - 0.2),
@@ -17801,7 +17801,7 @@ var yd = 0.91,
 			l.sound &&
 				this.world.playSoundAtEntity(this, l.sound.getStepSound(), 0.5, 0.75);
 		}
-		wgRdXapLnZYhDJfqNI(e) {
+		SwMzIWGaIVRfMveDiA(e) {
 			return e > 4
 				? `game.player.hurt.fall.big`
 				: `game.player.hurt.fall.small`;
@@ -17809,15 +17809,15 @@ var yd = 0.91,
 		getSoundInfo() {
 			return {};
 		}
-		DqVGFXiaghDO() {
+		zLqMHAZAcpHx() {
 			return this.getSoundInfo().hurt ?? `game.neutral.hurt`;
 		}
-		iGcySufrmhsmU() {
+		OpOcCdAnHWUoW() {
 			return this.getSoundInfo().death ?? `game.neutral.die`;
 		}
-		uWBdxcrqisXgV() {}
+		IzgSXciMtUUil() {}
 		dropFewItems(e, t) {}
-		UQkYdBMPTDU() {
+		JsSrpvWlQpz() {
 			return !this.isChild();
 		}
 		canBeCollidedWith() {
@@ -17836,7 +17836,7 @@ var yd = 0.91,
 		isHoldingParachute() {
 			return !1;
 		}
-		KbJZqLkCQHfEAV() {
+		NvcrZdSPWLtIFe() {
 			return this.getSoundInfo().soundVolume ?? 1;
 		}
 		kill() {
@@ -17848,14 +17848,14 @@ var yd = 0.91,
 				(e.HurtTime = Gu(this.hurtTime)),
 				(e.HurtByTimestamp = j.int(this.revengeTimer)),
 				(e.DeathTime = Gu(this.deathTime)),
-				(e.AbsorptionAmount = j.float(this.NPKPYnddrgorGyFDeJx()));
+				(e.AbsorptionAmount = j.float(this.bFZZNUyVWtpILJIXPio()));
 			for (let e of this.getInventory())
 				e != null &&
-					this.attributeMap.WRKQbUnPBMJEPBeIneOxJjyF(e.getAttributeModifiers());
-			e.Attributes = Mu.UyUYUaEFkyfYpPPddYqxhTojxI(this.getAttributeMap());
+					this.attributeMap.fjznJwKizHdhIRphPVQfjOKh(e.getAttributeModifiers());
+			e.Attributes = Mu.TvRFECdDJeZSkIJXXtfptnWzPS(this.getAttributeMap());
 			for (let e of this.getInventory())
 				e != null &&
-					this.attributeMap.wCrGxVStZYYzyLoLDgKGOIw(e.getAttributeModifiers());
+					this.attributeMap.giovCyTteeoWyrMYMqYwlac(e.getAttributeModifiers());
 			if (this.activePotionsMap.size > 0) {
 				let t = [];
 				for (let e of this.activePotionsMap.values())
@@ -17865,16 +17865,16 @@ var yd = 0.91,
 		}
 		readEntityFromNBT(e) {
 			if (
-				(this.QaoDnhTLcnZOuPkkHnx(e.AbsorptionAmount),
+				(this.aOQAcfgVctGKpJlejqR(e.AbsorptionAmount),
 				e.Attributes &&
 					this.world != null &&
 					!this.world.isClient &&
-					Mu.VOYsMhsBliQBj(this.getAttributeMap(), e.Attributes),
+					Mu.FMMonnvOtsmGK(this.getAttributeMap(), e.Attributes),
 				e.ActiveEffects)
 			) {
 				let t = e.ActiveEffects;
 				for (let e = 0; e < t.length; ++e) {
-					let n = Zl.readCustomPotionEffectFromNBT(t[e]);
+					let n = Ql.readCustomPotionEffectFromNBT(t[e]);
 					n != null && this.activePotionsMap.set(n.getPotionID(), n);
 				}
 			}
@@ -17893,36 +17893,36 @@ var yd = 0.91,
 					(this.hurtResistantTime = this.maxHurtResistantTime),
 					(this.hurtTime = this.maxHurtTime = 10),
 					(this.attackedAtYaw = 0),
-					this.DqVGFXiaghDO() != null &&
+					this.zLqMHAZAcpHx() != null &&
 						this.playSound(
-							this.DqVGFXiaghDO(),
-							this.KbJZqLkCQHfEAV(),
+							this.zLqMHAZAcpHx(),
+							this.NvcrZdSPWLtIFe(),
 							(Math.random() - Math.random()) * 0.2 + 1,
 						),
 					this.attackEntityFrom(pm.GENERIC, 0))
 				: e == 3
-					? (this.iGcySufrmhsmU() != null &&
+					? (this.OpOcCdAnHWUoW() != null &&
 							this.playSound(
-								this.iGcySufrmhsmU(),
-								this.KbJZqLkCQHfEAV(),
+								this.OpOcCdAnHWUoW(),
+								this.NvcrZdSPWLtIFe(),
 								(Math.random() - Math.random()) * 0.2 + 1,
 							),
 						this.setHealth(0),
 						this.onDeath(pm.GENERIC))
 					: super.handleStatusUpdate(e);
 		}
-		cdJAggmPkJdOFLGGmPB() {
+		xjsEKFHWnpSlPzpaXUL() {
 			let e = this.activePotionsMap.keys();
 			for (let t of e) {
 				let e = this.activePotionsMap.get(t);
 				e.onUpdate(this)
-					? e.getDuration() % 600 == 0 && this.FmxsJZNDToOJHPjEwWaJm(e, !1)
+					? e.getDuration() % 600 == 0 && this.vsuLRKDHuPUXUgYsGsGkp(e, !1)
 					: this.world.isClient ||
-						(this.activePotionsMap.delete(t), this.EexKqBfRaNaocVosrOBtfV(e));
+						(this.activePotionsMap.delete(t), this.WdEiSKxLoucVgdYtazLmxE(e));
 			}
 			this.potionsNeedUpdate &&=
-				(this.world.isClient || this.EymEcVqzPwfIHyCIKdpQ(), !1);
-			let t = this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(7),
+				(this.world.isClient || this.OFkqiOsqgVwRVXlWKGTQ(), !1);
+			let t = this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(7),
 				n = this.dataWatcher.getWatchableObjectByte(8) > 0;
 			if (t > 0 && this.world.isClient) {
 				let e = !1;
@@ -17946,9 +17946,9 @@ var yd = 0.91,
 				}
 			}
 		}
-		EymEcVqzPwfIHyCIKdpQ() {
+		OFkqiOsqgVwRVXlWKGTQ() {
 			if (this.activePotionsMap.size == 0)
-				this.AmhnBQUFJRvawJAuRJnUEKaxP(), this.qtRGcSNWgejh(!1);
+				this.KJWzRuJBDCUwtUoMddDToILrc(), this.sHMQobXmpViR(!1);
 			else {
 				let e = _d.calcPotionLiquidColor(
 					Array.from(this.activePotionsMap.values()),
@@ -17958,89 +17958,89 @@ var yd = 0.91,
 					+!!_d.getAreAmbient(Array.from(this.activePotionsMap.values())),
 				),
 					this.dataWatcher.updateObject(7, e),
-					this.qtRGcSNWgejh(this.isPotionActive(vd.invisibility.id));
+					this.sHMQobXmpViR(this.isPotionActive(vd.invisibility.id));
 			}
 		}
-		AmhnBQUFJRvawJAuRJnUEKaxP() {
+		KJWzRuJBDCUwtUoMddDToILrc() {
 			this.dataWatcher.updateObject(8, 0), this.dataWatcher.updateObject(7, 0);
 		}
-		AjEobltMsOxCKoxnkJ() {
+		wQGfhtBZJXyPjMcFHe() {
 			for (let e of this.activePotionsMap.keys()) {
 				let t = this.activePotionsMap.get(e);
 				this.world.isClient ||
-					(this.activePotionsMap.delete(e), this.EexKqBfRaNaocVosrOBtfV(t));
+					(this.activePotionsMap.delete(e), this.WdEiSKxLoucVgdYtazLmxE(t));
 			}
 		}
-		JNHgRDYdKvNlJBTqnrCAgF() {
+		LSPzTVXsLinCXqphDTufuB() {
 			return Array.from(this.activePotionsMap.values());
 		}
 		isPotionActive(e) {
-			return e instanceof Xl && (e = e.id), this.activePotionsMap.has(e);
+			return e instanceof Zl && (e = e.id), this.activePotionsMap.has(e);
 		}
 		getActivePotionEffect(e) {
 			return this.activePotionsMap.get(e.id);
 		}
 		addPotionEffect(e) {
-			this.fYuXSsIHNuHbwihgGY(e) &&
+			this.EqZDZyyQqsSmDQcDEi(e) &&
 				(this.activePotionsMap.has(e.getPotionID())
 					? (this.activePotionsMap.get(e.getPotionID()).combine(e),
-						this.FmxsJZNDToOJHPjEwWaJm(
+						this.vsuLRKDHuPUXUgYsGsGkp(
 							this.activePotionsMap.get(e.getPotionID()),
 							!0,
 						))
 					: (this.activePotionsMap.set(e.getPotionID(), e),
-						this.JEHqRMINwVElqDsHm(e)));
+						this.zCeLFfiKeFZovbESP(e)));
 		}
-		fYuXSsIHNuHbwihgGY(e) {
-			if (this.mzDgBeCRqsACozIaCJAP() == fd.UNDEAD) {
+		EqZDZyyQqsSmDQcDEi(e) {
+			if (this.BXTJWJsBpbGSzfuRKTdL() == fd.UNDEAD) {
 				let t = e.getPotionID();
 				if (t == vd.regeneration.id || t == vd.poison.id) return !1;
 			}
 			return !0;
 		}
-		bjegfugebjwjlV() {
-			return this.mzDgBeCRqsACozIaCJAP() == fd.UNDEAD;
+		WzQbSdTbtaDYAz() {
+			return this.BXTJWJsBpbGSzfuRKTdL() == fd.UNDEAD;
 		}
-		dWtZlGBLrXAvHpvUkluveNks(e) {
+		cIuXZrjoirmnbjISOchPePQI(e) {
 			this.activePotionsMap.delete(e);
 		}
-		GKXxBDvOYlhOmUnluC(e) {
+		yrRWnRPVrmsmFEJUkZ(e) {
 			let t = this.activePotionsMap.get(e);
 			t != null &&
-				(this.activePotionsMap.delete(e), this.EexKqBfRaNaocVosrOBtfV(t));
+				(this.activePotionsMap.delete(e), this.WdEiSKxLoucVgdYtazLmxE(t));
 		}
-		JEHqRMINwVElqDsHm(e) {
+		zCeLFfiKeFZovbESP(e) {
 			(this.potionsNeedUpdate = !0),
 				this.world.isClient ||
-					(Xl.potionTypes[e.getPotionID()].applyAttributesModifiersToEntity(
+					(Zl.potionTypes[e.getPotionID()].applyAttributesModifiersToEntity(
 						this,
 						this.getAttributeMap(),
 						e.getAmplifier(),
 					),
 					this.broadcastPotionEffect(e));
 		}
-		FmxsJZNDToOJHPjEwWaJm(e, t) {
+		vsuLRKDHuPUXUgYsGsGkp(e, t) {
 			(this.potionsNeedUpdate = !0),
 				this.world.isClient ||
 					(t &&
-						(Xl.potionTypes[
+						(Zl.potionTypes[
 							e.getPotionID()
 						].removeAttributesModifiersFromEntity(
 							this,
 							this.getAttributeMap(),
 							e.getAmplifier(),
 						),
-						Xl.potionTypes[e.getPotionID()].applyAttributesModifiersToEntity(
+						Zl.potionTypes[e.getPotionID()].applyAttributesModifiersToEntity(
 							this,
 							this.getAttributeMap(),
 							e.getAmplifier(),
 						)),
 					this.broadcastPotionEffect(e));
 		}
-		EexKqBfRaNaocVosrOBtfV(e) {
+		WdEiSKxLoucVgdYtazLmxE(e) {
 			(this.potionsNeedUpdate = !0),
 				this.world.isClient ||
-					(Xl.potionTypes[e.getPotionID()].removeAttributesModifiersFromEntity(
+					(Zl.potionTypes[e.getPotionID()].removeAttributesModifiersFromEntity(
 						this,
 						this.getAttributeMap(),
 						e.getAmplifier(),
@@ -18070,11 +18070,11 @@ var yd = 0.91,
 		heal(e) {
 			this.getHealth() > 0 && this.setHealth(this.getHealth() + e);
 		}
-		QaZTvSBzeUknrqkjEZUT() {
+		QoeMuARMmvZUdrELEclq() {
 			return new D(this.pos.x, this.pos.y + this.getEyeHeight(), this.pos.z);
 		}
-		OVenPGbkneifHBu() {}
-		qAbhmRwjbmBmX() {}
+		aSDMpEssCUCnXME() {}
+		KADjFXVGoBhra() {}
 	},
 	R = class e {
 		constructor(e, t, n) {
@@ -18287,7 +18287,7 @@ var yd = 0.91,
 		onEntityDamaged(e, t, n) {
 			t instanceof bd &&
 				this.damageType == 2 &&
-				t.mzDgBeCRqsACozIaCJAP() == fd.ARTHROPOD &&
+				t.BXTJWJsBpbGSzfuRKTdL() == fd.ARTHROPOD &&
 				20 + B(10 * n);
 		}
 	},
@@ -18972,7 +18972,7 @@ var $ae = class {
 			return r;
 		}
 	},
-	roe = class extends iu {
+	roe = class extends au {
 		constructor(e, t) {
 			super(e), (this.item = t), (this.cancelled = !1);
 		}
@@ -19041,7 +19041,7 @@ var $ae = class {
 				(this.newPos = new D()),
 				(this.newPosRotationIncrements = 0),
 				(this.interpWarm = !1),
-				t && this.NSAnGmMdSsWZxkMERv(t),
+				t && this.XOOmnLhplOMFaJbCTy(t),
 				this.setSize(0.25, 0.25),
 				(this.motion.x = Math.random() * 0.2 - 0.1),
 				(this.motion.y = 0.2),
@@ -19049,19 +19049,19 @@ var $ae = class {
 				n && this.setPosition(n);
 		}
 		entityInit() {
-			this.dataWatcher.TTHWSmBqYcCaMYYQcdh(10, 5);
+			this.dataWatcher.uRfpMNpwnDRQkfQPhTy(10, 5);
 		}
-		NSAnGmMdSsWZxkMERv(e) {
+		XOOmnLhplOMFaJbCTy(e) {
 			this.dataWatcher.updateObject(10, e),
-				this.dataWatcher.UYAUUjOjpCCQULNA(10);
+				this.dataWatcher.DtKSmILYhYkFVVax(10);
 		}
 		canTriggerWalking() {
 			return !1;
 		}
-		gxCEftWpKqbjWh(e) {
+		dXoRfSRJwGOimQ(e) {
 			this.delayBeforeCanPickup = e;
 		}
-		GzWEajkHdzTYStFgJDwlv() {
+		qnNAJgrfxhpMaJbJqbsLZ() {
 			this.delayBeforeCanPickup = 10;
 		}
 		setPositionAndRotation2(t, n, r, i, a, o) {
@@ -19090,7 +19090,7 @@ var $ae = class {
 			this.world.handleEvent(n),
 				!n.cancelled &&
 					e.inventory.addItemStackToInventory(t) &&
-					(e.fscuOJHzftKm(this, t.stackSize),
+					(e.SLSOMafnGYKO(this, t.stackSize),
 					this.world.playSoundAtEntity(
 						e,
 						`random.pop`,
@@ -19123,7 +19123,7 @@ var $ae = class {
 			}
 			this.prevPos.set(this.pos.x, this.pos.y, this.pos.z),
 				(this.motion.y -= 0.04),
-				(this.noPhysics = this.HwbymBIxwEaQBoF(
+				(this.noPhysics = this.wxfVJHNTsiTvGiq(
 					this.pos.x,
 					(this.getEntityBoundingBox().min.y +
 						this.getEntityBoundingBox().max.y) /
@@ -19142,7 +19142,7 @@ var $ae = class {
 						.getBlock()
 						.getMaterial(),
 					L.lava,
-					this.world.isClient || this.zKXPTgbFiajcgtDFAFWmodKcY());
+					this.world.isClient || this.BVvWWqVCtKuMMsIiYXXdyizVH());
 			let t = 0.98;
 			this.onGround &&
 				(t =
@@ -19160,20 +19160,20 @@ var $ae = class {
 				(this.motion.z *= t),
 				this.onGround && (this.motion.y *= -0.5),
 				this.age != -32768 && ++this.age,
-				this.JMRkiekrhfXhWBPlGkz(),
+				this.TefuQdvOuuDtaMXfckV(),
 				this.world.isServer && this.age > ioe && this.setDead();
 		}
-		LwgcDwEduhf() {
+		QIQCGsVYPhC() {
 			return this.world.getBlock(F.fromVector(this.pos)).blocksMovement();
 		}
-		zKXPTgbFiajcgtDFAFWmodKcY() {
+		BVvWWqVCtKuMMsIiYXXdyizVH() {
 			for (let t of this.world.getEntitiesWithinAABB(
 				null,
 				this.getEntityBoundingBox().clone().expandByScalar(0.5),
 			))
-				t instanceof e && this.mDUaePznhUPG(t);
+				t instanceof e && this.cKXwPtPjxOOf(t);
 		}
-		mDUaePznhUPG(e) {
+		cKXwPtPjxOOf(e) {
 			if (e == this) return !1;
 			if (e.isEntityAlive() && this.isEntityAlive()) {
 				let t = this.getEntityItem(),
@@ -19190,7 +19190,7 @@ var $ae = class {
 						(n.getItem().getHasSubtypes() && n.getMetadata() != t.getMetadata())
 						? !1
 						: n.stackSize < t.stackSize
-							? e.mDUaePznhUPG(this)
+							? e.cKXwPtPjxOOf(this)
 							: n.stackSize + t.stackSize > n.getMaxStackSize()
 								? !1
 								: ((n.stackSize += t.stackSize),
@@ -19199,7 +19199,7 @@ var $ae = class {
 										this.delayBeforeCanPickup,
 									)),
 									(e.age = Math.min(e.age, this.age)),
-									e.NSAnGmMdSsWZxkMERv(n),
+									e.XOOmnLhplOMFaJbCTy(n),
 									this.setDead(),
 									!0)
 					: !1;
@@ -19208,23 +19208,23 @@ var $ae = class {
 		toJSON() {
 			return { ...super.toJSON(), type: `$item`, item: this.getEntityItem() };
 		}
-		KPdxvEjGJGpXRlqgpcqHBGsOgOl() {
+		NzjbKsdQtoOuBusScFDTdbdXqUT() {
 			this.age = 4800;
 		}
-		JMRkiekrhfXhWBPlGkz() {
+		TefuQdvOuuDtaMXfckV() {
 			return (
 				this.world.handleMaterialAcceleration(
 					this.getEntityBoundingBox(),
 					L.water,
 					this,
 				)
-					? (this.inWater || this.qssdLuYWopM(), (this.inWater = !0))
+					? (this.inWater || this.KceRkBfxxDm(), (this.inWater = !0))
 					: (this.inWater = !1),
 				this.inWater
 			);
 		}
 		getEntityItem() {
-			return this.getDataWatcher().rlMMcBeXtLCOcQDHzWWxZiiOTyd(10) ?? new V();
+			return this.getDataWatcher().rLqSIpGdnwzlCnSXoMszwuLApkn(10) ?? new V();
 		}
 		writeEntityToNBT(e) {
 			if (
@@ -19242,7 +19242,7 @@ var $ae = class {
 				(this.age = e.Age),
 				e.PickupDelay && (this.delayBeforeCanPickup = e.PickupDelay);
 			let t = e.Item;
-			this.NSAnGmMdSsWZxkMERv(V.readFromNBT(t)),
+			this.XOOmnLhplOMFaJbCTy(V.readFromNBT(t)),
 				this.getEntityItem() === null && this.setDead();
 		}
 		attackEntityFrom(e, t) {
@@ -19258,7 +19258,7 @@ var $ae = class {
 		}
 	},
 	Ad = new Map();
-for (let e of Aee) Ad.set(e.name, e);
+for (let e of kee) Ad.set(e.name, e);
 function aoe(e) {
 	Ad.set(e.name, e);
 }
@@ -19447,8 +19447,8 @@ var coe = class e {
 						break;
 				}
 			r !== 1 && (n = n.map((e) => e * r)),
-				(this.u = new Pn(n[0], n[2]).divideScalar(16)),
-				(this.v = new Pn(1, 1).sub(new Pn(n[1], n[3]).divideScalar(16)));
+				(this.u = new _r(n[0], n[2]).divideScalar(16)),
+				(this.v = new _r(1, 1).sub(new _r(n[1], n[3]).divideScalar(16)));
 		}
 		rotateGeometry(e, t = 0, n, r) {
 			let i = e.map(([e, t, r]) => [e, t, r][n]),
@@ -20042,8 +20042,8 @@ var moe = class {
 			return n < 0
 				? 0
 				: e.canHarvestBlock(this)
-					? e.NwLzBumKBMgdeDgiEbxn(this) / n / 30
-					: e.NwLzBumKBMgdeDgiEbxn(this) / n / 100;
+					? e.QAJcwyJYnEGbToRDFLBX(this) / n / 30
+					: e.QAJcwyJYnEGbToRDFLBX(this) / n / 100;
 		}
 		getItemDropped(e, t) {
 			return H.getItemByBlock(this);
@@ -20081,14 +20081,14 @@ var moe = class {
 			return null;
 		}
 		setBlockBounds(e, t, n, r, i, a) {
-			this.bbox = new Dn(new D(e, t, n), new D(r, i, a));
+			this.bbox = new zn(new D(e, t, n), new D(r, i, a));
 		}
 		getBoundingBox(e, t, n) {
 			return this.bbox;
 		}
 		setBlockBoundsBasedOnState(e, t) {}
 		getSelectedBoundingBox(e, t) {
-			return new Dn(
+			return new zn(
 				new D(
 					t.x + this.bbox.min.x,
 					t.y + this.bbox.min.y,
@@ -20106,7 +20106,7 @@ var moe = class {
 			o != null && r.intersectsBox(o) && i.push(o);
 		}
 		getCollisionBoundingBox(e, t, n) {
-			return new Dn(
+			return new zn(
 				new D(
 					t.x + this.bbox.min.x,
 					t.y + this.bbox.min.y,
@@ -20306,7 +20306,7 @@ var moe = class {
 					o = Math.random() * r + (1 - r) * 0.5,
 					s = new kd(e, n);
 				s.setPosition(t.x + i, t.y + a, t.z + o),
-					s.GzWEajkHdzTYStFgJDwlv(),
+					s.qnNAJgrfxhpMaJbJqbsLZ(),
 					e.spawnEntityInWorld(s);
 			}
 		}
@@ -20373,7 +20373,7 @@ var moe = class {
 		getInventoryModel() {
 			return new Ud(this.name);
 		}
-		dLNgdxXDxAPIaBlkHEgpjr(e) {
+		DtHZaibdVCnjfgixMMOPnD(e) {
 			return this.resistance / 5;
 		}
 		canDropFromExplosion(e) {
@@ -20631,7 +20631,7 @@ var ef = class e extends Zd {
 		getFlowVector(e, t) {
 			let n = new D(0, 0, 0),
 				r = this.getEffectiveFlowDecay(e, t);
-			for (let i of tu.getHorizontal()) {
+			for (let i of nu.getHorizontal()) {
 				let a = t.offset(i),
 					o = this.getEffectiveFlowDecay(e, a);
 				if (o < 0) {
@@ -20652,7 +20652,7 @@ var ef = class e extends Zd {
 				}
 			}
 			if (e.getBlockState(t).getProp(`level`) >= 8)
-				for (let r of tu.getHorizontal()) {
+				for (let r of nu.getHorizontal()) {
 					let i = t.offset(r);
 					if (this.isBlockSolid(e, i, r) || this.isBlockSolid(e, i.up(), r)) {
 						n = n.normalize().add(new D(0, -6, 0));
@@ -20734,7 +20734,7 @@ var ef = class e extends Zd {
 			if (i > 0) {
 				let r = -100;
 				this.adjacentSourceBlocks = 0;
-				for (let n of tu.getHorizontal())
+				for (let n of nu.getHorizontal())
 					r = this.checkAdjacentBlock(e, t.offset(n), r);
 				let s = r + a;
 				if (((s >= 8 || r < 0) && (s = -1), this.getLevel(e, t.up()) >= 0)) {
@@ -20800,7 +20800,7 @@ var ef = class e extends Zd {
 		}
 		func_176374_a(e, t, n, r) {
 			let i = 1e3;
-			for (let a of tu.getHorizontal())
+			for (let a of nu.getHorizontal())
 				if (a != r) {
 					let r = t.offset(a),
 						o = e.getBlockState(r);
@@ -20820,7 +20820,7 @@ var ef = class e extends Zd {
 		getPossibleFlowDirections(e, t) {
 			let n = 1e3,
 				r = new Set();
-			for (let i of tu.getHorizontal()) {
+			for (let i of nu.getHorizontal()) {
 				let a = t.offset(i),
 					o = e.getBlockState(a);
 				if (
@@ -21359,7 +21359,7 @@ var rf = class e extends Zd {
 function hoe(e) {
 	let t;
 	try {
-		t = ql(Wl(Ul(e.toNBT())));
+		t = Jl(Gl(Wl(e.toNBT())));
 	} catch {
 		return null;
 	}
@@ -21411,7 +21411,7 @@ function _oe(e, t, n) {
 			r.markDirty(),
 			!0);
 }
-var af = class e extends qc {
+var af = class e extends Jc {
 		constructor(e, t) {
 			super(t ?? e.name), (this.block = e);
 		}
@@ -21518,11 +21518,11 @@ var af = class e extends qc {
 			return n.getProp(`open`)
 				? null
 				: n.getProp(`facing`).getAxis() == N.Z
-					? new Dn(
+					? new zn(
 							new D(t.x, t.y, t.z + 0.375),
 							new D(t.x + 1, t.y + 1.5, t.z + 0.625),
 						)
-					: new Dn(
+					: new zn(
 							new D(t.x + 0.375, t.y, t.z),
 							new D(t.x + 0.625, t.y + 1.5, t.z + 1),
 						);
@@ -21537,7 +21537,7 @@ var af = class e extends qc {
 		}
 		getStateForPlacement(e, t, n, r, i, a, o, s) {
 			return this.defaultState
-				.withState(`facing`, s.DjfsJEXDZuzbFcQxvwg())
+				.withState(`facing`, s.yQNNRDeHnQOytnIBuqJ())
 				.withState(`open`, !1)
 				.withState(`powered`, !1)
 				.withState(`in_wall`, !1);
@@ -22019,7 +22019,7 @@ var af = class e extends qc {
 					if (this.avoidsWater && a === -1) return null;
 					if (a !== 1) break;
 					if (
-						++i >= e.doojyxTzHTsxTwIn() ||
+						++i >= e.JfOrmJbdzhIQMDHv() ||
 						(n--, (o = this.openPoint(t, n, r)), n <= 0)
 					)
 						return null;
@@ -22272,7 +22272,7 @@ var xoe = class {
 				this.path.addPoint(n);
 			let a = n,
 				o = 0,
-				s = Math.min(t.CIokfxuqGKMcGX(), e.MAX_NODE_EXPANSIONS);
+				s = Math.min(t.pMEFwbOOigiwEK(), e.MAX_NODE_EXPANSIONS);
 			for (; !this.path.isPathEmpty() && (++o, !(o > s)); ) {
 				let e = this.path.dequeue();
 				if (e.equals(r)) return this.createEntityPath(n, r);
@@ -22374,10 +22374,10 @@ var xoe = class {
 				(this.heightRequirement = 1),
 				(this.theEntity = e),
 				(this.worldObj = t),
-				(this.pathSearchRange = e.CIokfxuqGKMcGX()),
+				(this.pathSearchRange = e.pMEFwbOOigiwEK()),
 				(this.pathFinder = this.getPathFinder());
 		}
-		JwaQrcdB(e) {
+		PFcgoNXd(e) {
 			this.speed = e;
 		}
 		getPathSearchRange() {
@@ -22473,7 +22473,7 @@ var xoe = class {
 			if (this.noPath()) return;
 			let e = this.currentPath.getPosition(this.theEntity);
 			if (!e) return;
-			let t = new Dn(new D(e.x, e.y, e.z), new D(e.x, e.y, e.z)).expandByScalar(
+			let t = new zn(new D(e.x, e.y, e.z), new D(e.x, e.y, e.z)).expandByScalar(
 					0.5,
 				),
 				n = this.worldObj.getCollidingBoundingBoxes(
@@ -22483,7 +22483,7 @@ var xoe = class {
 				r = -1;
 			t = t.translate(new D(0, 1, 0));
 			for (let e of n) r = Qu(e, t, r);
-			this.theEntity.taLUjKLnTfPBe().iTJvLLDSD(e.x, e.y + r, e.z, this.speed);
+			this.theEntity.VotxxEvlAUKJY().aHIkHImie(e.x, e.y + r, e.z, this.speed);
 		}
 		pathFollow() {
 			let e = this.getEntityPosition(),
@@ -22667,7 +22667,7 @@ var xoe = class {
 			} else return !1;
 		}
 		isPositionClear(e, t, n, r, i, a, o, s, c) {
-			for (let l of F.ZQWlkvjyXED(
+			for (let l of F.pNQaLwcxdxj(
 				new F(e, t, n),
 				new F(e + r - 1, t + i - 1, n + a - 1),
 			)) {
@@ -22747,51 +22747,51 @@ var xoe = class {
 		addTask(e, t) {
 			this.taskEntries.set(this.taskId, new Eoe(e, t, this.taskId++));
 		}
-		FQdVNzuMGC(e) {
+		uHonfkYAyU(e) {
 			for (let t of this.taskEntries.values())
 				t.action === e &&
 					(this.executingTaskEntries.has(t.id) &&
 						(t.action.resetTask(), this.executingTaskEntries.delete(t.id)),
 					this.taskEntries.delete(t.id));
 		}
-		lZAwetYGjNHIo() {
+		UwkpmcpvoYUje() {
 			if (this.tickCount++ % this.tickRate === 0)
 				for (let e of this.taskEntries.values())
 					this.executingTaskEntries.has(e.id)
-						? (!this.CnHbqU(e) || !this.eWcIavdlxGU(e)) &&
+						? (!this.yyqWGH(e) || !this.rqnbvFgJoKN(e)) &&
 							(e.action.resetTask(), this.executingTaskEntries.delete(e.id))
-						: this.CnHbqU(e) &&
+						: this.yyqWGH(e) &&
 							e.action.shouldExecute() &&
 							(e.action.startExecuting(),
 							this.executingTaskEntries.set(e.id, e));
 			else
 				for (let e of this.executingTaskEntries.values())
-					this.eWcIavdlxGU(e) ||
+					this.rqnbvFgJoKN(e) ||
 						(e.action.resetTask(), this.executingTaskEntries.delete(e.id));
 			for (let e of this.executingTaskEntries.values()) e.action.updateTask();
 		}
-		eWcIavdlxGU(e) {
+		rqnbvFgJoKN(e) {
 			return e.action.continueExecuting();
 		}
-		CnHbqU(e) {
+		yyqWGH(e) {
 			for (let t of this.taskEntries.values())
 				if (t !== e) {
 					if (e.priority >= t.priority) {
 						if (
-							!this.veFLwdbKcdSVsyPWXn(e, t) &&
+							!this.ozylQWbHlYONNxqCYt(e, t) &&
 							this.executingTaskEntries.has(t.id)
 						)
 							return !1;
 					} else if (
-						!t.action.eRinALzRxrobwpP() &&
+						!t.action.NRqJdiiEzohdrLv() &&
 						this.executingTaskEntries.has(t.id)
 					)
 						return !1;
 				}
 			return !0;
 		}
-		veFLwdbKcdSVsyPWXn(e, t) {
-			return (e.action.neXLbZDoxfvD() & t.action.neXLbZDoxfvD()) === 0;
+		ozylQWbHlYONNxqCYt(e, t) {
+			return (e.action.ZmqXLfhfmeMn() & t.action.ZmqXLfhfmeMn()) === 0;
 		}
 	};
 function gf(e) {
@@ -22814,7 +22814,7 @@ var Doe = class {
 				(this.deltaLookPitch = (n * Math.PI) / 180),
 				(this.isLooking = !0);
 		}
-		ceKYmbYGolGAlpG(e, t, n, r, i) {
+		gWmiWWdIskPXZeA(e, t, n, r, i) {
 			(this.posX = e),
 				(this.posY = t),
 				(this.posZ = n),
@@ -22822,7 +22822,7 @@ var Doe = class {
 				(this.deltaLookPitch = (i * Math.PI) / 180),
 				(this.isLooking = !0);
 		}
-		OqOzkLYLiSvW() {
+		UTmofIGJJgTU() {
 			if (((this.entity.pitch = 0), this.isLooking)) {
 				this.isLooking = !1;
 				let e = this.posX - this.entity.pos.x,
@@ -22831,19 +22831,19 @@ var Doe = class {
 					r = Math.sqrt(e * e + n * n),
 					i = Math.atan2(e, n),
 					a = Math.atan2(t, r);
-				(this.entity.pitch = this.OlLacJeQrRvCJE(
+				(this.entity.pitch = this.ZJrCdMJhjqMuXu(
 					this.entity.pitch,
 					a,
 					this.deltaLookPitch,
 				)),
-					(this.entity.yaw = this.OlLacJeQrRvCJE(
+					(this.entity.yaw = this.ZJrCdMJhjqMuXu(
 						this.entity.yaw,
 						i,
 						this.deltaLookYaw,
 					));
 			}
 		}
-		OlLacJeQrRvCJE(e, t, n) {
+		ZJrCdMJhjqMuXu(e, t, n) {
 			e > Math.PI && (e -= 2 * Math.PI);
 			let r = t - e;
 			r > Math.PI ? (r -= 2 * Math.PI) : r < -Math.PI && (r += 2 * Math.PI),
@@ -22853,16 +22853,16 @@ var Doe = class {
 			for (; i < 0; ) i += 2 * Math.PI;
 			return (i %= 2 * Math.PI), i;
 		}
-		eGCvfxqsqdsD() {
+		YoSAykZEXmWz() {
 			return this.isLooking;
 		}
-		vaZFMuGeTuE() {
+		EsoAQDUYkEs() {
 			return this.posX;
 		}
-		nklmGGBDvyS() {
+		gEBGwLQMIdn() {
 			return this.posY;
 		}
-		ZapkAegVFKc() {
+		ddgPSgZGdqQ() {
 			return this.posZ;
 		}
 	},
@@ -22870,12 +22870,12 @@ var Doe = class {
 		constructor(e) {
 			this.theLiving = e;
 		}
-		TIorCIDHiIBWWmtAel() {
+		rTByCQcOtFCkTLahod() {
 			let e = this.theLiving.pos.x - this.theLiving.prevPos.x,
 				t = this.theLiving.pos.z - this.theLiving.prevPos.z;
 			if (e * e + t * t > 25e-8)
 				(this.theLiving.renderYawOffset = this.theLiving.yaw),
-					(this.theLiving.yawHead = this.SWcTpZSxRToOyNjlOwOKf(
+					(this.theLiving.yawHead = this.eJWpgALEwhKrXiLxLNryw(
 						this.theLiving.renderYawOffset,
 						this.theLiving.yawHead,
 						gf(75),
@@ -22892,14 +22892,14 @@ var Doe = class {
 							(e =
 								Math.max(1 - (this.rotationTickCounter - 10) / 10, 0) *
 								gf(75))),
-					(this.theLiving.renderYawOffset = this.SWcTpZSxRToOyNjlOwOKf(
+					(this.theLiving.renderYawOffset = this.eJWpgALEwhKrXiLxLNryw(
 						this.theLiving.yawHead,
 						this.theLiving.renderYawOffset,
 						e,
 					));
 			}
 		}
-		SWcTpZSxRToOyNjlOwOKf(e, t, n) {
+		eJWpgALEwhKrXiLxLNryw(e, t, n) {
 			let r = (e - t) % Math.PI;
 			return r < -n && (r = -n), r >= n && (r = n), e - r;
 		}
@@ -22908,11 +22908,11 @@ var Doe = class {
 		constructor(e) {
 			this.entity = e;
 		}
-		bblzBRropp() {
+		ABHVTpeoNp() {
 			this.isJumping = !0;
 		}
-		LCNBSC() {
-			this.entity.bblzBRropp(this.isJumping), (this.isJumping = !1);
+		ZBTJEG() {
+			this.entity.ABHVTpeoNp(this.isJumping), (this.isJumping = !1);
 		}
 	},
 	_f = class {
@@ -22922,21 +22922,21 @@ var Doe = class {
 				(this.posY = e.pos.y),
 				(this.posZ = e.pos.z);
 		}
-		zvVgdhaFWS() {
+		ArePlEZUhp() {
 			return this.update;
 		}
-		VcDXZTEb() {
+		ULaSIDYP() {
 			return this.speed;
 		}
-		iTJvLLDSD(e, t, n, r) {
+		aHIkHImie(e, t, n, r) {
 			(this.posX = e),
 				(this.posY = t),
 				(this.posZ = n),
 				(this.speed = r),
 				(this.update = !0);
 		}
-		zPyNyuSoUylDZljFlb() {
-			if ((this.entity.xMyXBdstBiCWpm(0), this.update)) {
+		ekjvvYLcnAPTlmPKuo() {
+			if ((this.entity.SCalpoakkEOotZ(0), this.update)) {
 				this.update = !1;
 				let e = Math.floor(this.entity.getEntityBoundingBox().min.y + 0.5),
 					t = this.posX - this.entity.pos.x,
@@ -22944,20 +22944,20 @@ var Doe = class {
 					r = this.posY - e;
 				if (t * t + r * r + n * n >= 25e-8) {
 					let e = Math.atan2(t, n);
-					(this.entity.yaw = this.JFieYDPnEH(this.entity.yaw, e, Math.PI / 6)),
-						this.entity.cUVcUvyQOexIZB(
+					(this.entity.yaw = this.zvPHcnOTDv(this.entity.yaw, e, Math.PI / 6)),
+						this.entity.darQhcMSqCiiIG(
 							this.speed *
 								this.entity
-									.getEntityAttribute(Mu.wvmJRVXmepgde)
+									.getEntityAttribute(Mu.WqXjPNwiTplFZ)
 									.getAttributeValue(),
 						),
 						r > 0 &&
 							t * t + n * n < 1 &&
-							this.entity.MYFFzCFhdDELS().bblzBRropp();
+							this.entity.mooFUGNcUyNgS().ABHVTpeoNp();
 				}
 			}
 		}
-		JFieYDPnEH(e, t, n) {
+		zvPHcnOTDv(e, t, n) {
 			e > Math.PI && (e -= 2 * Math.PI);
 			let r = t - e;
 			r > Math.PI ? (r -= 2 * Math.PI) : r < -Math.PI && (r += 2 * Math.PI),
@@ -22984,14 +22984,14 @@ var Doe = class {
 				(this.unseenEntities = new Set()),
 				(this.entityObj = e);
 		}
-		ouSjLqIpRSwTojywH() {
+		ZpiYzPFlYBTsFbCPx() {
 			this.seenEntities.clear(), this.unseenEntities.clear();
 		}
-		Cktrmj(e) {
+		vWVXaT(e) {
 			if (this.seenEntities.has(e.id)) return !0;
 			if (this.unseenEntities.has(e.id)) return !1;
 			{
-				let t = this.entityObj.poXhFxYRcwuEVtt(e);
+				let t = this.entityObj.KxUlJOtjpUEytaj(e);
 				return (
 					t ? this.seenEntities.add(e.id) : this.unseenEntities.add(e.id), t
 				);
@@ -23020,15 +23020,15 @@ var Doe = class {
 				(this.moveHelper = new _f(this)),
 				(this.jumpHelper = new koe(this)),
 				(this.bodyHelper = new Ooe(this)),
-				(this.navigator = this.xxQYxhTQHSoFxMm(e)),
+				(this.navigator = this.AaOObHhfApWzwEr(e)),
 				(this.senses = new Aoe(this));
 			for (let e = 0; e < this.equipmentDropChances.length; e++)
 				this.equipmentDropChances[e] = 0.085;
 		}
-		CIokfxuqGKMcGX() {
+		pMEFwbOOigiwEK() {
 			return this.followRange;
 		}
-		pqmWrUqcvgqynR(e) {
+		SjiRrIGvHMFENk(e) {
 			this.followRange = e;
 		}
 		applyEntityAttributes() {
@@ -23040,22 +23040,22 @@ var Doe = class {
 		applyBaseAttributes(e) {
 			for (let [t, n] of e) this.getEntityAttribute(t)?.setBaseValue(n);
 		}
-		xxQYxhTQHSoFxMm(e) {
+		AaOObHhfApWzwEr(e) {
 			return new pf(this, e);
 		}
 		getLookHelper() {
 			return this.lookHelper;
 		}
-		taLUjKLnTfPBe() {
+		VotxxEvlAUKJY() {
 			return this.moveHelper;
 		}
-		MYFFzCFhdDELS() {
+		mooFUGNcUyNgS() {
 			return this.jumpHelper;
 		}
 		getNavigator() {
 			return this.navigator;
 		}
-		orhFCDSvHDPjnmo() {
+		XoRguuRPFJnzeJz() {
 			return this.senses;
 		}
 		getAttackTarget() {
@@ -23064,27 +23064,27 @@ var Doe = class {
 		setAttackTarget(e) {
 			this.attackTarget = e;
 		}
-		joeonwqgixeRTo(e) {
+		pmKWvFGLysltji(e) {
 			return !0;
 		}
-		grmpujnxZSwDg() {}
+		dzNdOsgVwZfbJ() {}
 		entityInit() {
 			super.entityInit(), this.dataWatcher.addObject(15, 0);
 		}
-		HJGuhVJugzjFMQx() {
+		XhLENvspARuaAzB() {
 			return 80;
 		}
-		kPQjFhJlEYlMdhU() {
-			let e = this.UekZxLVbBBiXZD();
-			e && this.playSound(e, this.KbJZqLkCQHfEAV(), this.mxOdlHYIzYmoH());
+		ioNjHsFVIryYatD() {
+			let e = this.QgFTLmaQuMJAod();
+			e && this.playSound(e, this.NvcrZdSPWLtIFe(), this.gCKNrTiKeBzfi());
 		}
-		WhajiAREZhCkwL() {
-			super.WhajiAREZhCkwL(),
+		gZewKXUubQTwhV() {
+			super.gZewKXUubQTwhV(),
 				this.isEntityAlive() &&
 					Math.random() * 1e3 < this.livingSoundTime++ &&
-					!this.FLqOxvmsfLBd() &&
-					((this.livingSoundTime = -this.HJGuhVJugzjFMQx()),
-					this.kPQjFhJlEYlMdhU());
+					!this.BiEpgKVMxJjh() &&
+					((this.livingSoundTime = -this.XhLENvspARuaAzB()),
+					this.ioNjHsFVIryYatD());
 		}
 		getExperiencePoints(e) {
 			if (this.experienceValue > 0) {
@@ -23097,7 +23097,7 @@ var Doe = class {
 				return e;
 			} else return this.experienceValue;
 		}
-		ZxljeMMCDrEDocfgFXqPsM() {
+		PKzpInyyEFDkHtPusNHUMK() {
 			if (this.world.isClient)
 				for (let e = 0; e < 20; e++) {
 					let e = Math.random() * 0.02,
@@ -23116,26 +23116,26 @@ var Doe = class {
 			else this.world.setEntityState(this, 20);
 		}
 		handleStatusUpdate(e) {
-			e === 20 ? this.ZxljeMMCDrEDocfgFXqPsM() : super.handleStatusUpdate(e);
+			e === 20 ? this.PKzpInyyEFDkHtPusNHUMK() : super.handleStatusUpdate(e);
 		}
 		update() {
 			super.update();
 		}
-		APAhoKcRowuIc(e, t) {
-			return this.bodyHelper.TIorCIDHiIBWWmtAel(), t;
+		QTVSzaPjiHMqv(e, t) {
+			return this.bodyHelper.rTByCQcOtFCkTLahod(), t;
 		}
-		UekZxLVbBBiXZD() {
+		QgFTLmaQuMJAod() {
 			return this.getSoundInfo().living ?? null;
 		}
-		JtllPmDXGfI() {
+		DBZzgSIFHEg() {
 			return this.getSoundInfo().drop ?? null;
 		}
-		RuzUHRHsJDgfi(e, t) {
+		SAVFhyBzBfxKr(e, t) {
 			let n = this.getSoundInfo().step;
 			n && this.playSound(n, 0.15, 1);
 		}
 		dropFewItems(e, t) {
-			let n = this.JtllPmDXGfI();
+			let n = this.DBZzgSIFHEg();
 			if (n != null) {
 				let e = Math.floor(Math.random() * 3);
 				t > 0 && (e += Math.floor(Math.random() * (t + 1)));
@@ -23158,16 +23158,16 @@ var Doe = class {
 					this.equipment[e] = V.fromNBT(t[e]);
 			}
 		}
-		xMyXBdstBiCWpm(e) {
-			this.SAiaolPzQzx = e;
+		SCalpoakkEOotZ(e) {
+			this.ncFrHEJfboy = e;
 		}
-		cUVcUvyQOexIZB(e) {
-			super.cUVcUvyQOexIZB(e), this.xMyXBdstBiCWpm(e);
+		darQhcMSqCiiIG(e) {
+			super.darQhcMSqCiiIG(e), this.SCalpoakkEOotZ(e);
 		}
 		onLivingUpdate() {
 			if (
 				(super.onLivingUpdate(),
-				this.world.isServer && this.FLqOxvmsfLBd() && !this.dead)
+				this.world.isServer && this.BiEpgKVMxJjh() && !this.dead)
 			) {
 				let e = this.world.getClosestPlayerToEntity(this, 16);
 				e &&
@@ -23176,19 +23176,19 @@ var Doe = class {
 						30,
 						this.getVerticalFaceSpeed(),
 					),
-					this.lookHelper.OqOzkLYLiSvW());
+					this.lookHelper.UTmofIGJJgTU());
 			}
 		}
-		RDrdhYvanuGDc(e) {
+		KZdXohKWbvJyw(e) {
 			return !0;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !0;
 		}
-		wUbtYBTCGZCJ() {
+		RRBDplQHpPwH() {
 			return 4096;
 		}
-		QwZtjAUiQPsFr() {
+		HVzOoDapCDMaG() {
 			if (this.persistenceRequired) this.entityAge = 0;
 			else {
 				let e = this.world.getClosestPlayerToEntity(this, -1);
@@ -23197,33 +23197,33 @@ var Doe = class {
 						n = e.pos.y - this.pos.y,
 						r = e.pos.z - this.pos.z,
 						i = t * t + n * n + r * r;
-					this.fMkJpDxthm() && i > this.wUbtYBTCGZCJ() && this.setDead(),
-						this.entityAge > 600 && B(8) == 0 && i > 1024 && this.fMkJpDxthm()
+					this.ibzSrVpCvz() && i > this.RRBDplQHpPwH() && this.setDead(),
+						this.entityAge > 600 && B(8) == 0 && i > 1024 && this.ibzSrVpCvz()
 							? this.setDead()
 							: i < 1024 && (this.entityAge = 0);
 				}
 			}
 		}
-		NeqvwCEEXrJrADYGcwDmqJY() {
+		kSGkPTaWOmLJFGukLkwrulF() {
 			++this.entityAge,
 				(this.ticksExisted + this.id) % e.DESPAWN_CHECK_INTERVAL === 0 &&
-					this.QwZtjAUiQPsFr(),
+					this.HVzOoDapCDMaG(),
 				this.world.shouldTickEntityAI(this) &&
 					((this.ticksExisted + this.id) % e.SENSE_CACHE_REFRESH_INTERVAL ===
-						0 && this.senses.ouSjLqIpRSwTojywH(),
-					this.targetTasks.lZAwetYGjNHIo(),
-					this.tasks.lZAwetYGjNHIo(),
+						0 && this.senses.ZpiYzPFlYBTsFbCPx(),
+					this.targetTasks.UwkpmcpvoYUje(),
+					this.tasks.UwkpmcpvoYUje(),
 					this.navigator.onUpdateNavigation(),
-					this.gQCyUlCpbcBoK(),
-					this.moveHelper.zPyNyuSoUylDZljFlb(),
-					this.lookHelper.OqOzkLYLiSvW(),
-					this.jumpHelper.LCNBSC());
+					this.lHMJHzpXwgROF(),
+					this.moveHelper.ekjvvYLcnAPTlmPKuo(),
+					this.lookHelper.UTmofIGJJgTU(),
+					this.jumpHelper.ZBTJEG());
 		}
-		gQCyUlCpbcBoK() {}
+		lHMJHzpXwgROF() {}
 		getVerticalFaceSpeed() {
 			return 40;
 		}
-		OxeWHrHiuJ(e, t, n) {
+		haFbjlwGfv(e, t, n) {
 			let r = e.pos.x - this.pos.x,
 				i = e.pos.z - this.pos.z,
 				a;
@@ -23238,17 +23238,17 @@ var Doe = class {
 			let o = Math.sqrt(r * r + i * i),
 				s = (Math.atan2(i, r) * 180) / Math.PI - 90,
 				c = -((Math.atan2(a, o) * 180) / Math.PI);
-			(this.pitch = this.OlLacJeQrRvCJE(this.pitch, c, n)),
-				(this.yaw = this.OlLacJeQrRvCJE(this.yaw, s, t));
+			(this.pitch = this.ZJrCdMJhjqMuXu(this.pitch, c, n)),
+				(this.yaw = this.ZJrCdMJhjqMuXu(this.yaw, s, t));
 		}
-		OlLacJeQrRvCJE(e, t, n) {
+		ZJrCdMJhjqMuXu(e, t, n) {
 			let r = tee(t - e);
 			return r > n && (r = n), r < -n && (r = -n), e + r;
 		}
 		getCanSpawnHere() {
 			return !0;
 		}
-		lWrqWtRjlxPspJ() {
+		vKcVhyOmRqQcvD() {
 			return (
 				this.world.checkNoEntityCollision(this.getEntityBoundingBox(), this) &&
 				this.world.getCollidingBoundingBoxes(this, this.getEntityBoundingBox())
@@ -23256,13 +23256,13 @@ var Doe = class {
 				!this.world.isAnyLiquid(this.getEntityBoundingBox())
 			);
 		}
-		ADCUwDTafLnuJDHTJIxLw() {
+		mLsdeLqCkbSBlojmXanpE() {
 			return 1;
 		}
-		MHgEkfepHTNpfwSVSWdv() {
+		KmKbKGhAsehrfUoTwXdE() {
 			return 4;
 		}
-		doojyxTzHTsxTwIn() {
+		JfOrmJbdzhIQMDHv() {
 			if (this.getAttackTarget() == null) return 3;
 			{
 				let e = this.getHealth() - this.getMaxHealth() * 0.33;
@@ -23279,7 +23279,7 @@ var Doe = class {
 		getEquipmentInSlot(e) {
 			return this.equipment[e];
 		}
-		hYeNOizLuHkNWjm(e) {
+		SMuTVfDatUsHhmL(e) {
 			return this.equipment[e + 1];
 		}
 		setCurrentItemOrArmor(e, t) {
@@ -23288,9 +23288,9 @@ var Doe = class {
 		getInventory() {
 			return this.equipment;
 		}
-		WRlQVrfrdkILAIcmNwpCculkKcGID(e) {}
-		lslLkkGvfisSwfLnYzCOrgYkXLGx(e, t) {}
-		MEUiZTRInFOIF(e, t) {
+		dwNRGhRqPRQzjMfCdhsIrCrHkZsAl(e) {}
+		sJFhDLLmdcPvLfzieInHWgCefjWZ(e, t) {}
+		NzPSqqNBeeYun(e, t) {
 			for (let n = 0; n < this.getInventory().length; ++n) {
 				let r = this.getEquipmentInSlot(n),
 					i = this.equipmentDropChances[n] > 1;
@@ -23308,10 +23308,10 @@ var Doe = class {
 				}
 			}
 		}
-		static EtUgqGjCMQkrtxEc(e) {
+		static jDXeRRnUnSNpVngo(e) {
 			return 0;
 		}
-		static xcnUoyxeSmtbmMJoKOP(e, t) {
+		static zViLzYtMyCXVaXbkTbn(e, t) {
 			switch (e) {
 				case 4:
 					if (t == 0) return H.leather_helmet;
@@ -23348,19 +23348,19 @@ var Doe = class {
 		onInitialSpawn(e, t) {
 			return t;
 		}
-		QVZVPaeoNTKp() {
+		kSexHHqzEUFc() {
 			return !1;
 		}
-		TMwRFChCYupyKHyXe() {
+		HmcmqqDZqUCWKMqqC() {
 			this.persistenceRequired = !0;
 		}
-		ELRCeiIOVujAmNMYPBsXMB(e, t) {
+		mjYIFIIZdGzEcsZwGWeUcz(e, t) {
 			this.equipmentDropChances[e] = t;
 		}
-		vTQxfXVMbneQdPPC(e) {
+		MAxbskWPIvHolxAf(e) {
 			this.canPickUpLoot = e;
 		}
-		NTMxryuyxekATBBKgCE() {
+		ePvxxFHEjdkOFpUwilY() {
 			return this.persistenceRequired;
 		}
 		interactFirst(e) {
@@ -23373,36 +23373,36 @@ var Doe = class {
 		interact(e) {
 			return !1;
 		}
-		CbthEgchOzkY(e, t) {}
-		txmuFvpteRpCsyDMwVVSlt(t, n) {
+		priLqgUGkngY(e, t) {}
+		GSuyDoVNhCcGngCIfLCQPJ(t, n) {
 			let r;
 			if (t == 99) r = 0;
 			else if (((r = t - 100 + 1), r < 0 || r >= this.equipment.length))
 				return !1;
 			return n != null &&
-				e.EtUgqGjCMQkrtxEc(n) != r &&
+				e.jDXeRRnUnSNpVngo(n) != r &&
 				(r != 4 || !(n.getItem() instanceof af))
 				? !1
 				: (this.setCurrentItemOrArmor(r, n), !0);
 		}
-		rGbyMdQRdOkUt() {
-			return this.world.isServer && !this.FLqOxvmsfLBd();
+		OTFKRQdGIBOvr() {
+			return this.world.isServer && !this.BiEpgKVMxJjh();
 		}
-		HyIVWlh(e) {
+		ShMfspB(e) {
 			this.dataWatcher.updateObject(15, +!!e);
 		}
-		FLqOxvmsfLBd() {
+		BiEpgKVMxJjh() {
 			return this.dataWatcher.getWatchableObjectByte(15) != 0;
 		}
 		isEntityInvulnerable(e) {
-			return this.FLqOxvmsfLBd() &&
+			return this.BiEpgKVMxJjh() &&
 				!e.equals(pm.OUT_OF_WORLD) &&
 				!e.isCreativePlayer()
 				? !0
 				: super.isEntityInvulnerable(e);
 		}
 	},
-	joe = class extends iu {
+	joe = class extends au {
 		constructor(e) {
 			super(e);
 		}
@@ -23446,7 +23446,7 @@ var Doe = class {
 					(this.motion.y *= -0.5)),
 				this.fuse-- <= 0
 					? (this.setDead(), this.world.isServer && this.explode())
-					: (this.JMRkiekrhfXhWBPlGkz(),
+					: (this.TefuQdvOuuDtaMXfckV(),
 						this.world.spawnParticle(
 							I.SMOKE_NORMAL,
 							this.pos.x,
@@ -23471,7 +23471,7 @@ var Doe = class {
 						!0,
 					);
 		}
-		jtLKORHEVweKGw() {
+		oSfWGSKbpYtSsp() {
 			return this.tntPlacedBy;
 		}
 		getEyeHeight() {
@@ -23760,7 +23760,7 @@ function Loe(e) {
 }
 var Rf = class extends dd {
 		entityInit() {}
-		VdQkKEnjWJzZvpJuMOTBg(e) {
+		KAWxEHLWUhjdANKBpTcfq(e) {
 			let t = Loe(this.getEntityBoundingBox()) * 4;
 			return isNaN(t) && (t = 4), (t *= 64), e < t * t;
 		}
@@ -23864,7 +23864,7 @@ var Rf = class extends dd {
 				);
 				(this.yaw = Math.atan2(this.motion.z, this.motion.x) + Math.PI / 2),
 					(this.pitch = Math.atan2(o, this.motion.y) - Math.PI / 2);
-				let s = this.WpQuNsUMKETUNUc();
+				let s = this.mEFkpGjJeWiNuXp();
 				if (this.inWater) {
 					for (let e = 0; e < 4; ++e) {
 						let e = 0.25;
@@ -23898,13 +23898,13 @@ var Rf = class extends dd {
 					this.setPosition(this.pos.x, this.pos.y, this.pos.z);
 			} else this.setDead();
 		}
-		WpQuNsUMKETUNUc() {
+		mEFkpGjJeWiNuXp() {
 			return 0.95;
 		}
 		canBeCollidedWith() {
 			return !0;
 		}
-		gmRuhgJuRaMzQLkGLyoDrN() {
+		pBpspPTFvqlFaCulJnsxlP() {
 			return 1;
 		}
 		attackEntityFrom(e, t) {
@@ -23936,7 +23936,7 @@ var Rf = class extends dd {
 			};
 		}
 	},
-	Roe = class extends iu {
+	Roe = class extends au {
 		constructor(e, t, n, r) {
 			super(e),
 				(this.cancelled = !1),
@@ -23951,7 +23951,7 @@ function zoe(e) {
 		: e instanceof Rf
 			? (e.shootingEntity ?? null)
 			: e instanceof yf
-				? e.jtLKORHEVweKGw()
+				? e.oSfWGSKbpYtSsp()
 				: e instanceof bd
 					? e
 					: null;
@@ -23991,8 +23991,8 @@ var Boe = class {
 								if (!n.getBlock().isAir()) {
 									let e =
 										this.exploder == null
-											? n.getBlock().dLNgdxXDxAPIaBlkHEgpjr(null)
-											: this.exploder.dLNgdxXDxAPIaBlkHEgpjr(
+											? n.getBlock().DtHZaibdVCnjfgixMMOPnD(null)
+											: this.exploder.DtHZaibdVCnjfgixMMOPnD(
 													this,
 													this.worldObj,
 													t,
@@ -24002,7 +24002,7 @@ var Boe = class {
 								}
 								c > 0 &&
 									(this.exploder == null ||
-										this.exploder.hjMuaVLbXNpRawA(
+										this.exploder.DsxNLYjIgeMvqBs(
 											this,
 											this.worldObj,
 											t,
@@ -24025,14 +24025,14 @@ var Boe = class {
 				s = Math.floor(this.explosionZ + t + 1),
 				c = this.worldObj.getEntitiesWithinAABB(
 					null,
-					new Dn(new D(n, i, o), new D(r, a, s)),
+					new zn(new D(n, i, o), new D(r, a, s)),
 				),
 				l = new D(this.explosionX, this.explosionY, this.explosionZ);
 			for (let e = 0; e < c.length; ++e) {
 				let n = c[e];
-				if (!n.zVwqKKKlEAvSGMGxuMFW()) {
+				if (!n.kavdWTMqNypOrCRdniUW()) {
 					let e =
-						n.fyCdbyAfBHS(this.explosionX, this.explosionY, this.explosionZ) /
+						n.IiHHCNFoesq(this.explosionX, this.explosionY, this.explosionZ) /
 						t;
 					if (e <= 1) {
 						let r = n.pos.x - this.explosionX,
@@ -24456,7 +24456,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 			return this.getBlock(e).isAir();
 		}
 		areaPassesCheck(e, t, n) {
-			for (let r of F.ZQWlkvjyXED(e, t)) if (!n(this.getBlock(r))) return !1;
+			for (let r of F.pNQaLwcxdxj(e, t)) if (!n(this.getBlock(r))) return !1;
 			return !0;
 		}
 		setBlockState(e, t, n = 3) {
@@ -24689,7 +24689,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 			this.scanScratchPos = new F(0, 0, 0);
 		}
 		static {
-			this.entityNearScratchBox = new Dn(new D(), new D());
+			this.entityNearScratchBox = new zn(new D(), new D());
 		}
 		getCollidingBoundingBoxes(t, n) {
 			let r = n,
@@ -24722,7 +24722,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 									n.min.y <= d &&
 									n.max.z >= l &&
 									n.min.z <= f &&
-									i.push(new Dn(new D(t, s, l), new D(u, d, f)));
+									i.push(new zn(new D(t, s, l), new D(u, d, f)));
 								continue;
 							}
 							e.collisionScratchPos.setInt(r, o, a),
@@ -25102,7 +25102,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 			return !1;
 		}
 		updateComparatorOutputLevel(e, t) {
-			for (let n of tu.getHorizontal()) {
+			for (let n of nu.getHorizontal()) {
 				let r = e.offset(n);
 				if (this.isBlockLoaded(r)) {
 					let e = this.getBlockState(r);
@@ -25150,7 +25150,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 		countEntities(e) {
 			let t = 0;
 			for (let n of this.loadedEntityList)
-				(!(n instanceof vf) || !n.NTMxryuyxekATBBKgCE()) &&
+				(!(n instanceof vf) || !n.ePvxxFHEjdkOFpUwilY()) &&
 					e == n.creatureClass &&
 					++t;
 			return t;
@@ -25158,7 +25158,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 		countCreatureClasses() {
 			let e = new Map();
 			for (let t of this.loadedEntityList) {
-				if (t instanceof vf && t.NTMxryuyxekATBBKgCE()) continue;
+				if (t instanceof vf && t.ePvxxFHEjdkOFpUwilY()) continue;
 				let n = t.creatureClass;
 				n != null && e.set(n, (e.get(n) ?? 0) + 1);
 			}
@@ -25290,7 +25290,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 			) {
 				(e.prevPitch = e.pitch),
 					(e.prevYaw = e.yaw),
-					t && (++e.ticksExisted, e.isRiding() ? e.KdhOVSvohsdZ() : e.update());
+					t && (++e.ticksExisted, e.isRiding() ? e.xmBqGbpDSMtN() : e.update());
 				let n = Math.floor(e.pos.x / 16),
 					r = Math.floor(e.pos.y / 16),
 					i = Math.floor(e.pos.z / 16);
@@ -25529,7 +25529,7 @@ var Kf = { lowerXZ: 0.1, upperXZ: 0.9, lowerY: 0.4, upperY: 0.6 },
 						return r.sendMessage(`This bed is occupied`), !0;
 					(n = n.withState(`occupied`, !1)), e.setBlockState(t, n, 4);
 				}
-				let i = r.ZZaLXPsT(t);
+				let i = r.hjJSSyOt(t);
 				return i == um.OK
 					? ((n = n.withState(`occupied`, !0)), e.setBlockState(t, n, 4), !0)
 					: (i == um.NOT_POSSIBLE_NOW
@@ -25830,7 +25830,7 @@ function use(e, t) {
 	for (let [n] of sp) if (fp(n, e) && (n >= t.length || t[n] == null)) return n;
 	return -1;
 }
-var pp = class e extends qc {
+var pp = class e extends Jc {
 		static {
 			this.CHEST_SLOT = 1;
 		}
@@ -26100,11 +26100,11 @@ var pp = class e extends qc {
 					if (
 						o.getItemStack() != null &&
 						(n == 0 &&
-							(i.qqSNIxDnzxHTcImnj(o.getItemStack()), o.setItemStack(null)),
+							(i.dmBJKkkeAUBChzaXU(o.getItemStack()), o.setItemStack(null)),
 						n == 1)
 					) {
 						let e = o.getItemStack();
-						i.qqSNIxDnzxHTcImnj(e.splitStack(1)),
+						i.dmBJKkkeAUBChzaXU(e.splitStack(1)),
 							o.getItemStack().stackSize == 0 && o.setItemStack(null);
 					}
 				} else if (r == 1) {
@@ -26183,7 +26183,7 @@ var pp = class e extends qc {
 						r = t == null || (e.inventory === o && e.isItemValid(t)),
 						a = -1;
 					if (
-						(r || ((a = o.eegeYpEPjKJskVhFDI()), (r ||= a > -1)),
+						(r || ((a = o.ZSckAbQMJoKzxmtiTc()), (r ||= a > -1)),
 						e.getHasStack() && r)
 					) {
 						let r = e.getStack();
@@ -26594,7 +26594,7 @@ var _p = class {
 				(this.thePlayer = n),
 				(this.craftMatrix = new vp(this, 2, 2)),
 				(this.craftResult = new yp());
-			let r = e.mainInventory.length + e.hMtBGupYYhWlbt.length - 1;
+			let r = e.mainInventory.length + e.MLRrhQHsnjJNya.length - 1;
 			for (let t = 0; t < 4; ++t)
 				this.addSlotToContainer(new mse(e, r - t, 8, 8 + t * 18));
 			this.addPlayerInventorySlots(e, 84);
@@ -26961,7 +26961,7 @@ function Ese(e) {
 		for (let n of e.recipes) n && t.push(n);
 	return t;
 }
-var Dp = class extends qc {
+var Dp = class extends Jc {
 		constructor(e) {
 			super(e.name), (this.def = e);
 		}
@@ -26991,7 +26991,7 @@ var Dp = class extends qc {
 			return (n.inventory.extra[r] = e), n.inventory.markDirty(), i;
 		}
 	},
-	Dse = class extends qc {
+	Dse = class extends Jc {
 		constructor(e) {
 			super(e.name), (this.def = e);
 		}
@@ -27005,7 +27005,7 @@ var Dp = class extends qc {
 			return Op(this.def, e, t, n, r, i);
 		}
 	},
-	Ose = class extends Ql {
+	Ose = class extends $l {
 		constructor(e) {
 			super(e.name, e.heal, e.saturation), (this.def = e);
 		}
@@ -27022,7 +27022,7 @@ var Dp = class extends qc {
 				: super.heldDisplaySize();
 		}
 	},
-	kse = class extends Ql {
+	kse = class extends $l {
 		constructor(e) {
 			super(e.name, e.heal, e.saturation), (this.def = e);
 		}
@@ -27131,7 +27131,7 @@ function jse(e, t) {
 		throw Error(
 			`Dynamic item ${e.name} overlayScript must be a string (or array of lines) of at most 8KB`,
 		);
-	Gc({
+	Kc({
 		id: t,
 		name: e.name,
 		displayName: e.displayName,
@@ -27152,7 +27152,7 @@ function jse(e, t) {
 		);
 		return Ap.push(t), jp++, t;
 	} catch (t) {
-		throw (Kc(e.name), t);
+		throw (qc(e.name), t);
 	}
 }
 var Np = new Map();
@@ -27252,7 +27252,7 @@ function Rse(e, t) {
 }
 function zse() {
 	Fp.length = 0;
-	for (let e of Ap) H.removeDynamic(e), Kc(e.name);
+	for (let e of Ap) H.removeDynamic(e), qc(e.name);
 	(Ap.length = 0),
 		(Vse = {}),
 		(Lp = {}),
@@ -27302,8 +27302,8 @@ function Kse(e, t, n) {
 			(a = !0)),
 		typeof n.boost == `number` &&
 			n.boost > 0 &&
-			(e.nalQLFhXmt !== 0 || e.SAiaolPzQzx !== 0) &&
-			(e.QPCEzjPwol(e.nalQLFhXmt, e.SAiaolPzQzx, Math.min(n.boost, i)),
+			(e.mOUOoYUCqt !== 0 || e.ncFrHEJfboy !== 0) &&
+			(e.lLLcUksjiD(e.mOUOoYUCqt, e.ncFrHEJfboy, Math.min(n.boost, i)),
 			(a = !0)),
 		a && n.thrust !== !1
 	);
@@ -27444,7 +27444,7 @@ var Vp = (function (e) {
 						: n != Lf.PEACEFUL &&
 							(this.foodLevel = Math.max(this.foodLevel - 1, 0)));
 			let r = (n === Lf.HARD ? 100 : 80) / e.REGEN_STEPS;
-			this.foodLevel >= 18 && t.EGuUxhPMwo()
+			this.foodLevel >= 18 && t.WovRdpMOjl()
 				? (++this.foodTimer,
 					this.foodTimer >= r &&
 						(t.heal(1 / e.REGEN_STEPS),
@@ -27508,7 +27508,7 @@ var Vp = (function (e) {
 		continueExecuting() {
 			return this.shouldExecute();
 		}
-		eRinALzRxrobwpP() {
+		NRqJdiiEzohdrLv() {
 			return !0;
 		}
 		startExecuting() {}
@@ -27517,7 +27517,7 @@ var Vp = (function (e) {
 		setMutexBits(e) {
 			this.mutexBits = e;
 		}
-		neXLbZDoxfvD() {
+		ZmqXLfhfmeMn() {
 			return this.mutexBits;
 		}
 	},
@@ -27526,7 +27526,7 @@ var Vp = (function (e) {
 			super(), (this.childAnimal = e), (this.moveSpeed = t);
 		}
 		shouldExecute() {
-			if (this.childAnimal.VNMfOIOjMqqsN() >= 0) return !1;
+			if (this.childAnimal.wbMkbLCMqWmOc() >= 0) return !1;
 			{
 				let e = this.childAnimal.world.getEntitiesWithinAABB(
 						this.childAnimal.type,
@@ -27538,7 +27538,7 @@ var Vp = (function (e) {
 					t = null,
 					n = Number.MAX_VALUE;
 				for (let r of e)
-					if (r.VNMfOIOjMqqsN() >= 0) {
+					if (r.wbMkbLCMqWmOc() >= 0) {
 						let e = this.childAnimal.getDistanceSqToEntity(r);
 						e <= n && ((n = e), (t = r));
 					}
@@ -27546,7 +27546,7 @@ var Vp = (function (e) {
 			}
 		}
 		continueExecuting() {
-			if (!this.parentAnimal || this.childAnimal.VNMfOIOjMqqsN() >= 0)
+			if (!this.parentAnimal || this.childAnimal.wbMkbLCMqWmOc() >= 0)
 				return !1;
 			if (this.parentAnimal.isEntityAlive()) {
 				let e = this.childAnimal.getDistanceSqToEntity(this.parentAnimal);
@@ -27588,7 +27588,7 @@ var Vp = (function (e) {
 			this.idleTime--,
 				this.idleEntity
 					.getLookHelper()
-					.ceKYmbYGolGAlpG(
+					.gWmiWWdIskPXZeA(
 						this.idleEntity.pos.x + this.lookX,
 						this.idleEntity.pos.y + this.idleEntity.getEyeHeight(),
 						this.idleEntity.pos.z + this.lookZ,
@@ -27607,8 +27607,8 @@ var Vp = (function (e) {
 				this.setMutexBits(3);
 		}
 		shouldExecute() {
-			if (this.theAnimal.DTlTMMRH()) {
-				let e = this.aKJpwHMGJsQNK();
+			if (this.theAnimal.oJEuZFVn()) {
+				let e = this.osWhGqftJIXYP();
 				return e == null ? !1 : ((this.targetMate = e), !0);
 			} else return !1;
 		}
@@ -27616,7 +27616,7 @@ var Vp = (function (e) {
 			return (
 				!!this.targetMate &&
 				this.targetMate.isEntityAlive() &&
-				this.targetMate.DTlTMMRH() &&
+				this.targetMate.oJEuZFVn() &&
 				this.spawnBabyDelay < 60
 			);
 		}
@@ -27638,9 +27638,9 @@ var Vp = (function (e) {
 				++this.spawnBabyDelay,
 				this.spawnBabyDelay >= 60 &&
 					this.theAnimal.getDistanceSqToEntity(this.targetMate) < 9 &&
-					this.bBYeCgfAg());
+					this.IGcjYuEXv());
 		}
-		aKJpwHMGJsQNK() {
+		osWhGqftJIXYP() {
 			let e = this.theWorld.getEntitiesWithinAABB(
 					this.theAnimal.type,
 					this.theAnimal.getEntityBoundingBox().clone().expandByScalar(8),
@@ -27648,12 +27648,12 @@ var Vp = (function (e) {
 				t = Number.MAX_VALUE,
 				n = null;
 			for (let r of e)
-				this.theAnimal.YTTQTFGoOLi(r) &&
+				this.theAnimal.ovqoflTpRbq(r) &&
 					this.theAnimal.getDistanceSqToEntity(r) < t &&
 					((n = r), (t = this.theAnimal.getDistanceSqToEntity(r)));
 			return n;
 		}
-		bBYeCgfAg() {
+		IGcjYuEXv() {
 			if (
 				!this.targetMate ||
 				(this.theWorld.isServer &&
@@ -27662,15 +27662,15 @@ var Vp = (function (e) {
 				return;
 			let e = this.theAnimal.createChild(this.targetMate);
 			if (e != null) {
-				let t = this.theAnimal.tiCaGdqKOXTfkCp();
+				let t = this.theAnimal.wsCOetIhAWDzUym();
 				t == null &&
-					this.targetMate.tiCaGdqKOXTfkCp() != null &&
-					(t = this.targetMate.tiCaGdqKOXTfkCp()),
-					this.theAnimal.YmQZBCWEjKWrR(6e3),
-					this.targetMate.YmQZBCWEjKWrR(6e3),
-					this.theAnimal.CGrorxVWeHG(),
-					this.targetMate.CGrorxVWeHG(),
-					e.YmQZBCWEjKWrR(-24e3),
+					this.targetMate.wsCOetIhAWDzUym() != null &&
+					(t = this.targetMate.wsCOetIhAWDzUym()),
+					this.theAnimal.vlhJBbaxLKIXD(6e3),
+					this.targetMate.vlhJBbaxLKIXD(6e3),
+					this.theAnimal.hEnAKqXclLb(),
+					this.targetMate.hEnAKqXclLb(),
+					e.vlhJBbaxLKIXD(-24e3),
 					e.setLocationAndAngles(
 						this.theAnimal.pos.x,
 						this.theAnimal.pos.y,
@@ -27712,34 +27712,34 @@ var Vp = (function (e) {
 		static {
 			this.staticVector = new D();
 		}
-		static YZjPULZcaEhWyuci(e, t, n) {
-			return this.HQQTPfyDkCygCWBBwRGIy(e, t, n, null);
+		static RXTKSmcxcbzRAvrW(e, t, n) {
+			return this.GuiegrlfzFymrDdMFJoCa(e, t, n, null);
 		}
-		static PkCUyIFSoEmiSzcESUeFJhGaGisk(e, t, n, r) {
+		static iYkIDPCqqfqucdhphfbyWEcPbPLo(e, t, n, r) {
 			return (
 				(this.staticVector = r.sub(new D(e.pos.x, e.pos.y, e.pos.z))),
-				this.HQQTPfyDkCygCWBBwRGIy(e, t, n, this.staticVector)
+				this.GuiegrlfzFymrDdMFJoCa(e, t, n, this.staticVector)
 			);
 		}
-		static MHCuPkujNpwmEDYronfSsyGTknkEr(e, t, n, r) {
+		static dDoXSNvcfyyPjJNeQMXXrqTCLsYjT(e, t, n, r) {
 			return (
 				(this.staticVector = new D(e.pos.x, e.pos.y, e.pos.z).sub(r)),
-				this.HQQTPfyDkCygCWBBwRGIy(e, t, n, this.staticVector)
+				this.GuiegrlfzFymrDdMFJoCa(e, t, n, this.staticVector)
 			);
 		}
-		static HQQTPfyDkCygCWBBwRGIy(e, t, n, r) {
+		static GuiegrlfzFymrDdMFJoCa(e, t, n, r) {
 			let i = !1,
 				a = 0,
 				o = 0,
 				s = 0,
 				c = -99999,
 				l;
-			if (e.ThBJRvc()) {
+			if (e.SPKWeRU()) {
 				let n =
 						e
-							.hJrGKplomerbWLb()
+							.AMOxGcVDRejNpQd()
 							.distanceToSquared(new F(e.pos.x, e.pos.y, e.pos.z)) + 4,
-					r = e.qhmJRwvuegpltgCDGlZtnV() + t;
+					r = e.BJWDcZHDXcqDhCNPcuRQQl() + t;
 				l = n < r * r;
 			} else l = !1;
 			for (let u = 0; u < 10; u++) {
@@ -27747,8 +27747,8 @@ var Vp = (function (e) {
 					d = B(2 * n + 1) - n,
 					f = B(2 * t + 1) - t;
 				if (!r || u * r.x + f * r.z >= 0) {
-					if (e.ThBJRvc() && t > 1) {
-						let n = e.hJrGKplomerbWLb();
+					if (e.SPKWeRU() && t > 1) {
+						let n = e.AMOxGcVDRejNpQd();
 						e.pos.x > n.x ? (u -= B(t / 2)) : (u += B(t / 2)),
 							e.pos.z > n.z ? (f -= B(t / 2)) : (f += B(t / 2));
 					}
@@ -27756,8 +27756,8 @@ var Vp = (function (e) {
 						(d += Math.floor(e.pos.y)),
 						(f += Math.floor(e.pos.z));
 					let n = new F(u, d, f);
-					if (!l || e.ChHlXjoaJZxnzOYEmOIXdkPCpchNYkUg(n)) {
-						let t = e.lmFcBaLzHBCDgRbtpR(n);
+					if (!l || e.bSPesPqEqYjeSpNHzXngVymokpLAbjRB(n)) {
+						let t = e.uDLdkQHczTitxPDwgL(n);
 						t > c && ((c = t), (a = u), (o = d), (s = f), (i = !0));
 					}
 				}
@@ -27774,12 +27774,12 @@ var Vp = (function (e) {
 		}
 		shouldExecute() {
 			if (
-				this.theEntityCreature.PynwLOkVWZq() == null &&
+				this.theEntityCreature.RdNtwpOfaWl() == null &&
 				!this.theEntityCreature.isBurning()
 			)
 				return !1;
 			{
-				let e = Kp.YZjPULZcaEhWyuci(this.theEntityCreature, 5, 4);
+				let e = Kp.RXTKSmcxcbzRAvrW(this.theEntityCreature, 5, 4);
 				return e == null
 					? !1
 					: ((this.randPosX = e.x),
@@ -27808,7 +27808,7 @@ var Vp = (function (e) {
 			return this.theEntity.inWater || this.theEntity.inLava;
 		}
 		updateTask() {
-			Math.random() < 0.8 && this.theEntity.MYFFzCFhdDELS().bblzBRropp();
+			Math.random() < 0.8 && this.theEntity.mooFUGNcUyNgS().ABHVTpeoNp();
 		}
 	},
 	Yp = class extends Up {
@@ -27900,10 +27900,10 @@ var Vp = (function (e) {
 		shouldExecute() {
 			if (
 				!this.mustUpdate &&
-				(this.entity.xWBrIh() >= 100 || B(this.executionChance) != 0)
+				(this.entity.EFSNKD() >= 100 || B(this.executionChance) != 0)
 			)
 				return !1;
-			let e = Kp.YZjPULZcaEhWyuci(this.entity, 10, 7);
+			let e = Kp.RXTKSmcxcbzRAvrW(this.entity, 10, 7);
 			return e == null
 				? !1
 				: ((this.xPosition = e.x),
@@ -27925,10 +27925,10 @@ var Vp = (function (e) {
 					this.speed,
 				);
 		}
-		gnjVdTXCjK() {
+		dsxLCoUjxl() {
 			this.mustUpdate = !0;
 		}
-		VTjfgLRmixftsuynfs(e) {
+		DHKIrDSHEZKupQRTVX(e) {
 			this.executionChance = e;
 		}
 	},
@@ -27985,7 +27985,7 @@ var Vp = (function (e) {
 		updateTask() {
 			this.theWatcher
 				.getLookHelper()
-				.ceKYmbYGolGAlpG(
+				.gWmiWWdIskPXZeA(
 					this.closestEntity.pos.x,
 					this.closestEntity.pos.y + this.closestEntity.getEyeHeight(),
 					this.closestEntity.pos.z,
@@ -27999,14 +27999,14 @@ var Vp = (function (e) {
 		constructor(e, t) {
 			super(),
 				(this.theEntity = e),
-				(this.wvmJRVXmepgde = t),
+				(this.WqXjPNwiTplFZ = t),
 				this.setMutexBits(1);
 		}
 		shouldExecute() {
-			if (this.theEntity.fwXctiEeBfmVwZKhhFiFweReAKifIEHWwrd()) return !1;
+			if (this.theEntity.YmYzsASuNwnQZWVAkRVnjigTXWBPZvRsskT()) return !1;
 			{
-				let e = this.theEntity.hJrGKplomerbWLb(),
-					t = Kp.PkCUyIFSoEmiSzcESUeFJhGaGisk(
+				let e = this.theEntity.AMOxGcVDRejNpQd(),
+					t = Kp.iYkIDPCqqfqucdhphfbyWEcPbPLo(
 						this.theEntity,
 						16,
 						7,
@@ -28030,7 +28030,7 @@ var Vp = (function (e) {
 					this.movePosX,
 					this.movePosY,
 					this.movePosZ,
-					this.wvmJRVXmepgde,
+					this.WqXjPNwiTplFZ,
 				);
 		}
 	},
@@ -28042,48 +28042,48 @@ var Vp = (function (e) {
 				(this.aiBase = new Qp(this, 1)),
 				(this.isMovementAITaskSet = !1);
 		}
-		lmFcBaLzHBCDgRbtpR(e) {
+		uDLdkQHczTitxPDwgL(e) {
 			return 0;
 		}
 		getCanSpawnHere() {
 			return (
 				super.getCanSpawnHere() &&
-				this.lmFcBaLzHBCDgRbtpR(
+				this.uDLdkQHczTitxPDwgL(
 					new F(this.pos.x, this.getEntityBoundingBox().min.y, this.pos.z),
 				) >= 0
 			);
 		}
-		PevKjPL() {
+		phTvuBe() {
 			return !this.navigator.noPath();
 		}
-		fwXctiEeBfmVwZKhhFiFweReAKifIEHWwrd() {
-			return this.ChHlXjoaJZxnzOYEmOIXdkPCpchNYkUg(
+		YmYzsASuNwnQZWVAkRVnjigTXWBPZvRsskT() {
+			return this.bSPesPqEqYjeSpNHzXngVymokpLAbjRB(
 				new F(this.pos.x, this.pos.y, this.pos.z),
 			);
 		}
-		ChHlXjoaJZxnzOYEmOIXdkPCpchNYkUg(e) {
+		bSPesPqEqYjeSpNHzXngVymokpLAbjRB(e) {
 			return this.maximumHomeDistance === -1
 				? !0
 				: this.homePosition.distanceToSquared(e) <
 						this.maximumHomeDistance * this.maximumHomeDistance;
 		}
-		KYZkqwcOLvpSDYLJMxjDJ(e, t) {
+		WagYcrMAZYiZAXWJZflVu(e, t) {
 			(this.homePosition = e), (this.maximumHomeDistance = t);
 		}
-		hJrGKplomerbWLb() {
+		AMOxGcVDRejNpQd() {
 			return this.homePosition;
 		}
-		qhmJRwvuegpltgCDGlZtnV() {
+		BJWDcZHDXcqDhCNPcuRQQl() {
 			return this.maximumHomeDistance;
 		}
-		NrtmToVbSV() {
+		CzsCNbjhhP() {
 			this.maximumHomeDistance = -1;
 		}
-		ThBJRvc() {
+		SPKWeRU() {
 			return this.maximumHomeDistance !== -1;
 		}
-		eKVBfMyGLhvtOzzAES() {}
-		PkduemXmRNFrH(e) {}
+		iHkNZxOTeNoCmEMJjJ() {}
+		wgXAAZuboRRyO(e) {}
 	},
 	em = class extends $p {
 		constructor(e) {
@@ -28099,37 +28099,37 @@ var Vp = (function (e) {
 		entityInit() {
 			super.entityInit(), this.dataWatcher.addObject(12, 0);
 		}
-		VNMfOIOjMqqsN() {
+		wbMkbLCMqWmOc() {
 			return this.world.isClient
 				? this.dataWatcher.getWatchableObjectByte(12)
 				: this.growingAge;
 		}
-		djEeLatsv(e, t) {
-			let n = this.VNMfOIOjMqqsN(),
+		LtTGOfSRV(e, t) {
+			let n = this.wbMkbLCMqWmOc(),
 				r = n;
-			(n += e * 20), n > 0 && ((n = 0), r < 0 && this.zqKCfZCPzjmjeT());
+			(n += e * 20), n > 0 && ((n = 0), r < 0 && this.RSejMlJoreIZPH());
 			let i = n - r;
-			this.YmQZBCWEjKWrR(n),
+			this.vlhJBbaxLKIXD(n),
 				t &&
 					((this.ageDelta += i), this.ageDelta2 === 0 && (this.ageDelta2 = 40)),
-				this.VNMfOIOjMqqsN() === 0 && this.YmQZBCWEjKWrR(this.ageDelta);
+				this.wbMkbLCMqWmOc() === 0 && this.vlhJBbaxLKIXD(this.ageDelta);
 		}
-		moqzyrePd(e) {
-			this.djEeLatsv(e, !1);
+		nqxBqCEGf(e) {
+			this.LtTGOfSRV(e, !1);
 		}
-		YmQZBCWEjKWrR(e) {
+		vlhJBbaxLKIXD(e) {
 			this.dataWatcher.updateObject(12, Math.min(Math.max(e, -1), 1)),
 				(this.growingAge = e),
-				this.XDdtmlgsfwqaaH(this.isChild());
+				this.RRSlAcbZPCaJyo(this.isChild());
 		}
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
-				(e.Age = j.int(this.VNMfOIOjMqqsN())),
+				(e.Age = j.int(this.wbMkbLCMqWmOc())),
 				(e.ForcedAge = j.int(this.ageDelta));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e),
-				this.YmQZBCWEjKWrR(e.Age),
+				this.vlhJBbaxLKIXD(e.Age),
 				(this.ageDelta = e.ForcedAge);
 		}
 		onLivingUpdate() {
@@ -28146,26 +28146,26 @@ var Vp = (function (e) {
 							0,
 						),
 					--this.ageDelta2),
-					this.XDdtmlgsfwqaaH(this.isChild());
+					this.RRSlAcbZPCaJyo(this.isChild());
 			else {
-				let e = this.VNMfOIOjMqqsN();
+				let e = this.wbMkbLCMqWmOc();
 				e < 0
-					? (++e, this.YmQZBCWEjKWrR(e), e === 0 && this.zqKCfZCPzjmjeT())
-					: e > 0 && (--e, this.YmQZBCWEjKWrR(e));
+					? (++e, this.vlhJBbaxLKIXD(e), e === 0 && this.RSejMlJoreIZPH())
+					: e > 0 && (--e, this.vlhJBbaxLKIXD(e));
 			}
 		}
-		zqKCfZCPzjmjeT() {}
+		RSejMlJoreIZPH() {}
 		isChild() {
-			return this.VNMfOIOjMqqsN() < 0;
+			return this.wbMkbLCMqWmOc() < 0;
 		}
-		XDdtmlgsfwqaaH(e) {
-			this.HxeflAfb(e ? 0.5 : 1);
+		RRSlAcbZPCaJyo(e) {
+			this.zHrDMbAb(e ? 0.5 : 1);
 		}
 		setSize(e, t) {
 			let n = this.ageWidth > 0;
-			(this.ageWidth = e), (this.ageHeight = t), n || this.HxeflAfb(1);
+			(this.ageWidth = e), (this.ageHeight = t), n || this.zHrDMbAb(1);
 		}
-		HxeflAfb(e) {
+		zHrDMbAb(e) {
 			super.setSize(this.ageWidth * e, this.ageHeight * e);
 		}
 	},
@@ -28177,10 +28177,10 @@ var Vp = (function (e) {
 				(this.playerInLove = null),
 				(this.creatureClass = `animal`);
 		}
-		gQCyUlCpbcBoK() {
-			this.VNMfOIOjMqqsN() !== 0 && (this.inLove = 0), super.gQCyUlCpbcBoK();
+		lHMJHzpXwgROF() {
+			this.wbMkbLCMqWmOc() !== 0 && (this.inLove = 0), super.lHMJHzpXwgROF();
 		}
-		UXUqfNBZfGoQbsWxLXFIp(e) {
+		uUDNNXKffNsxXcVvJiELp(e) {
 			this.tasks.addTask(e.swimmingPriority ?? 0, new Jp(this)),
 				this.tasks.addTask(e.panic.priority, new qp(this, e.panic.speed)),
 				this.tasks.addTask(e.mate.priority, new Gp(this, e.mate.speed));
@@ -28215,7 +28215,7 @@ var Vp = (function (e) {
 		onLivingUpdate() {
 			if (
 				(super.onLivingUpdate(),
-				this.VNMfOIOjMqqsN() !== 0 && (this.inLove = 0),
+				this.wbMkbLCMqWmOc() !== 0 && (this.inLove = 0),
 				this.inLove > 0 && (this.inLove--, this.inLove % 10 == 0))
 			) {
 				let e = Ae() * 0.02,
@@ -28237,7 +28237,7 @@ var Vp = (function (e) {
 				? !1
 				: ((this.inLove = 0), super.attackEntityFrom(e, t));
 		}
-		lmFcBaLzHBCDgRbtpR(e) {
+		uDLdkQHczTitxPDwgL(e) {
 			return this.world.getBlockState(e.down()).getBlock() === U.grass_block
 				? 10
 				: this.world.getLightBrightness(e) - 0.5;
@@ -28259,10 +28259,10 @@ var Vp = (function (e) {
 				super.getCanSpawnHere()
 			);
 		}
-		HJGuhVJugzjFMQx() {
+		XhLENvspARuaAzB() {
 			return 120;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		getExperiencePoints(e) {
@@ -28276,15 +28276,15 @@ var Vp = (function (e) {
 			if (t) {
 				if (
 					this.isBreedingItem(t) &&
-					this.VNMfOIOjMqqsN() === 0 &&
+					this.wbMkbLCMqWmOc() === 0 &&
 					this.inLove <= 0
 				)
-					return this.fcuoGjWsxwttjJMgSOXy(e, t), this.MDTtiaWjD(e), !0;
+					return this.TafPeGdIWEYlhWRaeOlZ(e, t), this.ZBEUIYwPC(e), !0;
 				if (this.isChild() && this.isBreedingItem(t))
 					return (
-						this.fcuoGjWsxwttjJMgSOXy(e, t),
-						this.djEeLatsv(
-							(0, M.toInteger)(-((this.VNMfOIOjMqqsN() / 20) * 0.1)),
+						this.TafPeGdIWEYlhWRaeOlZ(e, t),
+						this.LtTGOfSRV(
+							(0, M.toInteger)(-((this.wbMkbLCMqWmOc() / 20) * 0.1)),
 							!0,
 						),
 						!0
@@ -28292,7 +28292,7 @@ var Vp = (function (e) {
 			}
 			return super.interact(e);
 		}
-		fcuoGjWsxwttjJMgSOXy(e, t) {
+		TafPeGdIWEYlhWRaeOlZ(e, t) {
 			e.abilities.creative ||
 				(t &&
 					(t.stackSize--,
@@ -28302,25 +28302,25 @@ var Vp = (function (e) {
 							null,
 						)));
 		}
-		MDTtiaWjD(e) {
+		ZBEUIYwPC(e) {
 			(this.inLove = 600),
 				(this.playerInLove = e),
 				this.world.setEntityState(this, 18);
 		}
-		tiCaGdqKOXTfkCp() {
+		wsCOetIhAWDzUym() {
 			return this.playerInLove;
 		}
-		DTlTMMRH() {
+		oJEuZFVn() {
 			return this.inLove > 0;
 		}
-		CGrorxVWeHG() {
+		hEnAKqXclLb() {
 			this.inLove = 0;
 		}
-		YTTQTFGoOLi(e) {
+		ovqoflTpRbq(e) {
 			return e === this
 				? !1
 				: e.type === this.type
-					? this.DTlTMMRH() && e.DTlTMMRH()
+					? this.oJEuZFVn() && e.oJEuZFVn()
 					: !1;
 		}
 		handleStatusUpdate(e) {
@@ -28349,7 +28349,7 @@ var Vp = (function (e) {
 				(this.type = `pig`),
 				this.setSize(0.9, 0.9),
 				this.getNavigator().setAvoidsWater(!0),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.25 },
 					mate: { priority: 3, speed: 1 },
 					tempt: { priority: 4, speed: 1.2, item: H.carrot },
@@ -28363,7 +28363,7 @@ var Vp = (function (e) {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 10],
-					[Mu.wvmJRVXmepgde, 0.25],
+					[Mu.WqXjPNwiTplFZ, 0.25],
 				]);
 		}
 		entityInit() {
@@ -28380,7 +28380,7 @@ var Vp = (function (e) {
 		interact(e) {
 			return super.interact(e) ? !0 : (this.world.isClient, !1);
 		}
-		JtllPmDXGfI() {
+		DBZzgSIFHEg() {
 			return this.isBurning() ? H.cooked_porkchop : H.porkchop;
 		}
 		dropFewItems(e, t) {
@@ -28390,7 +28390,7 @@ var Vp = (function (e) {
 					? this.dropItem2(H.cooked_porkchop, 1)
 					: this.dropItem2(H.porkchop, 1).id;
 		}
-		ZhinKaxEBKaDRwlYfNm() {}
+		mCXPZNLqAIjiodbwjmq() {}
 		fall(e, t) {
 			super.fall(e, t);
 		}
@@ -28405,7 +28405,7 @@ var Vp = (function (e) {
 		constructor() {
 			(this.flySpeed = 0.05), (this.walkSpeed = 0.1);
 		}
-		hWGhNezdPuBnSzqwKbnegW(e) {
+		MDhXzFXoqBWelSwaaVfwEF(e) {
 			let t = {};
 			(t.invulnerable = j.int(+!!this.invulnerable)),
 				(t.flying = j.int(+!!this.flying)),
@@ -28416,7 +28416,7 @@ var Vp = (function (e) {
 				(t.walkSpeed = j.float(this.walkSpeed)),
 				(e.abilities = j.comp(t));
 		}
-		upSNvGtWBHcsaiTDdegXQyf(e) {
+		batkadelAAkgRZNucKuDnrN(e) {
 			let t = e.abilities;
 			t &&
 				((this.invulnerable = t.invulnerable),
@@ -28427,16 +28427,16 @@ var Vp = (function (e) {
 				(this.flySpeed = t.flySpeed),
 				(this.walkSpeed = t.walkSpeed));
 		}
-		nkOesNZLnBW() {
+		JFbHaCPfmdl() {
 			return this.flySpeed;
 		}
-		XaAbyMumsQH(e) {
+		aUSWrrvGAcj(e) {
 			this.flySpeed = e;
 		}
-		fRSnyDRkGDjP() {
+		wLMwmttHGYXA() {
 			return this.walkSpeed;
 		}
-		UXVFRroefYWBzmJEoL(e) {
+		WYHpupGtVQlmKcthFb(e) {
 			this.walkSpeed = e;
 		}
 	},
@@ -28457,11 +28457,11 @@ var Vp = (function (e) {
 		}
 		static {
 			this.fields = k.util.newFieldList(() => [
-				{ no: 1, name: `main`, kind: `message`, T: nu, repeated: !0 },
-				{ no: 2, name: `armor`, kind: `message`, T: nu, repeated: !0 },
-				{ no: 3, name: `idkWhatThisIs`, kind: `message`, T: nu },
-				{ no: 4, name: `offHand`, kind: `message`, T: nu, repeated: !0 },
-				{ no: 5, name: `extra`, kind: `message`, T: nu, repeated: !0 },
+				{ no: 1, name: `main`, kind: `message`, T: ru, repeated: !0 },
+				{ no: 2, name: `armor`, kind: `message`, T: ru, repeated: !0 },
+				{ no: 3, name: `idkWhatThisIs`, kind: `message`, T: ru },
+				{ no: 4, name: `offHand`, kind: `message`, T: ru, repeated: !0 },
+				{ no: 5, name: `extra`, kind: `message`, T: ru, repeated: !0 },
 			]);
 		}
 		static fromBinary(t, n) {
@@ -28492,13 +28492,13 @@ var Vp = (function (e) {
 				(this.extra = Array(up()).fill(null)),
 				(this.itemStack = null),
 				(this.inventoryChanged = !1),
-				(this.storeItemStack = this.mSzFOEyywJtujzMu),
+				(this.storeItemStack = this.EDmDFbXgzdKmPJZs),
 				(this.setInventorySlotContents = this.setSlot);
 		}
 		get mainInventory() {
 			return this.main;
 		}
-		get hMtBGupYYhWlbt() {
+		get MLRrhQHsnjJNya() {
 			return this.armor;
 		}
 		get offHandInventory() {
@@ -28570,7 +28570,7 @@ var Vp = (function (e) {
 		addItemStackToInventory(e) {
 			if (e == null || e.stackSize == 0 || e.item == null) return !1;
 			if (e.isItemDamaged()) {
-				let t = this.eegeYpEPjKJskVhFDI();
+				let t = this.ZSckAbQMJoKzxmtiTc();
 				return t >= 0
 					? ((this.mainInventory[t] = e.clone()), (e.stackSize = 0), !0)
 					: this.player.abilities.creative
@@ -28581,7 +28581,7 @@ var Vp = (function (e) {
 				for (
 					;
 					(t = e.stackSize),
-						(e.stackSize = this.KGSugixBtQBwRSDAAKgzs(e)),
+						(e.stackSize = this.FGQUCoWrucmgMQVzbWTBz(e)),
 						!(e.stackSize <= 0 || e.stackSize >= t);
 				);
 				return e.stackSize == t && this.player.abilities.creative
@@ -28589,11 +28589,11 @@ var Vp = (function (e) {
 					: e.stackSize < t;
 			}
 		}
-		KGSugixBtQBwRSDAAKgzs(e) {
+		FGQUCoWrucmgMQVzbWTBz(e) {
 			let t = e.item,
 				n = e.stackSize,
 				r = this.storeItemStack(e);
-			if ((r < 0 && (r = this.eegeYpEPjKJskVhFDI()), r < 0)) return n;
+			if ((r < 0 && (r = this.ZSckAbQMJoKzxmtiTc()), r < 0)) return n;
 			{
 				this.mainInventory[r] ??
 					((this.mainInventory[r] = new V(t, 0, e.getItemDamage())),
@@ -28613,7 +28613,7 @@ var Vp = (function (e) {
 				);
 			}
 		}
-		mSzFOEyywJtujzMu(e) {
+		EDmDFbXgzdKmPJZs(e) {
 			for (let t = 0; t < this.main.length; ++t)
 				if (
 					this.mainInventory[t] != null &&
@@ -28626,12 +28626,12 @@ var Vp = (function (e) {
 					return t;
 			return -1;
 		}
-		eegeYpEPjKJskVhFDI() {
+		ZSckAbQMJoKzxmtiTc() {
 			for (let e = 0; e < this.mainInventory.length; ++e)
 				if (this.mainInventory[e] == null) return e;
 			return -1;
 		}
-		dXGPqucnPjgZAjOqUblTsPATaJN(e) {
+		PEkgUmyrrULjCqLdBjTgBsJnvKO(e) {
 			for (let [t, n] of this.main.entries())
 				if (n != null && n.item.equals(e)) return t;
 			return -1;
@@ -28688,14 +28688,14 @@ var Vp = (function (e) {
 			let [t, n] = this.sectionFor(e);
 			return t[n];
 		}
-		*jAhGXcPXoiK() {
+		*esyfgbBigrf() {
 			for (let e of this.main) yield e;
 			for (let e of this.armor) yield e;
 			for (let e of this.offHand) yield e;
 			for (let e of this.extra) yield e;
 		}
 		hasItem(e) {
-			return this.dXGPqucnPjgZAjOqUblTsPATaJN(e) >= 0;
+			return this.PEkgUmyrrULjCqLdBjTgBsJnvKO(e) >= 0;
 		}
 		getItemStack() {
 			return this.itemStack;
@@ -28735,8 +28735,8 @@ var Vp = (function (e) {
 		clear() {
 			for (let e = 0; e < this.mainInventory.length; ++e)
 				this.mainInventory[e] = null;
-			for (let e = 0; e < this.hMtBGupYYhWlbt.length; ++e)
-				this.hMtBGupYYhWlbt[e] = null;
+			for (let e = 0; e < this.MLRrhQHsnjJNya.length; ++e)
+				this.MLRrhQHsnjJNya[e] = null;
 			for (let e = 0; e < this.offHand.length; ++e) this.offHand[e] = null;
 			for (let e = 0; e < this.extra.length; ++e) this.extra[e] = null;
 		}
@@ -28747,9 +28747,9 @@ var Vp = (function (e) {
 			for (let e = 0; e < this.mainInventory.length; ++e)
 				this.mainInventory[e] != null &&
 					(t.mainInventory[e] = this.mainInventory[e].clone());
-			for (let e = 0; e < this.hMtBGupYYhWlbt.length; ++e)
-				this.hMtBGupYYhWlbt[e] != null &&
-					(t.hMtBGupYYhWlbt[e] = this.hMtBGupYYhWlbt[e].clone());
+			for (let e = 0; e < this.MLRrhQHsnjJNya.length; ++e)
+				this.MLRrhQHsnjJNya[e] != null &&
+					(t.MLRrhQHsnjJNya[e] = this.MLRrhQHsnjJNya[e].clone());
 			for (let e = 0; e < this.offHand.length; ++e)
 				this.offHand[e] != null && (t.offHand[e] = this.offHand[e].clone());
 			t.resizeExtra(this.extra.length);
@@ -28757,7 +28757,7 @@ var Vp = (function (e) {
 				this.extra[e] != null && (t.extra[e] = this.extra[e].clone());
 			return t;
 		}
-		dkirNTHnNkkRfKzyTE(e) {
+		pdycjxJlfvHbDnBemF(e) {
 			if (e.getMaterial().requiresNoTool) return !0;
 			{
 				let t = this.getStackInSlot(this.currentItem);
@@ -28783,14 +28783,14 @@ var Vp = (function (e) {
 							`inventory slot ${t} (${this.mainInventory[t].item?.name})`,
 						) && e.push(n);
 				}
-			for (let t = 0; t < this.hMtBGupYYhWlbt.length; ++t)
-				if (this.hMtBGupYYhWlbt[t] != null) {
+			for (let t = 0; t < this.MLRrhQHsnjJNya.length; ++t)
+				if (this.MLRrhQHsnjJNya[t] != null) {
 					let n = {};
 					(n.Slot = j.int(t + 100)),
-						this.hMtBGupYYhWlbt[t].writeToNBT(n),
+						this.MLRrhQHsnjJNya[t].writeToNBT(n),
 						V.isSerializableNBT(
 							n,
-							`armor slot ${t} (${this.hMtBGupYYhWlbt[t].item?.name})`,
+							`armor slot ${t} (${this.MLRrhQHsnjJNya[t].item?.name})`,
 						) && e.push(n);
 				}
 			if (this.offHand[0] != null) {
@@ -28823,8 +28823,8 @@ var Vp = (function (e) {
 						r < this.mainInventory.length &&
 						(this.mainInventory[r] = i),
 					r >= 100 &&
-						r < this.hMtBGupYYhWlbt.length + 100 &&
-						(this.hMtBGupYYhWlbt[r - 100] = i),
+						r < this.MLRrhQHsnjJNya.length + 100 &&
+						(this.MLRrhQHsnjJNya[r - 100] = i),
 					r === im && (this.offHand[0] = i),
 					r >= am)
 				) {
@@ -28834,24 +28834,24 @@ var Vp = (function (e) {
 				}
 			}
 		}
-		XMcUyJxwmVF(e) {
+		FqRpSPFMcjg(e) {
 			(e /= 4), e < 1 && (e = 1);
-			for (let t = 0; t < this.hMtBGupYYhWlbt.length; ++t)
-				this.hMtBGupYYhWlbt[t] != null &&
-					this.hMtBGupYYhWlbt[t].getItem() instanceof Tu &&
-					(this.hMtBGupYYhWlbt[t].damageItem(e, this.player),
-					this.hMtBGupYYhWlbt[t].stackSize == 0 &&
-						(this.hMtBGupYYhWlbt[t] = null));
+			for (let t = 0; t < this.MLRrhQHsnjJNya.length; ++t)
+				this.MLRrhQHsnjJNya[t] != null &&
+					this.MLRrhQHsnjJNya[t].getItem() instanceof Tu &&
+					(this.MLRrhQHsnjJNya[t].damageItem(e, this.player),
+					this.MLRrhQHsnjJNya[t].stackSize == 0 &&
+						(this.MLRrhQHsnjJNya[t] = null));
 		}
-		oZeFGfXTEgxz() {
+		zmkkUMcRvkjH() {
 			for (let e = 0; e < this.mainInventory.length; ++e)
 				this.mainInventory[e] != null &&
 					(this.player.dropItem(this.mainInventory[e], !0, !1, !1),
 					(this.mainInventory[e] = null));
-			for (let e = 0; e < this.hMtBGupYYhWlbt.length; ++e)
-				this.hMtBGupYYhWlbt[e] != null &&
-					(this.player.dropItem(this.hMtBGupYYhWlbt[e], !0, !1, !1),
-					(this.hMtBGupYYhWlbt[e] = null));
+			for (let e = 0; e < this.MLRrhQHsnjJNya.length; ++e)
+				this.MLRrhQHsnjJNya[e] != null &&
+					(this.player.dropItem(this.MLRrhQHsnjJNya[e], !0, !1, !1),
+					(this.MLRrhQHsnjJNya[e] = null));
 			for (let e = 0; e < this.offHand.length; ++e)
 				this.offHand[e] != null &&
 					(this.player.dropItem(this.offHand[e], !0, !1, !1),
@@ -28944,7 +28944,7 @@ var ace = 1e3,
 				(this.guideProgress = { counters: {}, claimed: [] }),
 				(this.xpCooldown = 0),
 				(this.abilityChannels = {}),
-				(this.dropPlayerItemWithRandomChoice = this.qqSNIxDnzxHTcImnj),
+				(this.dropPlayerItemWithRandomChoice = this.dmBJKkkeAUBChzaXU),
 				e && (this.name = st(e.username)),
 				this.setSize(0.6, 1.8),
 				Hp.CREATIVE.updatePlayerAbilities(this.abilities),
@@ -28963,7 +28963,7 @@ var ace = 1e3,
 				this.getAttributeMap()
 					.registerAttribute(Mu.attackDamage)
 					.setBaseValue(1),
-				this.getEntityAttribute(Mu.wvmJRVXmepgde).setBaseValue(0.1);
+				this.getEntityAttribute(Mu.WqXjPNwiTplFZ).setBaseValue(0.1);
 		}
 		isAdmin() {
 			return (
@@ -28972,40 +28972,40 @@ var ace = 1e3,
 				this.profile.rank === `owner`
 			);
 		}
-		BboRIoUnbxyu() {
+		ylKbiTCfFUVI() {
 			return this.itemInUse;
 		}
-		VLOmRAhWineiHHpDB() {
+		gLsmzaMpgJpUnLvhN() {
 			return this.itemInUseCount;
 		}
 		isUsingItem() {
 			return this.itemInUse != null;
 		}
-		KfrdUcmSkxCOBZdPsnph() {
+		xSFszOkQmdgvKZcucufN() {
 			return this.isUsingItem()
 				? this.itemInUse.getMaxItemUseDuration() - this.itemInUseCount
 				: 0;
 		}
-		EZwsQGObyATgP() {
+		DgnFmuwnKQsrb() {
 			this.itemInUse != null &&
 				this.itemInUse.onPlayerStoppedUsing(
 					this.world,
 					this,
 					this.itemInUseCount,
 				),
-				this.dibRUMEoHKZTik();
+				this.GUPNUTuDVjCsdh();
 		}
-		dibRUMEoHKZTik() {
+		GUPNUTuDVjCsdh() {
 			(this.itemInUse = null),
 				(this.itemInUseCount = 0),
 				(this.itemInUseSlot = -1),
 				(this.itemInUseHand = Tp.MAIN_HAND),
-				this.world.isServer && (this.FXmVpMMiX(!1), this.setUsingOffHand(!1));
+				this.world.isServer && (this.WqniMkqPN(!1), this.setUsingOffHand(!1));
 		}
 		isBlocking() {
 			return (
 				this.isUsingItem() &&
-				this.itemInUse.getItem().getItemUseAction(this.itemInUse) == Uc.BLOCK
+				this.itemInUse.getItem().getItemUseAction(this.itemInUse) == Wc.BLOCK
 			);
 		}
 		toJSON() {
@@ -29040,13 +29040,13 @@ var ace = 1e3,
 		getActiveItemStack() {
 			return this.inventory.main[this.inventory.currentItem];
 		}
-		raSpkxDCERcmunrUQkPfqt() {
+		LDQTBelJTRUKStOJFcIcUQ() {
 			return this.inventoryEnderChest;
 		}
 		getEquipmentInSlot(e) {
 			return e == 0
 				? this.inventory.getCurrentItem()
-				: this.inventory.hMtBGupYYhWlbt[e - 1];
+				: this.inventory.MLRrhQHsnjJNya[e - 1];
 		}
 		onDeath(e) {
 			super.onDeath(e),
@@ -29059,14 +29059,14 @@ var ace = 1e3,
 						(this.motion.z = -Math.sin((this.attackedAtYaw + this.yaw) * 0.1)));
 		}
 		isSprinting() {
-			return this.PffBqsp(3);
+			return this.aLZoGYM(3);
 		}
 		attack(t) {
 			if (
 				(t instanceof e && this.team && !this.team.canAttack(t.team)) ||
 				this.isSpectator() ||
-				!t.SqtcLITgunhOoEMhr() ||
-				t.aiXREcYawmY(this) ||
+				!t.mwNpOJMcLbseNJehf() ||
+				t.bBIFqXxgeSd(this) ||
 				this.dead ||
 				this.getHealth() <= 0
 			)
@@ -29086,7 +29086,7 @@ var ace = 1e3,
 			if (
 				((s =
 					t instanceof bd
-						? Od.func_152377_a(this.getHeldItem(), t.mzDgBeCRqsACozIaCJAP())
+						? Od.func_152377_a(this.getHeldItem(), t.BXTJWJsBpbGSzfuRKTdL())
 						: Od.func_152377_a(this.getHeldItem(), fd.UNDEFINED)),
 				(o += Od.getKnockbackModifier(this)),
 				this.isSprinting() && ++o,
@@ -29160,17 +29160,17 @@ var ace = 1e3,
 								motion: { x: t.motion.x, y: t.motion.y, z: t.motion.z },
 							}),
 						),
-					r && this.zezgzGvJLFbdo(t),
-					this.TAvyuiMyjhTkUdq(t),
+					r && this.xrquawDRajKkN(t),
+					this.EXWSEyrnoEFverz(t),
 					t instanceof bd && Od.applyThornEnchantments(t, this),
-					t instanceof e && t.ZCnojquLPaquAQasU() && this.setFire(4),
+					t instanceof e && t.afsqdrDXkuBrYcjza() && this.setFire(4),
 					Od.applyArthropodEnchantments(this, t);
 				let d = this.getActiveItemStack(),
 					f = t;
 				d != null &&
 					f instanceof bd &&
 					(d.hitEntity(f, this),
-					d.stackSize <= 0 && this.PuQFIeswStIMmGBgARVnNMHAZb()),
+					d.stackSize <= 0 && this.quGuHilYczDKKIBbzmkmuwvjOi()),
 					t instanceof bd && u > 0 && t.setFire(u * 4),
 					this.addExhaustion(0.3);
 			}
@@ -29211,7 +29211,7 @@ var ace = 1e3,
 		isSpearCharging() {
 			return (
 				this.isUsingItem() &&
-				this.itemInUse.getItem().getItemUseAction(this.itemInUse) == Uc.CHARGE
+				this.itemInUse.getItem().getItemUseAction(this.itemInUse) == Wc.CHARGE
 			);
 		}
 		chargeAttackEntity(t, n) {
@@ -29220,7 +29220,7 @@ var ace = 1e3,
 				this.dead ||
 				this.getHealth() <= 0 ||
 				(t instanceof e && this.team && !this.team.canAttack(t.team)) ||
-				!t.SqtcLITgunhOoEMhr()
+				!t.mwNpOJMcLbseNJehf()
 			)
 				return !1;
 			let r = this.getEntityAttribute(Mu.attackDamage).getAttributeValue();
@@ -29229,7 +29229,7 @@ var ace = 1e3,
 				r += Math.min(10, e * 8);
 			}
 			if (
-				((r += Od.func_152377_a(this.getHeldItem(), t.mzDgBeCRqsACozIaCJAP())),
+				((r += Od.func_152377_a(this.getHeldItem(), t.BXTJWJsBpbGSzfuRKTdL())),
 				r <= 0)
 			)
 				return !1;
@@ -29257,46 +29257,46 @@ var ace = 1e3,
 				n === `engaged` &&
 					(t.ridingEntity && t.mountEntity(null),
 					t.riddenByEntity && t.riddenByEntity.mountEntity(null)),
-				this.TAvyuiMyjhTkUdq(t),
+				this.EXWSEyrnoEFverz(t),
 				Od.applyThornEnchantments(t, this),
-				t instanceof e && t.ZCnojquLPaquAQasU() && this.setFire(4),
+				t instanceof e && t.afsqdrDXkuBrYcjza() && this.setFire(4),
 				Od.applyArthropodEnchantments(this, t);
 			let o = this.getHeldItem();
 			return (
 				o != null &&
 					(o.hitEntity(t, this),
-					o.stackSize <= 0 && this.PuQFIeswStIMmGBgARVnNMHAZb()),
+					o.stackSize <= 0 && this.quGuHilYczDKKIBbzmkmuwvjOi()),
 				i > 0 && t.setFire(i * 4),
 				this.addExhaustion(0.3),
 				!0
 			);
 		}
-		ZCnojquLPaquAQasU() {
+		afsqdrDXkuBrYcjza() {
 			for (let e of this.inventory.armor)
 				if (!e || !e.item.name.includes(`infernium`)) return !1;
 			return !0;
 		}
-		zezgzGvJLFbdo(e) {}
+		xrquawDRajKkN(e) {}
 		jump() {
 			super.jump(),
 				this.isSprinting() ? this.addExhaustion(0.8) : this.addExhaustion(0.2);
 		}
-		qkBfLWvxqlaeHPyUczRFs() {
+		PoMtLeXcrhgwQpwKkBnCi() {
 			return this.isSprinting() ? this.speedInAir * 1.3 : this.speedInAir;
 		}
-		MobEzqkuNmTSUA() {
+		UoOSWfudrAvted() {
 			super.onLivingUpdate();
-			let e = this.getEntityAttribute(Mu.wvmJRVXmepgde);
-			e.setBaseValue(this.abilities.fRSnyDRkGDjP()),
-				(this.jumpMovementFactor = this.qkBfLWvxqlaeHPyUczRFs()),
+			let e = this.getEntityAttribute(Mu.WqXjPNwiTplFZ);
+			e.setBaseValue(this.abilities.wLMwmttHGYXA()),
+				(this.jumpMovementFactor = this.PoMtLeXcrhgwQpwKkBnCi()),
 				this.world.isClient
-					? this.cUVcUvyQOexIZB(
-							this.abilities.fRSnyDRkGDjP() *
+					? this.darQhcMSqCiiIG(
+							this.abilities.wLMwmttHGYXA() *
 								Jse(this) *
 								(this.isSprinting() ? 1.3 : 1) *
 								Zf(this, this.world, this.pos, this.onGround),
 						)
-					: this.cUVcUvyQOexIZB(
+					: this.darQhcMSqCiiIG(
 							e.getAttributeValue() *
 								Zf(this, this.world, this.pos, this.onGround),
 						),
@@ -29318,8 +29318,8 @@ var ace = 1e3,
 				e.dead || (e.id != this.id && e.onCollideWithPlayer(this));
 		}
 		applyInput(e, t = !1) {
-			(this.nalQLFhXmt = +!!e.right + (e.left ? -1 : 0)),
-				(this.SAiaolPzQzx = (e.up ? -1 : 0) + +!!e.down);
+			(this.mOUOoYUCqt = +!!e.right + (e.left ? -1 : 0)),
+				(this.ncFrHEJfboy = (e.up ? -1 : 0) + +!!e.down);
 			let n = lee(e.yaw, e.pitch, this.yaw, this.pitch);
 			if (
 				((this.yaw = n.yaw),
@@ -29328,13 +29328,13 @@ var ace = 1e3,
 				e.sneak)
 			) {
 				let e = qoe(this);
-				(this.nalQLFhXmt *= e), (this.SAiaolPzQzx *= e);
+				(this.mOUOoYUCqt *= e), (this.ncFrHEJfboy *= e);
 			}
 			e.usingItem &&
 				!this.isRiding() &&
-				((this.nalQLFhXmt *= 0.2), (this.SAiaolPzQzx *= 0.2)),
-				this.xLMegdEhnPANElSNfh(this.jumping, this.onGround),
-				this.MobEzqkuNmTSUA(),
+				((this.mOUOoYUCqt *= 0.2), (this.ncFrHEJfboy *= 0.2)),
+				this.cNzhwwZpqLpYpCHhaz(this.jumping, this.onGround),
+				this.UoOSWfudrAvted(),
 				this.setPositionAndRotation(
 					this.pos.x,
 					this.pos.y,
@@ -29343,30 +29343,30 @@ var ace = 1e3,
 					e.pitch,
 				);
 		}
-		CjEXOSdhIJVdGZvvDLzuJ(e, t) {
+		TInTAwjMtDtWqZcNYoFeY(e, t) {
 			if (this.isRiding()) return;
 			let n = this.pos.clone();
-			if (this.isElytraFlying()) this.tOCzaRCBog();
+			if (this.isElytraFlying()) this.paOIByWnPH();
 			else if (this.abilities.flying && this.ridingEntity == null) {
 				this.inWater = !1;
 				let n = this.motion.y,
 					r = this.jumpMovementFactor;
 				(this.jumpMovementFactor =
 					this.flySpeed * (this.isSprinting() ? 2 : 1)),
-					super.CjEXOSdhIJVdGZvvDLzuJ(e, t),
+					super.TInTAwjMtDtWqZcNYoFeY(e, t),
 					(this.motion.y = n * 0.6),
 					(this.jumpMovementFactor = r);
-			} else super.CjEXOSdhIJVdGZvvDLzuJ(e, t);
-			this.qesgpoxUgFgSePq(
+			} else super.TInTAwjMtDtWqZcNYoFeY(e, t);
+			this.PiZDACbMFVEMDFO(
 				this.pos.x - n.x,
 				this.pos.y - n.y,
 				this.pos.z - n.z,
 			);
 		}
 		isElytraFlying() {
-			return this.PffBqsp(7);
+			return this.aLZoGYM(7);
 		}
-		AwxXRAKpVjsusDJ() {
+		piaOIMfnxkAWzhb() {
 			let e = this.inventory.armor[1];
 			return e != null && e.getItem()?.name === `elytra`;
 		}
@@ -29389,7 +29389,7 @@ var ace = 1e3,
 						: this.elytraFallGraceTicks > 0 && this.elytraFallGraceTicks--)),
 				this.setFlag(1, e);
 		}
-		xLMegdEhnPANElSNfh(e, t) {
+		cNzhwwZpqLpYpCHhaz(e, t) {
 			let n = this.isElytraFlying(),
 				r = n;
 			r
@@ -29397,7 +29397,7 @@ var ace = 1e3,
 						this.inWater ||
 						this.abilities.flying ||
 						this.isSpectator() ||
-						!this.AwxXRAKpVjsusDJ()) &&
+						!this.piaOIMfnxkAWzhb()) &&
 					(r = !1)
 				: e &&
 					!this.elytraWasJumping &&
@@ -29406,7 +29406,7 @@ var ace = 1e3,
 					!this.abilities.flying &&
 					!this.isSpectator() &&
 					!this.isCombatTagged() &&
-					this.AwxXRAKpVjsusDJ() &&
+					this.piaOIMfnxkAWzhb() &&
 					(r = !0),
 				(this.elytraWasJumping = e),
 				r || (this.fireworkBoostTicks = 0),
@@ -29418,7 +29418,7 @@ var ace = 1e3,
 						this.setSize(om, sm)
 					: this.setSize(om, r ? cm : sm);
 		}
-		tOCzaRCBog() {
+		paOIByWnPH() {
 			let e = this.motion,
 				t = this.getLook(),
 				n = Math.sqrt(t.x * t.x + t.z * t.z),
@@ -29453,13 +29453,13 @@ var ace = 1e3,
 			) {
 				let t = (r - Math.sqrt(e.x * e.x + e.z * e.z) - 2) * 4;
 				t > 0 &&
-					(this.playSound(this.wgRdXapLnZYhDJfqNI(t), 1, 1),
+					(this.playSound(this.SwMzIWGaIVRfMveDiA(t), 1, 1),
 					this.attackEntityFrom(pm.FLY_INTO_WALL, t));
 			}
 		}
 		addStat(e, t) {}
-		qesgpoxUgFgSePq(e, t, n) {
-			if (this.faXvwIktCRNeHoyGss(L.water)) {
+		PiZDACbMFVEMDFO(e, t, n) {
+			if (this.UcRChnrZkyarQIYKrI(L.water)) {
 				let r = Math.round(Math.sqrt(e * e + t * t + n * n) * 100);
 				r > 0 && this.addExhaustion(0.015 * r * 0.01);
 			} else if (this.inWater) {
@@ -29474,7 +29474,7 @@ var ace = 1e3,
 							: (this.sneak, this.addExhaustion(0.01 * t * 0.01)));
 				} else Math.round(Math.sqrt(e * e + n * n) * 100);
 		}
-		IuiGIHEWsnMRNsO() {
+		ykjUznfIlEQFEqB() {
 			if (this.itemInUse != null) {
 				if (
 					this.itemInUseHand === Tp.MAIN_HAND &&
@@ -29484,7 +29484,7 @@ var ace = 1e3,
 						this.onItemUseFinish();
 						return;
 					}
-					this.dibRUMEoHKZTik();
+					this.GUPNUTuDVjCsdh();
 					return;
 				}
 				let e = this.getHeldItem(this.itemInUseHand);
@@ -29492,43 +29492,43 @@ var ace = 1e3,
 				e.equals(this.itemInUse)
 					? (this.itemInUseCount <= 25 &&
 							this.itemInUseCount % 4 == 0 &&
-							this.jhnDsonqUpKzW(e, 5),
+							this.kmEzjsdXCdoaS(e, 5),
 						--this.itemInUseCount == 0 &&
 							this.world.isServer &&
 							this.onItemUseFinish())
-					: this.dibRUMEoHKZTik();
+					: this.GUPNUTuDVjCsdh();
 			}
 		}
 		getExperiencePoints(e) {
 			let t = this.experienceLevel * 7;
 			return t > 100 ? 100 : t;
 		}
-		oQksZiUc() {
+		oxYmYRGs() {
 			return !0;
 		}
-		zzUIXKwmSKuVn(e) {
+		CRvfsNDewnyBZ(e) {
 			let t = Number.MAX_VALUE - this.experienceTotal;
 			for (
 				e > t && (e = t),
-					this.experience += e / this.cRlxgBLH(),
+					this.experience += e / this.BwOSRKcO(),
 					this.experienceTotal += e;
 				this.experience >= 1;
-				this.experience /= this.cRlxgBLH()
+				this.experience /= this.BwOSRKcO()
 			)
-				(this.experience = (this.experience - 1) * this.cRlxgBLH()),
-					this.eJcuUzwcuZiTOVBrCW(1);
+				(this.experience = (this.experience - 1) * this.BwOSRKcO()),
+					this.XkbKLsbvxggyiyAvmf(1);
 		}
-		fhWsPfOdDxPWk(e, t) {
+		QqApSKHxfoKuk(e, t) {
 			(this.experience = e), (this.experienceTotal = t | 0);
 		}
-		cRlxgBLH() {
+		BwOSRKcO() {
 			return this.experienceLevel >= 30
 				? 112 + (this.experienceLevel - 30) * 9
 				: this.experienceLevel >= 15
 					? 37 + (this.experienceLevel - 15) * 5
 					: 7 + this.experienceLevel * 2;
 		}
-		bWQvbuvUmoJiuAngJbGtq(e) {
+		SiRjnonRHZtMWoeJSGTke(e) {
 			(this.experienceLevel -= e),
 				this.experienceLevel < 0 &&
 					((this.experienceLevel = 0),
@@ -29536,7 +29536,7 @@ var ace = 1e3,
 					(this.experienceTotal = 0)),
 				(this.xpSeed = B(1));
 		}
-		eJcuUzwcuZiTOVBrCW(e) {
+		XkbKLsbvxggyiyAvmf(e) {
 			if (
 				((this.experienceLevel += e),
 				this.experienceLevel < 0 &&
@@ -29555,22 +29555,22 @@ var ace = 1e3,
 		update() {
 			(this.noPhysics = this.mode.isSpectator()),
 				this.mode.isSpectator() && (this.onGround = !1),
-				this.IuiGIHEWsnMRNsO(),
+				this.ykjUznfIlEQFEqB(),
 				this.xpCooldown > 0 && --this.xpCooldown,
 				this.isPlayerSleeping()
 					? (++this.sleepTimer,
 						this.sleepTimer > 100 && (this.sleepTimer = 100),
 						this.world.isServer &&
-							(this.amooqUx()
-								? this.world.isDaytime() && this.vRVGFBFEXggz(!1, !0, !0)
-								: this.vRVGFBFEXggz(!0, !0, !1)))
+							(this.QhCSsOS()
+								? this.world.isDaytime() && this.GhrJPopuIbZw(!1, !0, !0)
+								: this.GhrJPopuIbZw(!0, !0, !1)))
 					: this.sleepTimer > 0 &&
 						(++this.sleepTimer,
 						this.sleepTimer >= 110 && (this.sleepTimer = 0)),
 				B(10) == 0 &&
 					this.inventory.hasItem(H.infernium_ingot) &&
 					this.setFire(1),
-				this.ZCnojquLPaquAQasU() && (this.fire = 0),
+				this.afsqdrDXkuBrYcjza() && (this.fire = 0),
 				super.update(),
 				this.world.isServer &&
 					this.openContainer != null &&
@@ -29588,36 +29588,36 @@ var ace = 1e3,
 					this.foodStats.setFoodLevel(this.foodStats.getFoodLevel() + 1));
 		}
 		setCurrentItemOrArmor(e, t) {
-			this.inventory.hMtBGupYYhWlbt[e - 1] = t;
+			this.inventory.MLRrhQHsnjJNya[e - 1] = t;
 		}
-		XMcUyJxwmVF(e) {
-			this.inventory.XMcUyJxwmVF(e);
+		FqRpSPFMcjg(e) {
+			this.inventory.FqRpSPFMcjg(e);
 		}
-		gksrzJROCYCWbqcESabA() {
+		aitOoizjMhxPOgnzAVdl() {
 			this.setSize(0.6, 1.8),
-				super.gksrzJROCYCWbqcESabA(),
+				super.aitOoizjMhxPOgnzAVdl(),
 				this.setHealth(this.getMaxHealth()),
 				(this.deathTime = 0);
 		}
-		EVjHsOCLhsHt(e, t) {
+		ojiaQJzQoNYv(e, t) {
 			if (
 				this.isEntityInvulnerable(e) ||
 				(this.abilities.invulnerable && !e.canHarmInCreative())
 			)
 				return;
 			!e.isUnblockable() && this.isBlocking() && t > 0 && (t = (1 + t) * 0.5),
-				(t = this.nCbpjVwsBqOWOzpOjbgwxU(e, t)),
-				(t = this.dDOzzxbXMJCGBRFvnSAEtEJyOsMrz(e, t));
+				(t = this.LRZTEPTbwTlpjdqUyPMnMv(e, t)),
+				(t = this.AHnZPIofOnDoMZTbdlJTPAtbdlejH(e, t));
 			let n = t;
 			if (
-				((t = Math.max(t - this.NPKPYnddrgorGyFDeJx(), 0)),
-				this.QaoDnhTLcnZOuPkkHnx(this.NPKPYnddrgorGyFDeJx() - (n - t)),
+				((t = Math.max(t - this.bFZZNUyVWtpILJIXPio(), 0)),
+				this.aOQAcfgVctGKpJlejqR(this.bFZZNUyVWtpILJIXPio() - (n - t)),
 				t != 0)
 			) {
 				this.addExhaustion(e.getHungerDamage());
 				let n = this.getHealth();
 				this.setHealth(this.getHealth() - t),
-					this.PrHMkGBIRiBNYZaL().trackDamage(e, n, t);
+					this.FlzOixhMAsZfTMhG().trackDamage(e, n, t);
 			}
 		}
 		attackEntityFrom(e, t) {
@@ -29630,7 +29630,7 @@ var ace = 1e3,
 				return !1;
 			this.isPlayerSleeping() &&
 				this.world.isServer &&
-				this.vRVGFBFEXggz(!0, !0, !1);
+				this.GhrJPopuIbZw(!0, !0, !1);
 			let n = e.getEntity();
 			return (
 				n instanceof _m && n.shootingEntity && (n = n.shootingEntity),
@@ -29651,10 +29651,10 @@ var ace = 1e3,
 									: (this.inventory.mainInventory[this.inventory.currentItem] =
 											null)),
 							this.setHealth(1),
-							this.AjEobltMsOxCKoxnkJ(),
-							this.addPotionEffect(new Zl(vd.regeneration.getId(), 900, 1)),
-							this.addPotionEffect(new Zl(vd.absorption.getId(), 100, 1)),
-							this.addPotionEffect(new Zl(vd.fireResistance.getId(), 800, 0)),
+							this.wQGfhtBZJXyPjMcFHe(),
+							this.addPotionEffect(new Ql(vd.regeneration.getId(), 900, 1)),
+							this.addPotionEffect(new Ql(vd.absorption.getId(), 100, 1)),
+							this.addPotionEffect(new Ql(vd.fireResistance.getId(), 800, 0)),
 							this.world.setEntityState(this, 35)),
 						!0
 					);
@@ -29710,24 +29710,24 @@ var ace = 1e3,
 		closeScreen() {
 			this.openContainer = this.inventoryContainer;
 		}
-		KdhOVSvohsdZ() {
+		xmBqGbpDSMtN() {
 			if (this.world.isServer && this.sneak)
 				this.mountEntity(null), (this.sneak = !1);
 			else {
 				let e = this.yaw,
 					t = this.pitch;
-				super.KdhOVSvohsdZ(),
+				super.xmBqGbpDSMtN(),
 					this.ridingEntity instanceof nm &&
 						((this.pitch = t),
 						(this.yaw = e),
 						(this.renderYawOffset = this.ridingEntity.renderYawOffset));
 			}
 		}
-		SnamIPXwswYwLnmZUUfF(e) {}
-		wpxLSZSyjDUJUmxMa() {
+		ovtsTtipBuAQzKsIKdja(e) {}
+		qXDtOTkahdQkjUVMM() {
 			return this.getHealth() <= 0 || this.isPlayerSleeping();
 		}
-		qqSNIxDnzxHTcImnj(e, t = !0) {
+		dmBJKkkeAUBChzaXU(e, t = !0) {
 			return this.dropItem(e, !1, !1);
 		}
 		dropItem(e, t, n, r = !0) {
@@ -29738,7 +29738,7 @@ var ace = 1e3,
 				if (
 					(i.setPosition(new D(this.pos.x, n, this.pos.z)),
 					(i.world = this.world),
-					r ? i.gxCEftWpKqbjWh(40) : i.gxCEftWpKqbjWh(0),
+					r ? i.dXoRfSRJwGOimQ(40) : i.dXoRfSRJwGOimQ(0),
 					t)
 				) {
 					let e = Math.random() * 0.5,
@@ -29758,16 +29758,16 @@ var ace = 1e3,
 						(i.motion.y += (Math.random() - Math.random()) * 0.1),
 						(i.motion.z += Math.sin(n) * t);
 				}
-				return this.YSkmpxDMrGRkfeIQpEnIeGD(i), i;
+				return this.dmxQCmLABRwqFUgVrgVQVAO(i), i;
 			}
 		}
-		YSkmpxDMrGRkfeIQpEnIeGD(e) {
+		dmxQCmLABRwqFUgVrgVQVAO(e) {
 			this.world.spawnEntityInWorld(e);
 		}
 		canHarvestBlock(e) {
-			return this.inventory.dkirNTHnNkkRfKzyTE(e);
+			return this.inventory.pdycjxJlfvHbDnBemF(e);
 		}
-		NwLzBumKBMgdeDgiEbxn(e) {
+		QAJcwyJYnEGbToRDFLBX(e) {
 			let t = this.inventory.getStrVsBlock(e);
 			if (t > 1) {
 				let e = Od.getEfficiencyModifier(this),
@@ -29798,18 +29798,18 @@ var ace = 1e3,
 				t *= e;
 			}
 			return (
-				this.faXvwIktCRNeHoyGss(L.water) &&
+				this.UcRChnrZkyarQIYKrI(L.water) &&
 					!Od.getAquaAffinityModifier(this) &&
 					(t /= 5),
 				this.onGround || (t /= 5),
 				t
 			);
 		}
-		dbZhivXpDcqyUClvNTcL(e) {
+		vegidWskKhltBpgzfjws(e) {
 			let t = Od.getRespiration(this);
 			return t > 0 && Math.floor(Math.random() * (t + 1)) > 0
 				? e
-				: super.dbZhivXpDcqyUClvNTcL(e);
+				: super.vegidWskKhltBpgzfjws(e);
 		}
 		addExhaustion(e) {
 			this.abilities.invulnerable ||
@@ -29818,19 +29818,19 @@ var ace = 1e3,
 		getFoodStats() {
 			return this.foodStats;
 		}
-		DqVGFXiaghDO() {
+		zLqMHAZAcpHx() {
 			return `game.player.hurt`;
 		}
 		isHungerFree() {
 			return !1;
 		}
-		xmkNlu(e) {
+		oxAGvq(e) {
 			return (
 				(e || this.isHungerFree() || this.foodStats.needFood()) &&
 				!this.abilities.invulnerable
 			);
 		}
-		EGuUxhPMwo() {
+		WovRdpMOjl() {
 			return this.getHealth() > 0 && this.getHealth() < this.getMaxHealth();
 		}
 		setItemInUse(e, t, n = this.pendingUseHand) {
@@ -29841,14 +29841,14 @@ var ace = 1e3,
 				(this.itemInUseSlot =
 					n === Tp.OFF_HAND ? -1 : this.inventory.currentItem),
 				this.world.isServer &&
-					(this.FXmVpMMiX(!0), this.setUsingOffHand(n === Tp.OFF_HAND)));
+					(this.WqniMkqPN(!0), this.setUsingOffHand(n === Tp.OFF_HAND)));
 		}
-		amooqUx() {
+		QhCSsOS() {
 			return this.playerLocation
 				? this.world.getBlockState(this.playerLocation).getBlock() instanceof Xf
 				: !1;
 		}
-		static async bWiwuVKuFXgXscnwknU(e, t, n) {
+		static async XksjYZblRCAcBaAsqFD(e, t, n) {
 			await e.chunkProvider.loadChunk(t.x >> 4, t.z >> 4);
 			let r = e.getBlockState(t).getBlock();
 			if (r instanceof Xf) return Xf.getSafeExitLocation(e, t, 0);
@@ -29858,22 +29858,22 @@ var ace = 1e3,
 				return n && i ? t : null;
 			} else return null;
 		}
-		jhnDsonqUpKzW(e, t) {
-			e.getItemUseAction() == Uc.DRINK &&
+		kmEzjsdXCdoaS(e, t) {
+			e.getItemUseAction() == Wc.DRINK &&
 				this.playSound(`random.drink`, 0.5, Math.random() * 0.1 + 0.9),
-				e.getItemUseAction() == Uc.EAT &&
+				e.getItemUseAction() == Wc.EAT &&
 					this.playSound(
 						`random.eat`,
 						0.5 + 0.5 * Math.floor(Math.random() * 2),
 						(Math.random() - Math.random()) * 0.2 + 1,
 					);
 		}
-		PuQFIeswStIMmGBgARVnNMHAZb() {
+		quGuHilYczDKKIBbzmkmuwvjOi() {
 			this.inventory.setInventorySlotContents(this.inventory.currentItem, null);
 		}
 		onItemUseFinish() {
 			if (this.itemInUse != null) {
-				this.jhnDsonqUpKzW(this.itemInUse, 16);
+				this.kmEzjsdXCdoaS(this.itemInUse, 16);
 				let e = this.itemInUse.stackSize,
 					t = this.itemInUse.onItemUseFinish(this.world, this),
 					n =
@@ -29888,7 +29888,7 @@ var ace = 1e3,
 								: this.inventory.currentItem;
 				(t != this.itemInUse || (t != null && t.stackSize != e)) &&
 					((n[r] = t), t.stackSize == 0 && (n[r] = null)),
-					this.dibRUMEoHKZTik();
+					this.GUPNUTuDVjCsdh();
 			}
 		}
 		handleStatusUpdate(e) {
@@ -29896,14 +29896,14 @@ var ace = 1e3,
 				? this.onItemUseFinish()
 				: e == 23 || e == 22 || super.handleStatusUpdate(e);
 		}
-		NPKPYnddrgorGyFDeJx() {
+		bFZZNUyVWtpILJIXPio() {
 			return this.getDataWatcher().getWatchableObjectFloat(17);
 		}
-		QaoDnhTLcnZOuPkkHnx(e) {
+		aOQAcfgVctGKpJlejqR(e) {
 			e < 0 && (e = 0), this.getDataWatcher().updateObject(17, e);
 		}
 		getInventory() {
-			return this.inventory.hMtBGupYYhWlbt;
+			return this.inventory.MLRrhQHsnjJNya;
 		}
 		getEquippedChestStack() {
 			return this.inventory.armor[1] ?? null;
@@ -29933,24 +29933,24 @@ var ace = 1e3,
 		isPlayerSleeping() {
 			return this.sleeping;
 		}
-		hRUrbIXVEMBHZhHUTMh() {
+		szckJepaJtkAcOdepLN() {
 			return this.sleeping && this.sleepTimer >= 100;
 		}
-		iOcPlXZnfsSTt() {
+		YbjMlKcbZONxc() {
 			return this.sleepTimer;
 		}
-		FwoAamOYTdfpWz() {
+		ZcLQzNmwwoTcwA() {
 			return this.spawnChunk;
 		}
-		hRIIRIOxQQqbK() {
+		KZgvcHeQJQjCk() {
 			return this.spawnForced;
 		}
-		QlxvaaQwqWYkr(e, t) {
+		NLOBneBnkuEUk(e, t) {
 			e == null
 				? ((this.spawnChunk = null), (this.spawnForced = !1))
 				: ((this.spawnChunk = e), (this.spawnForced = t));
 		}
-		vRVGFBFEXggz(e, t, n) {
+		GhrJPopuIbZw(e, t, n) {
 			if ((this.setSize(0.6, 1.8), this.playerLocation)) {
 				let e = this.world.getBlockState(this.playerLocation);
 				if (e.getBlock() instanceof Xf) {
@@ -29967,9 +29967,9 @@ var ace = 1e3,
 			(this.sleeping = !1),
 				this.world.isServer && t && this.world.updateAllPlayersSleepingFlag(),
 				(this.sleepTimer = e ? 0 : 100),
-				n && this.playerLocation && this.QlxvaaQwqWYkr(this.playerLocation, !1);
+				n && this.playerLocation && this.NLOBneBnkuEUk(this.playerLocation, !1);
 		}
-		ZZaLXPsT(e) {
+		hjJSSyOt(e) {
 			if (this.world.isServer) {
 				if (this.isPlayerSleeping() || !this.isEntityAlive()) return 4;
 				if (this.world.isDaytime()) return 2;
@@ -29982,7 +29982,7 @@ var ace = 1e3,
 				if (
 					this.world.getEntitiesWithinAABB(
 						`zombie`,
-						new Dn(
+						new zn(
 							new D(e.x - 8, e.y - 5, e.z - 8),
 							new D(e.x + 8, e.y + 5, e.z + 8),
 						),
@@ -30025,7 +30025,7 @@ var ace = 1e3,
 		isSpectator() {
 			return this.mode.isSpectator();
 		}
-		sYXhRlGBxBepDcHdR() {
+		QksZrKFNmcYMxtXTU() {
 			return !1;
 		}
 		writeEntityToNBT(e) {
@@ -30073,7 +30073,7 @@ var ace = 1e3,
 				(e.SelectedItemSlot = j.int(this.inventory.currentItem)),
 				(e.Sleeping = j.int(+!!this.sleeping)),
 				(e.SleepTimer = j.int(this.sleepTimer)),
-				this.abilities.hWGhNezdPuBnSzqwKbnegW(e);
+				this.abilities.MDhXzFXoqBWelSwaaVfwEF(e);
 		}
 		readEntityFromNBT(t) {
 			super.readEntityFromNBT(t),
@@ -30088,14 +30088,14 @@ var ace = 1e3,
 				(this.xpSeed = t.XpSeed ?? 0),
 				this.sleeping &&
 					((this.playerLocation = new F(this.pos.x, this.pos.y, this.pos.z)),
-					this.vRVGFBFEXggz(!0, !0, !1)),
+					this.GhrJPopuIbZw(!0, !0, !1)),
 				t.SpawnX &&
 					t.SpawnY &&
 					t.SpawnZ &&
 					((this.spawnChunk = new F(t.SpawnX, t.SpawnY, t.SpawnZ)),
 					(this.spawnForced = t.SpawnForced)),
 				this.foodStats.readNBT(t),
-				this.abilities.upSNvGtWBHcsaiTDdegXQyf(t),
+				this.abilities.batkadelAAkgRZNucKuDnrN(t),
 				(this.homes = {});
 			let n = t.Homes;
 			if (Array.isArray(n))
@@ -30123,23 +30123,23 @@ var ace = 1e3,
 						typeof e.Quest == `string` &&
 						this.guideProgress.claimed.push(e.Quest);
 		}
-		aExGjzkxOPsoaGBWnytnkg() {
+		RNbXNlwLnRxEInMNYoxTGT() {
 			return this.inventory.getCurrentItem();
 		}
 		interactFirst(e) {
 			let t = new mf(e, this, this.pos, null);
 			return this.world.handleEvent(t), !1;
 		}
-		ZWwiGFZCfndL(e) {
+		ylRIudozcuAU(e) {
 			if (this.isSpectator()) return !1;
 			{
-				let t = this.aExGjzkxOPsoaGBWnytnkg(),
+				let t = this.RNbXNlwLnRxEInMNYoxTGT(),
 					n = t == null ? null : t.clone();
 				return e.interactFirst(this)
 					? (t != null &&
-							t == this.aExGjzkxOPsoaGBWnytnkg() &&
+							t == this.RNbXNlwLnRxEInMNYoxTGT() &&
 							(t.stackSize <= 0 && !this.abilities.creative
-								? this.PuQFIeswStIMmGBgARVnNMHAZb()
+								? this.quGuHilYczDKKIBbzmkmuwvjOi()
 								: t.stackSize < (n?.stackSize ?? 0) &&
 									this.abilities.creative &&
 									(t.stackSize = n?.stackSize ?? 0)),
@@ -30150,7 +30150,7 @@ var ace = 1e3,
 							t?.interactWithEntity(this, e))
 						? (t.stackSize <= 0 &&
 								!this.abilities.creative &&
-								this.PuQFIeswStIMmGBgARVnNMHAZb(),
+								this.quGuHilYczDKKIBbzmkmuwvjOi(),
 							!0)
 						: !1;
 			}
@@ -30198,10 +30198,10 @@ var ace = 1e3,
 					(this.teamPrefixApplied &&=
 						((this.name = this.actualName || this.name), !1)));
 		}
-		SRUDPDifdjltrUslL() {
+		mKPxGSNMCZZbtUkBW() {
 			return 10;
 		}
-		FKwFBUqTCSmzdyxMGN() {
+		HafxbmUdTYrXKmpNvn() {
 			return this.mode.isCreative() || this.mode.isSpectator() ? 0 : 80;
 		}
 	},
@@ -30506,7 +30506,7 @@ var ace = 1e3,
 			return (this.isThornsDamage = !0), this;
 		}
 	},
-	mm = class e extends iu {
+	mm = class e extends au {
 		constructor(e, t, n, r) {
 			super(e),
 				(this.projectile = e),
@@ -30540,25 +30540,25 @@ var ace = 1e3,
 				(this.ticksInGround = 0),
 				(this.ticksInAir = 0);
 		}
-		WpQuNsUMKETUNUc() {
+		mEFkpGjJeWiNuXp() {
 			return 0.99;
 		}
-		rQPiWQIzEKYICZHx() {
+		RiBuqhZSfqPKoSNn() {
 			return 0.8;
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return 0.03;
 		}
-		WrlNViwPJPXsOGgHFDijoUQEGlOfedv() {
+		CFQgogAMmFGbHhhhAEuUMhGQvkZTPcR() {
 			return !1;
 		}
-		SVXOPOzqdlrgHEVYBzckOjGA() {
+		cvFJooiZFhNuEBowOybKtAXm() {
 			return !0;
 		}
 		updatesInUnloadedAreas() {
 			return !0;
 		}
-		YDACprANDmGbhNKSQ() {
+		XCSfDPWpUnNENxGbV() {
 			for (let e = 0; e < 4; ++e) {
 				let e = 0.25;
 				this.world.spawnParticle(
@@ -30572,7 +30572,7 @@ var ace = 1e3,
 				);
 			}
 		}
-		NFxhlPWCbRR() {
+		TAhEFeXJTPA() {
 			let e = new D(this.pos.x, this.pos.y, this.pos.z),
 				t = new D(
 					this.pos.x + this.motion.x,
@@ -30590,13 +30590,13 @@ var ace = 1e3,
 				n,
 				r,
 				!1,
-				this.WrlNViwPJPXsOGgHFDijoUQEGlOfedv(),
+				this.CFQgogAMmFGbHhhhAEuUMhGQvkZTPcR(),
 				!1,
 				this.world,
 			);
 			if (
 				(a != null && (r = new D(a.hitVec.x, a.hitVec.y, a.hitVec.z)),
-				!this.SVXOPOzqdlrgHEVYBzckOjGA() || this.world.isServer)
+				!this.cvFJooiZFhNuEBowOybKtAXm() || this.world.isServer)
 			) {
 				let e = null,
 					t = this.world.getEntitiesInAABBexcluding(
@@ -30614,7 +30614,7 @@ var ace = 1e3,
 					if (
 						!o.noPhysics &&
 						o.canBeCollidedWith() &&
-						(!this.ZskpgwdWH(o) || this.ticksInAir >= 5)
+						(!this.qoqRHywcb(o) || this.ticksInAir >= 5)
 					) {
 						let t = o.getEntityBoundingBox().clone().expandByScalar(0.3),
 							a = t.containsPoint(n) ? { hitVec: n } : rd(t, n, r);
@@ -30659,7 +30659,7 @@ var ace = 1e3,
 			}
 			return new qu(Ku.BLOCK, e.clone(), hm.clone(), l, null);
 		}
-		bvqdnFkuubxAnVxo() {
+		EzKoXkjnekbLfRPk() {
 			!isFinite(this.motion.x) ||
 			!isFinite(this.motion.y) ||
 			!isFinite(this.motion.z)
@@ -30678,9 +30678,9 @@ var ace = 1e3,
 			);
 			(this.yaw = Math.atan2(this.motion.x, this.motion.z)),
 				(this.pitch = Math.atan2(this.motion.y, e));
-			let t = this.WpQuNsUMKETUNUc(),
-				n = this.aAbkTycSisltdZKBfI();
-			this.inWater && (this.YDACprANDmGbhNKSQ(), (t = this.rQPiWQIzEKYICZHx())),
+			let t = this.mEFkpGjJeWiNuXp(),
+				n = this.jTkpHqomAblQeUdhvz();
+			this.inWater && (this.XCSfDPWpUnNENxGbV(), (t = this.RiBuqhZSfqPKoSNn())),
 				(this.motion.x *= t),
 				(this.motion.y *= t),
 				(this.motion.z *= t),
@@ -30734,7 +30734,7 @@ var ace = 1e3,
 				(this.motion.x = -Math.sin(i) * Math.cos(this.pitch)),
 					(this.motion.z = -Math.cos(i) * Math.cos(this.pitch)),
 					(this.motion.y = Math.sin(this.pitch)),
-					this.NXqIxhItuAoFAhvMpga(
+					this.btumwpxJdmLogIXNOJf(
 						this.motion.x,
 						this.motion.y,
 						this.motion.z,
@@ -30756,23 +30756,23 @@ var ace = 1e3,
 						u = c / l;
 					this.setLocationAndAngles(t.pos.x + r, this.pos.y, t.pos.z + u, e, n);
 					let d = l * 0.2;
-					this.NXqIxhItuAoFAhvMpga(o, s + d, c, a, i);
+					this.btumwpxJdmLogIXNOJf(o, s + d, c, a, i);
 				}
 			}
 		}
-		mcbqsXdld(e) {
+		rrfslmfsX(e) {
 			this.damage = e;
 		}
-		RdoeBeHDy() {
+		mlNyOrpXL() {
 			return this.damage;
 		}
-		lBGgRwMrCzZVGDLhaEju(e) {
+		qEHYhPEVJdPloZXzUBut(e) {
 			this.knockbackStrength = e;
 		}
 		entityInit() {
 			this.dataWatcher.addObject(16, 0);
 		}
-		NXqIxhItuAoFAhvMpga(e, t, n, r, i) {
+		btumwpxJdmLogIXNOJf(e, t, n, r, i) {
 			let a = Math.sqrt(e * e + t * t + n * n);
 			(e /= a),
 				(t /= a),
@@ -30792,24 +30792,24 @@ var ace = 1e3,
 				(this.ticksInGround = 0);
 		}
 		setPositionAndRotation2(e, t, n, r, i, a) {
-			this.setPosition(e, t, n), this.sEEQrSdOdHv(r, i);
+			this.setPosition(e, t, n), this.PLGSjZBexRx(r, i);
 		}
-		ZskpgwdWH(e) {
+		qoqRHywcb(e) {
 			return e.id === this.shootingEntity.id;
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return 0.05;
 		}
-		rQPiWQIzEKYICZHx() {
+		RiBuqhZSfqPKoSNn() {
 			return 0.6;
 		}
-		WrlNViwPJPXsOGgHFDijoUQEGlOfedv() {
+		CFQgogAMmFGbHhhhAEuUMhGQvkZTPcR() {
 			return !0;
 		}
-		SVXOPOzqdlrgHEVYBzckOjGA() {
+		cvFJooiZFhNuEBowOybKtAXm() {
 			return !1;
 		}
-		YDACprANDmGbhNKSQ() {}
+		XCSfDPWpUnNENxGbV() {}
 		update() {
 			if (this.dead) return;
 			super.update();
@@ -30834,7 +30834,7 @@ var ace = 1e3,
 						(this.ticksInAir = 0));
 			else {
 				++this.ticksInAir;
-				let e = this.NFxhlPWCbRR();
+				let e = this.TAhEFeXJTPA();
 				if (
 					(e != null &&
 						e.entity != null &&
@@ -30860,7 +30860,7 @@ var ace = 1e3,
 					else if (e.entity != null) {
 						let t = this.motion.length(),
 							n = Math.ceil(t * this.damage);
-						this.iINfSmQJOWDYJ() &&
+						this.tazlEYIKKsYmn() &&
 							(n += Math.floor(Math.random() * (n / 2 + 2)));
 						let r = pm.causeArrowDamage(this, this.shootingEntity || this),
 							i = !1;
@@ -30940,13 +30940,13 @@ var ace = 1e3,
 							),
 							(this.inGround = !0),
 							(this.arrowShake = 7),
-							this.yKSmstZPQFKwM(!1),
+							this.IwYVfOPzwBAQx(!1),
 							this.inTile.isAir() ||
 								(this.inTile.onEntityCollidedWithBlock(this.world, t, this),
 								this.inTile.onProjectileHit(this.world, t, e.hitVec, this));
 					}
 				}
-				if (this.iINfSmQJOWDYJ() && this.world.isServer)
+				if (this.tazlEYIKKsYmn() && this.world.isServer)
 					for (let e = 0; e < 4; ++e)
 						this.world.spawnParticle(
 							I.CRIT,
@@ -30959,8 +30959,8 @@ var ace = 1e3,
 							null,
 						);
 				this.arrowColor >= 0 && this.world.isClient && this.spawnColorTrail(),
-					this.bvqdnFkuubxAnVxo(),
-					this.NoBQHPLuoTaXtgbMi();
+					this.EzKoXkjnekbLfRPk(),
+					this.PieYSIPvgaAHAumKB();
 			}
 		}
 		onCollideWithPlayer(e) {
@@ -30979,14 +30979,14 @@ var ace = 1e3,
 							0.2,
 							((Math.random() - Math.random()) * 0.7 + 1) * 2,
 						),
-						e.fscuOJHzftKm(this, 1),
+						e.SLSOMafnGYKO(this, 1),
 						this.setDead());
 			}
 		}
 		applyArrowEffects(e) {
 			if (e instanceof bd) {
 				for (let t of this.potionEffects) {
-					let n = Xl.potionTypes[t.getPotionID()];
+					let n = Zl.potionTypes[t.getPotionID()];
 					if (n != null)
 						if (n.isInstant())
 							n.affectEntity(
@@ -30998,10 +30998,10 @@ var ace = 1e3,
 							);
 						else {
 							let n = Math.max(Math.floor(t.getDuration() / 8), 1);
-							e.addPotionEffect(new Zl(t.getPotionID(), n, t.getAmplifier()));
+							e.addPotionEffect(new Ql(t.getPotionID(), n, t.getAmplifier()));
 						}
 				}
-				this.spectral && e.addPotionEffect(new Zl(vd.glowing.id, pce, 0));
+				this.spectral && e.addPotionEffect(new Ql(vd.glowing.id, pce, 0));
 			}
 		}
 		spawnColorTrail() {
@@ -31025,22 +31025,22 @@ var ace = 1e3,
 		getEyeHeight() {
 			return 0;
 		}
-		yKSmstZPQFKwM(e) {
+		IwYVfOPzwBAQx(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			e
 				? this.dataWatcher.updateObject(16, t | 1)
 				: this.dataWatcher.updateObject(16, t & -2);
 		}
-		iINfSmQJOWDYJ() {
+		tazlEYIKKsYmn() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & 1) != 0;
 		}
 	},
-	mce = class extends iu {
+	mce = class extends au {
 		constructor(e, t) {
 			super(e), (this.arrow = t), (this.cancelled = !1);
 		}
 	},
-	vm = class e extends qc {
+	vm = class e extends Jc {
 		static {
 			this.SUB_POTIONS = null;
 		}
@@ -31131,7 +31131,7 @@ function bm(e, t) {
 			(e.arrowColor = n.getColor(t)),
 			(e.arrowStack = t.clone()));
 }
-var xm = class extends qc {
+var xm = class extends Jc {
 		static {
 			this.BOW_TEXTURES = [
 				`bow`,
@@ -31159,13 +31159,13 @@ var xm = class extends qc {
 				if (((o = (o * o + o * 2) / 3), o < 0.1)) return;
 				o > 1 && (o = 1);
 				let s = new _m(t, n, o * 2);
-				bm(s, a), o == 1 && s.yKSmstZPQFKwM(!0);
+				bm(s, a), o == 1 && s.IwYVfOPzwBAQx(!0);
 				let c = new mce(n, s);
 				if ((t.handleEvent(c), c.cancelled)) return;
 				let l = Od.getEnchantmentLevel(Dd.power.effectId, e);
-				l > 0 && s.mcbqsXdld(s.RdoeBeHDy() + l * 0.5 + 0.5);
+				l > 0 && s.rrfslmfsX(s.mlNyOrpXL() + l * 0.5 + 0.5);
 				let u = Od.getEnchantmentLevel(Dd.punch.effectId, e);
-				u > 0 && s.lBGgRwMrCzZVGDLhaEju(u),
+				u > 0 && s.qEHYhPEVJdPloZXzUBut(u),
 					Od.getEnchantmentLevel(Dd.flame.effectId, e) > 0 && s.setFire(100),
 					e.damageItem(1, n),
 					t.isClient &&
@@ -31190,7 +31190,7 @@ var xm = class extends qc {
 			);
 		}
 		getItemUseAction(e) {
-			return Uc.BOW;
+			return Wc.BOW;
 		}
 	},
 	Sm = class extends Zd {
@@ -31290,14 +31290,14 @@ var xm = class extends qc {
 				if (
 					((n = Math.min(
 						n,
-						this.fyCdbyAfBHS(e.getBlockState(t.offset(r))) + 1,
+						this.IiHHCNFoesq(e.getBlockState(t.offset(r))) + 1,
 					)),
 					n == 1)
 				)
 					break;
 			return n;
 		}
-		fyCdbyAfBHS(t) {
+		IiHHCNFoesq(t) {
 			return t.block instanceof wm
 				? 0
 				: t.block instanceof e
@@ -31661,7 +31661,7 @@ var V = class e {
 					M.default.isEqual(this.data, e.data);
 	}
 	static {
-		this.PB_EMPTY = new nu({ present: !1 });
+		this.PB_EMPTY = new ru({ present: !1 });
 	}
 	isItemEqual(e) {
 		return (
@@ -31736,11 +31736,11 @@ var V = class e {
 			this.isItemStackDamageable() &&
 			this.attemptDamageItem(e)
 		) {
-			if ((t.lhHogpBXkBuDZKFAHKXbx(this), --this.stackSize, t instanceof dm)) {
+			if ((t.iAnsrSgsAvQuyImqVNgHc(this), --this.stackSize, t instanceof dm)) {
 				let e = t;
 				this.stackSize == 0 &&
 					this.getItem() instanceof xm &&
-					e.PuQFIeswStIMmGBgARVnNMHAZb();
+					e.quGuHilYczDKKIBbzmkmuwvjOi();
 			}
 			this.stackSize < 0 && (this.stackSize = 0), (this.itemDamage = 0);
 		}
@@ -31769,7 +31769,7 @@ var V = class e {
 		return this.item.canHarvestBlock(e);
 	}
 	toProto() {
-		return new nu({
+		return new ru({
 			present: !0,
 			id: this.item.id,
 			stackSize: this.stackSize,
@@ -31910,7 +31910,7 @@ var V = class e {
 		let e,
 			t = this.data ? this.data.AttributeModifiers : null;
 		if (this.hasTagCompound() && t) {
-			e = new Hc();
+			e = new Uc();
 			let n = t;
 			for (let e = 0; e < n.length; ++e);
 		} else e = this.getItem().getItemAttributeModifiers();
@@ -31952,7 +31952,7 @@ var V = class e {
 	}
 };
 globalThis.ItemStack = V;
-var Om = class extends Ql {
+var Om = class extends $l {
 		constructor(e, t, n, r) {
 			super(e, t, n), this.setHasSubtypes(!0);
 		}
@@ -31963,12 +31963,12 @@ var Om = class extends Ql {
 			return `golden_apple`;
 		}
 		onFoodEaten(e, t, n) {
-			t.isClient || n.addPotionEffect(new Zl(vd.absorption.id, 2400, 0)),
+			t.isClient || n.addPotionEffect(new Ql(vd.absorption.id, 2400, 0)),
 				this.name === `enchanted_golden_apple`
 					? t.isClient ||
-						(n.addPotionEffect(new Zl(vd.regeneration.id, 600, 4)),
-						n.addPotionEffect(new Zl(vd.resistance.id, 6e3, 0)),
-						n.addPotionEffect(new Zl(vd.fireResistance.id, 6e3, 0)))
+						(n.addPotionEffect(new Ql(vd.regeneration.id, 600, 4)),
+						n.addPotionEffect(new Ql(vd.resistance.id, 6e3, 0)),
+						n.addPotionEffect(new Ql(vd.fireResistance.id, 6e3, 0)))
 					: super.onFoodEaten(e, t, n);
 		}
 	},
@@ -31991,7 +31991,7 @@ var Om = class extends Ql {
 			return this.rows * 9;
 		}
 	},
-	bce = class extends qc {
+	bce = class extends Jc {
 		onItemUse(e, t, n, r, i, a, o, s) {
 			if (n.isClient) return !0;
 			if (i != P.UP) return !1;
@@ -32024,7 +32024,7 @@ var Om = class extends Ql {
 			}
 		}
 	},
-	xce = class e extends qc {
+	xce = class e extends Jc {
 		constructor() {
 			super(`bone_meal`);
 		}
@@ -32070,7 +32070,7 @@ var Om = class extends Ql {
 			}
 		}
 	},
-	Sce = class extends qc {
+	Sce = class extends Jc {
 		constructor() {
 			super(`cocoa_beans`);
 		}
@@ -32117,7 +32117,7 @@ var Om = class extends Ql {
 				(this.replacedBlockState = t);
 		}
 	},
-	Am = class extends qc {
+	Am = class extends Jc {
 		constructor(e, t) {
 			super(e), (this.liquid = t);
 		}
@@ -32233,7 +32233,7 @@ var Om = class extends Ql {
 			return e.setBlockState(t, this.liquid.defaultState, 3), !0;
 		}
 	},
-	jm = class extends qc {
+	jm = class extends Jc {
 		constructor(e) {
 			super(e.name), (this.block = e);
 		}
@@ -32281,7 +32281,7 @@ var Om = class extends Ql {
 			return this.block;
 		}
 	},
-	Ece = class extends qc {
+	Ece = class extends Jc {
 		constructor(e) {
 			(e += `_dye`), super(e);
 		}
@@ -32289,7 +32289,7 @@ var Om = class extends Ql {
 			return t.canPlayerEdit(r.offset(i), i, e), !1;
 		}
 	},
-	Dce = class extends iu {
+	Dce = class extends au {
 		constructor(e, t, n) {
 			super(e),
 				(this.velocity = t),
@@ -32319,25 +32319,25 @@ var Om = class extends Ql {
 			(this.motion.x = -Math.sin(i) * Math.cos(this.pitch) * r),
 				(this.motion.z = -Math.cos(i) * Math.cos(this.pitch) * r),
 				(this.motion.y = Math.sin(this.pitch) * r),
-				this.NXqIxhItuAoFAhvMpga(
+				this.btumwpxJdmLogIXNOJf(
 					this.motion.x,
 					this.motion.y,
 					this.motion.z,
-					this.WkFxATdnilO(),
+					this.vrbnOyKZPfL(),
 					1,
 				);
 		}
-		eyXflqLThJ() {
+		clSSfbtucT() {
 			return this.thrower;
 		}
 		entityInit() {}
-		WkFxATdnilO() {
+		vrbnOyKZPfL() {
 			return 1.5;
 		}
-		RUfZXQvPywjKT() {
+		YXrCiwBWurnMN() {
 			return 0;
 		}
-		NXqIxhItuAoFAhvMpga(e, t, n, r, i) {
+		btumwpxJdmLogIXNOJf(e, t, n, r, i) {
 			let a = new Dce(this, r, i);
 			this.world.handleEvent(a);
 			let o = Math.sqrt(e * e + t * t + n * n);
@@ -32370,7 +32370,7 @@ var Om = class extends Ql {
 					return;
 				}
 			} else ++this.ticksInAir;
-			let e = this.NFxhlPWCbRR();
+			let e = this.TAhEFeXJTPA();
 			if (e != null) {
 				if (e.block != null && e.entity == null) {
 					let t = this.world.getBlockState(e.block).getBlock();
@@ -32378,12 +32378,12 @@ var Om = class extends Ql {
 				}
 				this.onImpact(e);
 			}
-			this.freezeMotionAfterImpact() || this.bvqdnFkuubxAnVxo();
+			this.freezeMotionAfterImpact() || this.EzKoXkjnekbLfRPk();
 		}
 		freezeMotionAfterImpact() {
 			return !1;
 		}
-		ZskpgwdWH(e) {
+		qoqRHywcb(e) {
 			return e === this.thrower;
 		}
 		onImpact(e) {
@@ -32401,7 +32401,7 @@ var Om = class extends Ql {
 				(this.chickenJockey = !1),
 				this.setSize(0.4, 0.7),
 				(this.timeUntilNextEgg = B(6e3) + 6e3),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.4 },
 					mate: { priority: 2, speed: 1 },
 					followParentBeforeTempt: !0,
@@ -32419,7 +32419,7 @@ var Om = class extends Ql {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 4],
-					[Mu.wvmJRVXmepgde, 0.25],
+					[Mu.WqXjPNwiTplFZ, 0.25],
 				]);
 		}
 		onLivingUpdate() {
@@ -32434,7 +32434,7 @@ var Om = class extends Ql {
 				(this.wingRotation += this.wingRotDelta * 2),
 				this.world.isServer &&
 					!this.isChild() &&
-					!this.xxugKpAuAsGCxnB() &&
+					!this.jLsWucUSqVZZzkI() &&
 					--this.timeUntilNextEgg <= 0 &&
 					(this.playSound(
 						`mob.chicken.plop`,
@@ -32445,11 +32445,11 @@ var Om = class extends Ql {
 					(this.timeUntilNextEgg = B(6e3) + 6e3));
 		}
 		fall(e, t) {}
-		fMkJpDxthm() {
-			return this.xxugKpAuAsGCxnB() && this.riddenByEntity == null;
+		ibzSrVpCvz() {
+			return this.jLsWucUSqVZZzkI() && this.riddenByEntity == null;
 		}
-		wSczbtTUTKyZxHOMYtx() {
-			super.wSczbtTUTKyZxHOMYtx();
+		KXGWRvrozDzTWQDDuTW() {
+			super.KXGWRvrozDzTWQDDuTW();
 			let e = this.riddenByEntity;
 			if (e == null) return;
 			let t = 0.1,
@@ -32457,7 +32457,7 @@ var Om = class extends Ql {
 				r = Math.cos(this.yaw);
 			e.setPosition(
 				this.pos.x + t * n,
-				this.pos.y + this.height * 0.5 + e.ilpYCQTRdV(),
+				this.pos.y + this.height * 0.5 + e.VLtErGInRS(),
 				this.pos.z + t * r,
 			),
 				e instanceof bd && (e.renderYawOffset = this.renderYawOffset);
@@ -32491,10 +32491,10 @@ var Om = class extends Ql {
 		isBreedingItem(e) {
 			return e !== null && e.getItem() === H.wheat_seeds;
 		}
-		xxugKpAuAsGCxnB() {
+		jLsWucUSqVZZzkI() {
 			return this.chickenJockey;
 		}
-		TpxeZtovxCNbjXgj(e) {
+		AmtUSbwQETIxrlFP(e) {
 			this.chickenJockey = e;
 		}
 	},
@@ -32519,7 +32519,7 @@ var Om = class extends Ql {
 					B(32) == 0 && (e = 4);
 					for (let t = 0; t < e; ++t) {
 						let e = new Nm(this.world);
-						e.YmQZBCWEjKWrR(-24e3),
+						e.vlhJBbaxLKIXD(-24e3),
 							e.setLocationAndAngles(
 								this.pos.x,
 								this.pos.y,
@@ -32534,7 +32534,7 @@ var Om = class extends Ql {
 			}
 		}
 	},
-	Fm = class extends qc {
+	Fm = class extends Jc {
 		hasRightClick() {
 			return !0;
 		}
@@ -32571,7 +32571,7 @@ var Om = class extends Ql {
 			return 0.5 + (0, M.random)(0.2);
 		}
 	},
-	kce = class extends qc {
+	kce = class extends Jc {
 		constructor() {
 			super(`enchanted_book`), (this.maxStackSize = 1);
 		}
@@ -32642,13 +32642,13 @@ var Om = class extends Ql {
 		toJSON() {
 			return { ...super.toJSON(), type: `$experience_bottle` };
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return 0.07;
 		}
-		WkFxATdnilO() {
+		vrbnOyKZPfL() {
 			return 0.7;
 		}
-		RUfZXQvPywjKT() {
+		YXrCiwBWurnMN() {
 			return -20;
 		}
 		onImpact(e) {
@@ -32702,7 +32702,7 @@ var Om = class extends Ql {
 			}
 		}
 	},
-	Mce = class extends qc {
+	Mce = class extends Jc {
 		constructor() {
 			super(`fire_charge`);
 		}
@@ -32788,7 +32788,7 @@ var Bm = class e extends dd {
 			(this.motion.x = -Math.sin(this.yaw) * Math.cos(this.pitch) * r),
 				(this.motion.z = -Math.cos(this.yaw) * Math.cos(this.pitch) * r),
 				(this.motion.y = Math.sin(this.pitch) * r),
-				this.NXqIxhItuAoFAhvMpga(
+				this.btumwpxJdmLogIXNOJf(
 					this.motion.x,
 					this.motion.y,
 					this.motion.z,
@@ -32802,7 +32802,7 @@ var Bm = class e extends dd {
 		getEyeHeight() {
 			return 0;
 		}
-		NXqIxhItuAoFAhvMpga(e, t, n, r) {
+		btumwpxJdmLogIXNOJf(e, t, n, r) {
 			let i = Math.sqrt(e * e + t * t + n * n) || 1;
 			(e = (e / i) * r),
 				(t = (t / i) * r),
@@ -32813,7 +32813,7 @@ var Bm = class e extends dd {
 		}
 		update() {
 			if ((super.update(), this.world.isServer)) {
-				let e = this.angler?.aExGjzkxOPsoaGBWnytnkg();
+				let e = this.angler?.RNbXNlwLnRxEInMNYoxTGT();
 				if (
 					!this.angler ||
 					this.angler.dead ||
@@ -32851,7 +32851,7 @@ var Bm = class e extends dd {
 					(this.ticksInGround = 0),
 					(this.ticksInAir = 0);
 			} else ++this.ticksInAir;
-			let t = this.NFxhlPWCbRR();
+			let t = this.TAhEFeXJTPA();
 			if (t != null)
 				if (t.entity != null) {
 					if (this.world.isServer && t.entity instanceof bd && this.angler) {
@@ -32893,7 +32893,7 @@ var Bm = class e extends dd {
 					e.sliceBox.max.set(r.max.x, a, r.max.z),
 					this.world.isAABBInMaterial(e.sliceBox, L.water) && (i += 1 / 5);
 			}
-			i > 0 && this.world.isServer && this.BqRzDhzQyel(i),
+			i > 0 && this.world.isServer && this.kzDltPuSzcz(i),
 				i > 0 &&
 					this.ticksCatchable > 0 &&
 					(this.motion.y -=
@@ -32904,7 +32904,7 @@ var Bm = class e extends dd {
 				this.motion.multiplyScalar(a),
 				this.setPosition(this.pos);
 		}
-		BqRzDhzQyel(e) {
+		kzDltPuSzcz(e) {
 			if (this.ticksCatchable > 0) {
 				--this.ticksCatchable;
 				return;
@@ -32966,7 +32966,7 @@ var Bm = class e extends dd {
 			let t = this.angler ? Od.getLureModifier(this.angler) : 0;
 			this.ticksCaughtDelay = Math.max(M.default.random(100, 900) - t * 100, 1);
 		}
-		NFxhlPWCbRR() {
+		TAhEFeXJTPA() {
 			let e = new D(this.pos.x, this.pos.y, this.pos.z),
 				t = new D(
 					this.pos.x + this.motion.x,
@@ -33007,7 +33007,7 @@ var Bm = class e extends dd {
 			}
 			return n;
 		}
-		zHOEJBqQBKYzfKIGyeiT() {
+		vUsqosfQrCAAyIzoDrFL() {
 			if (!this.world.isServer) return 0;
 			let e = 0;
 			if (this.caughtEntity != null) {
@@ -33060,10 +33060,10 @@ var Bm = class e extends dd {
 			return { ...super.toJSON(), type: `$fishing_bobber` };
 		}
 		static {
-			this.sliceBox = new Dn();
+			this.sliceBox = new zn();
 		}
 	},
-	Vm = class extends qc {
+	Vm = class extends Jc {
 		static {
 			this.TEXTURE = `fishing_rod`;
 		}
@@ -33089,7 +33089,7 @@ var Bm = class e extends dd {
 			let r = n.fishEntity != null;
 			if (r) {
 				if (t.isServer) {
-					let t = n.fishEntity.zHOEJBqQBKYzfKIGyeiT();
+					let t = n.fishEntity.vUsqosfQrCAAyIzoDrFL();
 					e.damageItem(t, n);
 				}
 			} else t.isServer && t.spawnEntityInWorld(new Bm(t, n));
@@ -33103,7 +33103,7 @@ var Bm = class e extends dd {
 			);
 		}
 	},
-	Hm = class extends qc {
+	Hm = class extends Jc {
 		constructor() {
 			super(`flint_and_steel`);
 		}
@@ -33129,7 +33129,7 @@ var Bm = class e extends dd {
 			return e;
 		}
 	},
-	Pce = class extends qc {
+	Pce = class extends Jc {
 		constructor() {
 			super(`glass_bottle`);
 		}
@@ -33151,7 +33151,7 @@ var Bm = class e extends dd {
 				? i
 				: (!n.inventory.addItemStackToInventory(i) &&
 						t.isServer &&
-						n.qqSNIxDnzxHTcImnj(i),
+						n.dmBJKkkeAUBChzaXU(i),
 					e);
 		}
 	};
@@ -33170,7 +33170,7 @@ function Um(e, t, n, r, i, a) {
 			),
 			n.isClient ? !0 : (n.setBlockState(r, s), e.damageItem(1, t), !0));
 }
-var Wm = class extends qc {
+var Wm = class extends Jc {
 		constructor(e, t) {
 			super(e),
 				(this.blockConversions = {
@@ -33192,7 +33192,7 @@ var Wm = class extends qc {
 			return this.material.toString();
 		}
 	},
-	Fce = class extends qc {
+	Fce = class extends Jc {
 		constructor(e) {
 			super(e);
 		}
@@ -33338,7 +33338,7 @@ var Wm = class extends qc {
 			});
 		}
 	},
-	Jm = class extends qc {
+	Jm = class extends Jc {
 		constructor() {
 			super(`player_head`);
 		}
@@ -33397,7 +33397,7 @@ var Wm = class extends qc {
 			super(U.redstone_wire, `redstone`);
 		}
 	},
-	Rce = class extends qc {
+	Rce = class extends Jc {
 		constructor() {
 			super(`unknown_item`);
 		}
@@ -33408,7 +33408,7 @@ var Wm = class extends qc {
 			return !1;
 		}
 	},
-	Ym = class extends Ql {
+	Ym = class extends $l {
 		constructor(e, t, n, r, i) {
 			super(e, t, n), (this.crops = r), (this.soilId = i);
 		}
@@ -33423,7 +33423,7 @@ var Wm = class extends qc {
 				: !1;
 		}
 	},
-	Xm = class extends qc {
+	Xm = class extends Jc {
 		constructor(e, t, n) {
 			super(e), (this.crops = t), (this.soilBlockID = n);
 		}
@@ -33438,7 +33438,7 @@ var Wm = class extends qc {
 				: !1;
 		}
 	},
-	zce = class extends qc {
+	zce = class extends Jc {
 		constructor() {
 			super(`shears`);
 		}
@@ -33573,7 +33573,7 @@ var Wm = class extends qc {
 			return !0;
 		}
 	},
-	eh = class extends qc {
+	eh = class extends Jc {
 		constructor(e) {
 			super(`${e}_sign`), (this.type = e);
 		}
@@ -33720,7 +33720,7 @@ var Wm = class extends qc {
 			mm.fireFromRayTrace(this, this.world, e) &&
 				(e.entity != null &&
 					e.entity.attackEntityFrom(
-						pm.causeThrownDamage(this, this.eyXflqLThJ()),
+						pm.causeThrownDamage(this, this.clSSfbtucT()),
 						0,
 					),
 				this.world.isServer && this.setDead());
@@ -33737,7 +33737,7 @@ var Wm = class extends qc {
 			return 0.5;
 		}
 	},
-	rh = class extends Ql {
+	rh = class extends $l {
 		constructor(e, t) {
 			super(e, t, 0.6);
 		}
@@ -33765,7 +33765,7 @@ var Wm = class extends qc {
 			return this.jabCooldownTicks;
 		}
 		getItemUseAction(e) {
-			return Uc.CHARGE;
+			return Wc.CHARGE;
 		}
 		getMaxItemUseDuration(e) {
 			return Hce;
@@ -33856,7 +33856,7 @@ var Wm = class extends qc {
 				e.spawnParticle(this.getFlameParticle(), r, i, a, 0, 0, 0, null);
 		}
 	},
-	oh = class extends qc {
+	oh = class extends Jc {
 		constructor(e) {
 			super(e);
 		}
@@ -33904,7 +33904,7 @@ var Wm = class extends qc {
 				: ah.canAttachToWall(e.getBlock(t.offset(n.getOpposite())));
 		}
 	},
-	Uce = class extends qc {
+	Uce = class extends Jc {
 		constructor() {
 			super(`writable_book`), (this.maxStackSize = 1);
 		}
@@ -33915,7 +33915,7 @@ var Wm = class extends qc {
 			return t.isClient && n.openBook(e, !0), e;
 		}
 	},
-	Wce = class extends qc {
+	Wce = class extends Jc {
 		constructor() {
 			super(`written_book`);
 		}
@@ -33926,7 +33926,7 @@ var Wm = class extends qc {
 			return t.isClient && n.openBook(e, !1), e;
 		}
 	},
-	Gce = class extends iu {
+	Gce = class extends au {
 		constructor(e, t, n) {
 			super(e), (this.effect = t), (this.thrower = n), (this.cancelled = !1);
 		}
@@ -33938,20 +33938,20 @@ var Wm = class extends qc {
 				(this.type = `potion`),
 				n && (this.potionDamage = n);
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return 0.05;
 		}
-		WkFxATdnilO() {
+		vrbnOyKZPfL() {
 			return 0.5;
 		}
-		RUfZXQvPywjKT() {
+		YXrCiwBWurnMN() {
 			return -20;
 		}
-		fHbSsUFhMVMwVGB(e) {
+		cepldsraBtiFCWj(e) {
 			(this.potionDamage ??= new V(H.potion, 1, 0)),
 				this.potionDamage.setItemDamage(e);
 		}
-		bLFTeaSkmibItoa() {
+		TBOCKXxMUolVytO() {
 			return (
 				(this.potionDamage ??= new V(H.potion, 1, 0)),
 				this.potionDamage.getMetadata()
@@ -33974,8 +33974,8 @@ var Wm = class extends qc {
 								n == e.entity && (i = 1);
 								for (let e of t) {
 									let t = e.getPotionID();
-									if (Xl.potionTypes[t].isInstant())
-										Xl.potionTypes[t].affectEntity(
+									if (Zl.potionTypes[t].isInstant())
+										Zl.potionTypes[t].affectEntity(
 											this,
 											this.thrower,
 											n,
@@ -33985,7 +33985,7 @@ var Wm = class extends qc {
 									else {
 										let r = (0, M.toInteger)(i * e.getDuration() + 0.5);
 										if (r > 20) {
-											let i = new Zl(t, r, e.getAmplifier()),
+											let i = new Ql(t, r, e.getAmplifier()),
 												a = new Gce(n, i, this.thrower ?? null);
 											this.world.handleEvent(a),
 												a.cancelled || n.addPotionEffect(i);
@@ -33997,7 +33997,7 @@ var Wm = class extends qc {
 				}
 				this.world.playSoundAtPosition(`game.potion.smash`, 1, 1, this.pos);
 				let n = t ?? [];
-				if (n.some((e) => Xl.potionTypes[e.getPotionID()].isInstant()))
+				if (n.some((e) => Zl.potionTypes[e.getPotionID()].isInstant()))
 					this.world.spawnParticleForced(
 						I.SPELL_INSTANT,
 						this.pos.x,
@@ -34033,7 +34033,7 @@ var Wm = class extends qc {
 			}
 		}
 	},
-	ch = class e extends qc {
+	ch = class e extends Jc {
 		static {
 			this.SUB_ITEMS_CACHE = new Map();
 		}
@@ -34064,7 +34064,7 @@ var Wm = class extends qc {
 						n = e.getTagCompound().CustomPotionEffects;
 					for (let e = 0; e < n.length; ++e) {
 						let r = n[e],
-							i = Zl.readCustomPotionEffectFromNBT(r);
+							i = Ql.readCustomPotionEffectFromNBT(r);
 						i != null && t.push(i);
 					}
 					return t;
@@ -34100,7 +34100,7 @@ var Wm = class extends qc {
 			return 32;
 		}
 		getItemUseAction(e) {
-			return Uc.DRINK;
+			return Wc.DRINK;
 		}
 		onItemRightClick(t, n, r) {
 			return e.isSplash(t.getMetadata())
@@ -34125,7 +34125,7 @@ var Wm = class extends qc {
 			let t = this.getEffects(e);
 			if (t != null && t.length != 0) {
 				for (let e of t)
-					if (Xl.potionTypes[e.getPotionID()].isInstant()) return !0;
+					if (Zl.potionTypes[e.getPotionID()].isInstant()) return !0;
 				return !1;
 			} else return !1;
 		}
@@ -34184,30 +34184,30 @@ var Wm = class extends qc {
 				this.getEquipmentInSlot(4),
 			];
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !1;
 		}
-		JvVhfahZBhgtbUQwD(e) {}
-		UekZxLVbBBiXZD() {
+		OwVDhxfdVdsDZQhtJ(e) {}
+		QgFTLmaQuMJAod() {
 			return null;
 		}
 		hasTouchInteraction() {
 			return !0;
 		}
 		interactFirst(e) {
-			return this.jeclEIJhzm(e, new D(this.pos.x, this.pos.y + 1, this.pos.z));
+			return this.LEpwwRimwa(e, new D(this.pos.x, this.pos.y + 1, this.pos.z));
 		}
-		jeclEIJhzm(e, t) {
+		LEpwwRimwa(e, t) {
 			if (!this.world.isServer || e.isSpectator()) return !0;
-			let n = e.aExGjzkxOPsoaGBWnytnkg();
+			let n = e.RNbXNlwLnRxEInMNYoxTGT();
 			if (n != null && n.stackSize > 0) {
 				if (n.getItem()?.name === `name_tag` && n.hasDisplayName())
 					return (
-						this.SjcGrNUiEuxlKWXY(n.getDisplayName()),
-						this.TMwRFChCYupyKHyXe(),
+						this.huoraPiPVSdgObeX(n.getDisplayName()),
+						this.HmcmqqDZqUCWKMqqC(),
 						!e.abilities.creative &&
 							--n.stackSize <= 0 &&
 							e.inventory.setInventorySlotContents(
@@ -34229,23 +34229,23 @@ var Wm = class extends qc {
 								e.inventory.currentItem,
 								null,
 							),
-						i != null && this.PvzZMDCdOASwAYuJUU(e, i)),
+						i != null && this.bBvYIACrXEzCNvNcTm(e, i)),
 					!0
 				);
 			}
-			let r = this.oSNZNBkXDrdJlHnvR(t.y - this.pos.y),
+			let r = this.ImnuHhrgSJwyjeTTm(t.y - this.pos.y),
 				i = this.getEquipmentInSlot(r);
 			return (
 				(i ??= ((r = 0), this.getEquipmentInSlot(0))),
 				i != null &&
-					(this.setCurrentItemOrArmor(r, null), this.PvzZMDCdOASwAYuJUU(e, i)),
+					(this.setCurrentItemOrArmor(r, null), this.bBvYIACrXEzCNvNcTm(e, i)),
 				!0
 			);
 		}
-		oSNZNBkXDrdJlHnvR(e) {
+		ImnuHhrgSJwyjeTTm(e) {
 			return e >= 1.5 ? 1 : e >= 0.9 ? 2 : e >= 0.5 ? 3 : 4;
 		}
-		PvzZMDCdOASwAYuJUU(e, t) {
+		bBvYIACrXEzCNvNcTm(e, t) {
 			e.inventory.addItemStackToInventory(t) || this.entityDropItem(t, 0);
 		}
 		attackEntityFrom(e, t) {
@@ -34255,12 +34255,12 @@ var Wm = class extends qc {
 				r = n instanceof dm && n.abilities.creative;
 			return (
 				!r && !e.isExplosion() && this.entityDropItem(new V(H.armor_stand), 0),
-				r || this.iHBgZFayuLnm(),
+				r || this.QSPzAsktrknu(),
 				this.setDead(),
 				!0
 			);
 		}
-		iHBgZFayuLnm() {
+		QSPzAsktrknu() {
 			for (let e = 0; e <= 4; ++e) {
 				let t = this.getEquipmentInSlot(e);
 				t != null &&
@@ -34268,7 +34268,7 @@ var Wm = class extends qc {
 			}
 		}
 	},
-	Kce = class extends qc {
+	Kce = class extends Jc {
 		onItemUse(e, t, n, r, i, a, o, s) {
 			if (i === P.DOWN) return !1;
 			let c = (e) => {
@@ -34278,7 +34278,7 @@ var Wm = class extends qc {
 				l = c(r) ? r : r.offset(i),
 				u = l.up();
 			if (!c(l) || !c(u)) return !1;
-			let d = new Dn(
+			let d = new zn(
 				new D(l.getX(), l.getY(), l.getZ()),
 				new D(l.getX() + 1, l.getY() + 2, l.getZ() + 1),
 			);
@@ -34334,16 +34334,16 @@ var dh = class extends dd {
 				this.dataWatcher.addObject(18, 1),
 				this.dataWatcher.addObject(19, 0);
 		}
-		ddyfcbchWaGvUlw(e) {
+		LLCUDaxOGRECAQO(e) {
 			return e.getEntityBoundingBox();
 		}
 		getCollisionBoundingBox() {
 			return this.getEntityBoundingBox();
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !0;
 		}
-		cvEQYjDGOKmHSiQri() {
+		MeYsbFxgHpagFSXar() {
 			return -0.3;
 		}
 		attackEntityFrom(e, t) {
@@ -34355,27 +34355,27 @@ var dh = class extends dd {
 				)
 					return !1;
 				{
-					this.TryEvItzWobhdRjkqSX(-this.BrQAPYLuWUYOhWERzkN()),
-						this.tGfOGDvTWyVialu(10),
-						this.gXHKRcwBXjKYuP(this.HsihKzBlxylmZP() + t * 10),
+					this.HSdidWwwHZDEvTPCVGc(-this.pwouStoENVwPPTpSQoP()),
+						this.mFNjxiRUdOmAMcK(10),
+						this.iQKHyOnLXvHaYp(this.HpbwbzscIxPNab() + t * 10),
 						this.setBeenAttacked();
 					let n =
 						e.getEntity() instanceof dm && e.getEntity().abilities.creative;
 					return (
-						(n || this.HsihKzBlxylmZP() > 40) &&
+						(n || this.HpbwbzscIxPNab() > 40) &&
 							(this.riddenByEntity !== null &&
 								this.riddenByEntity.mountEntity(this),
-							n || this.rIvRtTtCEBiutUxENL(H.getItemByName(this.texture), 1, 0),
+							n || this.EizhaZlVpJNXHmHkTt(H.getItemByName(this.texture), 1, 0),
 							this.setDead()),
 						!0
 					);
 				}
 			} else return !0;
 		}
-		HFWZOIVwzYEyHDsyGyjH() {
-			this.TryEvItzWobhdRjkqSX(-this.BrQAPYLuWUYOhWERzkN()),
-				this.tGfOGDvTWyVialu(10),
-				this.gXHKRcwBXjKYuP(this.HsihKzBlxylmZP() * 11);
+		JnXkHuSjzAMlwyJCoacu() {
+			this.HSdidWwwHZDEvTPCVGc(-this.pwouStoENVwPPTpSQoP()),
+				this.mFNjxiRUdOmAMcK(10),
+				this.iQKHyOnLXvHaYp(this.HpbwbzscIxPNab() * 11);
 		}
 		canBeCollidedWith() {
 			return !this.dead;
@@ -34401,13 +34401,13 @@ var dh = class extends dd {
 					c = n - this.pos.z;
 				(o || a * a + s * s + c * c > 16) &&
 					(this.setPosition(e, t, n),
-					this.sEEQrSdOdHv(r, i),
+					this.PLGSjZBexRx(r, i),
 					(this.motion.x = this.velocityX),
 					(this.motion.y = this.velocityY),
 					(this.motion.z = this.velocityZ));
 			}
 		}
-		bcACWCwQcAw(e, t, n) {
+		jLfIPmwobGc(e, t, n) {
 			if (!isFinite(e) || !isFinite(t) || !isFinite(n))
 				throw Error(`Invalid velocity`);
 			(this.velocityX = e),
@@ -34418,10 +34418,10 @@ var dh = class extends dd {
 		}
 		update() {
 			super.update(),
-				this.YTSEZTnoqZvVrGt() > 0 &&
-					this.tGfOGDvTWyVialu(this.YTSEZTnoqZvVrGt() - 1),
-				this.HsihKzBlxylmZP() > 0 &&
-					this.gXHKRcwBXjKYuP(this.HsihKzBlxylmZP() - 1),
+				this.KOzoAdfLgPVgIJw() > 0 &&
+					this.mFNjxiRUdOmAMcK(this.KOzoAdfLgPVgIJw() - 1),
+				this.HpbwbzscIxPNab() > 0 &&
+					this.iQKHyOnLXvHaYp(this.HpbwbzscIxPNab() - 1),
 				(this.prevPos.x = this.pos.x),
 				(this.prevPos.y = this.pos.y),
 				(this.prevPos.z = this.pos.z);
@@ -34478,7 +34478,7 @@ var dh = class extends dd {
 							(this.boatPitch - this.pitch) / this.boatPosRotationIncrements),
 						--this.boatPosRotationIncrements,
 						this.setPosition(e, t, n),
-						this.sEEQrSdOdHv(this.yaw, this.pitch);
+						this.PLGSjZBexRx(this.yaw, this.pitch);
 				} else
 					(this.motion.x *= 0.99),
 						(this.motion.y *= 0.95),
@@ -34490,7 +34490,7 @@ var dh = class extends dd {
 				let n = this.getEntityBoundingBox(),
 					r = n.min.y + ((n.max.y - n.min.y) * (e + 0)) / 5 - 0.125,
 					i = n.min.y + ((n.max.y - n.min.y) * (e + 1)) / 5 - 0.125,
-					a = new Dn(new D(n.min.x, r, n.min.z), new D(n.max.x, i, n.max.z));
+					a = new zn(new D(n.min.x, r, n.min.z), new D(n.max.x, i, n.max.z));
 				this.world.isAABBInMaterial(a, L.water) && (t += 1 / 5);
 			}
 			if (t < 1) {
@@ -34500,11 +34500,11 @@ var dh = class extends dd {
 				this.motion.y < 0 && (this.motion.y /= 2), (this.motion.y += 0.007);
 			if (this.riddenByEntity instanceof bd) {
 				let e = this.riddenByEntity,
-					t = e.yaw - Math.PI / 2 + (-e.nalQLFhXmt * Math.PI) / 2;
+					t = e.yaw - Math.PI / 2 + (-e.mOUOoYUCqt * Math.PI) / 2;
 				(this.motion.x +=
-					Math.cos(t) * this.speedMultiplier * e.SAiaolPzQzx * 0.05),
+					Math.cos(t) * this.speedMultiplier * e.ncFrHEJfboy * 0.05),
 					(this.motion.z +=
-						-Math.sin(t) * this.speedMultiplier * e.SAiaolPzQzx * 0.05);
+						-Math.sin(t) * this.speedMultiplier * e.ncFrHEJfboy * 0.05);
 			}
 			let n = Math.sqrt(
 				this.motion.x * this.motion.x + this.motion.z * this.motion.z,
@@ -34546,21 +34546,21 @@ var dh = class extends dd {
 			o > s && (o = s),
 				o < -s && (o = -s),
 				(this.yaw += o),
-				this.sEEQrSdOdHv(this.yaw, this.pitch),
+				this.PLGSjZBexRx(this.yaw, this.pitch),
 				this.world.isServer &&
 					this.riddenByEntity !== null &&
 					this.riddenByEntity.dead &&
 					(this.riddenByEntity = null);
 		}
-		wSczbtTUTKyZxHOMYtx() {
+		KXGWRvrozDzTWQDDuTW() {
 			if (this.riddenByEntity !== null) {
 				let e = Math.cos(this.yaw) * 0.4,
 					t = -Math.sin(this.yaw) * 0.4;
 				this.riddenByEntity.setPosition(
 					this.pos.x + e,
 					this.pos.y +
-						this.cvEQYjDGOKmHSiQri() +
-						this.riddenByEntity.ilpYCQTRdV(),
+						this.MeYsbFxgHpagFSXar() +
+						this.riddenByEntity.VLtErGInRS(),
 					this.pos.z + t,
 				);
 			}
@@ -34574,7 +34574,7 @@ var dh = class extends dd {
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e), (this.texture = e.Texture);
 		}
-		oKXqAJQgnWoQJhqfywd() {
+		mgtinGMDLJjZAgPnMkB() {
 			return this.riddenByEntity === null;
 		}
 		interactFirst(e) {
@@ -34593,7 +34593,7 @@ var dh = class extends dd {
 					this.world.isServer &&
 						!this.dead &&
 						(this.setDead(),
-						this.rIvRtTtCEBiutUxENL(H.getItemByName(this.texture), 1, 0)),
+						this.EizhaZlVpJNXHmHkTt(H.getItemByName(this.texture), 1, 0)),
 					(this.fallDistance = 0))
 				: this.world
 						.getBlockState(F.fromVector(this.pos).down())
@@ -34602,25 +34602,25 @@ var dh = class extends dd {
 					e < 0 &&
 					(this.fallDistance -= e);
 		}
-		gXHKRcwBXjKYuP(e) {
+		iQKHyOnLXvHaYp(e) {
 			this.dataWatcher.updateObject(19, e);
 		}
-		HsihKzBlxylmZP() {
+		HpbwbzscIxPNab() {
 			return this.dataWatcher.getWatchableObjectFloat(19);
 		}
-		tGfOGDvTWyVialu(e) {
+		mFNjxiRUdOmAMcK(e) {
 			this.dataWatcher.updateObject(17, e);
 		}
-		YTSEZTnoqZvVrGt() {
-			return this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(17);
+		KOzoAdfLgPVgIJw() {
+			return this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(17);
 		}
-		TryEvItzWobhdRjkqSX(e) {
+		HSdidWwwHZDEvTPCVGc(e) {
 			this.dataWatcher.updateObject(18, e);
 		}
-		BrQAPYLuWUYOhWERzkN() {
-			return this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(18);
+		pwouStoENVwPPTpSQoP() {
+			return this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(18);
 		}
-		aGDlcxFphjMMYp(e) {
+		MhMRAcQwwHozjb(e) {
 			this.isBoatEmpty !== e &&
 				((this.isBoatEmpty = e),
 				(this.boatPosRotationIncrements = 0),
@@ -34631,7 +34631,7 @@ var dh = class extends dd {
 				(this.boatPitch = this.pitch));
 		}
 	},
-	fh = class extends qc {
+	fh = class extends Jc {
 		constructor(e) {
 			super(e), (this.maxStackSize = 1);
 		}
@@ -34669,7 +34669,7 @@ var dh = class extends dd {
 				for (let e = 0; e < o.length; ++e) {
 					let t = o[e];
 					if (t.canBeCollidedWith()) {
-						let e = t.gmRuhgJuRaMzQLkGLyoDrN();
+						let e = t.pBpspPTFvqlFaCulJnsxlP();
 						t.getEntityBoundingBox().expandByScalar(e).containsPoint(a) &&
 							(i = !0);
 					}
@@ -34698,14 +34698,14 @@ var dh = class extends dd {
 			}
 		}
 	},
-	qce = class extends qc {
+	qce = class extends Jc {
 		constructor() {
 			super(`milk_bucket`);
 		}
 		onItemUseFinish(e, t, n) {
 			return (
 				n.abilities.creative || e.stackSize--,
-				t.isServer && n.AjEobltMsOxCKoxnkJ(),
+				t.isServer && n.wQGfhtBZJXyPjMcFHe(),
 				e.stackSize <= 0 ? new V(H.bucket) : e
 			);
 		}
@@ -34713,13 +34713,13 @@ var dh = class extends dd {
 			return 32;
 		}
 		getItemUseAction(e) {
-			return Uc.DRINK;
+			return Wc.DRINK;
 		}
 		onItemRightClick(e, t, n) {
 			return n.setItemInUse(e, this.getMaxItemUseDuration(e)), e;
 		}
 	},
-	ph = class e extends qc {
+	ph = class e extends Jc {
 		static {
 			this.frameResolver = null;
 		}
@@ -34733,7 +34733,7 @@ var dh = class extends dd {
 			return `clock_${(e.frameResolver ? e.frameResolver() : e.DEFAULT_FRAME).toString().padStart(2, `0`)}`;
 		}
 	},
-	mh = class e extends qc {
+	mh = class e extends Jc {
 		static {
 			this.frameResolver = null;
 		}
@@ -34860,7 +34860,7 @@ var dh = class extends dd {
 				);
 		}
 	},
-	Jce = class e extends qc {
+	Jce = class e extends Jc {
 		static {
 			this.BOOST_TICKS = 10;
 		}
@@ -34897,19 +34897,19 @@ var dh = class extends dd {
 			super(e), (this.hangingPosition = t), this.setSize(0.5, 0.5);
 		}
 		entityInit() {}
-		emYrsXLyJWbpWLDYGkduoLdeVms(e) {
+		evzjdCCfAGJbaTHKpaCZXEROZNe(e) {
 			(this.facingDirection = e),
 				(this.prevYaw = this.yaw =
 					((this.facingDirection.index + 5) * Math.PI) / 4),
-				this.wNlmqONIVvxZFMNCn();
+				this.XAygZaqyVlkgeUumq();
 		}
-		wNlmqONIVvxZFMNCn() {
+		XAygZaqyVlkgeUumq() {
 			if (this.facingDirection != null) {
 				let e = this.hangingPosition.x + 0.5,
 					t = this.hangingPosition.y + 0.5,
 					n = this.hangingPosition.z + 0.5,
-					r = this.awrOkwqQargYZ(this.jcMkTFrluRjlHD()),
-					i = this.awrOkwqQargYZ(this.PHzgltIeqpyJMSV());
+					r = this.JcIeqIUNnClPg(this.cNBwYmQSQDsXsU()),
+					i = this.JcIeqIUNnClPg(this.KEJYborFvODdxEV());
 				(e -= this.facingDirection.getFrontOffsetX() * 0.46875),
 					(n -= this.facingDirection.getFrontOffsetZ() * 0.46875),
 					(t += i);
@@ -34919,19 +34919,19 @@ var dh = class extends dd {
 					(this.pos.x = e),
 					(this.pos.y = t),
 					(this.pos.z = n);
-				let o = this.jcMkTFrluRjlHD(),
-					s = this.PHzgltIeqpyJMSV(),
-					c = this.jcMkTFrluRjlHD();
+				let o = this.cNBwYmQSQDsXsU(),
+					s = this.KEJYborFvODdxEV(),
+					c = this.cNBwYmQSQDsXsU();
 				this.facingDirection.getAxis() == N.Z ? (c = 1) : (o = 1),
 					(o /= 32),
 					(s /= 32),
 					(c /= 32),
-					this.fdoEJMxkLwVrmKMLCXnl(
-						new Dn(new D(e - o, t - s, n - c), new D(e + o, t + s, n + c)),
+					this.LidPZOeiRLXVSRkHxivq(
+						new zn(new D(e - o, t - s, n - c), new D(e + o, t + s, n + c)),
 					);
 			}
 		}
-		awrOkwqQargYZ(e) {
+		JcIeqIUNnClPg(e) {
 			return e % 32 == 0 ? 0.5 : 0;
 		}
 		onUpdate() {
@@ -34943,12 +34943,12 @@ var dh = class extends dd {
 					((this.tickCounter1 = 0),
 					!this.dead &&
 						!this.onValidSurface() &&
-						(this.setDead(), this.fwREwJnE(null)));
+						(this.setDead(), this.fyOUEXxs(null)));
 		}
 		onValidSurface() {
 			let t = this.getEntityBoundingBox(),
 				n = 0.001,
-				r = new Dn(
+				r = new zn(
 					new D(t.min.x + n, t.min.y + n, t.min.z + n),
 					new D(t.max.x - n, t.max.y - n, t.max.z - n),
 				);
@@ -34963,12 +34963,12 @@ var dh = class extends dd {
 		canBeCollidedWith() {
 			return !0;
 		}
-		aiXREcYawmY(e) {
+		bBIFqXxgeSd(e) {
 			return e instanceof dm
 				? this.attackEntityFrom(pm.causePlayerDamage(e), 0)
 				: !1;
 		}
-		DjfsJEXDZuzbFcQxvwg() {
+		yQNNRDeHnQOytnIBuqJ() {
 			return this.facingDirection;
 		}
 		attackEntityFrom(e, t) {
@@ -34978,20 +34978,20 @@ var dh = class extends dd {
 						this.world.isServer &&
 						(this.setDead(),
 						this.setBeenAttacked(),
-						this.fwREwJnE(e.getEntity())),
+						this.fyOUEXxs(e.getEntity())),
 					!0);
 		}
 		moveEntity(e, t, n) {
 			this.world.isServer &&
 				!this.dead &&
 				e * e + t * t + n * n > 0 &&
-				(this.setDead(), this.fwREwJnE(null));
+				(this.setDead(), this.fyOUEXxs(null));
 		}
 		addVelocity(e, t, n) {
 			this.world.isServer &&
 				!this.dead &&
 				e * e + t * t + n * n > 0 &&
-				(this.setDead(), this.fwREwJnE(null));
+				(this.setDead(), this.fyOUEXxs(null));
 		}
 		fromJSON(e) {
 			(this.id = e.id),
@@ -35001,15 +35001,15 @@ var dh = class extends dd {
 					e.pos.z / 32,
 				));
 			let t = e.facing == null ? P.NORTH : P.fromIndex(e.facing);
-			this.emYrsXLyJWbpWLDYGkduoLdeVms(t),
+			this.evzjdCCfAGJbaTHKpaCZXEROZNe(t),
 				this.prevPos.copy(this.pos),
 				(this.onGround = !1);
 		}
 		writeEntityToNBT(e) {
 			(e.Facing = j.byte(this.facingDirection.index)),
-				(e.TileX = j.int(this.fWGYcZINBmClGLTOHk().x)),
-				(e.TileY = j.int(this.fWGYcZINBmClGLTOHk().y)),
-				(e.TileZ = j.int(this.fWGYcZINBmClGLTOHk().z));
+				(e.TileX = j.int(this.IlvLPHZauUgRXuCWHn().x)),
+				(e.TileY = j.int(this.IlvLPHZauUgRXuCWHn().y)),
+				(e.TileZ = j.int(this.IlvLPHZauUgRXuCWHn().z));
 		}
 		readEntityFromNBT(e) {
 			this.hangingPosition = new F(e.TileX, e.TileY, e.TileZ);
@@ -35020,9 +35020,9 @@ var dh = class extends dd {
 					: ((t = P.getHorizontal(e.Direction)),
 						(this.hangingPosition = this.hangingPosition.offset(t)))
 				: (t = P.fromIndex(e.Facing)),
-				this.emYrsXLyJWbpWLDYGkduoLdeVms(t);
+				this.evzjdCCfAGJbaTHKpaCZXEROZNe(t);
 		}
-		UBMbTTfFQbZoCkVEqivbTxhW() {
+		NjJsoyENHugtBxDDPFBQZHWy() {
 			return !1;
 		}
 		setPosition(e, t, n) {
@@ -35037,9 +35037,9 @@ var dh = class extends dd {
 					(this.pos.z = e.z),
 					(this.hangingPosition = new F(e.x, e.y, e.z))),
 				this.hangingPosition.equals(r) ||
-					(this.wNlmqONIVvxZFMNCn(), (this.isAirborne = !0));
+					(this.XAygZaqyVlkgeUumq(), (this.isAirborne = !0));
 		}
-		fWGYcZINBmClGLTOHk() {
+		IlvLPHZauUgRXuCWHn() {
 			return this.hangingPosition;
 		}
 	},
@@ -35049,53 +35049,53 @@ var dh = class extends dd {
 				(this.identifier = z.ITEM_FRAME),
 				(this.type = `item_frame`),
 				(this.itemDropChance = 1),
-				this.emYrsXLyJWbpWLDYGkduoLdeVms(n);
+				this.evzjdCCfAGJbaTHKpaCZXEROZNe(n);
 		}
 		entityInit() {
-			this.getDataWatcher().TTHWSmBqYcCaMYYQcdh(8, 5),
+			this.getDataWatcher().uRfpMNpwnDRQkfQPhTy(8, 5),
 				this.getDataWatcher().addObject(9, 0);
 		}
-		vtpFnEQBeCqDbwKAgbh(e) {
+		GIhVbnXPTkcLbViVnWC(e) {
 			(e === 8 || e === 9) && this.mesh?.recreate(),
-				super.vtpFnEQBeCqDbwKAgbh(e);
+				super.GIhVbnXPTkcLbViVnWC(e);
 		}
-		gmRuhgJuRaMzQLkGLyoDrN() {
+		pBpspPTFvqlFaCulJnsxlP() {
 			return 0;
 		}
 		attackEntityFrom(e, t) {
 			return this.isEntityInvulnerable(e)
 				? !1
-				: !e.isExplosion() && this.NVNVgHjLTdsPMeNV() != null
+				: !e.isExplosion() && this.JJbRJJgpJmSLbQXn() != null
 					? (this.world.isServer &&
-							(this.NbCOokUggnUJeA(e.getEntity(), !1),
-							this.qnPDLNkOdjbmmeWp(null)),
+							(this.AByGGeavTJQRiC(e.getEntity(), !1),
+							this.ptErZjWNehlcTOMu(null)),
 						!0)
 					: super.attackEntityFrom(e, t);
 		}
-		jcMkTFrluRjlHD() {
+		cNBwYmQSQDsXsU() {
 			return 12;
 		}
-		PHzgltIeqpyJMSV() {
+		KEJYborFvODdxEV() {
 			return 12;
 		}
-		VdQkKEnjWJzZvpJuMOTBg(e) {
+		KAWxEHLWUhjdANKBpTcfq(e) {
 			let t = 16;
 			return (t = t * 64 * this.renderDistanceWeight), e < t * t;
 		}
-		fwREwJnE(e) {
-			this.NbCOokUggnUJeA(e, !0);
+		fyOUEXxs(e) {
+			this.AByGGeavTJQRiC(e, !0);
 		}
-		NbCOokUggnUJeA(e, t) {
-			let n = this.NVNVgHjLTdsPMeNV();
+		AByGGeavTJQRiC(e, t) {
+			let n = this.JJbRJJgpJmSLbQXn();
 			if (e instanceof dm && e.abilities.creative) {
-				this.XPpZFlyDDTvFmShwKn(n);
+				this.oTsvFwdkYBsCkVwxGi(n);
 				return;
 			}
 			t && this.entityDropItem(new V(H.item_frame), 0),
 				n != null &&
 					Math.random() < this.itemDropChance &&
 					((n = n.clone()),
-					this.XPpZFlyDDTvFmShwKn(n),
+					this.oTsvFwdkYBsCkVwxGi(n),
 					this.entityDropItem(n, 0));
 		}
 		entityDropItem(e, t) {
@@ -35105,17 +35105,17 @@ var dh = class extends dd {
 					e,
 					new D(this.pos.x, this.pos.y + t, this.pos.z),
 				);
-				return n.GzWEajkHdzTYStFgJDwlv(), this.world.spawnEntityInWorld(n), n;
+				return n.qnNAJgrfxhpMaJbJqbsLZ(), this.world.spawnEntityInWorld(n), n;
 			} else return null;
 		}
-		XPpZFlyDDTvFmShwKn(e) {}
+		oTsvFwdkYBsCkVwxGi(e) {}
 		writeEntityToNBT(e) {
-			let t = this.NVNVgHjLTdsPMeNV();
+			let t = this.JJbRJJgpJmSLbQXn();
 			if (t != null) {
 				let n = {};
 				t.writeToNBT(n),
 					(e.Item = j.comp(n)),
-					(e.ItemRotation = j.byte(this.cMlJmYArsuU())),
+					(e.ItemRotation = j.byte(this.yGFeEGqqVDg())),
 					(e.ItemDropChance = j.float(this.itemDropChance));
 			}
 			super.writeEntityToNBT(e);
@@ -35123,32 +35123,32 @@ var dh = class extends dd {
 		readEntityFromNBT(e) {
 			let t = V.readFromNBT(e.Item);
 			t != null &&
-				(this.uyzaqPnifzFUOoYvqsLVPPzZYG(t, !1),
-				this.KCRIvHzRRhWwX(e.ItemRotation ?? 0, !1),
+				(this.cSVryzkVDGlLGTusDRBVZryDqK(t, !1),
+				this.xWkgPhsRMnxFq(e.ItemRotation ?? 0, !1),
 				e.ItemDropChance != null && (this.itemDropChance = e.ItemDropChance)),
 				super.readEntityFromNBT(e);
 		}
-		NVNVgHjLTdsPMeNV() {
-			return this.getDataWatcher().rlMMcBeXtLCOcQDHzWWxZiiOTyd(8);
+		JJbRJJgpJmSLbQXn() {
+			return this.getDataWatcher().rLqSIpGdnwzlCnSXoMszwuLApkn(8);
 		}
-		qnPDLNkOdjbmmeWp(e) {
-			this.uyzaqPnifzFUOoYvqsLVPPzZYG(e, !0);
+		ptErZjWNehlcTOMu(e) {
+			this.cSVryzkVDGlLGTusDRBVZryDqK(e, !0);
 		}
-		uyzaqPnifzFUOoYvqsLVPPzZYG(e, t) {
+		cSVryzkVDGlLGTusDRBVZryDqK(e, t) {
 			e != null && ((e = e.clone()), (e.stackSize = 1), e.setItemFrame(this)),
 				this.getDataWatcher().updateObject(8, e),
-				this.getDataWatcher().UYAUUjOjpCCQULNA(8),
+				this.getDataWatcher().DtKSmILYhYkFVVax(8),
 				t &&
 					this.hangingPosition != null &&
 					this.world.updateComparatorOutputLevel(this.hangingPosition, U.air);
 		}
-		cMlJmYArsuU() {
+		yGFeEGqqVDg() {
 			return this.getDataWatcher().getWatchableObjectByte(9);
 		}
-		CfbTVKBIggmePIP(e) {
-			this.KCRIvHzRRhWwX(e, !0);
+		uraLzmXUzpNDnOd(e) {
+			this.xWkgPhsRMnxFq(e, !0);
 		}
-		KCRIvHzRRhWwX(e, t) {
+		xWkgPhsRMnxFq(e, t) {
 			this.getDataWatcher().updateObject(9, e % 8),
 				t &&
 					this.hangingPosition != null &&
@@ -35158,11 +35158,11 @@ var dh = class extends dd {
 			return !0;
 		}
 		interactFirst(e) {
-			if (this.NVNVgHjLTdsPMeNV() == null) {
+			if (this.JJbRJJgpJmSLbQXn() == null) {
 				let t = e.getActiveItemStack();
 				t != null &&
 					this.world.isServer &&
-					(this.qnPDLNkOdjbmmeWp(t),
+					(this.ptErZjWNehlcTOMu(t),
 					!e.abilities.creative &&
 						--t.stackSize <= 0 &&
 						e.inventory.setInventorySlotContents(
@@ -35170,14 +35170,14 @@ var dh = class extends dd {
 							null,
 						));
 			} else
-				this.world.isServer && this.CfbTVKBIggmePIP(this.cMlJmYArsuU() + 1);
+				this.world.isServer && this.uraLzmXUzpNDnOd(this.yGFeEGqqVDg() + 1);
 			return !0;
 		}
-		yQgyShxkgGEEW() {
-			return this.NVNVgHjLTdsPMeNV() == null ? 0 : (this.cMlJmYArsuU() % 8) + 1;
+		iWfXuMvmNZwZs() {
+			return this.JJbRJJgpJmSLbQXn() == null ? 0 : (this.yGFeEGqqVDg() % 8) + 1;
 		}
 	},
-	Xce = class extends qc {
+	Xce = class extends Jc {
 		getTextureName() {
 			return `item_frame_item`;
 		}
@@ -35277,19 +35277,19 @@ var dh = class extends dd {
 				this.dataWatcher.addObject(18, 1),
 				this.dataWatcher.addObject(19, 0);
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !0;
 		}
 		canBeCollidedWith() {
 			return !this.dead;
 		}
-		ddyfcbchWaGvUlw(e) {
+		LLCUDaxOGRECAQO(e) {
 			return e.getEntityBoundingBox();
 		}
-		cvEQYjDGOKmHSiQri() {
+		MeYsbFxgHpagFSXar() {
 			return 0;
 		}
-		hiKpetpSMNO() {
+		CqRsIgYeVeO() {
 			return Zce;
 		}
 		update() {
@@ -35310,10 +35310,10 @@ var dh = class extends dd {
 				}
 				return;
 			}
-			this.YTSEZTnoqZvVrGt() > 0 &&
-				this.tGfOGDvTWyVialu(this.YTSEZTnoqZvVrGt() - 1),
-				this.HsihKzBlxylmZP() > 0 &&
-					this.gXHKRcwBXjKYuP(this.HsihKzBlxylmZP() - 1),
+			this.KOzoAdfLgPVgIJw() > 0 &&
+				this.mFNjxiRUdOmAMcK(this.KOzoAdfLgPVgIJw() - 1),
+				this.HpbwbzscIxPNab() > 0 &&
+					this.iQKHyOnLXvHaYp(this.HpbwbzscIxPNab() - 1),
 				this.prevPos.copy(this.pos),
 				(this.motion.y -= 0.04);
 			let e = Math.floor(this.pos.x),
@@ -35328,8 +35328,8 @@ var dh = class extends dd {
 			}
 			if (
 				(_h(i.getBlock())
-					? (this.CxllKaAMPxMmLK(r, i), this.GUuqpdmjLAusvhZ(r, i))
-					: (this.ZiAzymFOSkwU(), this.KEmTNhUlwRbbxyg()),
+					? (this.vxjzRwKxmETYdC(r, i), this.zxxiLUhUECRskQq(r, i))
+					: (this.YpaiSvFTadbH(), this.tvkNbDTCtdCltGZ()),
 				this.riddenByEntity !== null &&
 					this.riddenByEntity.dead &&
 					(this.riddenByEntity = null),
@@ -35356,7 +35356,7 @@ var dh = class extends dd {
 					--this.posRotationIncrements;
 			}
 		}
-		CxllKaAMPxMmLK(e, t) {
+		vxjzRwKxmETYdC(e, t) {
 			(this.fallDistance = 0), (this.onGround = !0), (this.motion.y = 0);
 			let n = vh[t.getProp(`shape`)] || vh.north_south,
 				r = n[0],
@@ -35369,7 +35369,7 @@ var dh = class extends dd {
 			let l = o / c,
 				u = s / c,
 				d = Math.min(
-					this.hiKpetpSMNO(),
+					this.CqRsIgYeVeO(),
 					Math.hypot(this.motion.x, this.motion.z),
 				);
 			if (((this.motion.x = l * d), (this.motion.z = u * d), a)) {
@@ -35380,23 +35380,23 @@ var dh = class extends dd {
 					o = Math.hypot(n, a) || 1;
 				(this.motion.x += (n / o) * bh), (this.motion.z += (a / o) * bh);
 			}
-			this.mIRxFgjKbrBOxzJVBKr(e, t, l, u, d), this.KLtiAlHLybkzAZh(l, u);
+			this.oxaMqyLseazPWUZDECa(e, t, l, u, d), this.ZXorRgIUsgFUsuD(l, u);
 			let f = Math.hypot(this.motion.x, this.motion.z);
-			f > this.hiKpetpSMNO() &&
-				((this.motion.x *= this.hiKpetpSMNO() / f),
-				(this.motion.z *= this.hiKpetpSMNO() / f)),
+			f > this.CqRsIgYeVeO() &&
+				((this.motion.x *= this.CqRsIgYeVeO() / f),
+				(this.motion.z *= this.CqRsIgYeVeO() / f)),
 				this.setPosition(
 					this.pos.x + this.motion.x,
 					this.pos.y,
 					this.pos.z + this.motion.z,
 				),
-				this.ogUffwwBsY(e, r, i, a),
+				this.jAhypUDvEO(e, r, i, a),
 				(this.motion.x *= yh),
 				(this.motion.z *= yh),
 				(this.motion.y = 0),
-				this.VBPQHaMoLqDmUibik(a, r, i);
+				this.IFKXWryEOEkMCEhtD(a, r, i);
 		}
-		VBPQHaMoLqDmUibik(e, t, n) {
+		IFKXWryEOEkMCEhtD(e, t, n) {
 			if (
 				(Math.hypot(this.motion.x, this.motion.z) > Ch &&
 					(this.yaw = Math.atan2(-this.motion.x, -this.motion.z)),
@@ -35412,7 +35412,7 @@ var dh = class extends dd {
 				this.pitch = (c >= 0 ? 1 : -1) * ele;
 			} else this.pitch = 0;
 		}
-		ogUffwwBsY(e, t, n, r) {
+		jAhypUDvEO(e, t, n, r) {
 			let i = n[0] - t[0],
 				a = n[2] - t[2],
 				o = e.x + 0.5,
@@ -35446,11 +35446,11 @@ var dh = class extends dd {
 			}
 			this.setPosition(c, e.y + u + $ce, l);
 		}
-		KLtiAlHLybkzAZh(e, t) {
+		ZXorRgIUsgFUsuD(e, t) {
 			let n = this.riddenByEntity;
-			if (!(n instanceof bd) || n.SAiaolPzQzx === 0) return;
+			if (!(n instanceof bd) || n.ncFrHEJfboy === 0) return;
 			let r = n.getLook(),
-				i = -Math.sign(n.SAiaolPzQzx) * (r.x * e + r.z * t >= 0 ? 1 : -1),
+				i = -Math.sign(n.ncFrHEJfboy) * (r.x * e + r.z * t >= 0 ? 1 : -1),
 				a = this.motion.x * e + this.motion.z * t;
 			i > 0 && a < Qce
 				? ((this.motion.x += e * Sh), (this.motion.z += t * Sh))
@@ -35458,7 +35458,7 @@ var dh = class extends dd {
 					a > -0.2 &&
 					((this.motion.x -= e * Sh), (this.motion.z -= t * Sh));
 		}
-		mIRxFgjKbrBOxzJVBKr(e, t, n, r, i) {
+		oxaMqyLseazPWUZDECa(e, t, n, r, i) {
 			let a = t.getBlock();
 			if (a === U.powered_rail || a === U.activator_rail) {
 				let o = t.getProp(`powered`);
@@ -35497,26 +35497,26 @@ var dh = class extends dd {
 			if (!(n instanceof bd)) return null;
 			let r = n.getLook(),
 				i = r.x * e + r.z * t >= 0 ? 1 : -1;
-			return n.SAiaolPzQzx === 0 ? i : -Math.sign(n.SAiaolPzQzx) * i;
+			return n.ncFrHEJfboy === 0 ? i : -Math.sign(n.ncFrHEJfboy) * i;
 		}
-		GUuqpdmjLAusvhZ(e, t) {
+		zxxiLUhUECRskQq(e, t) {
 			if (!this.world.isServer) return;
 			let n = t.getBlock();
 			n === U.detector_rail
 				? (this.currentRail === null || !this.currentRail.equals(e)) &&
-					(this.KEmTNhUlwRbbxyg(),
+					(this.tvkNbDTCtdCltGZ(),
 					n.setDetectorPowered(this.world, e, !0),
 					(this.currentRail = e))
-				: this.KEmTNhUlwRbbxyg();
+				: this.tvkNbDTCtdCltGZ();
 		}
-		KEmTNhUlwRbbxyg() {
+		tvkNbDTCtdCltGZ() {
 			if (!this.world.isServer || this.currentRail === null) return;
 			let e = this.world.getBlockState(this.currentRail).getBlock();
 			e === U.detector_rail &&
 				e.setDetectorPowered(this.world, this.currentRail, !1),
 				(this.currentRail = null);
 		}
-		ZiAzymFOSkwU() {
+		YpaiSvFTadbH() {
 			let e = this.riddenByEntity === null ? 0.2 : 0.4;
 			(this.motion.x = Math.max(-e, Math.min(e, this.motion.x))),
 				(this.motion.z = Math.max(-e, Math.min(e, this.motion.z))),
@@ -35529,7 +35529,7 @@ var dh = class extends dd {
 					(this.yaw = Math.atan2(-this.motion.x, -this.motion.z)),
 				(this.pitch = 0);
 		}
-		oKXqAJQgnWoQJhqfywd() {
+		mgtinGMDLJjZAgPnMkB() {
 			return this.texture === `minecart` && this.riddenByEntity === null;
 		}
 		interactFirst(e) {
@@ -35542,34 +35542,34 @@ var dh = class extends dd {
 				!0
 			);
 		}
-		wSczbtTUTKyZxHOMYtx() {
+		KXGWRvrozDzTWQDDuTW() {
 			this.riddenByEntity !== null &&
 				this.riddenByEntity.setPosition(
 					this.pos.x,
 					this.pos.y +
-						this.cvEQYjDGOKmHSiQri() +
-						this.riddenByEntity.ilpYCQTRdV(),
+						this.MeYsbFxgHpagFSXar() +
+						this.riddenByEntity.VLtErGInRS(),
 					this.pos.z,
 				);
 		}
 		attackEntityFrom(e, t) {
 			if (this.isEntityInvulnerable(e)) return !1;
 			if (this.world.isClient || this.dead) return !0;
-			this.TryEvItzWobhdRjkqSX(-this.BrQAPYLuWUYOhWERzkN()),
-				this.tGfOGDvTWyVialu(10),
-				this.gXHKRcwBXjKYuP(this.HsihKzBlxylmZP() + t * 10),
+			this.HSdidWwwHZDEvTPCVGc(-this.pwouStoENVwPPTpSQoP()),
+				this.mFNjxiRUdOmAMcK(10),
+				this.iQKHyOnLXvHaYp(this.HpbwbzscIxPNab() + t * 10),
 				this.setBeenAttacked();
 			let n = e.getEntity() instanceof dm && e.getEntity().abilities.creative;
 			return (
-				(n || this.HsihKzBlxylmZP() > 40) &&
+				(n || this.HpbwbzscIxPNab() > 40) &&
 					(this.riddenByEntity !== null &&
 						this.riddenByEntity.mountEntity(this),
-					n || this.rIvRtTtCEBiutUxENL(H.getItemByName(this.texture), 1, 0),
+					n || this.EizhaZlVpJNXHmHkTt(H.getItemByName(this.texture), 1, 0),
 					this.setDead()),
 				!0
 			);
 		}
-		WUqGWNCWaBvyKrmVi(e) {
+		jFUmveqEjSxQUxQFV(e) {
 			this.localPredicted !== e &&
 				((this.localPredicted = e),
 				(this.recentPredicted.length = 0),
@@ -35588,7 +35588,7 @@ var dh = class extends dd {
 				(this.cartPitch = i),
 				(this.posRotationIncrements = a);
 		}
-		bcACWCwQcAw(e, t, n) {
+		jLfIPmwobGc(e, t, n) {
 			(this.world.isServer || !this.localPredicted) && this.motion.set(e, t, n);
 		}
 		updateFallState(e, t, n, r) {}
@@ -35601,26 +35601,26 @@ var dh = class extends dd {
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e), e.Type && (this.texture = e.Type);
 		}
-		gXHKRcwBXjKYuP(e) {
+		iQKHyOnLXvHaYp(e) {
 			this.dataWatcher.updateObject(19, e);
 		}
-		HsihKzBlxylmZP() {
+		HpbwbzscIxPNab() {
 			return this.dataWatcher.getWatchableObjectFloat(19);
 		}
-		tGfOGDvTWyVialu(e) {
+		mFNjxiRUdOmAMcK(e) {
 			this.dataWatcher.updateObject(17, e);
 		}
-		YTSEZTnoqZvVrGt() {
-			return this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(17);
+		KOzoAdfLgPVgIJw() {
+			return this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(17);
 		}
-		TryEvItzWobhdRjkqSX(e) {
+		HSdidWwwHZDEvTPCVGc(e) {
 			this.dataWatcher.updateObject(18, e);
 		}
-		BrQAPYLuWUYOhWERzkN() {
-			return this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(18);
+		pwouStoENVwPPTpSQoP() {
+			return this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(18);
 		}
 	},
-	rle = class extends qc {
+	rle = class extends Jc {
 		constructor(e) {
 			super(e), (this.maxStackSize = 1), (this.cartType = e);
 		}
@@ -35646,15 +35646,15 @@ var dh = class extends dd {
 		}
 		fall(e, t) {}
 		updateFallState(e, t, n, r) {}
-		CjEXOSdhIJVdGZvvDLzuJ(e, t) {
+		TInTAwjMtDtWqZcNYoFeY(e, t) {
 			if (this.isInWater())
-				this.QPCEzjPwol(e, t, 0.02),
+				this.lLLcUksjiD(e, t, 0.02),
 					this.moveEntity(this.motion.x, this.motion.y, this.motion.z),
 					(this.motion.x *= 0.8),
 					(this.motion.y *= 0.8),
 					(this.motion.z *= 0.8);
-			else if (this.DFpSmgaT())
-				this.QPCEzjPwol(e, t, 0.02),
+			else if (this.umUkvsbE())
+				this.lLLcUksjiD(e, t, 0.02),
 					this.moveEntity(this.motion.x, this.motion.y, this.motion.z),
 					(this.motion.x *= 0.5),
 					(this.motion.y *= 0.5),
@@ -35671,7 +35671,7 @@ var dh = class extends dd {
 				}
 				let r = 0.16277136 / (n * n * n);
 				if (
-					(this.QPCEzjPwol(e, t, this.onGround ? 0.1 * r : 0.02),
+					(this.lLLcUksjiD(e, t, this.onGround ? 0.1 * r : 0.02),
 					(n = 0.91),
 					this.onGround)
 				) {
@@ -35707,7 +35707,7 @@ var dh = class extends dd {
 			super(), (this.entity = e), e instanceof $p;
 		}
 		shouldExecute() {
-			let t = this.gIgsfvZfpYPDg(),
+			let t = this.bbdBGanKapyuk(),
 				n = this.entity.world.getEntitiesWithinAABB(
 					`player`,
 					this.entity
@@ -35734,7 +35734,7 @@ var dh = class extends dd {
 			)
 				return !1;
 			{
-				let t = this.gIgsfvZfpYPDg();
+				let t = this.bbdBGanKapyuk();
 				return this.entity.getDistanceSqToEntity(e) > t * t
 					? !1
 					: !(e instanceof dm) || !e.abilities.creative;
@@ -35746,7 +35746,7 @@ var dh = class extends dd {
 		resetTask() {
 			this.entity.setAttackTarget(null), super.startExecuting();
 		}
-		gIgsfvZfpYPDg() {
+		bbdBGanKapyuk() {
 			return 16;
 		}
 	},
@@ -35765,13 +35765,13 @@ var dh = class extends dd {
 				this.tasks.addTask(7, new ile(this)),
 				this.targetTasks.addTask(1, new Eh(this));
 		}
-		WKCmCCoLOxR() {
+		ZsOaaqxhaCI() {
 			return this.dataWatcher.getWatchableObjectByte(16) !== 0;
 		}
-		NmXWlnERYVrC(e) {
+		BYrcyLducqmq(e) {
 			this.dataWatcher.updateObject(16, +!!e);
 		}
-		YqfAtdZcRxIueqaHEpa() {
+		NonRcsqRstSPTcppEaS() {
 			return this.explosionStrength;
 		}
 		update() {
@@ -35797,7 +35797,7 @@ var dh = class extends dd {
 					[Mu.followRange, 100],
 				]);
 		}
-		BkhuVWnOKZgfHEgskrNXEjsjl() {
+		XSkUSXnQnfONSpUtCzijgwjyB() {
 			return !1;
 		}
 		getSoundInfo() {
@@ -35816,7 +35816,7 @@ var dh = class extends dd {
 			n = B(2) + B(1 + t);
 			for (let e = 0; e < n; ++e) this.dropItem2(H.blaze_rod, 1);
 		}
-		KbJZqLkCQHfEAV() {
+		NvcrZdSPWLtIFe() {
 			return 10;
 		}
 		getCanSpawnHere() {
@@ -35826,7 +35826,7 @@ var dh = class extends dd {
 				this.world.getDifficulty() !== Lf.PEACEFUL
 			);
 		}
-		MHgEkfepHTNpfwSVSWdv() {
+		KmKbKGhAsehrfUoTwXdE() {
 			return 1;
 		}
 		writeEntityToNBT(e) {
@@ -35847,7 +35847,7 @@ var dh = class extends dd {
 					(0.5 + this.pos.y + this.height / 2),
 				i = e.pos.z - (this.pos.z + t.z * 4),
 				a = new Rm(this.world, this, n, r, i);
-			(a.explosionPower = this.YqfAtdZcRxIueqaHEpa()),
+			(a.explosionPower = this.NonRcsqRstSPTcppEaS()),
 				(a.pos.x = this.pos.x + t.x * 4),
 				(a.pos.y = this.pos.y + this.height / 2 + 0.5),
 				(a.pos.z = this.pos.z + t.z * 4),
@@ -35865,19 +35865,19 @@ var dh = class extends dd {
 			this.attackTimer = 0;
 		}
 		resetTask() {
-			this.parentEntity.NmXWlnERYVrC(!1);
+			this.parentEntity.BYrcyLducqmq(!1);
 		}
 		updateTask() {
 			let e = this.parentEntity.getAttackTarget();
 			e &&
 				(e.getDistanceSqToEntity(this.parentEntity) < 4096 &&
-				this.parentEntity.poXhFxYRcwuEVtt(e)
+				this.parentEntity.KxUlJOtjpUEytaj(e)
 					? (this.attackTimer++,
 						this.attackTimer === 20 &&
 							(this.parentEntity.launchRangedAttack(e),
 							(this.attackTimer = -40)))
 					: this.attackTimer > 0 && this.attackTimer--,
-				this.parentEntity.NmXWlnERYVrC(this.attackTimer > 10));
+				this.parentEntity.BYrcyLducqmq(this.attackTimer > 10));
 		}
 	},
 	ale = class extends Up {
@@ -35909,8 +35909,8 @@ var dh = class extends dd {
 			super(), (this.parentEntity = e), this.setMutexBits(1);
 		}
 		shouldExecute() {
-			let e = this.parentEntity.taLUjKLnTfPBe();
-			if (e.zvVgdhaFWS()) {
+			let e = this.parentEntity.VotxxEvlAUKJY();
+			if (e.ArePlEZUhp()) {
 				let t = e.getX() - this.parentEntity.pos.x,
 					n = e.getY() - this.parentEntity.pos.y,
 					r = e.getZ() - this.parentEntity.pos.z,
@@ -35925,14 +35925,14 @@ var dh = class extends dd {
 			let e = this.parentEntity.pos.x + (Math.random() * 2 - 1) * 16,
 				t = this.parentEntity.pos.y + (Math.random() * 2 - 1) * 16,
 				n = this.parentEntity.pos.z + (Math.random() * 2 - 1) * 16;
-			this.parentEntity.taLUjKLnTfPBe().iTJvLLDSD(e, t, n, 1);
+			this.parentEntity.VotxxEvlAUKJY().aHIkHImie(e, t, n, 1);
 		}
 	},
 	sle = class extends _f {
 		constructor(e) {
 			super(e), (this.courseChangeCooldown = 0), (this.parentEntity = e);
 		}
-		zPyNyuSoUylDZljFlb() {
+		ekjvvYLcnAPTlmPKuo() {
 			if (this.update) {
 				let e = this.posX - this.parentEntity.pos.x,
 					t = this.posY - this.parentEntity.pos.y,
@@ -35941,14 +35941,14 @@ var dh = class extends dd {
 				this.courseChangeCooldown-- <= 0 &&
 					((this.courseChangeCooldown += B(5) + 2),
 					(r = Math.sqrt(r)),
-					this.lWrqWtRjlxPspJ(this.posX, this.posY, this.posZ, r)
+					this.vKcVhyOmRqQcvD(this.posX, this.posY, this.posZ, r)
 						? ((this.parentEntity.motion.x += (e / r) * 0.1),
 							(this.parentEntity.motion.y += (t / r) * 0.1),
 							(this.parentEntity.motion.z += (n / r) * 0.1))
 						: (this.update = !1));
 			}
 		}
-		lWrqWtRjlxPspJ(e, t, n, r) {
+		vKcVhyOmRqQcvD(e, t, n, r) {
 			let i = (e - this.parentEntity.pos.x) / r,
 				a = (t - this.parentEntity.pos.y) / r,
 				o = (n - this.parentEntity.pos.z) / r,
@@ -35972,13 +35972,13 @@ var dh = class extends dd {
 		onLivingUpdate() {
 			super.onLivingUpdate();
 		}
-		rIPhXMfBQrAECm() {
+		XtleGnxPnAFNcL() {
 			if (
 				this.world.isDaytime() &&
 				this.world.isServer &&
 				!this.world.isRaining() &&
 				!this.isChild() &&
-				!this.FLqOxvmsfLBd()
+				!this.BiEpgKVMxJjh()
 			) {
 				let e = new F(this.pos.x, Math.round(this.pos.y), this.pos.z);
 				if (Math.random() * 30 < 0.6 * 2 && this.world.canSeeSky(e)) {
@@ -35988,7 +35988,7 @@ var dh = class extends dd {
 						(t.isItemStackDamageable() &&
 							(t.setItemDamage(t.getItemDamage() + B(2)),
 							t.getItemDamage() >= t.getMaxDamage() &&
-								(this.lhHogpBXkBuDZKFAHKXbx(t),
+								(this.iAnsrSgsAvQuyImqVNgHc(t),
 								this.setCurrentItemOrArmor(4, null))),
 						(e = !1)),
 						e && this.setFire(8);
@@ -36001,10 +36001,10 @@ var dh = class extends dd {
 					this.world.getDifficulty() === Lf.PEACEFUL &&
 					this.setDead();
 		}
-		twpwtKFhbjsh() {
+		XlupBAwjzQgZ() {
 			return `game.hostile.swim`;
 		}
-		ZKorzebOdfNjJl() {
+		BAxzBkQIBBKSMY() {
 			return `game.hostile.swim.splash`;
 		}
 		attackEntityFrom(e, t) {
@@ -36014,13 +36014,13 @@ var dh = class extends dd {
 				return this.riddenByEntity !== t && this.ridingEntity !== t;
 			} else return !1;
 		}
-		DqVGFXiaghDO() {
+		zLqMHAZAcpHx() {
 			return this.getSoundInfo().hurt ?? `game.hostile.hurt`;
 		}
-		iGcySufrmhsmU() {
+		OpOcCdAnHWUoW() {
 			return this.getSoundInfo().death ?? `game.hostile.die`;
 		}
-		wgRdXapLnZYhDJfqNI(e) {
+		SwMzIWGaIVRfMveDiA(e) {
 			return e > 4
 				? `game.hostile.hurt.fall.big`
 				: `game.hostile.hurt.fall.small`;
@@ -36029,7 +36029,7 @@ var dh = class extends dd {
 			let t = this.getEntityAttribute(Mu.attackDamage).getAttributeValue(),
 				n = 0;
 			e instanceof bd &&
-				((t += Od.func_152377_a(this.getHeldItem(), e.mzDgBeCRqsACozIaCJAP())),
+				((t += Od.func_152377_a(this.getHeldItem(), e.BXTJWJsBpbGSzfuRKTdL())),
 				(n += Od.getKnockbackModifier(this)));
 			let r = e.attackEntityFrom(pm.causeMobDamage(this), t);
 			if (r) {
@@ -36042,14 +36042,14 @@ var dh = class extends dd {
 					(this.motion.x *= 0.6),
 					(this.motion.z *= 0.6));
 				let t = Od.getFireAspectModifier(this);
-				t > 0 && e.setFire(t * 4), this.vionaVlqxodHwAoib(this, e);
+				t > 0 && e.setFire(t * 4), this.DEkTEVVwZOElqtvfK(this, e);
 			}
 			return r;
 		}
-		lmFcBaLzHBCDgRbtpR(e) {
+		uDLdkQHczTitxPDwgL(e) {
 			return 0.5 - this.world.getLightBrightness(e);
 		}
-		CCXwyIBngVscDELYR() {
+		fksaZpTlCsNtVtAGf() {
 			if (this.world.dimensionId !== 0) return !0;
 			let e = Math.floor(this.pos.x),
 				t = Math.floor(this.getEntityBoundingBox().min.y),
@@ -36065,7 +36065,7 @@ var dh = class extends dd {
 		getCanSpawnHere() {
 			return (
 				this.world.getDifficulty() !== Lf.PEACEFUL &&
-				this.CCXwyIBngVscDELYR() &&
+				this.fksaZpTlCsNtVtAGf() &&
 				super.getCanSpawnHere()
 			);
 		}
@@ -36073,7 +36073,7 @@ var dh = class extends dd {
 			super.applyEntityAttributes(),
 				this.getAttributeMap().registerAttribute(Mu.attackDamage);
 		}
-		UQkYdBMPTDU() {
+		JsSrpvWlQpz() {
 			return !0;
 		}
 	},
@@ -36101,7 +36101,7 @@ var dh = class extends dd {
 		resetTask() {
 			(this.attackTarget = null),
 				this.setSwingingArms(!1),
-				(this.Cktrmj = 0),
+				(this.vWVXaT = 0),
 				(this.rangedAttackTime = -1);
 		}
 		setSwingingArms(e) {
@@ -36116,10 +36116,10 @@ var dh = class extends dd {
 						this.attackTarget.pos.z,
 					),
 				),
-				t = this.entityHost.orhFCDSvHDPjnmo().Cktrmj(this.attackTarget);
+				t = this.entityHost.XoRguuRPFJnzeJz().vWVXaT(this.attackTarget);
 			if (
-				(t ? ++this.Cktrmj : (this.Cktrmj = 0),
-				e <= this.maxAttackDistance && this.Cktrmj >= 20
+				(t ? ++this.vWVXaT : (this.vWVXaT = 0),
+				e <= this.maxAttackDistance && this.vWVXaT >= 20
 					? this.entityHost.getNavigator().clearPathEntity()
 					: this.entityHost
 							.getNavigator()
@@ -36133,7 +36133,7 @@ var dh = class extends dd {
 				if (e > this.maxAttackDistance || !t) return;
 				let n = Math.sqrt(e) / this.maxDist,
 					r = (0, M.clamp)(n, 0.1, 1);
-				this.rangedAttackEntityHost.lslLkkGvfisSwfLnYzCOrgYkXLGx(
+				this.rangedAttackEntityHost.sJFhDLLmdcPvLfzieInHWgCefjWZ(
 					this.attackTarget,
 					r,
 				),
@@ -36176,7 +36176,7 @@ var dh = class extends dd {
 			let e = this.attacker.getAttackTarget();
 			return e && e.isEntityAlive()
 				? this.longMemory
-					? this.attacker.ChHlXjoaJZxnzOYEmOIXdkPCpchNYkUg(
+					? this.attacker.bSPesPqEqYjeSpNHzXngVymokpLAbjRB(
 							new F(e.pos.x, e.pos.y, e.pos.z),
 						)
 					: !this.attacker.getNavigator().noPath()
@@ -36197,9 +36197,9 @@ var dh = class extends dd {
 			let t = this.attacker.pos.distanceToSquared(
 					new D(e.pos.x, e.getEntityBoundingBox().min.y, e.pos.z),
 				),
-				n = this.wnskkuhLCFtLHAsvcbXTo(e);
+				n = this.CrvauXpuDvNZVzApliZcK(e);
 			this.delayCounter--,
-				(this.longMemory || this.attacker.orhFCDSvHDPjnmo().Cktrmj(e)) &&
+				(this.longMemory || this.attacker.XoRguuRPFJnzeJz().vWVXaT(e)) &&
 					this.delayCounter <= 0 &&
 					((this.targetX === 0 && this.targetY === 0 && this.targetZ === 0) ||
 						e.pos.distanceToSquared(
@@ -36222,7 +36222,7 @@ var dh = class extends dd {
 					this.attackTick <= 0 &&
 					((this.attackTick = 20), this.attacker.attackEntityAsMob(e));
 		}
-		wnskkuhLCFtLHAsvcbXTo(e) {
+		CrvauXpuDvNZVzApliZcK(e) {
 			return this.attacker.width * 2 * this.attacker.width * 2 + e.width;
 		}
 	},
@@ -36237,18 +36237,18 @@ var dh = class extends dd {
 			let e = this.taskOwner.getAttackTarget();
 			if (e == null) return !1;
 			if (e.isEntityAlive()) {
-				let t = this.YsdUpYKWsjbOIrngr();
+				let t = this.VfkTgveSbmxdFSNaY();
 				if (this.taskOwner.getDistanceSqToEntity(e) > t * t) return !1;
 				if (this.shouldCheckSight) {
-					if (this.taskOwner.orhFCDSvHDPjnmo().Cktrmj(e))
+					if (this.taskOwner.XoRguuRPFJnzeJz().vWVXaT(e))
 						this.targetUnseenTicks = 0;
 					else if (++this.targetUnseenTicks > 60) return !1;
 				}
 				return !(e instanceof dm) || !e.abilities.invulnerable;
 			} else return !1;
 		}
-		YsdUpYKWsjbOIrngr() {
-			return this.taskOwner.CIokfxuqGKMcGX() ?? 16;
+		VfkTgveSbmxdFSNaY() {
+			return this.taskOwner.pMEFwbOOigiwEK() ?? 16;
 		}
 		startExecuting() {
 			(this.targetSearchStatus = 0),
@@ -36258,30 +36258,30 @@ var dh = class extends dd {
 		resetTask() {
 			this.taskOwner.setAttackTarget(null);
 		}
-		static ikyyflLVKBmSpvmy(e, t, n, r) {
+		static UHfIkhrRkFBlYSqu(e, t, n, r) {
 			return t == null || t == e
 				? !1
 				: t.isEntityAlive()
 					? t instanceof dm && !n && t.abilities.invulnerable
 						? !1
-						: !r || e.orhFCDSvHDPjnmo().Cktrmj(t)
+						: !r || e.XoRguuRPFJnzeJz().vWVXaT(t)
 					: !1;
 		}
-		ikyyflLVKBmSpvmy(t, n) {
-			return e.ikyyflLVKBmSpvmy(this.taskOwner, t, n, this.shouldCheckSight) &&
-				this.taskOwner.ChHlXjoaJZxnzOYEmOIXdkPCpchNYkUg(
+		UHfIkhrRkFBlYSqu(t, n) {
+			return e.UHfIkhrRkFBlYSqu(this.taskOwner, t, n, this.shouldCheckSight) &&
+				this.taskOwner.bSPesPqEqYjeSpNHzXngVymokpLAbjRB(
 					new F(t.pos.x, t.pos.y, t.pos.z),
 				)
 				? !(
 						this.nearbyOnly &&
 						(--this.targetSearchDelay <= 0 && (this.targetSearchStatus = 0),
 						this.targetSearchStatus == 0 &&
-							(this.targetSearchStatus = this.PcICcAVwvSonSl(t) ? 1 : 2),
+							(this.targetSearchStatus = this.VtFiKtQZxAsRyG(t) ? 1 : 2),
 						this.targetSearchStatus == 2)
 					)
 				: !1;
 		}
-		PcICcAVwvSonSl(e) {
+		VtFiKtQZxAsRyG(e) {
 			this.targetSearchDelay = 10 + B(5);
 			let t = this.taskOwner.getNavigator().getPathToEntityLiving(e);
 			if (t == null) return !1;
@@ -36305,20 +36305,20 @@ var dh = class extends dd {
 		}
 		shouldExecute() {
 			return (
-				this.taskOwner.HMVggplBIJgXSfe() !== this.revengeTimerOld &&
-				this.ikyyflLVKBmSpvmy(this.taskOwner.PynwLOkVWZq(), !1)
+				this.taskOwner.AtGuAxAyMNrTrLV() !== this.revengeTimerOld &&
+				this.UHfIkhrRkFBlYSqu(this.taskOwner.RdNtwpOfaWl(), !1)
 			);
 		}
 		startExecuting() {
 			if (
-				(this.taskOwner.setAttackTarget(this.taskOwner.PynwLOkVWZq()),
-				(this.revengeTimerOld = this.taskOwner.HMVggplBIJgXSfe()),
+				(this.taskOwner.setAttackTarget(this.taskOwner.RdNtwpOfaWl()),
+				(this.revengeTimerOld = this.taskOwner.AtGuAxAyMNrTrLV()),
 				this.entityCallsForHelp)
 			) {
-				let e = this.YsdUpYKWsjbOIrngr(),
+				let e = this.VfkTgveSbmxdFSNaY(),
 					t = this.taskOwner.world.getEntitiesWithinAABB(
 						this.taskOwner.type,
-						new Dn(
+						new zn(
 							new D(
 								this.taskOwner.pos.x,
 								this.taskOwner.pos.y,
@@ -36343,12 +36343,12 @@ var dh = class extends dd {
 								t = !0;
 								break;
 							}
-						t || this.GyYuyIBfxBXSVByXkftzB(e, this.taskOwner.PynwLOkVWZq());
+						t || this.KnkusNUGvPgeTindfXVBq(e, this.taskOwner.RdNtwpOfaWl());
 					}
 			}
 			super.startExecuting();
 		}
-		GyYuyIBfxBXSVByXkftzB(e, t) {
+		KnkusNUGvPgeTindfXVBq(e, t) {
 			e.setAttackTarget(t);
 		}
 	},
@@ -36365,7 +36365,7 @@ var dh = class extends dd {
 		shouldExecute() {
 			if (this.targetChance > 0 && B(this.targetChance) !== 0) return !1;
 			{
-				let t = this.YsdUpYKWsjbOIrngr(),
+				let t = this.VfkTgveSbmxdFSNaY(),
 					n = this.taskOwner.world.getEntitiesWithinAABB(
 						this.targetClass,
 						this.taskOwner
@@ -36387,7 +36387,7 @@ var dh = class extends dd {
 					}
 					if (
 						(this.targetSelector != null && !this.targetSelector(e)) ||
-						!this.ikyyflLVKBmSpvmy(e, !1)
+						!this.UHfIkhrRkFBlYSqu(e, !1)
 					)
 						continue;
 					let n = e.getDistanceSqToEntity(this.taskOwner);
@@ -36414,11 +36414,11 @@ var dh = class extends dd {
 				this.targetTasks.addTask(1, new Mh(this, !1, null)),
 				this.targetTasks.addTask(2, new Nh(this, `player`, !0)),
 				this.targetTasks.addTask(3, new Nh(this, `golem`, !0)),
-				e != null && e.isServer && this.VBNhKnlPljMoq();
+				e != null && e.isServer && this.RvPjRGjUvQTqP();
 		}
 		applyEntityAttributes() {
 			super.applyEntityAttributes(),
-				this.applyBaseAttributes([[Mu.wvmJRVXmepgde, 0.25]]);
+				this.applyBaseAttributes([[Mu.WqXjPNwiTplFZ, 0.25]]);
 		}
 		entityInit() {
 			super.entityInit(),
@@ -36433,13 +36433,13 @@ var dh = class extends dd {
 		}
 		attackEntityAsMob(e) {
 			return super.attackEntityAsMob(e)
-				? (this.RJCpQODwDIsNdxG() == 1 && e instanceof bd, !0)
+				? (this.ObkYyjJUdvaBxiO() == 1 && e instanceof bd, !0)
 				: !1;
 		}
 		onLivingUpdate() {
-			this.rIPhXMfBQrAECm(),
+			this.XtleGnxPnAFNcL(),
 				this.world.isClient &&
-					this.RJCpQODwDIsNdxG() == 1 &&
+					this.ObkYyjJUdvaBxiO() == 1 &&
 					this.setSize(0.72, 2.535),
 				super.onLivingUpdate();
 		}
@@ -36458,7 +36458,7 @@ var dh = class extends dd {
 			return { drop: H.arrow };
 		}
 		dropFewItems(e, t) {
-			if (this.RJCpQODwDIsNdxG() == 1) {
+			if (this.ObkYyjJUdvaBxiO() == 1) {
 				let e = B(3 + t) - 1;
 				for (let t = 0; t < e; ++t) this.dropItem2(H.coal, 1);
 			} else {
@@ -36468,61 +36468,61 @@ var dh = class extends dd {
 			let n = B(3 + t);
 			for (let e = 0; e < n; ++e) this.dropItem2(H.bone, 1);
 		}
-		uWBdxcrqisXgV() {
-			this.RJCpQODwDIsNdxG();
+		IzgSXciMtUUil() {
+			this.ObkYyjJUdvaBxiO();
 		}
-		WRlQVrfrdkILAIcmNwpCculkKcGID(e) {
-			super.WRlQVrfrdkILAIcmNwpCculkKcGID(e),
+		dwNRGhRqPRQzjMfCdhsIrCrHkZsAl(e) {
+			super.dwNRGhRqPRQzjMfCdhsIrCrHkZsAl(e),
 				this.setCurrentItemOrArmor(0, new V(H.bow));
 		}
 		onInitialSpawn(e, t) {
 			return (
 				(t = super.onInitialSpawn(e, t)),
 				this.tasks.addTask(4, this.aiArrowAttack),
-				this.WRlQVrfrdkILAIcmNwpCculkKcGID(e),
+				this.dwNRGhRqPRQzjMfCdhsIrCrHkZsAl(e),
 				t
 			);
 		}
-		VBNhKnlPljMoq() {
-			this.tasks.FQdVNzuMGC(this.aiAttackOnCollide),
-				this.tasks.FQdVNzuMGC(this.aiArrowAttack);
+		RvPjRGjUvQTqP() {
+			this.tasks.uHonfkYAyU(this.aiAttackOnCollide),
+				this.tasks.uHonfkYAyU(this.aiArrowAttack);
 			let e = this.getHeldItem();
 			e != null && e.getItem() == H.bow
 				? this.tasks.addTask(4, this.aiArrowAttack)
 				: this.tasks.addTask(4, this.aiAttackOnCollide);
 		}
-		lslLkkGvfisSwfLnYzCOrgYkXLGx(e, t) {
+		sJFhDLLmdcPvLfzieInHWgCefjWZ(e, t) {
 			let n = new _m(this.world, this, e, 1.6, 5),
 				r = Od.getEnchantmentLevel(Dd.power.effectId, this.getHeldItem()),
 				i = Od.getEnchantmentLevel(Dd.punch.effectId, this.getHeldItem());
-			n.mcbqsXdld(
+			n.rrfslmfsX(
 				t * 2 +
 					Ae() * 0.25 +
 					this.world.getDifficulty().getDifficultyId() * 0.11,
 			),
-				r > 0 && n.mcbqsXdld(n.RdoeBeHDy() + r * 0.5 + 0.5),
-				i > 0 && n.lBGgRwMrCzZVGDLhaEju(i),
+				r > 0 && n.rrfslmfsX(n.mlNyOrpXL() + r * 0.5 + 0.5),
+				i > 0 && n.qEHYhPEVJdPloZXzUBut(i),
 				(Od.getEnchantmentLevel(Dd.flame.effectId, this.getHeldItem()) > 0 ||
-					this.RJCpQODwDIsNdxG() == 1) &&
+					this.ObkYyjJUdvaBxiO() == 1) &&
 					n.setFire(100),
 				this.playSound(`random.bow`, 1, 1 / (Math.random() * 0.4 + 0.8)),
 				this.world.spawnEntityInWorld(n);
 		}
-		RJCpQODwDIsNdxG() {
+		ObkYyjJUdvaBxiO() {
 			return this.dataWatcher.getWatchableObjectByte(13);
 		}
-		tvCZfBXHSkwVApK(e) {
+		djTEDJTWaXnjhGa(e) {
 			this.dataWatcher.updateObject(13, e),
 				e == 1 ? this.setSize(0.72, 2.535) : this.setSize(0.6, 1.95);
 		}
 		setCurrentItemOrArmor(e, t) {
 			super.setCurrentItemOrArmor(e, t),
-				this.world.isServer && e == 0 && this.VBNhKnlPljMoq();
+				this.world.isServer && e == 0 && this.RvPjRGjUvQTqP();
 		}
 		getEyeHeight() {
-			return this.RJCpQODwDIsNdxG() == 1 ? super.getEyeHeight() : 1.74;
+			return this.ObkYyjJUdvaBxiO() == 1 ? super.getEyeHeight() : 1.74;
 		}
-		ilpYCQTRdV() {
+		VLtErGInRS() {
 			return this.isChild() ? 0 : -0.35;
 		}
 	},
@@ -36533,7 +36533,7 @@ var dh = class extends dd {
 		shouldExecute() {
 			let e = this.swellingCreeper.getAttackTarget();
 			return (
-				this.swellingCreeper.AfEDmnjyTewXDoZ() > 0 ||
+				this.swellingCreeper.iuKYRTUJomjRrQP() > 0 ||
 				(e != null && this.swellingCreeper.getDistanceSqToEntity(e) < 9)
 			);
 		}
@@ -36547,12 +36547,12 @@ var dh = class extends dd {
 		updateTask() {
 			this.creeperAttackTarget == null ||
 			this.swellingCreeper.getDistanceSqToEntity(this.creeperAttackTarget) > 49
-				? this.swellingCreeper.VPtCnoOjKZXqUjl(-1)
+				? this.swellingCreeper.mbKgYwdPVONEqDw(-1)
 				: this.swellingCreeper
-							.orhFCDSvHDPjnmo()
-							.Cktrmj(this.creeperAttackTarget)
-					? this.swellingCreeper.VPtCnoOjKZXqUjl(1)
-					: this.swellingCreeper.VPtCnoOjKZXqUjl(-1);
+							.XoRguuRPFJnzeJz()
+							.vWVXaT(this.creeperAttackTarget)
+					? this.swellingCreeper.mbKgYwdPVONEqDw(1)
+					: this.swellingCreeper.mbKgYwdPVONEqDw(-1);
 		}
 	},
 	Fh = class e extends Oh {
@@ -36577,9 +36577,9 @@ var dh = class extends dd {
 		}
 		applyEntityAttributes() {
 			super.applyEntityAttributes(),
-				this.applyBaseAttributes([[Mu.wvmJRVXmepgde, 0.25]]);
+				this.applyBaseAttributes([[Mu.WqXjPNwiTplFZ, 0.25]]);
 		}
-		doojyxTzHTsxTwIn() {
+		JfOrmJbdzhIQMDHv() {
 			return this.getAttackTarget() == null ? 3 : 3 + (this.getHealth() - 1);
 		}
 		fall(e, t) {
@@ -36599,8 +36599,8 @@ var dh = class extends dd {
 		update() {
 			if (this.isEntityAlive()) {
 				(this.lastActiveTime = this.timeSinceIgnited),
-					this.VkpodYSmGn() && this.VPtCnoOjKZXqUjl(1);
-				let e = this.AfEDmnjyTewXDoZ();
+					this.wugUxVpdrj() && this.mbKgYwdPVONEqDw(1);
+				let e = this.iuKYRTUJomjRrQP();
 				e > 0 &&
 					this.timeSinceIgnited == 0 &&
 					this.playSound(`creeper.primed`, 1, 0.5),
@@ -36623,31 +36623,31 @@ var dh = class extends dd {
 				t.getEntity() instanceof Ph ||
 					(t.getEntity() instanceof e &&
 						t.getEntity() != this &&
-						t.getEntity().DIUyIZLcpd() &&
-						t.getEntity().hjHokJkewXo() &&
-						t.getEntity().mfvbkHtYVuRejQ());
+						t.getEntity().tVehicMrQd() &&
+						t.getEntity().ssWxAHkAMSE() &&
+						t.getEntity().uyaJpbhVciWjBt());
 		}
 		attackEntityAsMob(e) {
 			return !0;
 		}
-		DIUyIZLcpd() {
+		tVehicMrQd() {
 			return this.dataWatcher.getWatchableObjectByte(17) == 1;
 		}
-		iqjOmkvnKceVxTUZWcTrFsxn(e) {
+		CqNNGKWVxpKEzhpMPbkNRGac(e) {
 			return (
 				(this.lastActiveTime +
 					(this.timeSinceIgnited - this.lastActiveTime) * e) /
 				(this.fuseTime - 2)
 			);
 		}
-		AfEDmnjyTewXDoZ() {
+		iuKYRTUJomjRrQP() {
 			return this.dataWatcher.getWatchableObjectByte(16);
 		}
-		VPtCnoOjKZXqUjl(e) {
+		mbKgYwdPVONEqDw(e) {
 			this.dataWatcher.updateObject(16, e);
 		}
-		ZhinKaxEBKaDRwlYfNm() {
-			super.ZhinKaxEBKaDRwlYfNm(), this.dataWatcher.updateObject(17, 1);
+		mCXPZNLqAIjiodbwjmq() {
+			super.mCXPZNLqAIjiodbwjmq(), this.dataWatcher.updateObject(17, 1);
 		}
 		interact(e) {
 			let t = e.inventory.getCurrentItem();
@@ -36666,7 +36666,7 @@ var dh = class extends dd {
 		explode() {
 			if (this.world.isServer) {
 				let e = this.world.getMobGriefing(),
-					t = this.DIUyIZLcpd() ? 1 : 0.4;
+					t = this.tVehicMrQd() ? 1 : 0.4;
 				this.world.createExplosion(
 					this,
 					this.pos.x,
@@ -36678,16 +36678,16 @@ var dh = class extends dd {
 					this.setDead();
 			}
 		}
-		VkpodYSmGn() {
+		wugUxVpdrj() {
 			return this.dataWatcher.getWatchableObjectByte(18) != 0;
 		}
 		ignite() {
 			this.dataWatcher.updateObject(18, 1);
 		}
-		hjHokJkewXo() {
+		ssWxAHkAMSE() {
 			return this.field_175494_bm < 1 && !0;
 		}
-		mfvbkHtYVuRejQ() {
+		uyaJpbhVciWjBt() {
 			++this.field_175494_bm;
 		}
 	},
@@ -36724,7 +36724,7 @@ var dh = class extends dd {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 100],
-					[Mu.wvmJRVXmepgde, 0.25],
+					[Mu.WqXjPNwiTplFZ, 0.25],
 					[Mu.knockbackResistance, 1],
 				]);
 		}
@@ -36782,7 +36782,7 @@ var dh = class extends dd {
 		isPlayerCreated() {
 			return this.playerCreated;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !this.playerCreated;
 		}
 		getSoundInfo() {
@@ -36818,16 +36818,16 @@ var dh = class extends dd {
 				this.tasks.addTask(2, new Xp(this, 1)),
 				this.tasks.addTask(3, new Zp(this, `player`, 8)),
 				this.tasks.addTask(4, new Wp(this)),
-				this.cdhyOYVCjvgrn(),
+				this.TqgNoapcRRcHA(),
 				this.setSize(0.7, 1.9);
 		}
-		cdhyOYVCjvgrn() {
+		TqgNoapcRRcHA() {
 			this.targetTasks.addTask(2, new Nh(this, `spider`, !0));
 		}
 		applyEntityAttributes() {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
-					[Mu.wvmJRVXmepgde, 0.2],
+					[Mu.WqXjPNwiTplFZ, 0.2],
 					[Mu.maxHealth, 4],
 				]);
 		}
@@ -36837,14 +36837,14 @@ var dh = class extends dd {
 				this.getDataWatcher().addObject(13, 0),
 				this.getDataWatcher().addObject(14, 0);
 		}
-		lslLkkGvfisSwfLnYzCOrgYkXLGx(e, t) {
+		sJFhDLLmdcPvLfzieInHWgCefjWZ(e, t) {
 			let n = new nh(this.world, this),
 				r = e.pos.y + e.getEyeHeight() - 1.1,
 				i = e.pos.x - this.pos.x,
 				a = r - n.pos.y,
 				o = e.pos.z - this.pos.z,
 				s = Math.sqrt(i * i + o * o) * 0.2;
-			n.NXqIxhItuAoFAhvMpga(i, a + s, o, 1.6, 12),
+			n.btumwpxJdmLogIXNOJf(i, a + s, o, 1.6, 12),
 				this.playSound(`random.bow`, 1, 1 / (Math.random() * 0.4 + 0.8)),
 				this.world.spawnEntityInWorld(n);
 		}
@@ -37109,7 +37109,7 @@ var eg = class extends $p {
 			let r = n.size ?? { width: 0.6, height: 1.8 };
 			this.setSize(r.width, r.height),
 				this.getEntityAttribute(Mu.maxHealth)?.setBaseValue(n.health ?? 20),
-				this.getEntityAttribute(Mu.wvmJRVXmepgde)?.setBaseValue(
+				this.getEntityAttribute(Mu.WqXjPNwiTplFZ)?.setBaseValue(
 					n.speed ?? 0.25,
 				),
 				this.getEntityAttribute(Mu.attackDamage)?.setBaseValue(
@@ -37151,7 +37151,7 @@ var eg = class extends $p {
 			}
 			super.update();
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		attackEntityAsMob(e) {
@@ -37167,13 +37167,13 @@ var eg = class extends $p {
 				step: e?.step,
 			};
 		}
-		JtllPmDXGfI() {
+		DBZzgSIFHEg() {
 			let e = this.def()?.drop;
 			return e ? (H.getItemByName(e.item) ?? null) : null;
 		}
 		dropFewItems(e, t) {
 			let n = this.def()?.drop,
-				r = this.JtllPmDXGfI();
+				r = this.DBZzgSIFHEg();
 			if (!n || !r) return;
 			let i = n.min ?? 0,
 				a = i + B(Math.max(n.max ?? 1, i) - i + 1);
@@ -37187,7 +37187,7 @@ var eg = class extends $p {
 				super.readEntityFromNBT(e);
 		}
 	},
-	yle = class extends iu {
+	yle = class extends au {
 		constructor(e) {
 			super(e), (this.projectile = e);
 		}
@@ -37393,36 +37393,36 @@ var Tle = 200,
 		despawnsInUnloadedChunks() {
 			return !0;
 		}
-		WrlNViwPJPXsOGgHFDijoUQEGlOfedv() {
+		CFQgogAMmFGbHhhhAEuUMhGQvkZTPcR() {
 			return !0;
 		}
-		SVXOPOzqdlrgHEVYBzckOjGA() {
+		cvFJooiZFhNuEBowOybKtAXm() {
 			return this.def()?.bounce != null;
 		}
-		ZskpgwdWH(e) {
-			return super.ZskpgwdWH(e)
+		qoqRHywcb(e) {
+			return super.qoqRHywcb(e)
 				? !0
 				: this.shooterId == null
 					? this.thrower != null && e.id === this.thrower.id
 					: e.id === this.shooterId;
 		}
-		bcACWCwQcAw(e, t, n) {
-			super.bcACWCwQcAw(e, t, n),
+		jLfIPmwobGc(e, t, n) {
+			super.jLfIPmwobGc(e, t, n),
 				Math.hypot(e, t, n) > 0.05 && (this.settled = !1);
 		}
 		def() {
 			return this.kind ? rg(this.kind) : void 0;
 		}
 		friendlyFireBlocked(e) {
-			let t = this.eyXflqLThJ()?.team;
+			let t = this.clSSfbtucT()?.team;
 			if (t == null) return !1;
 			let n = e.team ?? null;
 			return !t.canAttack(n);
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return this.def()?.gravity ?? 0.01;
 		}
-		WpQuNsUMKETUNUc() {
+		mEFkpGjJeWiNuXp() {
 			return this.def()?.drag ?? 0.99;
 		}
 		toJSON() {
@@ -37458,7 +37458,7 @@ var Tle = 200,
 				for (; i != null; ) {
 					if (i.entity != null) {
 						if (
-							i.entity !== this.eyXflqLThJ() &&
+							i.entity !== this.clSSfbtucT() &&
 							!this.friendlyFireBlocked(i.entity)
 						) {
 							let e = (n?.damage ?? 0) * this.damageMul;
@@ -37468,7 +37468,7 @@ var Tle = 200,
 									(i.entity.hurtResistantTime = 0),
 								i.entity.attackEntityFrom(
 									pm
-										.causeThrownDamage(this, this.eyXflqLThJ())
+										.causeThrownDamage(this, this.clSSfbtucT())
 										.setNoKnockback(),
 									e,
 								));
@@ -37557,10 +37557,10 @@ var Tle = 200,
 					: !1;
 		}
 		updateTask() {
-			this.slime.OxeWHrHiuJ(this.slime.getAttackTarget(), 10, 10),
+			this.slime.haFbjlwGfv(this.slime.getAttackTarget(), 10, 10),
 				this.slime
-					.taLUjKLnTfPBe()
-					.iBnrEzGRuiNPw(this.slime.yaw, this.slime.TtMlGhRNOYecjtJ());
+					.VotxxEvlAUKJY()
+					.gOZlmMmHgKywQ(this.slime.yaw, this.slime.ndzQObkpRPbcDSb());
 		}
 	},
 	Ole = class extends Up {
@@ -37574,13 +37574,13 @@ var Tle = 200,
 		shouldExecute() {
 			return (
 				this.slime.getAttackTarget() == null &&
-				(this.slime.onGround || this.slime.isInWater() || this.slime.DFpSmgaT())
+				(this.slime.onGround || this.slime.isInWater() || this.slime.umUkvsbE())
 			);
 		}
 		updateTask() {
 			--this.field_179460_c <= 0 &&
 				((this.field_179460_c = 40 + B(60)), (this.field_179459_b = B(360))),
-				this.slime.taLUjKLnTfPBe().iBnrEzGRuiNPw(this.field_179459_b, !1);
+				this.slime.VotxxEvlAUKJY().gOZlmMmHgKywQ(this.field_179459_b, !1);
 		}
 	},
 	kle = class extends Up {
@@ -37591,11 +37591,11 @@ var Tle = 200,
 				e.getNavigator().setCanSwim(!0);
 		}
 		shouldExecute() {
-			return this.slime.isInWater() || this.slime.DFpSmgaT();
+			return this.slime.isInWater() || this.slime.umUkvsbE();
 		}
 		updateTask() {
-			Math.random() < 0.8 && this.slime.MYFFzCFhdDELS().bblzBRropp(),
-				this.slime.taLUjKLnTfPBe().JwaQrcdB(1.2);
+			Math.random() < 0.8 && this.slime.mooFUGNcUyNgS().ABHVTpeoNp(),
+				this.slime.VotxxEvlAUKJY().PFcgoNXd(1.2);
 		}
 	},
 	Ale = class extends Up {
@@ -37606,7 +37606,7 @@ var Tle = 200,
 			return !0;
 		}
 		updateTask() {
-			this.slime.taLUjKLnTfPBe().JwaQrcdB(1);
+			this.slime.VotxxEvlAUKJY().PFcgoNXd(1);
 		}
 	},
 	jle = class extends _f {
@@ -37617,14 +37617,14 @@ var Tle = 200,
 				(this.field_179923_j = !1),
 				(this.slime = e);
 		}
-		iBnrEzGRuiNPw(e, t) {
+		gOZlmMmHgKywQ(e, t) {
 			(this.field_179922_g = e), (this.field_179923_j = t);
 		}
-		JwaQrcdB(e) {
+		PFcgoNXd(e) {
 			(this.speed = e), (this.update = !0);
 		}
-		zPyNyuSoUylDZljFlb() {
-			(this.entity.yaw = this.JFieYDPnEH(
+		ekjvvYLcnAPTlmPKuo() {
+			(this.entity.yaw = this.zvPHcnOTDv(
 				this.entity.yaw,
 				this.field_179922_g,
 				30,
@@ -37634,31 +37634,31 @@ var Tle = 200,
 				this.update
 					? ((this.update = !1),
 						this.entity.onGround
-							? (this.entity.cUVcUvyQOexIZB(
+							? (this.entity.darQhcMSqCiiIG(
 									this.speed *
 										this.entity
-											.getEntityAttribute(Mu.wvmJRVXmepgde)
+											.getEntityAttribute(Mu.WqXjPNwiTplFZ)
 											.getAttributeValue(),
 								),
 								this.field_179924_h-- <= 0
-									? ((this.field_179924_h = this.slime.dpJXyXRyZjzi()),
+									? ((this.field_179924_h = this.slime.UOufdvHLXpHK()),
 										this.field_179923_j && (this.field_179924_h /= 3),
-										this.slime.MYFFzCFhdDELS().bblzBRropp(),
-										this.slime.JndcVkYcTMaBpzON() &&
+										this.slime.mooFUGNcUyNgS().ABHVTpeoNp(),
+										this.slime.AIhvmWfvqbZcYVfw() &&
 											this.slime.playSound(
-												this.slime.ALtAiYSfwVoS(),
-												this.slime.KbJZqLkCQHfEAV(),
+												this.slime.tgYiTRLNJKbM(),
+												this.slime.NvcrZdSPWLtIFe(),
 												((Math.random() - Math.random()) * 0.2 + 1) * 0.8,
 											))
-									: ((this.slime.nalQLFhXmt = this.slime.SAiaolPzQzx = 0),
-										this.entity.cUVcUvyQOexIZB(0)))
-							: this.entity.cUVcUvyQOexIZB(
+									: ((this.slime.mOUOoYUCqt = this.slime.ncFrHEJfboy = 0),
+										this.entity.darQhcMSqCiiIG(0)))
+							: this.entity.darQhcMSqCiiIG(
 									this.speed *
 										this.entity
-											.getEntityAttribute(Mu.wvmJRVXmepgde)
+											.getEntityAttribute(Mu.WqXjPNwiTplFZ)
 											.getAttributeValue(),
 								))
-					: this.entity.xMyXBdstBiCWpm(0);
+					: this.entity.SCalpoakkEOotZ(0);
 		}
 	},
 	cg = class e extends vf {
@@ -37679,87 +37679,87 @@ var Tle = 200,
 		entityInit() {
 			super.entityInit(), this.dataWatcher.addObject(16, 1);
 		}
-		tKUuZijmQOEh(e) {
+		IUovHlHMQBZC(e) {
 			this.dataWatcher.updateObject(16, e),
 				this.setSize(0.51 * e, 0.51 * e),
 				this.setPosition(this.pos.x, this.pos.y, this.pos.z),
 				this.getEntityAttribute(Mu.maxHealth).setBaseValue(e * e),
-				this.getEntityAttribute(Mu.wvmJRVXmepgde).setBaseValue(0.2 + 0.1 * e),
+				this.getEntityAttribute(Mu.WqXjPNwiTplFZ).setBaseValue(0.2 + 0.1 * e),
 				this.setHealth(this.getMaxHealth()),
 				(this.experienceValue = e);
 		}
-		txRbCSeYQuMa() {
+		tXUziKJklzaC() {
 			return this.dataWatcher.getWatchableObjectByte(16);
 		}
-		IzoRlAXxBvCoaEA() {
+		aqiLsgRUMSJvpZD() {
 			return I.SLIME;
 		}
-		ALtAiYSfwVoS() {
-			return `mob.slime.` + (this.txRbCSeYQuMa() > 1 ? `big` : `small`);
+		tgYiTRLNJKbM() {
+			return `mob.slime.` + (this.tXUziKJklzaC() > 1 ? `big` : `small`);
 		}
 		update() {
 			if (
 				(this.world.isServer &&
 					this.world.getDifficulty() == Lf.PEACEFUL &&
-					this.txRbCSeYQuMa() > 0 &&
+					this.tXUziKJklzaC() > 0 &&
 					(this.dead = !0),
 				(this.squishFactor += (this.squishAmount - this.squishFactor) * 0.5),
 				(this.prevSquishFactor = this.squishFactor),
 				super.update(),
 				this.onGround && !this.wasOnGround)
 			) {
-				let e = this.txRbCSeYQuMa();
+				let e = this.tXUziKJklzaC();
 				for (let t = 0; t < e * 8; ++t) {
 					let t = Math.random() * Math.PI * 2,
 						n = Math.random() * 0.5 + 0.5,
 						r = Math.sin(t) * e * 0.5 * n,
 						i = Math.cos(t) * e * 0.5 * n,
 						a = this.world,
-						o = this.IzoRlAXxBvCoaEA(),
+						o = this.aqiLsgRUMSJvpZD(),
 						s = this.pos.x + r,
 						c = this.pos.z + i;
 					a.spawnParticle(o, s, this.getEntityBoundingBox().min.y, c, 0, 0, 0);
 				}
-				this.bGCxaOEvccFEgQbJ() &&
+				this.NBNgIVJdSrtgVPok() &&
 					this.world.playSoundAtEntity(
 						this,
-						this.ALtAiYSfwVoS(),
-						this.KbJZqLkCQHfEAV(),
+						this.tgYiTRLNJKbM(),
+						this.NvcrZdSPWLtIFe(),
 						((Math.random() - Math.random()) * 0.2 + 1) / 0.8,
 					),
 					(this.squishAmount = -0.5);
 			} else !this.onGround && this.wasOnGround && (this.squishAmount = 1);
-			(this.wasOnGround = this.onGround), this.AesYqQuhafZVxjtgr();
+			(this.wasOnGround = this.onGround), this.arBVBSRDdSOlwXXaZ();
 		}
-		AesYqQuhafZVxjtgr() {
+		arBVBSRDdSOlwXXaZ() {
 			this.squishAmount *= 0.6;
 		}
-		dpJXyXRyZjzi() {
+		UOufdvHLXpHK() {
 			return B(20) + 10;
 		}
-		NSgfVJzZpnMQWE() {
+		gcAkPRTshljQPq() {
 			return new e(this.world);
 		}
-		vtpFnEQBeCqDbwKAgbh(e) {
+		GIhVbnXPTkcLbViVnWC(e) {
 			if (e == 16) {
-				let e = this.txRbCSeYQuMa();
+				let e = this.tXUziKJklzaC();
 				this.setSize(0.51 * e, 0.51 * e),
 					(this.yaw = this.yawHead),
 					(this.renderYawOffset = this.yawHead),
-					this.isInWater() && B(20) == 0 && this.qssdLuYWopM();
+					this.isInWater() && B(20) == 0 && this.KceRkBfxxDm();
 			}
-			super.vtpFnEQBeCqDbwKAgbh(e);
+			super.GIhVbnXPTkcLbViVnWC(e);
 		}
 		setDead() {
-			let e = this.txRbCSeYQuMa();
+			let e = this.tXUziKJklzaC();
 			if (this.world.isServer && e > 1 && this.getHealth() <= 0) {
 				let t = 2 + B(3);
 				for (let n = 0; n < t; ++n) {
 					let t = (((n % 2) - 0.5) * e) / 4,
 						r = ((n / 2 - 0.5) * e) / 4,
-						i = this.NSgfVJzZpnMQWE();
-					this.NTMxryuyxekATBBKgCE() && i.TMwRFChCYupyKHyXe(),
-						i.tKUuZijmQOEh(e / 2),
+						i = this.gcAkPRTshljQPq();
+					this.ePvxxFHEjdkOFpUwilY() && i.HmcmqqDZqUCWKMqqC(),
+						i.IUovHlHMQBZC(e / 2),
 						i.setLocationAndAngles(
 							this.pos.x + t,
 							this.pos.y + 0.5,
@@ -37772,15 +37772,15 @@ var Tle = 200,
 			}
 			super.setDead();
 		}
-		meaOkzffTNweqtZRTgDf(e) {}
+		mBsntCrHdHeoNVsLvMar(e) {}
 		onCollideWithPlayer(e) {
-			this.TtMlGhRNOYecjtJ() && this.MHHviCdbjvkDs(e);
+			this.ndzQObkpRPbcDSb() && this.znZdaoVvkVodC(e);
 		}
-		MHHviCdbjvkDs(e) {
-			let t = this.txRbCSeYQuMa();
-			this.poXhFxYRcwuEVtt(e) &&
+		znZdaoVvkVodC(e) {
+			let t = this.tXUziKJklzaC();
+			this.KxUlJOtjpUEytaj(e) &&
 				this.getDistanceSqToEntity(e) < 0.6 * t * 0.6 * t &&
-				e.attackEntityFrom(pm.causeMobDamage(this), this.FgKPyVjrdAyJNzwIB()) &&
+				e.attackEntityFrom(pm.causeMobDamage(this), this.gAEXubmTTJkgTdrCM()) &&
 				this.playSound(
 					`mob.attack`,
 					1,
@@ -37790,35 +37790,35 @@ var Tle = 200,
 		getEyeHeight() {
 			return 0.625 * this.height;
 		}
-		TtMlGhRNOYecjtJ() {
-			return this.txRbCSeYQuMa() > 1;
+		ndzQObkpRPbcDSb() {
+			return this.tXUziKJklzaC() > 1;
 		}
-		FgKPyVjrdAyJNzwIB() {
-			return this.txRbCSeYQuMa();
+		gAEXubmTTJkgTdrCM() {
+			return this.tXUziKJklzaC();
 		}
-		DqVGFXiaghDO() {
-			return `mob.slime.` + (this.txRbCSeYQuMa() > 1 ? `big` : `small`);
+		zLqMHAZAcpHx() {
+			return `mob.slime.` + (this.tXUziKJklzaC() > 1 ? `big` : `small`);
 		}
-		iGcySufrmhsmU() {
-			return `mob.slime.` + (this.txRbCSeYQuMa() > 1 ? `big` : `small`);
+		OpOcCdAnHWUoW() {
+			return `mob.slime.` + (this.tXUziKJklzaC() > 1 ? `big` : `small`);
 		}
-		JtllPmDXGfI() {
-			return this.txRbCSeYQuMa() == 1 ? H.slime_ball : null;
+		DBZzgSIFHEg() {
+			return this.tXUziKJklzaC() == 1 ? H.slime_ball : null;
 		}
 		getCanSpawnHere() {
 			return !1;
 		}
-		KbJZqLkCQHfEAV() {
-			return 0.4 * this.txRbCSeYQuMa();
+		NvcrZdSPWLtIFe() {
+			return 0.4 * this.tXUziKJklzaC();
 		}
 		getVerticalFaceSpeed() {
 			return 0;
 		}
-		JndcVkYcTMaBpzON() {
-			return this.txRbCSeYQuMa() > 0;
+		AIhvmWfvqbZcYVfw() {
+			return this.tXUziKJklzaC() > 0;
 		}
-		bGCxaOEvccFEgQbJ() {
-			return this.txRbCSeYQuMa() > 2;
+		NBNgIVJdSrtgVPok() {
+			return this.tXUziKJklzaC() > 2;
 		}
 		jump() {
 			(this.motion.y = 0.41999998688697815), (this.isAirborne = !0);
@@ -37827,7 +37827,7 @@ var Tle = 200,
 			let n = B(3);
 			n < 2 && Math.random() < 0.5 && ++n;
 			let r = 1 << n;
-			return this.tKUuZijmQOEh(r), super.onInitialSpawn(e, t);
+			return this.IUovHlHMQBZC(r), super.onInitialSpawn(e, t);
 		}
 	},
 	Mle = class extends pf {
@@ -37866,8 +37866,8 @@ var Tle = 200,
 						).toVec3(),
 					) >= e)
 					? this.theEntity
-							.taLUjKLnTfPBe()
-							.iTJvLLDSD(
+							.VotxxEvlAUKJY()
+							.aHIkHImie(
 								this.targetPosition.getX(),
 								this.targetPosition.getY(),
 								this.targetPosition.getZ(),
@@ -37917,7 +37917,7 @@ var Tle = 200,
 		continueExecuting() {
 			return super.continueExecuting();
 		}
-		qkduIjZwphZzV(e) {
+		qQhNfOJGCqbra(e) {
 			return 4 + e.width;
 		}
 	},
@@ -37944,10 +37944,10 @@ var Tle = 200,
 				this.targetTasks.addTask(1, new Mh(this, !1)),
 				this.targetTasks.addTask(2, new Ple(this, `player`));
 		}
-		cvEQYjDGOKmHSiQri() {
+		MeYsbFxgHpagFSXar() {
 			return this.height * 0.5;
 		}
-		xxQYxhTQHSoFxMm(e) {
+		AaOObHhfApWzwEr(e) {
 			return new Mle(this, e);
 		}
 		entityInit() {
@@ -37956,13 +37956,13 @@ var Tle = 200,
 		update() {
 			super.update(),
 				this.world.isServer &&
-					this.eRDNCfOxEkrQgjFkWccpUWY(this.isCollidedHorizontally);
+					this.kYptuPQBLOaKcWojZhUlLge(this.isCollidedHorizontally);
 		}
 		applyEntityAttributes() {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 16],
-					[Mu.wvmJRVXmepgde, 0.30000001192092896],
+					[Mu.WqXjPNwiTplFZ, 0.30000001192092896],
 				]);
 		}
 		getSoundInfo() {
@@ -37972,21 +37972,21 @@ var Tle = 200,
 			super.dropFewItems(e, t), e && (B(3) === 0 || B(1 + t));
 		}
 		isOnLadder() {
-			return this.TUTdNiPTFHlVxGzNsyfZFv();
+			return this.rdkcliKxdYdZXkmCYqSJNK();
 		}
-		aprFYxtn() {}
-		mzDgBeCRqsACozIaCJAP() {
+		GkgAbaYe() {}
+		BXTJWJsBpbGSzfuRKTdL() {
 			return fd.ARTHROPOD;
 		}
-		fYuXSsIHNuHbwihgGY(e) {
+		EqZDZyyQqsSmDQcDEi(e) {
 			return e.getPotionID() === vd.poison.id
 				? !1
-				: super.fYuXSsIHNuHbwihgGY(e);
+				: super.EqZDZyyQqsSmDQcDEi(e);
 		}
-		TUTdNiPTFHlVxGzNsyfZFv() {
+		rdkcliKxdYdZXkmCYqSJNK() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & 1) != 0;
 		}
-		eRDNCfOxEkrQgjFkWccpUWY(e) {
+		kYptuPQBLOaKcWojZhUlLge(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			e ? (t |= 1) : (t &= -2), this.dataWatcher.updateObject(16, t);
 		}
@@ -38008,7 +38008,7 @@ var Tle = 200,
 	Lle = new D(5, 3, 5),
 	ug = class e extends Oh {
 		static {
-			this.babySpeedBoostModifier = new Yl(
+			this.babySpeedBoostModifier = new Xl(
 				`B9766B59-9566-4402-BC1F-2EE2A276D836`,
 				`Baby speed boost`,
 				0.5,
@@ -38029,10 +38029,10 @@ var Tle = 200,
 				this.tasks.addTask(7, new Xp(this, 1)),
 				this.tasks.addTask(8, new Zp(this, `player`, 8)),
 				this.tasks.addTask(8, new Wp(this)),
-				this.cdhyOYVCjvgrn(),
+				this.TqgNoapcRRcHA(),
 				this.setSize(0.6, 1.95);
 		}
-		cdhyOYVCjvgrn() {
+		TqgNoapcRRcHA() {
 			this.tasks.addTask(4, new Ah(this, `villager`, 1, !0)),
 				this.tasks.addTask(4, new Ah(this, `golem`, 1, !0)),
 				this.targetTasks.addTask(1, new Mh(this, !0, `zombie_cowman`)),
@@ -38044,7 +38044,7 @@ var Tle = 200,
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.followRange, 35],
-					[Mu.wvmJRVXmepgde, 0.23],
+					[Mu.WqXjPNwiTplFZ, 0.23],
 					[Mu.attackDamage, 3],
 				]);
 		}
@@ -38054,11 +38054,11 @@ var Tle = 200,
 				this.getDataWatcher().addObject(13, 0),
 				this.getDataWatcher().addObject(14, 0);
 		}
-		fSIgAdwuJKwbokYnkX() {
-			let e = super.fSIgAdwuJKwbokYnkX() + 2;
+		BgNuHpvRVDafHQptvB() {
+			let e = super.BgNuHpvRVDafHQptvB() + 2;
 			return e > 20 && (e = 20), e;
 		}
-		kfHxARPxXnWwciUFbJc(e) {
+		lwJjimOrjhRmAwdshXv(e) {
 			this.isBreakDoorsTaskSet != e && (this.isBreakDoorsTaskSet = e);
 		}
 		isChild() {
@@ -38076,24 +38076,24 @@ var Tle = 200,
 				(this.getDataWatcher().updateObject(12, +!!t),
 				this.world != null && this.world.isServer)
 			) {
-				let n = this.getEntityAttribute(Mu.wvmJRVXmepgde);
+				let n = this.getEntityAttribute(Mu.WqXjPNwiTplFZ);
 				n.removeModifier(e.babySpeedBoostModifier.getID()),
 					t && n.applyModifier(e.babySpeedBoostModifier);
 			}
-			this.ghizvvJhNyTP(t);
+			this.gLxPMPQQPeho(t);
 		}
-		vtpFnEQBeCqDbwKAgbh(e) {
-			super.vtpFnEQBeCqDbwKAgbh(e),
-				e === 12 && this.ghizvvJhNyTP(this.isChild());
+		GIhVbnXPTkcLbViVnWC(e) {
+			super.GIhVbnXPTkcLbViVnWC(e),
+				e === 12 && this.gLxPMPQQPeho(this.isChild());
 		}
-		xXPzQlMSnI() {
+		HhbnROZefG() {
 			return this.getDataWatcher().getWatchableObjectByte(13) == 1;
 		}
-		lpShDHdDnHQ(e) {
+		ZcVayyuYVpg(e) {
 			this.getDataWatcher().updateObject(13, +!!e);
 		}
 		onLivingUpdate() {
-			this.rIPhXMfBQrAECm(),
+			this.XtleGnxPnAFNcL(),
 				this.world.isServer &&
 					this.isRiding() &&
 					this.getAttackTarget() != null &&
@@ -38116,11 +38116,11 @@ var Tle = 200,
 				this.world.isServer &&
 				(this.pendingChickenJockey &&
 					((this.pendingChickenJockey = !1), this.tryBecomeChickenJockey()),
-				this.rsYHLMIjXpJD())
+				this.QodpiqgkguAS())
 			) {
-				let e = this.inyPUIOICbMHfvbYLatsgx();
+				let e = this.kdkpNpVSlQqYPYxRyrmKjw();
 				(this.conversionTime -= e),
-					this.conversionTime <= 0 && this.bTcrKQDIXeTetjouU();
+					this.conversionTime <= 0 && this.BMddHEGWIGyhNWqqT();
 			}
 			super.update();
 		}
@@ -38139,7 +38139,7 @@ var Tle = 200,
 							);
 					if (t.length > 0) {
 						let e = t[0];
-						e.TpxeZtovxCNbjXgj(!0), this.mountEntity(e);
+						e.AmtUSbwQETIxrlFP(!0), this.mountEntity(e);
 					}
 				} else if (Math.random() < 0.05) {
 					let e = new Nm(this.world);
@@ -38151,7 +38151,7 @@ var Tle = 200,
 						0,
 					),
 						e.onInitialSpawn(null, null),
-						e.TpxeZtovxCNbjXgj(!0),
+						e.AmtUSbwQETIxrlFP(!0),
 						this.world.spawnEntityInWorld(e) && this.mountEntity(e);
 				}
 			}
@@ -38162,7 +38162,7 @@ var Tle = 200,
 				(o.setLocationAndAngles(n, r, i, a, 0),
 				(o.yawHead = a),
 				o.onInitialSpawn(null, null),
-				o.TpxeZtovxCNbjXgj(!0),
+				o.AmtUSbwQETIxrlFP(!0),
 				!t.spawnEntityInWorld(o))
 			)
 				return null;
@@ -38199,7 +38199,7 @@ var Tle = 200,
 				drop: H.rotten_flesh,
 			};
 		}
-		uWBdxcrqisXgV() {
+		IzgSXciMtUUil() {
 			switch (B(3)) {
 				case 0:
 					this.dropItem2(H.iron_ingot, 1);
@@ -38214,15 +38214,15 @@ var Tle = 200,
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
 				this.isChild() && (e.IsBaby = j.byte(1)),
-				this.xXPzQlMSnI() && (e.IsVillager = j.byte(1));
+				this.HhbnROZefG() && (e.IsVillager = j.byte(1));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e),
 				e.IsBaby && this.setChild(!0),
-				e.IsVillager && this.lpShDHdDnHQ(!0);
+				e.IsVillager && this.ZcVayyuYVpg(!0);
 		}
-		DiRHMdVoeMnt(e) {
-			super.DiRHMdVoeMnt(e);
+		hBaSvsIZRMaQ(e) {
+			super.hBaSvsIZRMaQ(e);
 		}
 		getEyeHeight() {
 			let e = 1.74;
@@ -38238,31 +38238,31 @@ var Tle = 200,
 			);
 		}
 		handleStatusUpdate(e) {
-			e == 16 ? this.arOSSFaB() : super.handleStatusUpdate(e);
+			e == 16 ? this.OTvePONW() : super.handleStatusUpdate(e);
 		}
-		fMkJpDxthm() {
-			return !this.rsYHLMIjXpJD();
+		ibzSrVpCvz() {
+			return !this.QodpiqgkguAS();
 		}
-		rsYHLMIjXpJD() {
+		QodpiqgkguAS() {
 			return this.getDataWatcher().getWatchableObjectByte(14) == 1;
 		}
-		bTcrKQDIXeTetjouU() {}
-		inyPUIOICbMHfvbYLatsgx() {
+		BMddHEGWIGyhNWqqT() {}
+		kdkpNpVSlQqYPYxRyrmKjw() {
 			return 1;
 		}
-		ghizvvJhNyTP(e) {
-			this.KDFXOEELgDLa(e ? 0.5 : 1);
+		gLxPMPQQPeho(e) {
+			this.UWxcNhhIALFe(e ? 0.5 : 1);
 		}
 		setSize(e, t) {
 			let n = this.zombieWidth > 0 && this.zombieHeight > 0;
 			(this.zombieWidth = e),
 				(this.zombieHeight = t),
-				n || this.KDFXOEELgDLa(1);
+				n || this.UWxcNhhIALFe(1);
 		}
-		KDFXOEELgDLa(e) {
+		UWxcNhhIALFe(e) {
 			super.setSize(this.zombieWidth * e, this.zombieHeight * e);
 		}
-		ilpYCQTRdV() {
+		VLtErGInRS() {
 			return this.isChild() ? 0 : -0.35;
 		}
 		onDeath(e) {
@@ -38321,17 +38321,17 @@ var fg = [
 		onInitialSpawn(e, t) {
 			super.onInitialSpawn(e, t),
 				this.setCurrentItemOrArmor(0, new V(H.golden_sword)),
-				this.addPotionEffect(new Zl(vd.regeneration.id, 1e6, 2));
+				this.addPotionEffect(new Ql(vd.regeneration.id, 1e6, 2));
 		}
-		zPOrsqjJf() {
+		PKljBJyCf() {
 			return this.getDataWatcher().getWatchableObjectByte(16) == 1;
 		}
-		xAzoVqrKUh(e) {
+		hyBeEaDfjk(e) {
 			this.getDataWatcher().updateObject(16, +!!e);
 		}
-		qHBdlqLcyFC() {
+		NrjqGgrwDeP() {
 			(this.barterTimer = zle),
-				this.xAzoVqrKUh(!0),
+				this.hyBeEaDfjk(!0),
 				this.playSound(
 					`random.orb`,
 					0.6,
@@ -38342,7 +38342,7 @@ var fg = [
 			let t = e.inventory.getCurrentItem();
 			return t != null && t.getItem() == H.gold_ingot
 				? (this.world.isServer &&
-						!this.zPOrsqjJf() &&
+						!this.PKljBJyCf() &&
 						(e.abilities.creative ||
 							(--t.stackSize <= 0 &&
 								e.inventory.setInventorySlotContents(
@@ -38350,15 +38350,15 @@ var fg = [
 									null,
 								),
 							e.world.updatePlayerInventory(e.id)),
-						this.qHBdlqLcyFC()),
+						this.NrjqGgrwDeP()),
 					!0)
 				: super.interact(e);
 		}
 		attackEntityAsMob(e) {
-			return this.zPOrsqjJf() ? !1 : super.attackEntityAsMob(e);
+			return this.PKljBJyCf() ? !1 : super.attackEntityAsMob(e);
 		}
-		wpxLSZSyjDUJUmxMa() {
-			return this.zPOrsqjJf() || super.wpxLSZSyjDUJUmxMa();
+		qXDtOTkahdQkjUVMM() {
+			return this.PKljBJyCf() || super.qXDtOTkahdQkjUVMM();
 		}
 		update() {
 			super.update(),
@@ -38366,23 +38366,23 @@ var fg = [
 					(this.barterTimer > 0
 						? --this.barterTimer <= 0 &&
 							((this.barterTimer = 0),
-							this.xAzoVqrKUh(!1),
-							this.orErvhAAMpPCZsXa())
-						: this.ticksExisted % Ble == 0 && this.iRFaPMSQFAIMtXZz());
+							this.hyBeEaDfjk(!1),
+							this.CecSqHAFgnqfQHFl())
+						: this.ticksExisted % Ble == 0 && this.hWLoZMHCFYLcWmLt());
 		}
-		iRFaPMSQFAIMtXZz() {
+		hWLoZMHCFYLcWmLt() {
 			let e = this.getEntityBoundingBox().clone().expandByScalar(Vle);
 			for (let t of this.world.getEntitiesWithinAABB(null, e)) {
 				if (!(t instanceof kd) || !t.isEntityAlive()) continue;
 				let e = t.getEntityItem();
 				if (!(e == null || e.getItem() != H.gold_ingot)) {
-					--e.stackSize <= 0 ? t.setDead() : t.NSAnGmMdSsWZxkMERv(e),
-						this.qHBdlqLcyFC();
+					--e.stackSize <= 0 ? t.setDead() : t.XOOmnLhplOMFaJbCTy(e),
+						this.NrjqGgrwDeP();
 					return;
 				}
 			}
 		}
-		orErvhAAMpPCZsXa() {
+		CecSqHAFgnqfQHFl() {
 			let e = 0;
 			for (let t of fg) e += t.weight;
 			let t = B(e),
@@ -38400,7 +38400,7 @@ var fg = [
 					((Math.random() - Math.random()) * 0.7 + 1) * 2,
 				);
 		}
-		uWBdxcrqisXgV() {
+		IzgSXciMtUUil() {
 			switch (B(3)) {
 				case 0:
 					this.dropItem2(H.gold_ingot, 1);
@@ -38421,7 +38421,7 @@ var Wle = class e extends tm {
 				(this.type = `fluffhop`),
 				(this.spawnableBlock = U.aether_grass_block),
 				this.setSize(0.5, 0.5),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.6 },
 					mate: { priority: 2, speed: 1 },
 					tempt: {
@@ -38440,14 +38440,14 @@ var Wle = class e extends tm {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 5],
-					[Mu.wvmJRVXmepgde, 0.3],
+					[Mu.WqXjPNwiTplFZ, 0.3],
 				]);
 		}
 		onLivingUpdate() {
 			this.world.isServer &&
 				this.onGround &&
 				!this.getNavigator().noPath() &&
-				this.MYFFzCFhdDELS().bblzBRropp(),
+				this.mooFUGNcUyNgS().ABHVTpeoNp(),
 				super.onLivingUpdate(),
 				pg(this, 0.8);
 		}
@@ -38461,7 +38461,7 @@ var Wle = class e extends tm {
 				drop: H.string,
 			};
 		}
-		mxOdlHYIzYmoH() {
+		gCKNrTiKeBzfi() {
 			return 1.6 + (Math.random() - Math.random()) * 0.2;
 		}
 		dropFewItems(e, t) {
@@ -38483,16 +38483,16 @@ var Wle = class e extends tm {
 				t &&
 					((this.thrower = t),
 					this.setPosition(t.pos.x, t.pos.y + t.height * 0.5, t.pos.z),
-					this.NXqIxhItuAoFAhvMpga(n, r, i, 1.1, 2));
+					this.btumwpxJdmLogIXNOJf(n, r, i, 1.1, 2));
 		}
-		aAbkTycSisltdZKBfI() {
+		jTkpHqomAblQeUdhvz() {
 			return 0.005;
 		}
 		onImpact(e) {
 			if (!mm.fireFromRayTrace(this, this.world, e)) return;
 			let t = e.entity;
 			if (t != null && t !== this.thrower && this.world.isServer) {
-				t.attackEntityFrom(pm.causeThrownDamage(this, this.eyXflqLThJ()), 1);
+				t.attackEntityFrom(pm.causeThrownDamage(this, this.clSSfbtucT()), 1);
 				let e = Math.hypot(this.motion.x, this.motion.z) || 1;
 				t.addVelocity((this.motion.x / e) * mg, Gle, (this.motion.z / e) * mg);
 			}
@@ -38539,10 +38539,10 @@ var Wle = class e extends tm {
 				drop: H.snowball,
 			};
 		}
-		KbJZqLkCQHfEAV() {
+		NvcrZdSPWLtIFe() {
 			return 1.5;
 		}
-		mxOdlHYIzYmoH() {
+		gCKNrTiKeBzfi() {
 			return 1.5 + (Math.random() - Math.random()) * 0.2;
 		}
 		dropFewItems(e, t) {
@@ -38552,7 +38552,7 @@ var Wle = class e extends tm {
 		getCanSpawnHere() {
 			return B(4) === 0 && super.getCanSpawnHere();
 		}
-		MHgEkfepHTNpfwSVSWdv() {
+		KmKbKGhAsehrfUoTwXdE() {
 			return 1;
 		}
 	},
@@ -38564,7 +38564,7 @@ var Wle = class e extends tm {
 				(this.creatureClass = `mob`),
 				this.targetTasks.addTask(1, new Eh(this));
 		}
-		NSgfVJzZpnMQWE() {
+		gcAkPRTshljQPq() {
 			return new e(this.world);
 		}
 		getCanSpawnHere() {
@@ -38580,15 +38580,15 @@ var Wle = class e extends tm {
 		}
 		onInitialSpawn(e, t) {
 			let n = super.onInitialSpawn(e, t);
-			return this.tKUuZijmQOEh(B(2) === 0 ? 1 : 2), n;
+			return this.IUovHlHMQBZC(B(2) === 0 ? 1 : 2), n;
 		}
 		writeEntityToNBT(e) {
-			super.writeEntityToNBT(e), (e.Size = j.int(this.txRbCSeYQuMa()));
+			super.writeEntityToNBT(e), (e.Size = j.int(this.tXUziKJklzaC()));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e);
 			let t = e.Size;
-			typeof t == `number` && t >= 1 && t <= 4 && this.tKUuZijmQOEh(t);
+			typeof t == `number` && t >= 1 && t <= 4 && this.IUovHlHMQBZC(t);
 		}
 	},
 	gg = 2400,
@@ -38601,7 +38601,7 @@ var Wle = class e extends tm {
 				(this.spawnableBlock = U.aether_grass_block),
 				(this.regrowTimer = 0),
 				this.setSize(0.9, 1.3),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.25 },
 					mate: { priority: 2, speed: 1 },
 					tempt: { priority: 3, speed: 1.1, item: H.skyberry },
@@ -38618,36 +38618,36 @@ var Wle = class e extends tm {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 8],
-					[Mu.wvmJRVXmepgde, 0.23],
+					[Mu.WqXjPNwiTplFZ, 0.23],
 				]);
 		}
-		JrGKAKVaRQ() {
+		NwsAFmsjzi() {
 			return this.dataWatcher.getWatchableObjectByte(16) !== 0;
 		}
-		XtnDXTbrvO(e) {
+		RVbOedRiGY(e) {
 			this.dataWatcher.updateObject(16, +!!e);
 		}
 		onLivingUpdate() {
 			super.onLivingUpdate(),
-				this.JrGKAKVaRQ() || pg(this, 0.5),
+				this.NwsAFmsjzi() || pg(this, 0.5),
 				this.world.isServer && this.tickFleece();
 		}
 		tickFleece() {
-			this.JrGKAKVaRQ() && --this.regrowTimer <= 0 && this.XtnDXTbrvO(!1);
+			this.NwsAFmsjzi() && --this.regrowTimer <= 0 && this.RVbOedRiGY(!1);
 		}
 		fall(e, t) {
-			this.JrGKAKVaRQ() && super.fall(e, t);
+			this.NwsAFmsjzi() && super.fall(e, t);
 		}
 		interact(e) {
 			let t = e.inventory.getCurrentItem();
 			if (
 				t != null &&
 				t.getItem() === H.shears &&
-				!this.JrGKAKVaRQ() &&
+				!this.NwsAFmsjzi() &&
 				!this.isChild()
 			) {
 				if (this.world.isServer) {
-					this.XtnDXTbrvO(!0), (this.regrowTimer = gg + B(Jle));
+					this.RVbOedRiGY(!0), (this.regrowTimer = gg + B(Jle));
 					let e = 2 + B(3);
 					for (let t = 0; t < e; t++) {
 						let e = this.entityDropItem(
@@ -38664,7 +38664,7 @@ var Wle = class e extends tm {
 			return super.interact(e);
 		}
 		dropFewItems(e, t) {
-			this.JrGKAKVaRQ() ||
+			this.NwsAFmsjzi() ||
 				this.entityDropItem(new V(H.getItemByBlock(U.white_wool), 1 + B(2)), 0);
 			let n = 1 + B(2) + B(1 + t);
 			this.entityDropItem(
@@ -38674,12 +38674,12 @@ var Wle = class e extends tm {
 		}
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
-				(e.Sheared = j.byte(+!!this.JrGKAKVaRQ())),
+				(e.Sheared = j.byte(+!!this.NwsAFmsjzi())),
 				(e.RegrowTimer = j.int(this.regrowTimer));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e),
-				this.XtnDXTbrvO(!!e.Sheared),
+				this.RVbOedRiGY(!!e.Sheared),
 				(this.regrowTimer = e.RegrowTimer ?? gg);
 		}
 		getSoundInfo() {
@@ -38704,7 +38704,7 @@ var Wle = class e extends tm {
 				(this.type = `skystrider`),
 				(this.spawnableBlock = U.aether_grass_block),
 				this.setSize(0.9, 2.2),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.6 },
 					mate: { priority: 2, speed: 1 },
 					tempt: { priority: 3, speed: 1.2, item: H.skyberry },
@@ -38718,7 +38718,7 @@ var Wle = class e extends tm {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 20],
-					[Mu.wvmJRVXmepgde, 0.3],
+					[Mu.WqXjPNwiTplFZ, 0.3],
 				]);
 		}
 		getEyeHeight() {
@@ -38737,7 +38737,7 @@ var Wle = class e extends tm {
 				drop: H.feather,
 			};
 		}
-		mxOdlHYIzYmoH() {
+		gCKNrTiKeBzfi() {
 			return (Math.random() - Math.random()) * 0.1 + 0.6;
 		}
 		dropFewItems(e, t) {
@@ -38764,7 +38764,7 @@ var Wle = class e extends tm {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 14],
-					[Mu.wvmJRVXmepgde, 0],
+					[Mu.WqXjPNwiTplFZ, 0],
 					[Mu.followRange, 10],
 					[Mu.knockbackResistance, 1],
 				]);
@@ -38785,21 +38785,21 @@ var Wle = class e extends tm {
 			e == null ||
 				e.dead ||
 				this.getDistanceSqToEntity(e) > 100 ||
-				(this.poXhFxYRcwuEVtt(e) &&
+				(this.KxUlJOtjpUEytaj(e) &&
 					(this.shootThorn(e), (this.shootCooldown = 40)));
 		}
 		shootThorn(e) {
 			let t = new _m(this.world, this, e, 1.4, 4);
 			return (
-				t.mcbqsXdld(1.5),
+				t.rrfslmfsX(1.5),
 				(t.canBePickedUp = 0),
-				t.potionEffects.push(new Zl(vd.poison.getId(), 640, 0)),
+				t.potionEffects.push(new Ql(vd.poison.getId(), 640, 0)),
 				this.playSound(`random.bow`, 0.8, 1.6),
 				this.world.spawnEntityInWorld(t),
 				t
 			);
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !1;
 		}
 		getCanSpawnHere() {
@@ -39136,7 +39136,7 @@ var jg = class extends Dh {
 		getEyeHeight() {
 			return this.height * 0.5;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		onDeath(e) {
@@ -39155,10 +39155,10 @@ var jg = class extends Dh {
 				death: `mob.enderdragon.end`,
 			};
 		}
-		KbJZqLkCQHfEAV() {
+		NvcrZdSPWLtIFe() {
 			return 4;
 		}
-		mxOdlHYIzYmoH() {
+		gCKNrTiKeBzfi() {
 			return 0.5 + Math.random() * 0.1;
 		}
 	},
@@ -39185,7 +39185,7 @@ var jg = class extends Dh {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 160],
-					[Mu.wvmJRVXmepgde, 0],
+					[Mu.WqXjPNwiTplFZ, 0],
 					[Mu.knockbackResistance, 1],
 					[Mu.followRange, 48],
 				]);
@@ -39273,10 +39273,10 @@ var jg = class extends Dh {
 				: (this.world.isServer && this.playSound(`random.anvil_land`, 0.6, 1.8),
 					!1);
 		}
-		dAcvPOnxrdc() {
+		GBHfckAKAwA() {
 			return !1;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		fall(e, t) {}
@@ -39322,7 +39322,7 @@ var jg = class extends Dh {
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 200],
 					[Mu.attackDamage, 7],
-					[Mu.wvmJRVXmepgde, 0.3],
+					[Mu.WqXjPNwiTplFZ, 0.3],
 					[Mu.followRange, 32],
 					[Mu.knockbackResistance, 0.6],
 				]);
@@ -39335,7 +39335,7 @@ var jg = class extends Dh {
 				if (
 					(this.gustCooldown > 0
 						? this.gustCooldown--
-						: this.poXhFxYRcwuEVtt(e) &&
+						: this.KxUlJOtjpUEytaj(e) &&
 							this.getDistanceSqToEntity(e) < 576 &&
 							(Ag(this, e, 3, 30), (this.gustCooldown = 70 + B(20))),
 					this.leapCooldown > 0)
@@ -39357,7 +39357,7 @@ var jg = class extends Dh {
 				}
 			}
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		fall(e, t) {}
@@ -39467,7 +39467,7 @@ var jg = class extends Dh {
 		getEyeHeight() {
 			return this.height * 0.5;
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		onDeath(e) {
@@ -39485,7 +39485,7 @@ var jg = class extends Dh {
 				death: `mob.blaze.death`,
 			};
 		}
-		KbJZqLkCQHfEAV() {
+		NvcrZdSPWLtIFe() {
 			return 2;
 		}
 		writeEntityToNBT(e) {
@@ -39530,7 +39530,7 @@ function pue(e, t) {
 		e.spawnEntityInWorld(i) ? i : null
 	);
 }
-$le((e, t, n) => fue(e, t, n) != null), $ie((e, t) => pue(e, t) != null);
+$le((e, t, n) => fue(e, t, n) != null), Qie((e, t) => pue(e, t) != null);
 var mue = class e extends tm {
 		constructor(e) {
 			super(e),
@@ -39538,7 +39538,7 @@ var mue = class e extends tm {
 				(this.type = `winged_pig`),
 				(this.spawnableBlock = U.aether_grass_block),
 				this.setSize(0.9, 0.9),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.25 },
 					mate: { priority: 3, speed: 1 },
 					tempt: { priority: 4, speed: 1.2, item: H.skyberry },
@@ -39552,7 +39552,7 @@ var mue = class e extends tm {
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 10],
-					[Mu.wvmJRVXmepgde, 0.25],
+					[Mu.WqXjPNwiTplFZ, 0.25],
 				]);
 		}
 		onLivingUpdate() {
@@ -39595,7 +39595,7 @@ var mue = class e extends tm {
 				this.setMutexBits(3);
 		}
 		shouldExecute() {
-			let e = this.theWolf.RtXoNOzU();
+			let e = this.theWolf.vITcenup();
 			return e == null ||
 				e.isSpectator?.() ||
 				this.theWolf.isSitting() ||
@@ -39640,9 +39640,9 @@ var mue = class e extends tm {
 						.getNavigator()
 						.tryMoveToEntityLiving(e, this.moveSpeed) ||
 						(this.theWolf.getDistanceSqToEntity(e) >= 144 &&
-							this.kmCpfyxirlqQHiM(e))));
+							this.BlRCsnHrJbCGBST(e))));
 		}
-		kmCpfyxirlqQHiM(e) {
+		BlRCsnHrJbCGBST(e) {
 			let t = Math.floor(e.pos.x) - 2 + B(5),
 				n = Math.floor(e.pos.y),
 				r = Math.floor(e.pos.z) - 2 + B(5);
@@ -39665,18 +39665,18 @@ var mue = class e extends tm {
 		}
 		shouldExecute() {
 			if (!this.theWolf.isTamed()) return !1;
-			let e = this.theWolf.RtXoNOzU();
+			let e = this.theWolf.vITcenup();
 			return e == null
 				? !1
-				: ((this.theTarget = e.PynwLOkVWZq()),
-					e.HMVggplBIJgXSfe() !== this.timestamp &&
-						this.ikyyflLVKBmSpvmy(this.theTarget, !1) &&
-						this.theWolf.qfYoZbGbgMAhmARSqD(this.theTarget, e));
+				: ((this.theTarget = e.RdNtwpOfaWl()),
+					e.AtGuAxAyMNrTrLV() !== this.timestamp &&
+						this.UHfIkhrRkFBlYSqu(this.theTarget, !1) &&
+						this.theWolf.hHUBefgSoxBQBLabbD(this.theTarget, e));
 		}
 		startExecuting() {
 			this.taskOwner.setAttackTarget(this.theTarget);
-			let e = this.theWolf.RtXoNOzU();
-			e != null && (this.timestamp = e.HMVggplBIJgXSfe()),
+			let e = this.theWolf.vITcenup();
+			e != null && (this.timestamp = e.AtGuAxAyMNrTrLV()),
 				super.startExecuting();
 		}
 	},
@@ -39689,18 +39689,18 @@ var mue = class e extends tm {
 		}
 		shouldExecute() {
 			if (!this.theWolf.isTamed()) return !1;
-			let e = this.theWolf.RtXoNOzU();
+			let e = this.theWolf.vITcenup();
 			return e == null
 				? !1
-				: ((this.theTarget = e.iaQBszvxxjgTpeh()),
-					e.UpZJHBUdmRtfQObsebu() !== this.timestamp &&
-						this.ikyyflLVKBmSpvmy(this.theTarget, !1) &&
-						this.theWolf.qfYoZbGbgMAhmARSqD(this.theTarget, e));
+				: ((this.theTarget = e.HYBtXgcOWHFpUQB()),
+					e.XkBxtmnZWeoZhTLwQhw() !== this.timestamp &&
+						this.UHfIkhrRkFBlYSqu(this.theTarget, !1) &&
+						this.theWolf.hHUBefgSoxBQBLabbD(this.theTarget, e));
 		}
 		startExecuting() {
 			this.taskOwner.setAttackTarget(this.theTarget);
-			let e = this.theWolf.RtXoNOzU();
-			e != null && (this.timestamp = e.UpZJHBUdmRtfQObsebu()),
+			let e = this.theWolf.vITcenup();
+			e != null && (this.timestamp = e.XkBxtmnZWeoZhTLwQhw()),
 				super.startExecuting();
 		}
 	},
@@ -39722,12 +39722,12 @@ var mue = class e extends tm {
 		}
 		startExecuting() {
 			this.theEntity.getNavigator().clearPathEntity(),
-				this.theEntity.MwHgyBSnEY(!0);
+				this.theEntity.NQXzPBVdUl(!0);
 		}
 		resetTask() {
-			this.theEntity.MwHgyBSnEY(!1);
+			this.theEntity.NQXzPBVdUl(!1);
 		}
-		MwHgyBSnEY(e) {
+		NQXzPBVdUl(e) {
 			this.isSittingFlag = e;
 		}
 	},
@@ -39753,40 +39753,40 @@ var mue = class e extends tm {
 		isTamed() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & Vg) !== 0;
 		}
-		ZsSqhvGl(e) {
+		pAyFEaJw(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			this.dataWatcher.updateObject(16, e ? t | Vg : t & -5);
 		}
 		isSitting() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & Bg) !== 0;
 		}
-		MwHgyBSnEY(e) {
+		NQXzPBVdUl(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			this.dataWatcher.updateObject(16, e ? t | Bg : t & -2);
 		}
-		RcIsStdoek() {
-			return this.dataWatcher.FybCrOukMMzFLhurtaPVxkqJ(17);
+		tClNCWSQYn() {
+			return this.dataWatcher.FkGxWtYPMUjeqWTEKWOyLqPV(17);
 		}
-		VHdaHgsJME(e) {
+		wDDLrYjVeS(e) {
 			this.dataWatcher.updateObject(17, e);
 		}
 		isOwner(e) {
-			let t = this.RcIsStdoek();
+			let t = this.tClNCWSQYn();
 			return !!t && t === e.profile?.uuid;
 		}
-		RtXoNOzU() {
-			let e = this.RcIsStdoek();
+		vITcenup() {
+			let e = this.tClNCWSQYn();
 			if (!e) return null;
 			for (let t of this.world.playersIterator())
 				if (t.profile?.uuid === e) return t;
 			return null;
 		}
-		qfYoZbGbgMAhmARSqD(t, n) {
+		hHUBefgSoxBQBLabbD(t, n) {
 			return !(
 				t == null ||
 				t === n ||
 				t.type === `creeper` ||
-				(t instanceof e && t.isTamed() && t.RtXoNOzU() === n)
+				(t instanceof e && t.isTamed() && t.vITcenup() === n)
 			);
 		}
 		attackEntityAsMob(e) {
@@ -39794,13 +39794,13 @@ var mue = class e extends tm {
 					this.getEntityAttribute(Mu.attackDamage).getAttributeValue(),
 				),
 				n = e.attackEntityFrom(pm.causeMobDamage(this), t);
-			return n && this.vionaVlqxodHwAoib(this, e), n;
+			return n && this.DEkTEVVwZOElqtvfK(this, e), n;
 		}
 		attackEntityFrom(e, t) {
 			if (this.isEntityInvulnerable(e)) return !1;
 			let n = e.getEntity();
 			return (
-				this.aiSit.MwHgyBSnEY(!1),
+				this.aiSit.NQXzPBVdUl(!1),
 				n != null &&
 					!(n instanceof dm) &&
 					!(n instanceof _m) &&
@@ -39810,10 +39810,10 @@ var mue = class e extends tm {
 		}
 		handleStatusUpdate(e) {
 			e === 6 || e === 7
-				? this.AOUROorHlGUuQZ(e === 7)
+				? this.iezqMONaOfUAIp(e === 7)
 				: super.handleStatusUpdate(e);
 		}
-		AOUROorHlGUuQZ(e) {
+		iezqMONaOfUAIp(e) {
 			let t = e ? I.HEART : I.SMOKE_NORMAL;
 			for (let e = 0; e < 7; e++) {
 				let e = Ae() * 0.02,
@@ -39832,15 +39832,15 @@ var mue = class e extends tm {
 		}
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
-				(e.OwnerUUID = j.string(this.RcIsStdoek() ?? ``)),
+				(e.OwnerUUID = j.string(this.tClNCWSQYn() ?? ``)),
 				(e.Sitting = j.int(+!!this.isSitting()));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e);
 			let t = e.OwnerUUID;
-			t && (this.VHdaHgsJME(t), this.ZsSqhvGl(!0));
+			t && (this.wDDLrYjVeS(t), this.pAyFEaJw(!0));
 			let n = e.Sitting === 1;
-			this.aiSit.MwHgyBSnEY(n), this.MwHgyBSnEY(n);
+			this.aiSit.NQXzPBVdUl(n), this.NQXzPBVdUl(n);
 		}
 	},
 	hue = 14,
@@ -39883,13 +39883,13 @@ var mue = class e extends tm {
 				this.targetTasks.addTask(2, new Lg(this)),
 				this.targetTasks.addTask(3, new Mh(this, !0)),
 				this.targetTasks.addTask(4, new zg(this, `rabbit`, !1)),
-				this.world.isServer && this.eprTMZmmBm(B(Gg.length));
+				this.world.isServer && this.iCJSpktZOf(B(Gg.length));
 		}
 		applyEntityAttributes() {
 			super.applyEntityAttributes(),
 				this.getAttributeMap().registerAttribute(Mu.attackDamage),
 				this.applyBaseAttributes([
-					[Mu.wvmJRVXmepgde, 0.3],
+					[Mu.WqXjPNwiTplFZ, 0.3],
 					[Mu.maxHealth, 10],
 					[Mu.attackDamage, 3],
 				]);
@@ -39899,26 +39899,26 @@ var mue = class e extends tm {
 				this.dataWatcher.addObject(Ug, 0),
 				this.dataWatcher.addObject(Wg, hue);
 		}
-		eWEXoDYHTh() {
-			let e = this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(Ug);
+		VMTbtrrrDs() {
+			let e = this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(Ug);
 			return e >= 0 && e < Gg.length ? e : 0;
 		}
-		eprTMZmmBm(e) {
+		iCJSpktZOf(e) {
 			this.dataWatcher.updateObject(Ug, e);
 		}
-		AfivxsLfUyGHQG() {
+		BwblgMnVYeaQSU() {
 			return this.dataWatcher.getWatchableObjectByte(Wg) & 15;
 		}
-		NeOSqeKaaXFmDg(e) {
+		cziILQvoBStAie(e) {
 			this.dataWatcher.updateObject(Wg, e & 15);
 		}
-		SrtdiKQss(e) {
+		VDpnfDaBS(e) {
 			return e == null
 				? !1
 				: (Kg.length === 0 && Kg.push(H.cod, H.salmon), Kg.includes(e));
 		}
 		isBreedingItem(e) {
-			return e != null && this.SrtdiKQss(e.getItem());
+			return e != null && this.VDpnfDaBS(e.getItem());
 		}
 		interact(e) {
 			let t = e.inventory.getCurrentItem();
@@ -39926,19 +39926,19 @@ var mue = class e extends tm {
 				this.isOwner(e) &&
 					!this.world.isClient &&
 					!this.isBreedingItem(t) &&
-					(this.aiSit.MwHgyBSnEY(!this.isSitting()),
+					(this.aiSit.NQXzPBVdUl(!this.isSitting()),
 					this.setAttackTarget(null),
 					this.getNavigator().clearPathEntity());
-			else if (t != null && this.SrtdiKQss(t.getItem()))
+			else if (t != null && this.VDpnfDaBS(t.getItem()))
 				return (
-					this.fcuoGjWsxwttjJMgSOXy(e, t),
+					this.TafPeGdIWEYlhWRaeOlZ(e, t),
 					this.world.isClient ||
 						(B(3) === 0
-							? (this.ZsSqhvGl(!0),
+							? (this.pAyFEaJw(!0),
 								this.getNavigator().clearPathEntity(),
 								this.setAttackTarget(null),
-								this.aiSit.MwHgyBSnEY(!0),
-								this.VHdaHgsJME(e.profile?.uuid ?? ``),
+								this.aiSit.NQXzPBVdUl(!0),
+								this.wDDLrYjVeS(e.profile?.uuid ?? ``),
 								this.world.setEntityState(this, 7))
 							: this.world.setEntityState(this, 6)),
 					!0
@@ -39947,18 +39947,18 @@ var mue = class e extends tm {
 		}
 		createChild(t) {
 			let n = new e(this.world);
-			n.eprTMZmmBm(this.eWEXoDYHTh());
-			let r = this.RcIsStdoek();
-			return r && (n.VHdaHgsJME(r), n.ZsSqhvGl(!0)), n;
+			n.iCJSpktZOf(this.VMTbtrrrDs());
+			let r = this.tClNCWSQYn();
+			return r && (n.wDDLrYjVeS(r), n.pAyFEaJw(!0)), n;
 		}
-		YTTQTFGoOLi(t) {
+		ovqoflTpRbq(t) {
 			if (t === this || !this.isTamed() || !(t instanceof e)) return !1;
 			let n = t;
 			return !n.isTamed() || n.isSitting()
 				? !1
-				: this.DTlTMMRH() && n.DTlTMMRH();
+				: this.oJEuZFVn() && n.oJEuZFVn();
 		}
-		UekZxLVbBBiXZD() {
+		QgFTLmaQuMJAod() {
 			return this.isTamed() && B(4) === 0 ? `mob.cat.purr` : `mob.cat.meow`;
 		}
 		getSoundInfo() {
@@ -39969,13 +39969,13 @@ var mue = class e extends tm {
 		}
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
-				(e.CatType = j.int(this.eWEXoDYHTh())),
-				(e.CollarColor = j.int(this.AfivxsLfUyGHQG()));
+				(e.CatType = j.int(this.VMTbtrrrDs())),
+				(e.CollarColor = j.int(this.BwblgMnVYeaQSU()));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e),
-				e.CatType != null && this.eprTMZmmBm(e.CatType),
-				e.CollarColor != null && this.NeOSqeKaaXFmDg(e.CollarColor);
+				e.CatType != null && this.iCJSpktZOf(e.CatType),
+				e.CollarColor != null && this.cziILQvoBStAie(e.CollarColor);
 		}
 	},
 	Jg = class e extends O {
@@ -39990,9 +39990,9 @@ var mue = class e extends tm {
 		}
 		static {
 			this.fields = k.util.newFieldList(() => [
-				{ no: 1, name: `buy1`, kind: `message`, T: nu },
-				{ no: 2, name: `buy2`, kind: `message`, T: nu, opt: !0 },
-				{ no: 3, name: `sell`, kind: `message`, T: nu },
+				{ no: 1, name: `buy1`, kind: `message`, T: ru },
+				{ no: 2, name: `buy2`, kind: `message`, T: ru, opt: !0 },
+				{ no: 3, name: `sell`, kind: `message`, T: ru },
 				{ no: 4, name: `uses`, kind: `scalar`, T: 5 },
 				{ no: 5, name: `maxUses`, kind: `scalar`, T: 5 },
 			]);
@@ -40396,7 +40396,7 @@ var a_ = [
 				this.closestLivingEntity == null)
 			)
 				return !1;
-			let e = Kp.MHCuPkujNpwmEDYronfSsyGTknkEr(
+			let e = Kp.dDoXSNvcfyyPjJNeQMXXrqTCLsYjT(
 				this.theEntity,
 				16,
 				7,
@@ -40430,8 +40430,8 @@ var a_ = [
 		updateTask() {
 			this.closestLivingEntity != null &&
 				(this.theEntity.pos.distanceToSquared(this.closestLivingEntity.pos) < 49
-					? this.theEntity.getNavigator().JwaQrcdB(this.nearSpeed)
-					: this.theEntity.getNavigator().JwaQrcdB(this.farSpeed));
+					? this.theEntity.getNavigator().PFcgoNXd(this.nearSpeed)
+					: this.theEntity.getNavigator().PFcgoNXd(this.farSpeed));
 		}
 	},
 	yue = class extends Zp {
@@ -40439,7 +40439,7 @@ var a_ = [
 			super(e, `player`, 8), (this.theMerchant = e);
 		}
 		shouldExecute() {
-			return this.theMerchant.zPOrsqjJf()
+			return this.theMerchant.PKljBJyCf()
 				? ((this.closestEntity = this.theMerchant.getCustomer()), !0)
 				: !1;
 		}
@@ -40476,9 +40476,9 @@ var a_ = [
 				this.setMutexBits(3);
 		}
 		shouldExecute() {
-			if (this.villager.VNMfOIOjMqqsN() !== 0 || !this.villager.isWilling())
+			if (this.villager.wbMkbLCMqWmOc() !== 0 || !this.villager.isWilling())
 				return !1;
-			let e = this.aKJpwHMGJsQNK();
+			let e = this.osWhGqftJIXYP();
 			return e == null ? !1 : ((this.mate = e), !0);
 		}
 		continueExecuting() {
@@ -40507,9 +40507,9 @@ var a_ = [
 				++this.spawnBabyDelay,
 				this.spawnBabyDelay >= 60 &&
 					this.villager.getDistanceSqToEntity(this.mate) < 9 &&
-					this.bBYeCgfAg());
+					this.IGcjYuEXv());
 		}
-		aKJpwHMGJsQNK() {
+		osWhGqftJIXYP() {
 			let e = this.theWorld.getEntitiesWithinAABB(
 					this.villager.type,
 					this.villager.getEntityBoundingBox().clone().expandByScalar(8),
@@ -40517,12 +40517,12 @@ var a_ = [
 				t = Number.MAX_VALUE,
 				n = null;
 			for (let r of e)
-				this.villager.YTTQTFGoOLi(r) &&
+				this.villager.ovqoflTpRbq(r) &&
 					this.villager.getDistanceSqToEntity(r) < t &&
 					((n = r), (t = this.villager.getDistanceSqToEntity(r)));
 			return n;
 		}
-		bBYeCgfAg() {
+		IGcjYuEXv() {
 			if (
 				!this.mate ||
 				(this.theWorld.isServer &&
@@ -40531,11 +40531,11 @@ var a_ = [
 				return;
 			let e = this.villager.createChild(this.mate);
 			if (e != null) {
-				this.villager.YmQZBCWEjKWrR(6e3),
-					this.mate.YmQZBCWEjKWrR(6e3),
+				this.villager.vlhJBbaxLKIXD(6e3),
+					this.mate.vlhJBbaxLKIXD(6e3),
 					this.villager.setIsWillingToMate(!1),
 					this.mate.setIsWillingToMate(!1),
-					e.YmQZBCWEjKWrR(-24e3),
+					e.vlhJBbaxLKIXD(-24e3),
 					e.setLocationAndAngles(
 						this.villager.pos.x,
 						this.villager.pos.y,
@@ -40619,7 +40619,7 @@ var a_ = [
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 20],
-					[Mu.wvmJRVXmepgde, 0.5],
+					[Mu.WqXjPNwiTplFZ, 0.5],
 				]);
 		}
 		entityInit() {
@@ -40629,9 +40629,9 @@ var a_ = [
 			this.dataWatcher.updateObject(16, e);
 		}
 		getProfession() {
-			return Math.max(this.dataWatcher.PRJAAmqQXWgTDHlJKXsGG(16) % 5, 0);
+			return Math.max(this.dataWatcher.ESVSssXWBOvZrbDDgHIcW(16) % 5, 0);
 		}
-		zPOrsqjJf() {
+		PKljBJyCf() {
 			return this.buyingPlayer != null;
 		}
 		setCustomer(e) {
@@ -40645,11 +40645,11 @@ var a_ = [
 		}
 		useRecipe(e) {
 			e.incrementToolUses(),
-				(this.livingSoundTime = -this.HJGuhVJugzjFMQx()),
+				(this.livingSoundTime = -this.XhLENvspARuaAzB()),
 				this.playSound(
 					`mob.villager.yes`,
-					this.KbJZqLkCQHfEAV(),
-					this.mxOdlHYIzYmoH(),
+					this.NvcrZdSPWLtIFe(),
+					this.gCKNrTiKeBzfi(),
 				);
 			let t = 3 + B(4);
 			(e.getToolUses() === 1 || B(5) === 0) &&
@@ -40669,12 +40669,12 @@ var a_ = [
 		}
 		verifySellingItem(e) {
 			this.world.isServer &&
-				this.livingSoundTime > -this.HJGuhVJugzjFMQx() + 20 &&
-				((this.livingSoundTime = -this.HJGuhVJugzjFMQx()),
+				this.livingSoundTime > -this.XhLENvspARuaAzB() + 20 &&
+				((this.livingSoundTime = -this.XhLENvspARuaAzB()),
 				this.playSound(
 					e == null ? `mob.villager.no` : `mob.villager.yes`,
-					this.KbJZqLkCQHfEAV(),
-					this.mxOdlHYIzYmoH(),
+					this.NvcrZdSPWLtIFe(),
+					this.gCKNrTiKeBzfi(),
 				));
 		}
 		populateBuyingList() {
@@ -40692,10 +40692,10 @@ var a_ = [
 				`Villager`
 			);
 		}
-		gQCyUlCpbcBoK() {
+		lHMJHzpXwgROF() {
 			if (
-				(this.VNMfOIOjMqqsN() !== 0 && (this.willing = !1),
-				!this.zPOrsqjJf() &&
+				(this.wbMkbLCMqWmOc() !== 0 && (this.willing = !1),
+				!this.PKljBJyCf() &&
 					this.timeUntilReset > 0 &&
 					(--this.timeUntilReset,
 					this.timeUntilReset <= 0 && this.needsInitialization))
@@ -40720,7 +40720,7 @@ var a_ = [
 							Math.random() - 0.5,
 						);
 			}
-			super.gQCyUlCpbcBoK();
+			super.lHMJHzpXwgROF();
 		}
 		hasTouchInteraction() {
 			return !0;
@@ -40731,16 +40731,16 @@ var a_ = [
 			return t != null &&
 				this.isBreedingItem(t) &&
 				this.isEntityAlive() &&
-				!this.zPOrsqjJf() &&
+				!this.PKljBJyCf() &&
 				!this.isChild() &&
 				!this.isWilling()
 				? (this.world.isServer &&
-						(this.fcuoGjWsxwttjJMgSOXy(e, t),
+						(this.TafPeGdIWEYlhWRaeOlZ(e, t),
 						this.setIsWillingToMate(!0),
 						(this.playerInLove = e),
 						this.world.setEntityState(this, 18)),
 					!0)
-				: this.isEntityAlive() && !this.zPOrsqjJf() && !this.isChild()
+				: this.isEntityAlive() && !this.PKljBJyCf() && !this.isChild()
 					? (this.world.isServer &&
 							(this.getRecipes(e),
 							this.setCustomer(e),
@@ -40784,12 +40784,12 @@ var a_ = [
 		}
 		getSoundInfo() {
 			return {
-				living: this.zPOrsqjJf() ? `mob.villager.haggle` : `mob.villager.idle`,
+				living: this.PKljBJyCf() ? `mob.villager.haggle` : `mob.villager.idle`,
 				hurt: `mob.villager.hit`,
 				death: `mob.villager.death`,
 			};
 		}
-		fMkJpDxthm() {
+		ibzSrVpCvz() {
 			return !1;
 		}
 		isBreedingItem(e) {
@@ -40805,10 +40805,10 @@ var a_ = [
 		setIsWillingToMate(e) {
 			(this.willing = e), e || (this.playerInLove = null);
 		}
-		tiCaGdqKOXTfkCp() {
+		wsCOetIhAWDzUym() {
 			return this.playerInLove;
 		}
-		fcuoGjWsxwttjJMgSOXy(e, t) {
+		TafPeGdIWEYlhWRaeOlZ(e, t) {
 			e.abilities.creative ||
 				(--t.stackSize <= 0 &&
 					e.inventory.setInventorySlotContents(e.inventory.currentItem, null));
@@ -40831,17 +40831,17 @@ var a_ = [
 				}
 			else super.handleStatusUpdate(e);
 		}
-		YTTQTFGoOLi(e) {
+		ovqoflTpRbq(e) {
 			return e === this || e.type !== this.type
 				? !1
 				: this.isWilling() &&
 						e.isWilling() &&
-						this.VNMfOIOjMqqsN() === 0 &&
-						e.VNMfOIOjMqqsN() === 0;
+						this.wbMkbLCMqWmOc() === 0 &&
+						e.wbMkbLCMqWmOc() === 0;
 		}
 		createChild(t) {
 			let n = new e(this.world);
-			return n.YmQZBCWEjKWrR(-24e3), n;
+			return n.vlhJBbaxLKIXD(-24e3), n;
 		}
 	},
 	Cue = class e extends tm {
@@ -40851,7 +40851,7 @@ var a_ = [
 				(this.type = `cow`),
 				this.setSize(0.9, 1.3),
 				this.getNavigator().setAvoidsWater(!0),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 2 },
 					mate: { priority: 2, speed: 1 },
 					tempt: { priority: 3, speed: 1.25, item: H.wheat },
@@ -40865,7 +40865,7 @@ var a_ = [
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 10],
-					[Mu.wvmJRVXmepgde, 0.2],
+					[Mu.WqXjPNwiTplFZ, 0.2],
 				]);
 		}
 		getSoundInfo() {
@@ -40941,7 +40941,7 @@ var a_ = [
 		continueExecuting() {
 			return this.eatingGrassTimer > 0;
 		}
-		KpHFtBaEUxiDLvLcKaC() {
+		kTZZsQMCxORvCaYpRil() {
 			return this.eatingGrassTimer;
 		}
 		updateTask() {
@@ -40957,7 +40957,7 @@ var a_ = [
 				(this.entityAIEatGrass = new wue(this)),
 				this.setSize(0.9, 1.3),
 				this.getNavigator().setAvoidsWater(!0),
-				this.UXUqfNBZfGoQbsWxLXFIp({
+				this.uUDNNXKffNsxXcVvJiELp({
 					panic: { priority: 1, speed: 1.25 },
 					mate: { priority: 2, speed: 1 },
 					tempt: { priority: 3, speed: 1.1, item: H.wheat },
@@ -40968,9 +40968,9 @@ var a_ = [
 					lookIdle: { priority: 8 },
 				});
 		}
-		gQCyUlCpbcBoK() {
-			(this.sheepTimer = this.entityAIEatGrass.KpHFtBaEUxiDLvLcKaC()),
-				super.gQCyUlCpbcBoK();
+		lHMJHzpXwgROF() {
+			(this.sheepTimer = this.entityAIEatGrass.kTZZsQMCxORvCaYpRil()),
+				super.lHMJHzpXwgROF();
 		}
 		onLivingUpdate() {
 			this.world.isClient &&
@@ -40981,14 +40981,14 @@ var a_ = [
 			super.applyEntityAttributes(),
 				this.applyBaseAttributes([
 					[Mu.maxHealth, 8],
-					[Mu.wvmJRVXmepgde, 0.23],
+					[Mu.WqXjPNwiTplFZ, 0.23],
 				]);
 		}
 		entityInit() {
 			super.entityInit(), this.dataWatcher.addObject(16, 0);
 		}
 		dropFewItems(e, t) {
-			this.JrGKAKVaRQ() ||
+			this.NwsAFmsjzi() ||
 				this.entityDropItem(new V(H.getItemByBlock(U.white_wool), 1), 0);
 			let n = B(2) + 1 + B(1 + t);
 			for (let e = 0; e < n; ++e)
@@ -40999,7 +40999,7 @@ var a_ = [
 		handleStatusUpdate(e) {
 			e == 10 ? (this.sheepTimer = 40) : super.handleStatusUpdate(e);
 		}
-		eUHyjHZJHMasAMYwlfIMh(e) {
+		ULSoprCebjtKEocrocpKY(e) {
 			return this.sheepTimer <= 0
 				? 0
 				: this.sheepTimer >= 4 && this.sheepTimer <= 36
@@ -41008,7 +41008,7 @@ var a_ = [
 						? (this.sheepTimer - e) / 4
 						: -(this.sheepTimer - 40 - e) / 4;
 		}
-		AUKmlKjKuLjrEQwSJFkNy(e) {
+		ROCubYXokajxjkTpQcvfi(e) {
 			if (this.sheepTimer > 4 && this.sheepTimer <= 36) {
 				let t = (this.sheepTimer - 4 - e) / 32;
 				return Math.PI / 5 + ((Math.PI * 7) / 100) * Math.sin(t * 28.7);
@@ -41020,11 +41020,11 @@ var a_ = [
 			if (
 				t != null &&
 				t.getItem() == H.shears &&
-				!this.JrGKAKVaRQ() &&
+				!this.NwsAFmsjzi() &&
 				!this.isChild()
 			) {
 				if (!this.world.isClient) {
-					this.XtnDXTbrvO(!0);
+					this.RVbOedRiGY(!0);
 					let e = 1 + B(3);
 					for (let t = 0; t < e; ++t) {
 						let e = this.entityDropItem(
@@ -41041,10 +41041,10 @@ var a_ = [
 			return super.interact(e);
 		}
 		writeEntityToNBT(e) {
-			super.writeEntityToNBT(e), (e.Sheared = j.int(+!!this.JrGKAKVaRQ()));
+			super.writeEntityToNBT(e), (e.Sheared = j.int(+!!this.NwsAFmsjzi()));
 		}
 		readEntityFromNBT(e) {
-			super.readEntityFromNBT(e), this.XtnDXTbrvO(e.Sheared);
+			super.readEntityFromNBT(e), this.RVbOedRiGY(e.Sheared);
 		}
 		getSoundInfo() {
 			return {
@@ -41055,10 +41055,10 @@ var a_ = [
 				drop: H.getItemByBlock(U.white_wool),
 			};
 		}
-		JrGKAKVaRQ() {
+		NwsAFmsjzi() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & 16) != 0;
 		}
-		XtnDXTbrvO(e) {
+		RVbOedRiGY(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			e
 				? this.dataWatcher.updateObject(16, t | 16)
@@ -41067,8 +41067,8 @@ var a_ = [
 		createChild(t) {
 			return new e(this.world);
 		}
-		grmpujnxZSwDg() {
-			this.XtnDXTbrvO(!1), this.isChild() && this.moqzyrePd(60);
+		dzNdOsgVwZfbJ() {
+			this.RVbOedRiGY(!1), this.isChild() && this.nqxBqCEGf(60);
 		}
 		getEyeHeight() {
 			return 0.95 * this.height;
@@ -41088,7 +41088,7 @@ var a_ = [
 					this.theWolf,
 					this.minPlayerDistance,
 				)),
-				this.player == null ? !1 : this.XnSBQSdhSVXLAOfaBSrNwZB(this.player)
+				this.player == null ? !1 : this.gfmSXbQnibOdauEEsqxiyXV(this.player)
 			);
 		}
 		continueExecuting() {
@@ -41099,20 +41099,20 @@ var a_ = [
 						this.minPlayerDistance * this.minPlayerDistance
 						? !1
 						: this.timeoutCounter > 0 &&
-							this.XnSBQSdhSVXLAOfaBSrNwZB(this.player)
+							this.gfmSXbQnibOdauEEsqxiyXV(this.player)
 					: !1;
 		}
 		startExecuting() {
-			this.theWolf.xyLbGmNkyw(!0), (this.timeoutCounter = 40 + B(40));
+			this.theWolf.UULnawIGVJ(!0), (this.timeoutCounter = 40 + B(40));
 		}
 		resetTask() {
-			this.theWolf.xyLbGmNkyw(!1), (this.player = null);
+			this.theWolf.UULnawIGVJ(!1), (this.player = null);
 		}
 		updateTask() {
 			this.player != null &&
 				(this.theWolf
 					.getLookHelper()
-					.ceKYmbYGolGAlpG(
+					.gWmiWWdIskPXZeA(
 						this.player.pos.x,
 						this.player.pos.y + this.player.getEyeHeight(),
 						this.player.pos.z,
@@ -41121,7 +41121,7 @@ var a_ = [
 					),
 				--this.timeoutCounter);
 		}
-		XnSBQSdhSVXLAOfaBSrNwZB(e) {
+		gfmSXbQnibOdauEEsqxiyXV(e) {
 			let t = e.getActiveItemStack();
 			return t == null
 				? !1
@@ -41164,7 +41164,7 @@ var a_ = [
 			super.applyEntityAttributes(),
 				this.getAttributeMap().registerAttribute(Mu.attackDamage),
 				this.applyBaseAttributes([
-					[Mu.wvmJRVXmepgde, 0.3],
+					[Mu.WqXjPNwiTplFZ, 0.3],
 					[Mu.maxHealth, 8],
 					[Mu.attackDamage, 2],
 				]);
@@ -41175,31 +41175,31 @@ var a_ = [
 				this.dataWatcher.addObject(l_, 0),
 				this.dataWatcher.addObject(u_, Due);
 		}
-		ZsSqhvGl(e) {
-			super.ZsSqhvGl(e),
+		pAyFEaJw(e) {
+			super.pAyFEaJw(e),
 				this.getEntityAttribute(Mu.maxHealth)?.setBaseValue(e ? 20 : 8),
 				this.getEntityAttribute(Mu.attackDamage)?.setBaseValue(e ? 4 : 2);
 		}
-		jRztfnD() {
+		moqkYqJ() {
 			return (this.dataWatcher.getWatchableObjectByte(16) & d_) !== 0;
 		}
-		oFcuWexY(e) {
+		upjNLpau(e) {
 			let t = this.dataWatcher.getWatchableObjectByte(16);
 			this.dataWatcher.updateObject(16, e ? t | d_ : t & -3);
 		}
-		ePmQcpcpX() {
+		cnfVRVJXp() {
 			return this.dataWatcher.getWatchableObjectByte(l_) === 1;
 		}
-		xyLbGmNkyw(e) {
+		UULnawIGVJ(e) {
 			this.dataWatcher.updateObject(l_, +!!e);
 		}
-		AfivxsLfUyGHQG() {
+		BwblgMnVYeaQSU() {
 			return this.dataWatcher.getWatchableObjectByte(u_) & 15;
 		}
-		NeOSqeKaaXFmDg(e) {
+		cziILQvoBStAie(e) {
 			this.dataWatcher.updateObject(u_, e & 15);
 		}
-		NukhDZFIbc(e) {
+		Pwyhmjhxcg(e) {
 			return e == null
 				? !1
 				: (f_.length === 0 &&
@@ -41219,34 +41219,34 @@ var a_ = [
 					f_.includes(e));
 		}
 		isBreedingItem(e) {
-			return this.isTamed() && e != null && this.NukhDZFIbc(e.getItem());
+			return this.isTamed() && e != null && this.Pwyhmjhxcg(e.getItem());
 		}
 		interact(e) {
 			let t = e.inventory.getCurrentItem();
 			if (this.isTamed()) {
 				if (
 					t != null &&
-					this.NukhDZFIbc(t.getItem()) &&
+					this.Pwyhmjhxcg(t.getItem()) &&
 					this.getHealth() < this.getMaxHealth()
 				)
-					return this.fcuoGjWsxwttjJMgSOXy(e, t), this.heal(4), !0;
+					return this.TafPeGdIWEYlhWRaeOlZ(e, t), this.heal(4), !0;
 				this.isOwner(e) &&
 					!this.world.isClient &&
 					!this.isBreedingItem(t) &&
-					(this.aiSit.MwHgyBSnEY(!this.isSitting()),
+					(this.aiSit.NQXzPBVdUl(!this.isSitting()),
 					this.setAttackTarget(null),
 					this.getNavigator().clearPathEntity());
-			} else if (t != null && t.getItem() === H.bone && !this.jRztfnD())
+			} else if (t != null && t.getItem() === H.bone && !this.moqkYqJ())
 				return (
-					this.fcuoGjWsxwttjJMgSOXy(e, t),
+					this.TafPeGdIWEYlhWRaeOlZ(e, t),
 					this.world.isClient ||
 						(B(3) === 0
-							? (this.ZsSqhvGl(!0),
+							? (this.pAyFEaJw(!0),
 								this.getNavigator().clearPathEntity(),
 								this.setAttackTarget(null),
-								this.aiSit.MwHgyBSnEY(!0),
+								this.aiSit.NQXzPBVdUl(!0),
 								this.setHealth(20),
-								this.VHdaHgsJME(e.profile?.uuid ?? ``),
+								this.wDDLrYjVeS(e.profile?.uuid ?? ``),
 								this.world.setEntityState(this, 7))
 							: this.world.setEntityState(this, 6)),
 					!0
@@ -41254,7 +41254,7 @@ var a_ = [
 			return super.interact(e);
 		}
 		setAttackTarget(e) {
-			super.setAttackTarget(e), this.isTamed() || this.oFcuWexY(e != null);
+			super.setAttackTarget(e), this.isTamed() || this.upjNLpau(e != null);
 		}
 		onLivingUpdate() {
 			super.onLivingUpdate(),
@@ -41263,18 +41263,18 @@ var a_ = [
 		}
 		createChild(t) {
 			let n = new e(this.world),
-				r = this.RcIsStdoek();
-			return r && (n.VHdaHgsJME(r), n.ZsSqhvGl(!0)), n;
+				r = this.tClNCWSQYn();
+			return r && (n.wDDLrYjVeS(r), n.pAyFEaJw(!0)), n;
 		}
-		YTTQTFGoOLi(t) {
+		ovqoflTpRbq(t) {
 			if (t === this || !this.isTamed() || !(t instanceof e)) return !1;
 			let n = t;
 			return !n.isTamed() || n.isSitting()
 				? !1
-				: this.DTlTMMRH() && n.DTlTMMRH();
+				: this.oJEuZFVn() && n.oJEuZFVn();
 		}
-		UekZxLVbBBiXZD() {
-			return this.jRztfnD()
+		QgFTLmaQuMJAod() {
+			return this.moqkYqJ()
 				? `mob.wolf.growl`
 				: B(3) === 0
 					? this.isTamed() && this.dataWatcher.getWatchableObjectFloat(c_) < 10
@@ -41295,13 +41295,13 @@ var a_ = [
 		}
 		writeEntityToNBT(e) {
 			super.writeEntityToNBT(e),
-				(e.Angry = j.int(+!!this.jRztfnD())),
-				(e.CollarColor = j.int(this.AfivxsLfUyGHQG()));
+				(e.Angry = j.int(+!!this.moqkYqJ())),
+				(e.CollarColor = j.int(this.BwblgMnVYeaQSU()));
 		}
 		readEntityFromNBT(e) {
 			super.readEntityFromNBT(e),
-				this.oFcuWexY(e.Angry === 1),
-				e.CollarColor != null && this.NeOSqeKaaXFmDg(e.CollarColor);
+				this.upjNLpau(e.Angry === 1),
+				e.CollarColor != null && this.cziILQvoBStAie(e.CollarColor);
 		}
 	};
 function kue(e, t) {
@@ -41659,12 +41659,12 @@ var p_ = new Set(),
 				e.REGISTRY.map((e) => [e.className, e.ctor]),
 			);
 		}
-		static LMWUIzhbERsxzIzAtSX() {
+		static oLJBaVnPzTcEhUnjjmX() {
 			let t = {};
 			for (let n of e.REGISTRY) n.clientSpawnable && (t[n.id] = n.ctor);
 			return t;
 		}
-		static LoWVuBeqTLnxjG() {
+		static ztpnjqTXmhRPMB() {
 			return [
 				...e.REGISTRY.filter((e) => e.summonable).map((e) => e.summonName),
 				...e.COMPOSITE_SPAWNS.filter((e) => e.summonable).map(
@@ -41672,12 +41672,12 @@ var p_ = new Set(),
 				),
 			];
 		}
-		static HmKyzCXSJHUCcfZqi() {
+		static ZfrvMCAwVaUTiNhPA() {
 			let t = {};
 			for (let n of e.REGISTRY) n.scriptSpawnable && (t[n.summonName] = n.ctor);
 			return t;
 		}
-		static EiYYIqbwsMXZGgUem() {
+		static gtvwkpcRDatcDRnNJ() {
 			return [
 				...e.REGISTRY.filter((e) => e.scriptSpawnable).map((e) => e.summonName),
 				...e.COMPOSITE_SPAWNS.filter((e) => e.scriptSpawnable).map(
@@ -41699,7 +41699,7 @@ var p_ = new Set(),
 				throw Error(`Failed to create entity ${t} because of ${e}`);
 			}
 		}
-		static xTyHRFDOHaJOEPTDUnWQajCsP(t, n) {
+		static MrQyHvdPqVHzNsQevJDqhBUjd(t, n) {
 			let r = t.replace(`Entity`, ``);
 			return e.createEntityByName(r, n);
 		}
@@ -41772,7 +41772,7 @@ var p_ = new Set(),
 			for (let r = 0; r < this.spawnCount; ++r) {
 				let r = m_.createEntityByName(this.mobID, e);
 				if (r == null) return;
-				let i = new Dn(
+				let i = new zn(
 					new D(
 						t.x - this.spawnRange,
 						t.y - this.spawnRange,
@@ -41797,10 +41797,10 @@ var p_ = new Set(),
 				r.setLocationAndAngles(a, o, s, Math.random() * 360, 0),
 					e.ensureSpawnLighting(Math.floor(a), Math.floor(s));
 				let c = r instanceof vf ? r : null;
-				(c == null || (c.getCanSpawnHere() && c.lWrqWtRjlxPspJ())) &&
+				(c == null || (c.getCanSpawnHere() && c.vKcVhyOmRqQcvD())) &&
 					(c?.onInitialSpawn(null, null),
 					e.spawnEntityInWorld(r),
-					c?.ZxljeMMCDrEDocfgFXqPsM(),
+					c?.PKzpInyyEFDkHtPusNHUMK(),
 					(n = !0));
 			}
 			n && this.resetTimer();
@@ -41937,7 +41937,7 @@ var p_ = new Set(),
 			return Xd.STANDARD;
 		}
 	},
-	v_ = class extends qc {
+	v_ = class extends Jc {
 		constructor(e, t, n, r) {
 			super(e),
 				(this.mobName = t),
@@ -41976,7 +41976,7 @@ var p_ = new Set(),
 				u = i === P.UP && c instanceof sf ? 0.5 : 0;
 			if (n.isServer) {
 				let t = this.spawnMob(n, l.getX() + 0.5, l.getY() + u, l.getZ() + 0.5);
-				t && e.hasDisplayName() && t.SjcGrNUiEuxlKWXY(e.getDisplayName());
+				t && e.hasDisplayName() && t.huoraPiPVSdgObeX(e.getDisplayName());
 			}
 			return t.abilities.creative || --e.stackSize, !0;
 		}
@@ -41992,7 +41992,7 @@ var p_ = new Set(),
 				(a.renderYawOffset = o),
 				a.onInitialSpawn(null, null),
 				e.spawnEntityInWorld(a),
-				a.kPQjFhJlEYlMdhU(),
+				a.ioNjHsFVIryYatD(),
 				a
 			);
 		}
@@ -42003,10 +42003,10 @@ var p_ = new Set(),
 			if (n.world.isServer) {
 				let t = n.createChild(n);
 				if (t == null) return !1;
-				t.YmQZBCWEjKWrR(-24e3),
+				t.vlhJBbaxLKIXD(-24e3),
 					t.setLocationAndAngles(n.pos.x, n.pos.y, n.pos.z, 0, 0),
 					n.world.spawnEntityInWorld(t),
-					e.hasDisplayName() && t.SjcGrNUiEuxlKWXY(e.getDisplayName());
+					e.hasDisplayName() && t.huoraPiPVSdgObeX(e.getDisplayName());
 			}
 			return t.abilities.creative || --e.stackSize, !0;
 		}
@@ -42014,14 +42014,14 @@ var p_ = new Set(),
 			return !0;
 		}
 	},
-	Mue = class extends qc {
+	Mue = class extends Jc {
 		itemInteractionForEntity(e, t, n) {
 			if (!e.hasDisplayName()) return !1;
 			if (n instanceof vf) {
 				let r = n;
 				return (
-					r.SjcGrNUiEuxlKWXY(e.getDisplayName()),
-					r.TMwRFChCYupyKHyXe(),
+					r.huoraPiPVSdgObeX(e.getDisplayName()),
+					r.HmcmqqDZqUCWKMqqC(),
 					--e.stackSize,
 					t.inventory.sendInventoryToServer(),
 					!0
@@ -42032,7 +42032,7 @@ var p_ = new Set(),
 			return !0;
 		}
 	},
-	Nue = class extends qc {
+	Nue = class extends Jc {
 		constructor() {
 			super(`spectral_arrow`);
 		}
@@ -42189,65 +42189,65 @@ var p_ = new Set(),
 				(e.golden_spear = e.add(new ih(`golden_spear`, Pu.GOLD))),
 				(e.diamond_spear = e.add(new ih(`diamond_spear`, Pu.DIAMOND))),
 				(e.infernium_spear = e.add(new ih(`infernium_spear`, Pu.INFERNIUM))),
-				(e.apple = e.add(new Ql(`apple`, 4, 0.3))),
-				(e.baked_potato = e.add(new Ql(`baked_potato`, 5, 0.6))),
-				(e.beef = e.add(new Ql(`beef`, 3, 0.3))),
-				(e.beetroot = e.add(new Ql(`beetroot`, 1, 0.6))),
+				(e.apple = e.add(new $l(`apple`, 4, 0.3))),
+				(e.baked_potato = e.add(new $l(`baked_potato`, 5, 0.6))),
+				(e.beef = e.add(new $l(`beef`, 3, 0.3))),
+				(e.beetroot = e.add(new $l(`beetroot`, 1, 0.6))),
 				(e.beetroot_soup = e.add(new rh(`beetroot_soup`, 10))),
-				(e.bread = e.add(new Ql(`bread`, 5, 0.6))),
+				(e.bread = e.add(new $l(`bread`, 5, 0.6))),
 				(e.carrot = e.add(new Ym(`carrot`, 3, 0.6, U.carrots, U.farmland))),
 				(e.chicken = e.add(
-					new Ql(`chicken`, 2, 0.3).setPotionEffect(vd.hunger.id, 30, 0, 0.3),
+					new $l(`chicken`, 2, 0.3).setPotionEffect(vd.hunger.id, 30, 0, 0.3),
 				)),
-				(e.cod = e.add(new Ql(`cod`, 2, 0.1))),
-				(e.cooked_beef = e.add(new Ql(`cooked_beef`, 8, 0.8))),
-				(e.cooked_chicken = e.add(new Ql(`cooked_chicken`, 6, 0.6))),
-				(e.cooked_cod = e.add(new Ql(`cooked_cod`, 5, 0.6))),
-				(e.cooked_mutton = e.add(new Ql(`cooked_mutton`, 6, 0.8))),
-				(e.cooked_porkchop = e.add(new Ql(`cooked_porkchop`, 8, 0.8))),
-				(e.cooked_rabbit = e.add(new Ql(`cooked_rabbit`, 5, 0.6))),
-				(e.cookie = e.add(new Ql(`cookie`, 2, 0.1))),
-				(e.dried_kelp = e.add(new Ql(`dried_kelp`, 1, 0.3))),
-				(e.glow_berries = e.add(new Ql(`glow_berries`, 2, 0.1))),
+				(e.cod = e.add(new $l(`cod`, 2, 0.1))),
+				(e.cooked_beef = e.add(new $l(`cooked_beef`, 8, 0.8))),
+				(e.cooked_chicken = e.add(new $l(`cooked_chicken`, 6, 0.6))),
+				(e.cooked_cod = e.add(new $l(`cooked_cod`, 5, 0.6))),
+				(e.cooked_mutton = e.add(new $l(`cooked_mutton`, 6, 0.8))),
+				(e.cooked_porkchop = e.add(new $l(`cooked_porkchop`, 8, 0.8))),
+				(e.cooked_rabbit = e.add(new $l(`cooked_rabbit`, 5, 0.6))),
+				(e.cookie = e.add(new $l(`cookie`, 2, 0.1))),
+				(e.dried_kelp = e.add(new $l(`dried_kelp`, 1, 0.3))),
+				(e.glow_berries = e.add(new $l(`glow_berries`, 2, 0.1))),
 				(e.golden_carrot = e.add(
-					new Ql(`golden_carrot`, 6, 1.2).setPotionEffectIngredient(
+					new $l(`golden_carrot`, 6, 1.2).setPotionEffectIngredient(
 						_d.goldenCarrotEffect,
 					),
 				)),
-				(e.honey_bottle = e.add(new Ql(`honey_bottle`, 6, 0.1))),
-				(e.melon_slice = e.add(new Ql(`melon_slice`, 2, 0.3))),
+				(e.honey_bottle = e.add(new $l(`honey_bottle`, 6, 0.1))),
+				(e.melon_slice = e.add(new $l(`melon_slice`, 2, 0.3))),
 				(e.mushroom_stew = e.add(new rh(`mushroom_stew`, 6))),
-				(e.mutton = e.add(new Ql(`mutton`, 2, 0.3))),
-				(e.poisonous_potato = e.add(new Ql(`poisonous_potato`, 2, 0.3))),
-				(e.porkchop = e.add(new Ql(`porkchop`, 3, 0.3))),
+				(e.mutton = e.add(new $l(`mutton`, 2, 0.3))),
+				(e.poisonous_potato = e.add(new $l(`poisonous_potato`, 2, 0.3))),
+				(e.porkchop = e.add(new $l(`porkchop`, 3, 0.3))),
 				(e.potato = e.add(new Ym(`potato`, 1, 0.3, U.potatoes, U.farmland))),
 				(e.pufferfish = e.add(
-					new Ql(`pufferfish`, 1, 0.1)
+					new $l(`pufferfish`, 1, 0.1)
 						.setPotionEffect(vd.poison.id, 60, 1, 1)
 						.setPotionEffectIngredient(_d.pufferfishEffect),
 				)),
-				(e.pumpkin_pie = e.add(new Ql(`pumpkin_pie`, 8, 0.3))),
-				(e.rabbit = e.add(new Ql(`rabbit`, 3, 0.3))),
+				(e.pumpkin_pie = e.add(new $l(`pumpkin_pie`, 8, 0.3))),
+				(e.rabbit = e.add(new $l(`rabbit`, 3, 0.3))),
 				(e.rabbit_stew = e.add(new rh(`rabbit_stew`, 10))),
 				(e.rotten_flesh = e.add(
-					new Ql(`rotten_flesh`, 4, 0.1).setPotionEffect(
+					new $l(`rotten_flesh`, 4, 0.1).setPotionEffect(
 						vd.hunger.id,
 						30,
 						0,
 						0.8,
 					),
 				)),
-				(e.salmon = e.add(new Ql(`salmon`, 2, 0.1))),
-				(e.cooked_salmon = e.add(new Ql(`cooked_salmon`, 6, 0.8))),
+				(e.salmon = e.add(new $l(`salmon`, 2, 0.1))),
+				(e.cooked_salmon = e.add(new $l(`cooked_salmon`, 6, 0.8))),
 				(e.spider_eye = e.add(
-					new Ql(`spider_eye`, 2, 0.8)
+					new $l(`spider_eye`, 2, 0.8)
 						.setPotionEffect(vd.poison.id, 5, 0, 1)
 						.setPotionEffectIngredient(_d.spiderEyeEffect),
 				)),
-				(e.sweet_berries = e.add(new Ql(`sweet_berries`, 2, 0.1))),
-				(e.tropical_fish = e.add(new Ql(`tropical_fish`, 1, 0.1))),
-				(e.orange = e.add(new Ql(`orange`, 4, 0.3))),
-				(e.banana = e.add(new Ql(`banana`, 4, 0.3))),
+				(e.sweet_berries = e.add(new $l(`sweet_berries`, 2, 0.1))),
+				(e.tropical_fish = e.add(new $l(`tropical_fish`, 1, 0.1))),
+				(e.orange = e.add(new $l(`orange`, 4, 0.3))),
+				(e.banana = e.add(new $l(`banana`, 4, 0.3))),
 				(e.golden_apple = e.add(
 					new Om(`golden_apple`, 4, 1.2, !1)
 						.setAlwaysEdible(!0)
@@ -42262,26 +42262,26 @@ var p_ = new Set(),
 				(e.flint_and_steel = e.add(new Hm())),
 				(e.bow = e.add(new xm())),
 				(e.fishing_rod = e.add(new Vm())),
-				(e.arrow = e.add(new qc(`arrow`))),
+				(e.arrow = e.add(new Jc(`arrow`))),
 				(e.tipped_arrow = e.add(new vm())),
 				(e.spectral_arrow = e.add(new Nue())),
-				(e.iron_ingot = e.add(new qc(`iron_ingot`))),
-				(e.iron_nugget = e.add(new qc(`iron_nugget`))),
-				(e.gold_ingot = e.add(new qc(`gold_ingot`))),
-				(e.gold_nugget = e.add(new qc(`gold_nugget`))),
-				(e.lapis_lazuli = e.add(new qc(`lapis_lazuli`))),
-				(e.coal = e.add(new qc(`coal`))),
-				(e.charcoal = e.add(new qc(`charcoal`))),
-				(e.diamond = e.add(new qc(`diamond`))),
-				(e.emerald = e.add(new qc(`emerald`))),
+				(e.iron_ingot = e.add(new Jc(`iron_ingot`))),
+				(e.iron_nugget = e.add(new Jc(`iron_nugget`))),
+				(e.gold_ingot = e.add(new Jc(`gold_ingot`))),
+				(e.gold_nugget = e.add(new Jc(`gold_nugget`))),
+				(e.lapis_lazuli = e.add(new Jc(`lapis_lazuli`))),
+				(e.coal = e.add(new Jc(`coal`))),
+				(e.charcoal = e.add(new Jc(`charcoal`))),
+				(e.diamond = e.add(new Jc(`diamond`))),
+				(e.emerald = e.add(new Jc(`emerald`))),
 				(e.redstone = e.add(
 					new Lce().setPotionEffectIngredient(_d.redstoneEffect),
 				)),
-				(e.infernium_ingot = e.add(new qc(`infernium_ingot`))),
-				(e.lumen_shard = e.add(new Yie())),
-				(e.azurite = e.add(new qc(`azurite`))),
-				(e.levium_ingot = e.add(new qc(`levium_ingot`))),
-				(e.sun_amber = e.add(new qc(`sun_amber`))),
+				(e.infernium_ingot = e.add(new Jc(`infernium_ingot`))),
+				(e.lumen_shard = e.add(new Jie())),
+				(e.azurite = e.add(new Jc(`azurite`))),
+				(e.levium_ingot = e.add(new Jc(`levium_ingot`))),
+				(e.sun_amber = e.add(new Jc(`sun_amber`))),
 				(e.cloudwood_sword = e.add(new Nu(`cloudwood_sword`, Pu.CLOUDWOOD))),
 				(e.cloudwood_pickaxe = e.add(
 					new Gm(`cloudwood_pickaxe`, Pu.CLOUDWOOD),
@@ -42314,22 +42314,22 @@ var p_ = new Set(),
 				)),
 				(e.levium_leggings = e.add(new Tu(`levium_leggings`, wu.LEVIUM, 4, 2))),
 				(e.levium_boots = e.add(new Tu(`levium_boots`, wu.LEVIUM, 4, 3))),
-				(e.skyberry = e.add(new Ql(`skyberry`, 2, 0.4))),
-				(e.cloud_parachute = e.add(new Xie())),
-				(e.pale_apple = e.add(new Qie())),
-				(e.sentinel_key = e.add(new qc(`sentinel_key`))),
-				(e.storm_key = e.add(new qc(`storm_key`))),
-				(e.sun_key = e.add(new qc(`sun_key`))),
-				(e.sky_horn = e.add(new eae())),
-				(e.leviathan_heart = e.add(new qc(`leviathan_heart`))),
-				(e.leviathan_head = e.add(new qc(`leviathan_head`))),
-				(e.stick = e.add(new qc(`stick`))),
-				(e.book = e.add(new qc(`book`))),
+				(e.skyberry = e.add(new $l(`skyberry`, 2, 0.4))),
+				(e.cloud_parachute = e.add(new Yie())),
+				(e.pale_apple = e.add(new Zie())),
+				(e.sentinel_key = e.add(new Jc(`sentinel_key`))),
+				(e.storm_key = e.add(new Jc(`storm_key`))),
+				(e.sun_key = e.add(new Jc(`sun_key`))),
+				(e.sky_horn = e.add(new $ie())),
+				(e.leviathan_heart = e.add(new Jc(`leviathan_heart`))),
+				(e.leviathan_head = e.add(new Jc(`leviathan_head`))),
+				(e.stick = e.add(new Jc(`stick`))),
+				(e.book = e.add(new Jc(`book`))),
 				(e.writable_book = e.add(new Uce())),
 				(e.written_book = e.add(new Wce())),
 				(e.enchanted_book = e.add(new kce())),
-				(e.string = e.add(new qc(`string`))),
-				(e.slime_ball = e.add(new qc(`slime_ball`))),
+				(e.string = e.add(new Jc(`string`))),
+				(e.slime_ball = e.add(new Jc(`slime_ball`))),
 				(e.shears = e.add(new zce())),
 				(e.leather_helmet = e.add(new Tu(`leather_helmet`, wu.LEATHER, 0, 0))),
 				(e.leather_chestplate = e.add(
@@ -42463,31 +42463,31 @@ var p_ = new Set(),
 				(e.tropical_fish_bucket = e.add(
 					new Am(`tropical_fish_bucket`, U.water).setContainerItem(e.bucket),
 				)),
-				(e.paper = e.add(new qc(`paper`))),
+				(e.paper = e.add(new Jc(`paper`))),
 				(e.unknownItem = e.add(new Rce())),
-				(e.leather = e.add(new qc(`leather`))),
-				(e.hell_brick = e.add(new qc(`hell_brick`))),
-				(e.blaze_rod = e.add(new qc(`blaze_rod`))),
+				(e.leather = e.add(new Jc(`leather`))),
+				(e.hell_brick = e.add(new Jc(`hell_brick`))),
+				(e.blaze_rod = e.add(new Jc(`blaze_rod`))),
 				(e.blaze_powder = e.add(
-					new qc(`blaze_powder`).setPotionEffectIngredient(
+					new Jc(`blaze_powder`).setPotionEffectIngredient(
 						_d.blazePowderEffect,
 					),
 				)),
 				(e.magma_cream = e.add(
-					new qc(`magma_cream`).setPotionEffectIngredient(_d.magmaCreamEffect),
+					new Jc(`magma_cream`).setPotionEffectIngredient(_d.magmaCreamEffect),
 				)),
 				(e.glowstone_dust = e.add(
-					new qc(`glowstone_dust`).setPotionEffectIngredient(
+					new Jc(`glowstone_dust`).setPotionEffectIngredient(
 						_d.glowstoneEffect,
 					),
 				)),
 				(e.fermented_spider_eye = e.add(
-					new qc(`fermented_spider_eye`).setPotionEffectIngredient(
+					new Jc(`fermented_spider_eye`).setPotionEffectIngredient(
 						_d.fermentedSpiderEyeEffect,
 					),
 				)),
 				(e.glistering_melon_slice = e.add(
-					new qc(`glistering_melon_slice`).setPotionEffectIngredient(
+					new Jc(`glistering_melon_slice`).setPotionEffectIngredient(
 						_d.speckledMelonEffect,
 					),
 				)),
@@ -42499,10 +42499,10 @@ var p_ = new Set(),
 					).setPotionEffectIngredient(`+4`),
 				)),
 				(e.rabbit_foot = e.add(
-					new qc(`rabbit_foot`).setPotionEffectIngredient(_d.rabbitFootEffect),
+					new Jc(`rabbit_foot`).setPotionEffectIngredient(_d.rabbitFootEffect),
 				)),
-				(e.feather = e.add(new qc(`feather`))),
-				(e.flint = e.add(new qc(`flint`))),
+				(e.feather = e.add(new Jc(`feather`))),
+				(e.flint = e.add(new Jc(`flint`))),
 				(e.wheat_seeds = e.add(new Xm(`wheat_seeds`, U.wheat, U.farmland))),
 				(e.pumpkin_seeds = e.add(
 					new Xm(`pumpkin_seeds`, U.pumpkin_stem, U.farmland),
@@ -42513,10 +42513,10 @@ var p_ = new Set(),
 				(e.beetroot_seeds = e.add(
 					new Xm(`beetroot_seeds`, U.beetroots, U.farmland),
 				)),
-				(e.wheat = e.add(new qc(`wheat`))),
-				(e.bowl = e.add(new qc(`bowl`))),
+				(e.wheat = e.add(new Jc(`wheat`))),
+				(e.bowl = e.add(new Jc(`bowl`))),
 				(e.gunpowder = e.add(
-					new qc(`gunpowder`).setPotionEffectIngredient(_d.gunpowderEffect),
+					new Jc(`gunpowder`).setPotionEffectIngredient(_d.gunpowderEffect),
 				)),
 				(e.acacia_sign = e.add(new eh(`acacia`))),
 				(e.birch_sign = e.add(new eh(`birch`))),
@@ -42526,28 +42526,28 @@ var p_ = new Set(),
 				(e.spruce_sign = e.add(new eh(`spruce`))),
 				(e.player_head = e.add(new Jm()));
 			for (let t of y_) e[`${t}_dye`] = e.add(new Ece(t));
-			(e.bone = e.add(new qc(`bone`))),
+			(e.bone = e.add(new Jc(`bone`))),
 				(e.sugar = e.add(
-					new qc(`sugar`).setPotionEffectIngredient(_d.sugarEffect),
+					new Jc(`sugar`).setPotionEffectIngredient(_d.sugarEffect),
 				)),
 				(e.bone_meal = e.add(new xce())),
 				(e.cocoa_beans = e.add(new Sce())),
-				(e.ink_sac = e.add(new qc(`ink_sac`))),
-				(e.hell_star = e.add(new qc(`hell_star`))),
-				(e.brick = e.add(new qc(`brick`))),
-				(e.clay_ball = e.add(new qc(`clay_ball`))),
+				(e.ink_sac = e.add(new Jc(`ink_sac`))),
+				(e.hell_star = e.add(new Jc(`hell_star`))),
+				(e.brick = e.add(new Jc(`brick`))),
+				(e.clay_ball = e.add(new Jc(`clay_ball`))),
 				(e.torch = e.add(new oh(`torch`))),
 				(e.soul_torch = e.add(new oh(`soul_torch`))),
 				(e.redstone_torch = e.add(new oh(`redstone_torch`))),
 				(e.glass_bottle = e.add(new Pce())),
 				(e.lily_pad = e.add(new Fce(`lily_pad`))),
 				(e.fire_charge = e.add(new Mce())),
-				(e.marble = e.add(new qc(`marble`)));
+				(e.marble = e.add(new Jc(`marble`)));
 			for (let t of y_) e[`${t}_bed`] = e.add(new bce(`${t}_bed`));
 			(e.elytra = e.add(new pp())),
 				(e.firework_rocket = e.add(new Jce())),
 				(e.experience_bottle = e.add(new jce())),
-				(e.reeds = e.add(new tae(U.reeds))),
+				(e.reeds = e.add(new eae(U.reeds))),
 				(e.acacia_boat = e.add(new fh(`acacia_boat`))),
 				(e.birch_boat = e.add(new fh(`birch_boat`))),
 				(e.dark_oak_boat = e.add(new fh(`dark_oak_boat`))),
@@ -42601,7 +42601,7 @@ var p_ = new Set(),
 				(e.clock = e.add(new ph(`clock`))),
 				(e.compass = e.add(new mh(`compass`))),
 				(e.ghost_tear = e.add(
-					new qc(`ghost_tear`).setPotionEffectIngredient(_d.ghastTearEffect),
+					new Jc(`ghost_tear`).setPotionEffectIngredient(_d.ghastTearEffect),
 				)),
 				(e.backpack = e.add(new km(U.backpack, 3))),
 				(e.iron_backpack = e.add(new km(U.iron_backpack, 6))),
@@ -42753,12 +42753,12 @@ var b_ = class extends Zd {
 				{ x: `z`, z: `x`, y: `y` }[i.name],
 			);
 			if (((r = !0), e.isServer))
-				for (let t of F.ZQWlkvjyXED(p, m)) e.setBlockState(t, v, 2);
+				for (let t of F.pNQaLwcxdxj(p, m)) e.setBlockState(t, v, 2);
 		}
 		return r;
 	}
 	onEntityCollidedWithBlock(e, t, n) {
-		n.ridingEntity == null && n.riddenByEntity == null && n.jXCcsnAHLlfu(t);
+		n.ridingEntity == null && n.riddenByEntity == null && n.zzcUAAaunaOy(t);
 	}
 };
 function Pue(e) {
@@ -42767,7 +42767,7 @@ function Pue(e) {
 var x_ = new Set([`anvil`, `chipped_anvil`, `damaged_anvil`]),
 	S_ = 2147483647,
 	C_ = new Map();
-for (let e of kee)
+for (let e of mn)
 	e.repairWith && e.repairWith.length && C_.set(e.name, e.repairWith);
 function w_(e) {
 	let t = e && e.data ? e.data.RepairCost : void 0;
@@ -42837,7 +42837,7 @@ var Vue = class extends mp {
 		onPickupFromSlot(e, t) {
 			if (
 				(e.abilities.creative ||
-					e.eJcuUzwcuZiTOVBrCW(-this.container.maximumCost),
+					e.XkbKLsbvxggyiyAvmf(-this.container.maximumCost),
 				this.container.inputSlots.setInventorySlotContents(0, null),
 				this.container.materialCost > 0)
 			) {
@@ -43239,13 +43239,13 @@ var Vue = class extends mp {
 		fall(e, t) {
 			this.hurtEntities && Math.ceil(e - 1);
 		}
-		NkLGqtvC() {
+		DRzMVNMZ() {
 			return this.world;
 		}
-		yReISkZJPWEmEnX(e) {
+		sXcSuBZrtrFWOPd(e) {
 			this.hurtEntities = e;
 		}
-		kgZuBiCTprDLVYZ() {
+		fiBZDYkkbuLuexG() {
 			return !1;
 		}
 		getBlock() {
@@ -43258,7 +43258,7 @@ var Vue = class extends mp {
 					e,
 					new D(this.pos.x, this.pos.y + t, this.pos.z),
 				);
-				return n.GzWEajkHdzTYStFgJDwlv(), this.world.spawnEntityInWorld(n), n;
+				return n.qnNAJgrfxhpMaJbJqbsLZ(), this.world.spawnEntityInWorld(n), n;
 			} else return null;
 		}
 	};
@@ -43986,7 +43986,7 @@ var B_ = class extends _p {
 					this.numPlayersUsing = 0;
 					for (let e of this.world.getEntitiesInAABBexcluding(
 						null,
-						new Dn(
+						new zn(
 							new D(this.pos.x - 5, this.pos.y - 5, this.pos.z - 5),
 							new D(this.pos.x + 1 + 5, this.pos.y + 1 + 5, this.pos.z + 1 + 5),
 						),
@@ -45036,7 +45036,7 @@ var B_ = class extends _p {
 				return l
 					.withState(`face`, e.forFaces(r, u))
 					.withState(`facing`, e.forFacings(r, u));
-			for (let i of tu.getHorizontal())
+			for (let i of nu.getHorizontal())
 				if (i != r && e.canPlaceOnSurface(t, n, i.getOpposite()))
 					return l
 						.withState(`face`, e.forFaces(i, u))
@@ -45205,7 +45205,7 @@ var B_ = class extends _p {
 			let r =
 					e.getEntitiesWithinAABB(
 						`EntityArrow`,
-						new Dn(
+						new zn(
 							new D(
 								t.x + this.bbox.min.x,
 								t.y + this.bbox.min.y,
@@ -45346,7 +45346,7 @@ var B_ = class extends _p {
 		getCollisionBoundingBox(e, t, n) {
 			let r = 0.0625,
 				i = (1 + n.getProp(`bites`) * 2) / 16;
-			return new Dn(
+			return new zn(
 				new D(t.x + i, t.y, t.z + r),
 				new D(t.x + 1 - r, t.y + 0.5, t.z + 1 - r),
 			);
@@ -45355,7 +45355,7 @@ var B_ = class extends _p {
 			return this.getCollisionBoundingBox(e, t, e.getBlockState(t));
 		}
 		eatCake(e, t, n, r) {
-			if (r.xmkNlu(!1)) {
+			if (r.oxAGvq(!1)) {
 				r.getFoodStats().addStats(2, 0.1);
 				let i = n.getProp(`bites`);
 				i < 6
@@ -45976,7 +45976,7 @@ var ode = class extends Zd {
 												e,
 											)
 										: r.inventory.addItemStackToInventory(e) ||
-											r.qqSNIxDnzxHTcImnj(e);
+											r.dmBJKkkeAUBChzaXU(e);
 							}
 							this.setWaterLevel(e, t, n, a - 1);
 						}
@@ -46252,7 +46252,7 @@ var ode = class extends Zd {
 				this.numPlayersUsing = 0;
 				for (let r of this.world.getEntitiesInAABBexcluding(
 					null,
-					new Dn(
+					new zn(
 						new D(e - 5, t - 5, n - 5),
 						new D(e + 1 + 5, t + 1 + 5, n + 1 + 5),
 					),
@@ -46375,7 +46375,7 @@ var ode = class extends Zd {
 		getPartnerDir(e, t, n) {
 			if (n == null) return null;
 			let r = null;
-			for (let i of tu.getHorizontal()) {
+			for (let i of nu.getHorizontal()) {
 				if (i.getAxis().equals(n.getAxis())) continue;
 				let a = e.getBlockState(t.offset(i));
 				if (a.getBlock().equals(this) && a.getProp(`facing`) === n) {
@@ -46720,7 +46720,7 @@ var ode = class extends Zd {
 		}
 		tryOpenEditCommandBlock(e) {
 			return e.abilities.creative
-				? (e.world.isClient && e.SnamIPXwswYwLnmZUUfF(this), !0)
+				? (e.world.isClient && e.ovtsTtipBuAQzKsIKdja(this), !0)
 				: !1;
 		}
 	},
@@ -47207,7 +47207,7 @@ var ode = class extends Zd {
 	},
 	jv = class e extends Jf {
 		static {
-			this.FACING = new Gd(`facing`, tu.getHorizontal());
+			this.FACING = new Gd(`facing`, nu.getHorizontal());
 		}
 		static {
 			this.TRIGGERED = new Wd(`triggered`);
@@ -47706,7 +47706,7 @@ var Fv = class e extends _u {
 					a = e.putStackInInventoryAllSlots(t, i, null);
 				return (
 					a != null && a.stackSize != 0
-						? n.NSAnGmMdSsWZxkMERv(a)
+						? n.XOOmnLhplOMFaJbCTy(a)
 						: ((r = !0), (n.getEntityItem().stackSize = 0), n.setDead()),
 					r
 				);
@@ -47767,7 +47767,7 @@ var Fv = class e extends _u {
 			);
 		}
 		static getCaptureItems(e, t, n, r) {
-			let i = new Dn(
+			let i = new zn(
 				new D(t - 0.5, n - 0.5, r - 0.5),
 				new D(t + 0.5, n + 1.5, r + 0.5),
 			);
@@ -47978,7 +47978,7 @@ var Fv = class e extends _u {
 							this.func_178148_a(n, t, this.enchantLevels[t]),
 						s = n.getItem() == H.book;
 					if (o != null && o.length > 0) {
-						e.bWQvbuvUmoJiuAngJbGtq(i);
+						e.SiRjnonRHZtMWoeJSGTke(i);
 						for (let e = 0; e < o.length; ++e) {
 							let t = o[e];
 							s || n.addEnchantment(t.enchantmentobj, t.enchantmentLevel);
@@ -48308,7 +48308,7 @@ var Fv = class e extends _u {
 			);
 		}
 		onBlockActivated(e, t, n, r, i, a, o, s) {
-			let c = r.raSpkxDCERcmunrUQkPfqt(),
+			let c = r.LDQTBelJTRUKStOJFcIcUQ(),
 				l = e.getTileEntity(t);
 			if (c != null && l instanceof Rv) {
 				let n = e.getBlockState(t.up());
@@ -48367,7 +48367,7 @@ var Fv = class e extends _u {
 				: new Ud(`farmland`);
 		}
 		getCollisionBoundingBox(e, t, n) {
-			return new Dn(new D(t.x, t.y, t.z), new D(t.x + 1, t.y + 1, t.z + 1));
+			return new zn(new D(t.x, t.y, t.z), new D(t.x + 1, t.y + 1, t.z + 1));
 		}
 		updateTick(e, t, n) {
 			let r = n.getProp(`moisture`);
@@ -48956,7 +48956,7 @@ var Fv = class e extends _u {
 	},
 	Wv = class extends Jf {
 		static {
-			this.FACING = new Gd(`facing`, tu.getHorizontal());
+			this.FACING = new Gd(`facing`, nu.getHorizontal());
 		}
 		constructor(e = !1) {
 			super(`furnace`, L.rock, R.piston),
@@ -49333,11 +49333,11 @@ var Fv = class e extends _u {
 						`axis`,
 						{ x: `z`, z: `x`, y: `y` }[r.name],
 					);
-					for (let t of F.ZQWlkvjyXED(f, p)) e.setBlockState(t, _, 2);
+					for (let t of F.pNQaLwcxdxj(f, p)) e.setBlockState(t, _, 2);
 				}
 		}
 		onEntityCollidedWithBlock(e, t, n) {
-			n.ridingEntity == null && n.riddenByEntity == null && n.jXCcsnAHLlfu(t);
+			n.ridingEntity == null && n.riddenByEntity == null && n.zzcUAAaunaOy(t);
 		}
 	},
 	jde = class extends Zd {
@@ -49643,7 +49643,7 @@ var Fv = class e extends _u {
 			this.FACE = new Kd(`face`, [`floor`, `wall`, `ceiling`]);
 		}
 		static {
-			this.FACING = new Kd(`facing`, tu.getHorizontal());
+			this.FACING = new Kd(`facing`, nu.getHorizontal());
 		}
 		static {
 			this.POWERED = new Wd(`powered`);
@@ -49715,7 +49715,7 @@ var Fv = class e extends _u {
 				return l
 					.withState(`face`, rv.forFaces(r, u))
 					.withState(`facing`, rv.forFacings(r, u));
-			for (let i of tu.getHorizontal())
+			for (let i of nu.getHorizontal())
 				if (i != r && e.canPlaceOnSurface(t, n, i.getOpposite()))
 					return l
 						.withState(`face`, rv.forFaces(i, u))
@@ -49883,7 +49883,7 @@ var Fv = class e extends _u {
 			}
 		}
 		getCollisionBoundingBox(e, t, n) {
-			return new Dn(
+			return new zn(
 				new D(
 					t.x + this.bbox.min.x,
 					t.y + this.bbox.min.y,
@@ -50464,7 +50464,7 @@ var Fv = class e extends _u {
 						i.getFrontOffsetZ() < 0
 							? (n -= i.getFrontOffsetZ() * r)
 							: (c -= i.getFrontOffsetZ() * r),
-						new Dn(new D(e, t, n), new D(o, s, c))
+						new zn(new D(e, t, n), new D(o, s, c))
 					);
 				}
 			} else return null;
@@ -50617,7 +50617,7 @@ var Fv = class e extends _u {
 				o && e.scheduleUpdate(t, this, this.tickRate(e));
 		}
 		getSensitiveAABB(e) {
-			return new Dn(
+			return new zn(
 				new D(e.x + 0.125, e.y, e.z + 0.125),
 				new D(e.x + 1 - 0.125, e.y + 0.25, e.z + 1 - 0.125),
 			);
@@ -50678,7 +50678,7 @@ var Fv = class e extends _u {
 					return 0;
 			}
 			if (r.length > 0) {
-				for (let e of r) if (!e.lQHiftstUUJBQpVbzWvlfGVtJYvCPxpvW()) return 15;
+				for (let e of r) if (!e.WwpuoOSBgBTRVXyzqGhMjEwknMRjSfBMz()) return 15;
 			}
 			return 0;
 		}
@@ -51623,7 +51623,7 @@ var Fv = class e extends _u {
 		canStay(e, t) {
 			let n = e.getBlockState(t).getProp(`facing`);
 			if (n == null) {
-				for (let n of tu.getHorizontal())
+				for (let n of nu.getHorizontal())
 					if (ah.canAttachToWall(e.getBlock(t.offset(n.getOpposite()))))
 						return !0;
 				return !1;
@@ -51634,7 +51634,7 @@ var Fv = class e extends _u {
 		getStateForPlacement(e, t, n, r, i, a, o, s) {
 			if (this.canPlaceAt(e, t, n))
 				return this.defaultState.withState(`facing`, n);
-			for (let n of tu.getHorizontal())
+			for (let n of nu.getHorizontal())
 				if (e.isBlockNormalCube(t.offset(n.getOpposite()), !0))
 					return this.defaultState.withState(`facing`, n);
 			return this.defaultState;
@@ -51963,7 +51963,7 @@ var Fv = class e extends _u {
 			let s = e.isBlockIndirectlyGettingPowered(t);
 			(this.canProvidePowerFlag = !0), s > 0 && s > o - 1 && (o = s);
 			let c = 0;
-			for (let r of tu.getHorizontal()) {
+			for (let r of nu.getHorizontal()) {
 				let i = t.offset(r),
 					a = i.x != n.x || i.z != n.z;
 				a && (c = this.getMaxCurrentStrength(e, i, c));
@@ -51998,11 +51998,11 @@ var Fv = class e extends _u {
 		onBlockAdded(e, t, n) {
 			if (!this.ignoreUpdateHack && e.isServer) {
 				this.updateSurroundingRedstone(e, t, n);
-				for (let n of tu.getVertical())
+				for (let n of nu.getVertical())
 					e.notifyNeighborsOfStateChange(t.offset(n), this);
-				for (let n of tu.getHorizontal())
+				for (let n of nu.getHorizontal())
 					this.notifyWireNeighborsOfStateChange(e, t.offset(n));
-				for (let n of tu.getHorizontal()) {
+				for (let n of nu.getHorizontal()) {
 					let r = t.offset(n),
 						i = e.getBlockState(r);
 					e.getBlockState(r).getBlock().isNormalCube(i)
@@ -52016,9 +52016,9 @@ var Fv = class e extends _u {
 				for (let n of P.VALUES)
 					e.notifyNeighborsOfStateChange(t.offset(n), this);
 				this.updateSurroundingRedstone(e, t, n);
-				for (let n of tu.getHorizontal())
+				for (let n of nu.getHorizontal())
 					this.notifyWireNeighborsOfStateChange(e, t.offset(n));
-				for (let n of tu.getHorizontal()) {
+				for (let n of nu.getHorizontal()) {
 					let r = t.offset(n),
 						i = e.getBlockState(r);
 					e.getBlockState(r).getBlock().isNormalCube(i)
@@ -52039,7 +52039,7 @@ var Fv = class e extends _u {
 			let r = e.isBlockIndirectlyGettingPowered(t);
 			(this.canProvidePowerFlag = !0), r > 0 && r > n - 1 && (n = r);
 			let i = 0;
-			for (let n of tu.getHorizontal()) {
+			for (let n of nu.getHorizontal()) {
 				let r = t.offset(n);
 				i = this.getMaxCurrentStrength(e, r, i);
 				let a = e.getBlockState(r);
@@ -52077,7 +52077,7 @@ var Fv = class e extends _u {
 				if (r == P.UP) return i;
 				{
 					let n = new Set();
-					for (let r of tu.getHorizontal())
+					for (let r of nu.getHorizontal())
 						this.func_176339_d(e, t, r) && n.add(r);
 					return (r.getAxis().isHorizontal() && n.size === 0) ||
 						(n.has(r) && !n.has(r.rotateYCCW()) && !n.has(r.rotateY()))
@@ -52177,7 +52177,7 @@ var Fv = class e extends _u {
 			let n = e.getBlockState(t.down()).getBlock();
 			if (n == this) return !0;
 			if (n != U.grass_block && n != U.dirt && n != U.sand) return !1;
-			for (let n of tu.getHorizontal())
+			for (let n of nu.getHorizontal())
 				if (
 					e.getBlockState(t.offset(n).down()).getBlock().getMaterial() ==
 					L.water
@@ -52467,7 +52467,7 @@ var Fv = class e extends _u {
 						} else return !1;
 			}
 			this.turnIntoDirt(e, t.down());
-			let r = tu.HORIZONTAL.random(),
+			let r = nu.HORIZONTAL.random(),
 				i = n - (0, M.random)(0, 3) - 1,
 				a = 3 - (0, M.random)(0, 2),
 				o = t.x,
@@ -52494,7 +52494,7 @@ var Fv = class e extends _u {
 				this.placeLog(e, l.west(2)),
 				this.placeLog(e, l.south(2)),
 				this.placeLog(e, l.north(2));
-			let u = tu.HORIZONTAL.random();
+			let u = nu.HORIZONTAL.random();
 			if (u != r) {
 				let r = i - (0, M.random)(0, 1) - 1,
 					a = 1 + (0, M.random)(0, 2);
@@ -52602,7 +52602,7 @@ var Fv = class e extends _u {
 				this.turnIntoDirt(e, o.east()),
 				this.turnIntoDirt(e, o.south()),
 				this.turnIntoDirt(e, o.south().east());
-			let s = tu.HORIZONTAL.random(),
+			let s = nu.HORIZONTAL.random(),
 				c = n - (0, M.random)(0, 3),
 				l = 2 - (0, M.random)(0, 2),
 				u = r,
@@ -53330,7 +53330,7 @@ var Fv = class e extends _u {
 			);
 		}
 		getCollisionBoundingBox(e, t, n) {
-			return new Dn(
+			return new zn(
 				new D(
 					t.x + this.bbox.min.x,
 					t.y + this.bbox.min.y,
@@ -53361,13 +53361,13 @@ var Fv = class e extends _u {
 				((n.motion.x *= 0.4), (n.motion.z *= 0.4));
 		}
 		getCollisionBoundingBox(e, t, n) {
-			return new Dn(
+			return new zn(
 				new D(t.x, t.y, t.z),
 				new D(t.x + 1, t.y + 1 - 0.125, t.z + 1),
 			);
 		}
 		getBoundingBox(e) {
-			return new Dn(new D(0, 0, 0), new D(1, 0.875, 1));
+			return new zn(new D(0, 0, 0), new D(1, 0.875, 1));
 		}
 	},
 	wy = class extends Jf {
@@ -53453,10 +53453,10 @@ var Fv = class e extends _u {
 				let r = n.getProp(`age`);
 				if (r < 7) (n = n.withState(`age`, r + 1)), e.setBlockState(t, n, 2);
 				else {
-					for (let n of tu.getHorizontal())
+					for (let n of nu.getHorizontal())
 						if (e.getBlockState(t.offset(n)).getBlock().equals(this.crop))
 							return;
-					let n = tu.randomHorizontal(),
+					let n = nu.randomHorizontal(),
 						r = t.offset(n),
 						i = e.getBlockState(r.down()).getBlock();
 					e.getBlockState(r).getBlock().isAir() &&
@@ -53783,7 +53783,7 @@ var Fv = class e extends _u {
 	},
 	jy = class extends wy {
 		static {
-			this.FACING = new Gd(`facing`, tu.getHorizontal());
+			this.FACING = new Gd(`facing`, nu.getHorizontal());
 		}
 		constructor(e) {
 			super(e + `_wall_sign`, e);
@@ -53877,7 +53877,7 @@ var Fv = class e extends _u {
 		onEntityCollidedWithBlock(e, t, n) {
 			e.isServer &&
 				n instanceof bd &&
-				n.addPotionEffect(new Zl(vd.wither.getId(), 40));
+				n.addPotionEffect(new Ql(vd.wither.getId(), 40));
 		}
 	},
 	My = class extends Zd {
@@ -63072,7 +63072,7 @@ function dve(e, t, n, r, i, a) {
 				i.children &&
 				i.children[0] &&
 				i.children[0].content &&
-				n.services.interpolator.KmjZdhOsUlJ(
+				n.services.interpolator.XxRsPMfdqEC(
 					i.children[0].content,
 					d,
 					n.language,
@@ -63090,7 +63090,7 @@ function dve(e, t, n, r, i, a) {
 						!!e &&
 						Object.hasOwnProperty.call(e, i.name);
 				if (typeof g == `string`) {
-					let e = n.services.interpolator.KmjZdhOsUlJ(g, d, n.language);
+					let e = n.services.interpolator.XxRsPMfdqEC(g, d, n.language);
 					t.push(e);
 				} else if (zw(g) || v) p(g, f(g, i, c), t, u);
 				else if (y) p(g, m(l, i.children, c), t, u);
@@ -63118,9 +63118,9 @@ function dve(e, t, n, r, i, a) {
 				let e = r.transWrapTextNodes,
 					o = a
 						? r.unescape(
-								n.services.interpolator.KmjZdhOsUlJ(i.content, d, n.language),
+								n.services.interpolator.XxRsPMfdqEC(i.content, d, n.language),
 							)
-						: n.services.interpolator.KmjZdhOsUlJ(i.content, d, n.language);
+						: n.services.interpolator.XxRsPMfdqEC(i.content, d, n.language);
 				e
 					? t.push((0, A.createElement)(e, { key: `${i.name}-${u}` }, o))
 					: t.push(o);
@@ -63465,7 +63465,7 @@ var vve = class {
 				: this.to - gve(this.to - this.from, this.speed, this.time, t)
 		);
 	}
-	VcDXZTEb(e) {
+	ULaSIDYP(e) {
 		let t = e / 1e3 - this.start;
 		return t >= this.time
 			? 0
@@ -63475,7 +63475,7 @@ var vve = class {
 		let n = Date.now(),
 			r = this.get(n);
 		return (
-			(this.speed = this.VcDXZTEb(n)),
+			(this.speed = this.ULaSIDYP(n)),
 			(this.start = n / 1e3),
 			(this.from = r),
 			(this.to = e),
@@ -72560,7 +72560,7 @@ var Xj = i((e, t) => {
 	dEe = class {
 		stack = [];
 		constructor() {
-			Qa(this, { isOpen: !1, payload: !1 });
+			$a(this, { isOpen: !1, payload: !1 });
 		}
 		open(e, ...t) {
 			let n = t.length ? t[0] : void 0,
@@ -72660,7 +72660,7 @@ var Xj = i((e, t) => {
 		statsOverlayHeight = 0;
 		effectsUpdate = 0;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		touchInventory() {
 			this.inventoryRevision++;
@@ -73029,7 +73029,7 @@ var EM = LEe(FEe),
 function NM(e) {
 	return e === -1 ? BEe : MM;
 }
-var VEe = { Basic: wn, Lambert: Ln, Phong: In, Standard: Ree, Toon: Pee },
+var VEe = { Basic: En, Lambert: or, Phong: Tn, Standard: Iee, Toon: Fee },
 	HEe = [`arrow`, `enchanting_table_book`, `experience_orb`],
 	PM =
 		`barrier.explosion_0.explosion_1.explosion_2.explosion_3.explosion_4.explosion_5.explosion_6.explosion_7.explosion_8.explosion_9.explosion_10.explosion_11.explosion_12.explosion_13.explosion_14.explosion_15.effect_0.effect_1.effect_2.effect_3.effect_4.effect_5.effect_6.effect_7.spell_0.spell_1.spell_2.spell_3.spell_4.spell_5.spell_6.spell_7.bubble.critical_hit.drip_fall.drip_hang.drip_land.flame.generic_0.generic_1.generic_2.generic_3.generic_4.generic_5.generic_6.generic_7.lava.note.splash_0.splash_1.splash_2.splash_3.glint.heart.angry.sga_a.sga_b.sga_c.sga_d.sga_e.sga_f.sga_g.sga_h.sga_i.sga_j.sga_k.sga_l.sga_m.sga_n.sga_o.sga_p.sga_q.sga_r.sga_s.sga_t.sga_u.sga_v.sga_w.sga_x.sga_y.sga_z.soul_fire_flame`.split(
@@ -73039,7 +73039,7 @@ var VEe = { Basic: wn, Lambert: Ln, Phong: In, Standard: Ree, Toon: Pee },
 		epoch = 0;
 		lastFrame = -1;
 		constructor() {
-			Xa(this, { epoch: Mi, bump: wa });
+			Za(this, { epoch: Ni, bump: Ta });
 		}
 		bump() {
 			this.epoch++;
@@ -73065,7 +73065,7 @@ var IM = new (class e {
 	epoch = 0;
 	lastSignature = ``;
 	constructor() {
-		Xa(this, { epoch: Mi, bump: wa });
+		Za(this, { epoch: Ni, bump: Ta });
 	}
 	bump() {
 		this.epoch++;
@@ -73118,7 +73118,7 @@ var LM = new (class {
 		mesh;
 		enabled = !1;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		setEnabled(e) {
 			this.enabled = e;
@@ -73161,18 +73161,18 @@ var LM = new (class {
 				(this.rotZ.value = t.z);
 		}
 	})(),
-	RM = new Tn(),
-	zM = new Tn(),
-	BM = new Tn(),
-	UEe = new Tn(),
-	WEe = new Tn(),
-	VM = new Tn(),
-	HM = new Tn(),
-	UM = new vn(),
-	WM = new vn(),
+	RM = new Rn(),
+	zM = new Rn(),
+	BM = new Rn(),
+	UEe = new Rn(),
+	WEe = new Rn(),
+	VM = new Rn(),
+	HM = new Rn(),
+	UM = new Sn(),
+	WM = new Sn(),
 	GM = new D(),
 	GEe = new D(),
-	KEe = class extends ar {
+	KEe = class extends Yn {
 		root = null;
 		update() {
 			let e = this.bones,
@@ -73190,7 +73190,7 @@ var LM = new (class {
 			r !== null && (r.needsUpdate = !0);
 		}
 	},
-	KM = class extends tr {
+	KM = class extends ar {
 		applyBoneTransform(e, t) {
 			let n = t,
 				r = this.skeleton,
@@ -73215,12 +73215,12 @@ var LM = new (class {
 function qM(e, t, n) {
 	let r = new KEe(
 		e,
-		e.map((e) => new Tn().multiplyMatrices(n, e.matrixWorld).invert()),
+		e.map((e) => new Rn().multiplyMatrices(n, e.matrixWorld).invert()),
 	);
 	return (r.root = t), r;
 }
 function JM(e, t) {
-	e.bind(t, WEe), (e.bindMode = Mee);
+	e.bind(t, WEe), (e.bindMode = Aee);
 }
 var YM = null;
 function qEe(e) {
@@ -73317,7 +73317,7 @@ function iN(e) {
 		$M.get(e) ?? (w.error(`texture ${e} not found`), nN)
 	);
 }
-var q = class e extends En {
+var q = class e extends Dn {
 		skinName;
 		root;
 		pos;
@@ -73411,30 +73411,30 @@ var q = class e extends En {
 						: new Uint16Array(new ArrayBuffer(e.indices.length * 2));
 			n.set(e.positions), r.set(e.normals), i.set(e.uvs), a.set(e.indices);
 			let o =
-				t && !t.geometry.userData.sharedItemGeometry ? t.geometry : new Jn();
+				t && !t.geometry.userData.sharedItemGeometry ? t.geometry : new Xn();
 			if (
 				(t && (t.geometry = o),
-				o.setAttribute(`position`, new Yn(n, 3)),
+				o.setAttribute(`position`, new Zn(n, 3)),
 				e.colors)
 			) {
 				new Float32Array(new ArrayBuffer(e.colors.length * 4)).set(e.colors);
-				let t = new Fee(e.colors, 4);
+				let t = new Xee(e.colors, 4);
 				(t.normalized = !0),
 					o.setAttribute(`color`, t),
 					(o.attributes.color.needsUpdate = !0);
 			}
 			if (e.overlayUVs) {
 				let t = new Float32Array(new ArrayBuffer(e.overlayUVs.length * 4));
-				t.set(e.overlayUVs), o.setAttribute(`overlayUV`, new Yn(t, 2));
+				t.set(e.overlayUVs), o.setAttribute(`overlayUV`, new Zn(t, 2));
 			}
 			if (e.animations) {
 				let t = new Uint8Array(new ArrayBuffer(e.animations.length));
-				t.set(e.animations), o.setAttribute(`animation`, new Yn(t, 2));
+				t.set(e.animations), o.setAttribute(`animation`, new Zn(t, 2));
 			}
 			return (
-				o.setAttribute(`normal`, new Yn(r, 3)),
-				o.setAttribute(`uv`, new Yn(i, 2)),
-				o.setIndex(new Yn(a, 1)),
+				o.setAttribute(`normal`, new Zn(r, 3)),
+				o.setAttribute(`uv`, new Zn(i, 2)),
+				o.setIndex(new Zn(a, 1)),
 				o.computeBoundingSphere(),
 				(o.attributes.position.needsUpdate = !0),
 				(o.attributes.normal.needsUpdate = !0),
@@ -73561,7 +73561,7 @@ var q = class e extends En {
 				c = [];
 			return (
 				this.generateGeometry(t, i, a, o, s, c, r),
-				new or(
+				new wn(
 					e.setGeometry({ positions: a, normals: o, uvs: s, indices: c }),
 					i,
 				)
@@ -73591,7 +73591,7 @@ var q = class e extends En {
 		}
 		initMeshWithGeometries(e, t = !1) {
 			let { material: n } = this.getRatioAndMaterial(this.skinName);
-			return t && (n.side = 2), new or(Hn(e), n);
+			return t && (n.side = 2), new wn(Wn(e), n);
 		}
 		skinnedParts = [];
 		bakeSkinnedRig(e, t, n) {
@@ -73606,7 +73606,7 @@ var q = class e extends En {
 			}
 			if (i.length === 0) return;
 			e.updateMatrixWorld(!0);
-			let a = new Tn().copy(e.matrixWorld).invert(),
+			let a = new Rn().copy(e.matrixWorld).invert(),
 				o = [],
 				s = new Map(),
 				c = (e) => {
@@ -73618,13 +73618,13 @@ var q = class e extends En {
 			for (let { mesh: e, bone: t } of i) {
 				let n = c(t),
 					r = e.geometry.clone();
-				r.applyMatrix4(new Tn().multiplyMatrices(a, e.matrixWorld));
+				r.applyMatrix4(new Rn().multiplyMatrices(a, e.matrixWorld));
 				let i = r.attributes.position.count,
 					o = new Uint16Array(i * 4),
 					s = new Float32Array(i * 4);
 				for (let e = 0; e < i; e++) (o[e * 4] = n), (s[e * 4] = 1);
-				r.setAttribute(`skinIndex`, new gr(o, 4)),
-					r.setAttribute(`skinWeight`, new Yn(s, 4)),
+				r.setAttribute(`skinIndex`, new Un(o, 4)),
+					r.setAttribute(`skinWeight`, new Zn(s, 4)),
 					l.push(r),
 					(u ||= e.material);
 			}
@@ -73635,7 +73635,7 @@ var q = class e extends En {
 						t.attach(e.children[n]);
 				e.removeFromParent();
 			}
-			let d = Hn(l);
+			let d = Wn(l);
 			for (let e of l) e.dispose();
 			d.computeBoundingSphere(),
 				d.boundingSphere && (d.boundingSphere.radius *= 1.6),
@@ -73723,8 +73723,8 @@ var q = class e extends En {
 		}
 		render(e, t, n) {}
 	},
-	ZEe = Lee.prototype,
-	QEe = new _r(1, 1, 1);
+	ZEe = jee.prototype,
+	QEe = new vr(1, 1, 1);
 function $Ee(e) {
 	let t = e.onBeforeCompile !== ZEe.onBeforeCompile,
 		n;
@@ -73748,8 +73748,8 @@ function eDe(e) {
 	let r = t,
 		i = $Ee(r);
 	return (
-		(n._litBase = r.color instanceof _r ? r.color.clone() : QEe.clone()),
-		(n._litColor = new _r()),
+		(n._litBase = r.color instanceof vr ? r.color.clone() : QEe.clone()),
+		(n._litColor = new vr()),
 		(i.color = n._litColor),
 		(n._litOwned = i),
 		(e.material = i),
@@ -73796,7 +73796,7 @@ var dN = `enchanting_table_book`,
 	nDe = 0.35,
 	rDe = (80 * Math.PI) / 180,
 	iDe = class e extends q {
-		book = new Kn();
+		book = new hn();
 		coverRight;
 		coverLeft;
 		pagesRight;
@@ -73883,7 +73883,7 @@ var dN = `enchanting_table_book`,
 		}
 		makeMaterial(e) {
 			let t = J.entityMaterials[dN],
-				n = t ? t.clone() : new Ln({ alphaTest: 0.1 });
+				n = t ? t.clone() : new or({ alphaTest: 0.1 });
 			return (
 				(n.side = 0),
 				(n.transparent = !1),
@@ -73904,7 +73904,7 @@ var dN = `enchanting_table_book`,
 			this.parts[e] = q.addBox(t, n, r, i, a);
 			let l = this.initMesh(e);
 			(l.material = c), l.position.set(o / 16, 0, s / 16);
-			let u = new Kn();
+			let u = new hn();
 			return u.add(l), this.book.add(u), u;
 		}
 		static page(e) {
@@ -73975,7 +73975,7 @@ var dN = `enchanting_table_book`,
 		async build() {
 			let e = J.skinManager;
 			if (
-				(e.hasSkin(pN) || (await e.qHZvxhZrklwxIhIir(aDe, oDe, mN)),
+				(e.hasSkin(pN) || (await e.bEJKYRqturHRNMWfA(aDe, oDe, mN)),
 				!e.hasSkin(pN))
 			)
 				return;
@@ -74140,11 +74140,11 @@ function SN({
 	let u = 2 * Math.PI,
 		d = t.yaw;
 	for (let f = 0; f < u; f += u / n) {
-		let p = new yn(0, f, 0),
-			m = new D(r, 0, 0).applyEuler(p).applyEuler(new yn(o, d, s));
+		let p = new xn(0, f, 0),
+			m = new D(r, 0, 0).applyEuler(p).applyEuler(new xn(o, d, s));
 		m.y += a;
-		let h = new yn(0, f + (u / n) * (i === `cw` ? 1 : -1), 0),
-			g = new D(r, 0, 0).applyEuler(h).applyEuler(new yn(o, d, s));
+		let h = new xn(0, f + (u / n) * (i === `cw` ? 1 : -1), 0),
+			g = new D(r, 0, 0).applyEuler(h).applyEuler(new xn(o, d, s));
 		g.y += a;
 		let _ = g.sub(m).multiplyScalar(0.2);
 		e.spawnParticle(
@@ -74836,7 +74836,7 @@ var RDe = class extends gN {
 				this.updateThrustExhaust());
 		}
 		updateThrustExhaust() {
-			if (!this.player.PffBqsp(1)) return;
+			if (!this.player.aLZoGYM(1)) return;
 			let e = this.player,
 				t = Math.sin(e.yaw),
 				n = Math.cos(e.yaw);
@@ -75128,16 +75128,16 @@ var nOe = class {
 		maskMaterial;
 		compositeMaterial;
 		compositeQuad;
-		_prevClearColor = new _r();
-		_size = new Pn();
+		_prevClearColor = new vr();
+		_size = new _r();
 		constructor() {
-			(this.maskTarget = new kn(1, 1, {
-				minFilter: Sn,
-				magFilter: Sn,
+			(this.maskTarget = new bn(1, 1, {
+				minFilter: _n,
+				magFilter: _n,
 				depthBuffer: !1,
 				stencilBuffer: !1,
 			})),
-				(this.maskMaterial = new wn({
+				(this.maskMaterial = new En({
 					color: 16777215,
 					side: 2,
 					fog: !1,
@@ -75147,7 +75147,7 @@ var nOe = class {
 				(this.compositeMaterial = new qn({
 					uniforms: {
 						tMask: { value: null },
-						texel: { value: new Pn() },
+						texel: { value: new _r() },
 						thickness: { value: JN },
 					},
 					vertexShader: `
@@ -75191,7 +75191,7 @@ var nOe = class {
 				})),
 				(this.compositeQuad = new rr(this.compositeMaterial));
 		}
-		sQleUgwOMw() {
+		AFayCcdodx() {
 			this.entries.length = 0;
 		}
 		add(e, t, n) {
@@ -75475,7 +75475,7 @@ var uOe = 16,
 		dx = 0;
 		dy = 0;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		show(e = !1, t) {
 			(this.open = !0),
@@ -75531,8 +75531,8 @@ var gP = new (class {
 		rotation = Yw({ x: 0, y: 0 }, 800);
 		positionLerp = new oOe();
 		position = new D();
-		pitchObject = new Kn();
-		yawObject = new Kn();
+		pitchObject = new hn();
+		yawObject = new hn();
 		pitch = 0;
 		yaw = 0;
 		lastPitch = 0;
@@ -75726,7 +75726,7 @@ var gP = new (class {
 		get camera() {
 			return this.yawObject;
 		}
-		get sOTgvM() {
+		get bTtjiy() {
 			return this.camera.position;
 		}
 	})(),
@@ -75928,7 +75928,7 @@ var hOe = class e {
 			let e = this.cameraState,
 				t = this.game;
 			if (!e || !t) return;
-			let n = gP.sOTgvM,
+			let n = gP.bTtjiy,
 				r = t.gameScene.camera;
 			e.writeLook(gP.yaw, gP.pitch),
 				e.writeFrame({
@@ -76135,7 +76135,7 @@ var hOe = class e {
 	vOe = 0.1,
 	yOe = class {
 		gameScene;
-		fog = new Wee(0, 0.1, 1e3);
+		fog = new Uee(0, 0.1, 1e3);
 		constructor(e) {
 			(this.gameScene = e), (e.scene.fog = this.fog);
 		}
@@ -76225,13 +76225,13 @@ var hOe = class e {
 	FOe = 2,
 	IOe = 1.4,
 	LOe = 0.4,
-	ROe = new _r(1, 0.5, 0.5),
-	zOe = new _r(1, 1, 1),
+	ROe = new vr(1, 0.5, 0.5),
+	zOe = new vr(1, 1, 1),
 	IP = new D(0, 1, 0),
-	LP = new Dn(),
+	LP = new zn(),
 	RP = new D(),
-	BOe = new ir(),
-	zP = new ir(),
+	BOe = new Vn(),
+	zP = new Vn(),
 	BP = new (class {
 		active = [];
 		lastNow = 0;
@@ -76262,11 +76262,11 @@ var hOe = class e {
 			}
 			let i = Math.hypot(r.x, r.z);
 			i > PP && ((r.x *= PP / i), (r.z *= PP / i)),
-				(r.y = xn.clamp(r.y, -1, PP));
+				(r.y = In.clamp(r.y, -1, PP));
 			let a = new D(r.x, 0, r.z);
 			a.lengthSq() < kOe && a.set(Math.sin(t.yaw), 0, Math.cos(t.yaw)),
 				a.normalize(),
-				e.lodFar && e.dlFuTUHr(!1),
+				e.lodFar && e.FBMBRdiC(!1),
 				(e.visible = !0),
 				e.traverse((e) => {
 					let t = e;
@@ -76274,9 +76274,9 @@ var hOe = class e {
 						t.__realMaterial &&
 						((t.material = t.__realMaterial), (t.__realMaterial = void 0));
 				});
-			let o = e.NELcrdewsaPTSdrRvluk;
+			let o = e.uKrQFsfnwfHEGKXxvLmg;
 			if (typeof o == `function`) {
-				o.call(e, !0), e.wLwnIENGQhxavQK(null, 1);
+				o.call(e, !0), e.CLrRevDwqQcXQhK(null, 1);
 				let t = e.meshes.head?.material;
 				t?.transparent && ((t.transparent = !1), (t.needsUpdate = !0));
 				let n = e.applyCosmeticVisibility;
@@ -76287,8 +76287,8 @@ var hOe = class e {
 			let s = Math.max(t.height || 1.8, 0.4),
 				c = Math.max(t.width || 0.6, 0.3),
 				l = Math.max(0.2, c / 2),
-				u = xn.clamp(s * 0.14, 0.1, 0.25),
-				d = xn.clamp(c * 0.21, 0.06, 0.3),
+				u = In.clamp(s * 0.14, 0.1, 0.25),
+				d = In.clamp(c * 0.21, 0.06, 0.3),
 				f = [s * 0.45, s * 0.85],
 				p = 0.3 + s * 0.08,
 				m = s * 0.2,
@@ -76303,14 +76303,14 @@ var hOe = class e {
 						Math.min(1.5, Math.hypot(r.x, r.z) * 2 + Math.abs(r.y)) * IOe + 0.2,
 					a = (e, t, r, a, o, s = -p) => {
 						if (!n(e)) return;
-						let c = xn.clamp(e.rotation[t], a, o);
+						let c = In.clamp(e.rotation[t], a, o);
 						h.push({
 							obj: e,
 							axis: t,
 							angle: c,
 							prevAngle: c,
 							vel: (Math.random() - 0.5) * i,
-							rest: xn.clamp(r + (Math.random() - 0.5) * LOe, a, o),
+							rest: In.clamp(r + (Math.random() - 0.5) * LOe, a, o),
 							min: a,
 							max: o,
 							probeY: s,
@@ -76331,10 +76331,10 @@ var hOe = class e {
 			}
 			let g = e.body.quaternion.clone(),
 				_ = e.neck.quaternion.clone(),
-				v = new ir().setFromAxisAngle(IP, Math.atan2(-a.x, -a.z)),
-				y = new ir().setFromAxisAngle(IP, Math.atan2(a.x, a.z)),
+				v = new Vn().setFromAxisAngle(IP, Math.atan2(-a.x, -a.z)),
+				y = new Vn().setFromAxisAngle(IP, Math.atan2(a.x, a.z)),
 				b = Math.abs(v.dot(g)) >= Math.abs(y.dot(g)) ? v : y;
-			if ((e.wLwnIENGQhxavQK(ROe), E.entities.value === `Fast`)) {
+			if ((e.CLrRevDwqQcXQhK(ROe), E.entities.value === `Fast`)) {
 				let e = wP - NP,
 					t = 0,
 					n = null;
@@ -76531,7 +76531,7 @@ var hOe = class e {
 				s > 0 && (r.mesh.position.y -= s * s * DOe),
 					!r.hurtCleared &&
 						r.age >= OOe &&
-						(r.mesh.wLwnIENGQhxavQK(zOe), (r.hurtCleared = !0)),
+						(r.mesh.CLrRevDwqQcXQhK(zOe), (r.hurtCleared = !0)),
 					uN(r.mesh, e, r.pos.x, r.pos.y + r.boxHeight * 0.5, r.pos.z);
 			}
 		}
@@ -76539,13 +76539,13 @@ var hOe = class e {
 	VP = new (class {
 		current = new Map();
 		next = new Map();
-		sQleUgwOMw() {
+		AFayCcdodx() {
 			this.next.clear();
 		}
 		submit(e, t) {
 			this.next.set(e, t);
 		}
-		mBcvFMuU() {
+		bVAHEiEf() {
 			let e = this.next;
 			(this.next = this.current), (this.current = e);
 		}
@@ -76723,12 +76723,12 @@ var GOe = `
 	XP = null;
 function ZP() {
 	if (!XP) {
-		let e = new Bn(new Uint8Array(4), 1, 1, 1);
-		(e.format = ur),
-			(e.type = gn),
-			(e.minFilter = Sn),
-			(e.magFilter = Sn),
-			(e.wrapS = e.wrapT = e.wrapR = pr),
+		let e = new Hn(new Uint8Array(4), 1, 1, 1);
+		(e.format = ir),
+			(e.type = Pn),
+			(e.minFilter = _n),
+			(e.magFilter = _n),
+			(e.wrapS = e.wrapT = e.wrapR = mr),
 			(e.needsUpdate = !0),
 			(XP = e);
 	}
@@ -76824,7 +76824,7 @@ var XOe = `
 				grass: E.grassWave.value,
 			};
 		}
-		static SydVJWwihRGgxyZiFnlKDePN(t) {
+		static emuVyBHPoYBNMYILnLYbPKuS(t) {
 			(t.userData = {
 				time: { value: 2 },
 				uSunLight: { value: 1 },
@@ -76975,19 +76975,19 @@ var XOe = `
 					uSunLight: { value: 1 },
 					uAmbientLight: { value: MM },
 					waterShadersEnabled: { value: 1 },
-					waterTileOrigin: { value: new Pn() },
-					tileSize: { value: new Pn(16 / kM, 16 / AM) },
+					waterTileOrigin: { value: new _r() },
+					tileSize: { value: new _r(16 / kM, 16 / AM) },
 					cameraDepthBelowSurface: { value: 0 },
 					tSceneColor: { value: null },
 					tSceneDepth: { value: null },
 					tLinearViewZ: { value: null },
 					reflectionNear: { value: 0.01 },
 					reflectionFar: { value: 256 },
-					reflectionResolution: { value: new Pn(1, 1) },
-					reflectionViewProjectionMatrix: { value: new Tn() },
-					reflectionViewMatrix: { value: new Tn() },
-					reflectionViewMatrixInverse: { value: new Tn() },
-					reflectionProjectionMatrixInverse: { value: new Tn() },
+					reflectionResolution: { value: new _r(1, 1) },
+					reflectionViewProjectionMatrix: { value: new Rn() },
+					reflectionViewMatrix: { value: new Rn() },
+					reflectionViewMatrixInverse: { value: new Rn() },
+					reflectionProjectionMatrixInverse: { value: new Rn() },
 					reflectionEnabled: { value: 0 },
 					uHeldLightCount: { value: 0 },
 					uHeldLightPos: { value: Array.from({ length: 8 }, () => new D()) },
@@ -77627,9 +77627,9 @@ var oF = new Map(),
 function rke() {
 	return (
 		lF ||
-			((lF = new Vn().load(`textures/misc/enchanted_item_glint.png`)),
-			(lF.wrapS = er),
-			(lF.wrapT = er)),
+			((lF = new yr().load(`textures/misc/enchanted_item_glint.png`)),
+			(lF.wrapS = Gn),
+			(lF.wrapT = Gn)),
 		lF
 	);
 }
@@ -77646,10 +77646,10 @@ function dF(e) {
 	if (!n) return null;
 	(n.imageSmoothingEnabled = !1), n.drawImage(e, 0, 0);
 	let r = n.getImageData(0, 0, e.width, e.height).data,
-		i = new vr(e);
-	(i.minFilter = mn),
-		(i.magFilter = mn),
-		(i.colorSpace = Fn),
+		i = new hr(e);
+	(i.minFilter = Mn),
+		(i.magFilter = Mn),
+		(i.colorSpace = Ln),
 		(i.generateMipmaps = !1),
 		(i.needsUpdate = !0);
 	let a = {
@@ -77659,8 +77659,8 @@ function dF(e) {
 			alphaTest: 0.1,
 			vertexColors: !0,
 		},
-		o = new Ln(a),
-		s = new Ln(a);
+		o = new or(a),
+		s = new or(a);
 	return (
 		QP.addEnchantedEffect(s, rke(), nke),
 		{
@@ -77746,7 +77746,7 @@ var vF = class extends q {
 		constructor(e, t = 1, n, r = !1) {
 			super(), (this.enchanted = r);
 			let i,
-				a = e instanceof V ? e.item : e instanceof qc ? e : null,
+				a = e instanceof V ? e.item : e instanceof Jc ? e : null,
 				o = a ? a.name : typeof e == `string` ? e : null;
 			(i =
 				a instanceof Jm
@@ -77767,7 +77767,7 @@ var vF = class extends q {
 			r =
 				e instanceof V
 					? e.item.getRenderLayers(e)
-					: e instanceof qc
+					: e instanceof Jc
 						? e.getRenderLayers(new V(e))
 						: [{ texture: e }];
 			let i = { r: 255, g: 255, b: 255 };
@@ -77794,7 +77794,7 @@ var vF = class extends q {
 				),
 				o = this.enchanted ? J.materialEnchanted : J.material;
 			if (n) gF(n, a), (n.material = o);
-			else return new or(a, o);
+			else return new wn(a, o);
 		}
 		buildItemGeometry(e, t, n) {
 			let r = { positions: [], normals: [], indices: [], uvs: [], colors: [] },
@@ -77853,7 +77853,7 @@ var vF = class extends q {
 				r.set(t, i));
 			let a = this.enchanted ? e.materialEnchanted : e.material;
 			if (n) gF(n, i), (n.material = a);
-			else return new or(i, a);
+			else return new wn(i, a);
 		}
 		buildStandaloneItemGeometry(e, t) {
 			let n = { positions: [], normals: [], indices: [], uvs: [], colors: [] },
@@ -77907,7 +77907,7 @@ var vF = class extends q {
 				{ positions: c, normals: l, uvs: u, indices: d },
 				n,
 			);
-			if (!n) return new or(m, o);
+			if (!n) return new wn(m, o);
 			n.material = o;
 		}
 		getBlockMesh(e, t = 1, n) {
@@ -77916,7 +77916,7 @@ var vF = class extends q {
 				return q.setGeometry(q.getGeometryData(n, e, t));
 			});
 			if (n) gF(n, r), (n.material = J.materialTransparent);
-			else return new or(r, J.materialTransparent);
+			else return new wn(r, J.materialTransparent);
 		}
 	},
 	yF = 8,
@@ -77945,7 +77945,7 @@ async function uke(e) {
 	return (
 		a.generateGeometry(`head`, i, s, c, l, u, o, !1, d, d, d),
 		a.generateGeometry(`hat`, i, s, c, l, u, o, !1, f, f, f),
-		new or(q.setGeometry({ positions: s, normals: c, uvs: l, indices: u }), i)
+		new wn(q.setGeometry({ positions: s, normals: c, uvs: l, indices: u }), i)
 	);
 }
 function dke() {
@@ -77955,7 +77955,7 @@ function dke() {
 		r = q.setGeometry(n);
 	return (
 		r.translate(-0.5625 / 2, -0.5625 / 2, -0.5625 / 2),
-		new or(r, J.materialTransparent)
+		new wn(r, J.materialTransparent)
 	);
 }
 function fke(e) {
@@ -78075,14 +78075,14 @@ var bF = class extends q {
 			let d = q.setGeometry({ positions: s, normals: c, uvs: l, indices: u });
 			return (
 				o && o.transparent && ((o.transparent = !1), (o.needsUpdate = !0)),
-				new or(d, o)
+				new wn(d, o)
 			);
 		}
 		initArmorMesh(e) {
 			let t = J.skinManager,
 				n = `atlasMat`;
 			e.includes(`leggings`) && (n = `atlasMat2`);
-			let r = t.ybGchoox(new V(H.leather_helmet))[n],
+			let r = t.ttcHCtch(new V(H.leather_helmet))[n],
 				i = r?.map?.image ? r.map.image.width / 64 : 1,
 				a = [],
 				o = [],
@@ -78090,7 +78090,7 @@ var bF = class extends q {
 				c = [];
 			return (
 				this.generateGeometry(e, r, a, o, s, c, i, !0),
-				new or(
+				new wn(
 					q.setGeometry({ positions: a, normals: o, uvs: s, indices: c }),
 					r,
 				)
@@ -78308,7 +78308,7 @@ var bF = class extends q {
 				let t = s?.map?.image ? s.map.image.width / 64 : 1,
 					n = 1 / 16;
 				for (let a of this.wornJointsFor(e, r, o.attach)) {
-					let e = new En();
+					let e = new Dn();
 					for (let r of o.boxes) {
 						let i = `__wornGeometry_${r.u}_${r.v}_${r.w}_${r.h}_${r.d}`;
 						this.parts[i] = this.parts[i] ?? q.addBox(r.u, r.v, r.w, r.h, r.d);
@@ -78335,7 +78335,7 @@ var bF = class extends q {
 							uvs: c,
 							indices: l,
 						});
-						u.translate(r.x * n, r.y * n, r.z * n), e.add(new or(u, s));
+						u.translate(r.x * n, r.y * n, r.z * n), e.add(new wn(u, s));
 					}
 					a.add(e), i.groups.push(e);
 				}
@@ -78355,7 +78355,7 @@ var bF = class extends q {
 			let r = this.getMaterialKey(e, t),
 				i = this.materialCache.get(r);
 			if (i) return i;
-			let a = J.skinManager.ybGchoox(e);
+			let a = J.skinManager.ttcHCtch(e);
 			if (a) {
 				if (
 					((i =
@@ -78391,16 +78391,16 @@ var bF = class extends q {
 		}
 		createColoredMaterial(e, t) {
 			let n = e.clone();
-			return (n.color = new _r(t)), n;
+			return (n.color = new vr(t)), n;
 		}
 		addHead(e) {
 			(e.meshes.head = this.initMesh(`head`)),
 				(e.armorMesh.helmet = this.initArmorMesh(`head`)),
 				e.meshes.head.geometry.translate(0, 0.25, 0),
 				e.armorMesh.helmet.geometry.translate(0, 0.25, 0),
-				(e.headPivot = new En()),
+				(e.headPivot = new Dn()),
 				e.headPivot.add(e.meshes.head, e.armorMesh.helmet),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, -0.075, 0);
 		}
@@ -78409,7 +78409,7 @@ var bF = class extends q {
 				(e.armorMesh.chestplate = this.initArmorMesh(`torso`)),
 				(e.armorMesh.leggingsWaist = this.initArmorMesh(`leggingsWaist`)),
 				e.armorMesh.leggingsWaist.geometry.translate(0, -3.5 / 16, 0),
-				(e.torso = new En()),
+				(e.torso = new Dn()),
 				e.torso.add(
 					e.meshes.torso,
 					e.armorMesh.chestplate,
@@ -78503,9 +78503,9 @@ var bF = class extends q {
 				e.rightHip.add(e.rightHipJoint);
 		}
 		assembleBody(e) {
-			(e.skeleton = new En()),
+			(e.skeleton = new Dn()),
 				(e.skeleton.position.y = un),
-				(e.body = new En()),
+				(e.body = new Dn()),
 				e.body.add(e.torso),
 				e.body.add(e.leftShoulder),
 				e.body.add(e.rightShoulder),
@@ -78549,7 +78549,7 @@ var bF = class extends q {
 				],
 			};
 			e.updateMatrixWorld(!0);
-			let r = new Tn().copy(e.matrixWorld).invert(),
+			let r = new Rn().copy(e.matrixWorld).invert(),
 				i = [],
 				a = new Map(),
 				o = (e) => {
@@ -78563,18 +78563,18 @@ var bF = class extends q {
 						if (!t) continue;
 						let s = o(i),
 							c = t.geometry.clone();
-						c.applyMatrix4(new Tn().multiplyMatrices(r, t.matrixWorld));
+						c.applyMatrix4(new Rn().multiplyMatrices(r, t.matrixWorld));
 						let l = c.attributes.position.count,
 							u = new Uint16Array(l * 4),
 							d = new Float32Array(l * 4);
 						for (let e = 0; e < l; e++) (u[e * 4] = s), (d[e * 4] = 1);
-						c.setAttribute(`skinIndex`, new gr(u, 4)),
-							c.setAttribute(`skinWeight`, new Yn(d, 4)),
+						c.setAttribute(`skinIndex`, new Un(u, 4)),
+							c.setAttribute(`skinWeight`, new Zn(d, 4)),
 							a.push(c),
 							t.removeFromParent();
 					}
 					if (a.length === 0) return;
-					let s = Hn(a);
+					let s = Wn(a);
 					for (let e of a) e.dispose();
 					s.computeBoundingSphere(),
 						s.boundingSphere && (s.boundingSphere.radius *= 1.6);
@@ -78607,7 +78607,7 @@ var bF = class extends q {
 				i = (e) => e?.geometry.clone(),
 				a = (e, t, n) => {
 					e.computeBoundingSphere();
-					let r = new or(e, n);
+					let r = new wn(e, n);
 					return (
 						(r.visible = !1),
 						(r.castShadow = E.shadowsEnabled()),
@@ -78636,7 +78636,7 @@ var bF = class extends q {
 				l(o.head, 0, r, 0),
 				c.length)
 			) {
-				e.lodBody = a(Hn(c), e.torso, t);
+				e.lodBody = a(Wn(c), e.torso, t);
 				for (let e of c) e.dispose();
 			}
 			let u = {},
@@ -78644,7 +78644,7 @@ var bF = class extends q {
 					let r = n.filter((e) => !!e);
 					if (
 						r.length !== 0 &&
-						((u[t] = a(r.length === 1 ? r[0] : Hn(r), e.torso)), r.length > 1)
+						((u[t] = a(r.length === 1 ? r[0] : Wn(r), e.torso)), r.length > 1)
 					)
 						for (let e of r) e.dispose();
 				};
@@ -78708,9 +78708,9 @@ var bF = class extends q {
 				(e.armorMesh.helmet = this.initArmorMesh(`head`)),
 				e.meshes.head.geometry.translate(0, 0.25, 0),
 				e.armorMesh.helmet.geometry.translate(0, 0.25, 0),
-				(e.headPivot = new En()),
+				(e.headPivot = new Dn()),
 				e.headPivot.add(e.meshes.head, e.armorMesh.helmet),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, -0.075, 0);
 		}
@@ -78721,7 +78721,7 @@ var bF = class extends q {
 				(e.armorMesh.chestplate = this.initArmorMesh(`torso`)),
 				(e.armorMesh.leggingsWaist = this.initArmorMesh(`leggingsWaist`)),
 				e.armorMesh.leggingsWaist.geometry.translate(0, -3.5 / 16, 0),
-				(e.torso = new En()),
+				(e.torso = new Dn()),
 				e.torso.add(
 					e.meshes.torso,
 					e.armorMesh.chestplate,
@@ -78729,14 +78729,14 @@ var bF = class extends q {
 				);
 		}
 	},
-	xF = class extends En {
-		irywyzOAeiau(e, t = 0) {
+	xF = class extends Dn {
+		fGKUOZDAResM(e, t = 0) {
 			this.debugSizeOverride = e === null ? null : { width: e, height: t };
 		}
-		get tPyStNnayo() {
+		get cPZxGmXIhf() {
 			return this.debugSizeOverride?.width ?? this.entity.width;
 		}
-		get oeEVsLJTgjo() {
+		get KfwXoLqDnjo() {
 			return this.debugSizeOverride?.height ?? this.entity.height;
 		}
 		set debug(e) {
@@ -78744,8 +78744,8 @@ var bF = class extends q {
 		}
 		constructor(e) {
 			super(),
-				(this.rotYaw = new ir()),
-				(this.rotPitch = new ir()),
+				(this.rotYaw = new Vn()),
+				(this.rotPitch = new Vn()),
 				(this.debugVisible = !1),
 				(this.debugSizeOverride = null),
 				(this.entity = e),
@@ -78754,7 +78754,7 @@ var bF = class extends q {
 		render() {
 			this.position.lerp(this.entity.pos, Ie);
 		}
-		UcBUYoltXtUIegz() {
+		XLjdktOkoYoSXhR() {
 			this.position.distanceTo(this.entity.pos) > 16
 				? this.position.copy(this.entity.pos)
 				: this.position.lerp(this.entity.pos, Ie);
@@ -78790,7 +78790,7 @@ var gke = [
 		size = 1;
 		scale = { setScalar: (e) => void (this.size = e) };
 		position = new D();
-		material = { map: null, color: new _r(1, 1, 1), opacity: 1 };
+		material = { map: null, color: new vr(1, 1, 1), opacity: 1 };
 		constructor(e) {
 			this.material.map = e;
 		}
@@ -78961,7 +78961,7 @@ var gke = [
 		nextTextureIndexX() {
 			++this.particleTextureIndexX;
 		}
-		SqtcLITgunhOoEMhr() {
+		mwNpOJMcLbseNJehf() {
 			return !1;
 		}
 	},
@@ -79433,7 +79433,7 @@ var VF = class extends dm {
 	setCurrentItemOrArmor(e, t) {
 		e == 0
 			? (this.inventory.mainInventory[this.inventory.currentItem] = t)
-			: (this.inventory.hMtBGupYYhWlbt[e - 1] = t);
+			: (this.inventory.MLRrhQHsnjJNya[e - 1] = t);
 	}
 	setPositionAndRotation2(e, t, n, r, i, a) {
 		this.otherPlayerPos.set(e, t, n),
@@ -79462,7 +79462,7 @@ var VF = class extends dm {
 				this.otherPlayerMPPosRotationIncrements),
 				--this.otherPlayerMPPosRotationIncrements,
 				this.setPosition(e, t, n),
-				this.sEEQrSdOdHv(this.yaw, this.pitch);
+				this.PLGSjZBexRx(this.yaw, this.pitch);
 		} else if (!this.extrapolationSettled) {
 			if (this.motion.x === 0 && this.motion.y === 0 && this.motion.z === 0)
 				return;
@@ -79496,7 +79496,7 @@ var VF = class extends dm {
 			(this.limbSwing += this.limbSwingAmount),
 			this.updateFootstepDust(e, t),
 			this.emote !== 0 && this.limbSwingAmount > 0.12 && (this.emote = 0),
-			!this.isItemInUse && this.oTYLjJUI() && this.getActiveItemStack() != null)
+			!this.isItemInUse && this.vCMtQJLC() && this.getActiveItemStack() != null)
 		) {
 			let e = this.inventory.mainInventory[this.inventory.currentItem];
 			this.setItemInUse(
@@ -79506,8 +79506,8 @@ var VF = class extends dm {
 				(this.isItemInUse = !0);
 		} else
 			this.isItemInUse &&
-				!this.oTYLjJUI() &&
-				(this.dibRUMEoHKZTik(), (this.isItemInUse = !1));
+				!this.vCMtQJLC() &&
+				(this.GUPNUTuDVjCsdh(), (this.isItemInUse = !1));
 	}
 	stepDistanceAccum = 0;
 	nextStepDistanceAccum = 1;
@@ -79542,29 +79542,29 @@ function UF(e, t, n, r) {
 	return ((e + 1) / 2) * t * n + r;
 }
 var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
-	Uke = new yn(-0.795, 2.952, -0.134),
+	Uke = new xn(-0.795, 2.952, -0.134),
 	WF = new D(-3 / 16, -6 / 16, -4 / 16),
-	GF = new yn(0, Math.PI / 4, 0),
+	GF = new xn(0, Math.PI / 4, 0),
 	Wke = new D(-0.011, -0.327, -0.222),
-	Gke = new yn(-3.142, -3.88, -3.142),
+	Gke = new xn(-3.142, -3.88, -3.142),
 	KF = new D(0, -5.5, 0.095).divideScalar(16),
-	qF = new yn(-0.133, 1.57, 2.512),
+	qF = new xn(-0.133, 1.57, 2.512),
 	JF = new D(0, -0.15, -0.4),
-	YF = new yn(-2.2, -Math.PI / 2, -0.133),
-	XF = new ir()
+	YF = new xn(-2.2, -Math.PI / 2, -0.133),
+	XF = new Vn()
 		.setFromEuler(YF)
-		.multiply(new ir().setFromAxisAngle(new D(0, 0, 1), (3 * Math.PI) / 2)),
+		.multiply(new Vn().setFromAxisAngle(new D(0, 0, 1), (3 * Math.PI) / 2)),
 	ZF = new D(-0.148, -4.445, -5.059).divideScalar(16),
-	QF = new yn(-1.455, 0, 0),
+	QF = new xn(-1.455, 0, 0),
 	$F = 0.55,
 	eI = 0.55,
 	tI = 0.3,
-	nI = new ir()
+	nI = new Vn()
 		.setFromAxisAngle(new D(0, 0, 1), tI)
-		.multiply(new ir().setFromAxisAngle(new D(1, 0, 0), $F))
-		.multiply(new ir().setFromAxisAngle(new D(0, 1, 0), Math.PI))
-		.multiply(new ir().setFromAxisAngle(new D(1, 0, 0), (3 * Math.PI) / 4))
-		.multiply(new ir().setFromAxisAngle(new D(0, 1, 0), Math.PI / 2)),
+		.multiply(new Vn().setFromAxisAngle(new D(1, 0, 0), $F))
+		.multiply(new Vn().setFromAxisAngle(new D(0, 1, 0), Math.PI))
+		.multiply(new Vn().setFromAxisAngle(new D(1, 0, 0), (3 * Math.PI) / 4))
+		.multiply(new Vn().setFromAxisAngle(new D(0, 1, 0), Math.PI / 2)),
 	rI = 6 / 16,
 	iI = new D(
 		0.04,
@@ -79573,38 +79573,38 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 	),
 	aI = new D(0, 1, 0),
 	oI = new D(1, 0, 0),
-	sI = new ir(),
-	Kke = new ir(),
-	cI = new _r(1, 1, 1),
-	qke = new _r(1, 0.5, 0.5),
-	Jke = new ir(),
-	Yke = new ir(),
-	Xke = new ir(),
+	sI = new Vn(),
+	Kke = new Vn(),
+	cI = new vr(1, 1, 1),
+	qke = new vr(1, 0.5, 0.5),
+	Jke = new Vn(),
+	Yke = new Vn(),
+	Xke = new Vn(),
 	Zke = new D(),
 	Qke = new D(),
 	$ke = 1024,
 	eAe = 900,
 	lI = class extends xF {
-		nameTag = new En();
-		skeleton = new En();
-		torso = new Kn();
-		leftElbowJoint = new Kn();
-		rightElbowJoint = new Kn();
-		leftShoulder = new Kn();
-		rightShoulder = new Kn();
-		leftShoulderJoint = new Kn();
-		rightShoulderJoint = new Kn();
-		rightHand = new Kn();
-		leftHand = new Kn();
-		leftKneeJoint = new Kn();
-		rightKneeJoint = new Kn();
-		leftHip = new Kn();
-		rightHip = new Kn();
-		leftHipJoint = new Kn();
-		rightHipJoint = new Kn();
-		headPivot = new En();
-		neck = new Kn();
-		body = new En();
+		nameTag = new Dn();
+		skeleton = new Dn();
+		torso = new hn();
+		leftElbowJoint = new hn();
+		rightElbowJoint = new hn();
+		leftShoulder = new hn();
+		rightShoulder = new hn();
+		leftShoulderJoint = new hn();
+		rightShoulderJoint = new hn();
+		rightHand = new hn();
+		leftHand = new hn();
+		leftKneeJoint = new hn();
+		rightKneeJoint = new hn();
+		leftHip = new hn();
+		rightHip = new hn();
+		leftHipJoint = new hn();
+		rightHipJoint = new hn();
+		headPivot = new Dn();
+		neck = new hn();
+		body = new Dn();
 		armorMesh = {};
 		meshes = {};
 		skinnedBody;
@@ -79634,7 +79634,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		nameTagColor = `white`;
 		nameTagOpacity = 1;
 		nameTagData = { text: ``, color: `white`, x: 0, y: 0, z: 0, opacity: 1 };
-		lastLitTint = new _r(0, 0, 0);
+		lastLitTint = new vr(0, 0, 0);
 		fastLOD = !1;
 		lodFar = !1;
 		renderArmorOnly = !1;
@@ -79738,14 +79738,14 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this
 			);
 		}
-		tnSHTCrTFdiTID(e) {
+		wPGFpwMqkEzGTt(e) {
 			let t = this.handMesh;
 			return !t || !t.visible
 				? null
 				: (t.updateWorldMatrix(!0, !1),
 					e.set(0, 0.45, 0).applyMatrix4(t.matrixWorld));
 		}
-		yBlbUvCXNzxYMwYKcy() {
+		xYJtehUhGUaTSnYaAo() {
 			this.positionOffHand();
 			let e = this.item;
 			if (
@@ -79840,7 +79840,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 						: o || new vF(e, n, this.handMesh, e.hasEffect());
 			let s = !(t instanceof Jm) && !o && this.handMesh.visible;
 			this.updateHandfulCopies(e, n, s ? hke(e.stackSize) - 1 : 0),
-				this.yBlbUvCXNzxYMwYKcy();
+				this.xYJtehUhGUaTSnYaAo();
 		}
 		updateHandfulCopies(e, t, n) {
 			for (let r = 0; r < Math.max(n, this.handfulMeshes.length); r++) {
@@ -79904,7 +79904,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 						? (this.offHandMesh.visible = !1)
 						: ((this.offHandMesh.visible = !0),
 							new vF(e, n, this.offHandMesh, e.hasEffect())),
-					this.yBlbUvCXNzxYMwYKcy());
+					this.xYJtehUhGUaTSnYaAo());
 		}
 		renderBackpack(e) {
 			let t = e?.item instanceof km ? e : null,
@@ -79927,7 +79927,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			let i = r.getModelCached(r.defaultState),
 				a = q.setGeometry(q.getGeometryData(i, r, 0.85));
 			a.translate(-0.85 / 2, -0.85 * 0.45, (11.25 / 16) * -0.85);
-			let o = new or(a, J.materialTransparent);
+			let o = new wn(a, J.materialTransparent);
 			(o.name = `wornBackpack`),
 				(o.rotation.y = Math.PI),
 				o.position.set(0, 0.05, 0.08),
@@ -79935,7 +79935,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.torso.add(o),
 				(this.backpackMesh = o);
 		}
-		wLwnIENGQhxavQK(e, t = 1) {
+		CLrRevDwqQcXQhK(e, t = 1) {
 			if (!this.skeleton) return;
 			let n = this.entity.id !== X.id && !this.fakePlayer;
 			n &&
@@ -79946,7 +79946,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				let i = r.material;
 				e &&
 					(n
-						? (r.userData._litTint || (r.userData._litTint = new _r())).copy(e)
+						? (r.userData._litTint || (r.userData._litTint = new vr())).copy(e)
 						: (i.color = e)),
 					(i.opacity = t);
 			};
@@ -79966,35 +79966,35 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.neck.quaternion.copy(this.rotYaw),
 				this.headPivot.quaternion.copy(this.rotPitch);
 		}
-		CZabuqUiJvrvexu() {
+		arAeyqzXDWbWhCY() {
 			let e = this.entity.getPartialTicks(),
 				t =
 					this.entity.prevLimbSwingAmount +
 					(this.entity.limbSwingAmount - this.entity.prevLimbSwingAmount) * e;
 			return t > 1 && (t = 1), this.entity.sneak && t > 0.5 && (t = 0.5), t;
 		}
-		AHdtLcvnrE(e = new D()) {
+		jKMEzEmLSm(e = new D()) {
 			return this.body.getWorldDirection(e), e;
 		}
-		RvHcRDrRAIbIs() {
+		PrbMpuBrNYHbh() {
 			(this.nameTagText = this.entity.getCustomNameTag() || ``),
 				(this.nameTagColor = `white`),
 				(this.nameTagOpacity = 1);
 		}
-		ctEheuKsvXCUzf() {
+		GmsEtBNOhNIEqv() {
 			return 0.4 + this.entity.height;
 		}
-		DfHkzhyesOEkSS() {
+		LKGqRxzOvNDhZv() {
 			return !0;
 		}
-		BVGSgjJmuoioF() {
+		WmWxUxfXFzcVz() {
 			if (
 				this.renderArmorOnly ||
 				this.fakePlayer ||
 				(this.entity.id === X.id &&
 					X.perspective === GY.Perspective.FIRST_PERSON) ||
 				!this.nameTagText ||
-				!this.DfHkzhyesOEkSS()
+				!this.LKGqRxzOvNDhZv()
 			)
 				return;
 			let e = this.position,
@@ -80002,12 +80002,12 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			(t.text = this.nameTagText),
 				(t.color = this.nameTagColor),
 				(t.x = e.x),
-				(t.y = e.y + this.ctEheuKsvXCUzf()),
+				(t.y = e.y + this.GmsEtBNOhNIEqv()),
 				(t.z = e.z),
 				(t.opacity = this.nameTagOpacity),
 				VP.submit(this.entity.id, t);
 		}
-		teQAelaFCml() {
+		mYSINSNXORg() {
 			let e = E.entities.value;
 			if (
 				e === `Normal` ||
@@ -80025,7 +80025,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.fastLOD
 			);
 		}
-		dlFuTUHr(e) {
+		FBMBRdiC(e) {
 			this.lodFar = e;
 			let t = this.entity instanceof dm && this.entity.isSpectator(),
 				n = this.renderArmorOnly;
@@ -80047,24 +80047,24 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 					this.lodArmor[n].visible =
 						e && !t && !!this.lodArmor[n].userData._equipped;
 		}
-		PJDrstRccpxisrSiTV(e) {
+		aooZyGgzjtfGMkcecm(e) {
 			let t = this.renderArmorOnly !== e;
 			(this.renderArmorOnly = e),
-				e ? this.EbJCAZjAXsSpWs() : t && this.ohtRQniRlVXUOzBtJTLV();
+				e ? this.tskacDoRafLJBa() : t && this.NbDRvZbOJYLWwtVuyYTp();
 		}
-		EbJCAZjAXsSpWs() {
+		tskacDoRafLJBa() {
 			this.skinnedBody && (this.skinnedBody.visible = !1),
 				this.lodBody && (this.lodBody.visible = !1);
 			for (let e in this.skinnedRig) this.skinnedRig[e].visible = !1;
 			for (let e in this.meshes) this.meshes[e].visible = !1;
 		}
-		ohtRQniRlVXUOzBtJTLV() {
+		NbDRvZbOJYLWwtVuyYTp() {
 			if (!this.skinnedBody) {
 				let e = this.entity instanceof dm && this.entity.isSpectator();
 				for (let t in this.meshes) this.meshes[t].visible = !e || t === `head`;
 			}
 			for (let e in this.skinnedRig) this.skinnedRig[e].visible = !0;
-			this.dlFuTUHr(this.lodFar);
+			this.FBMBRdiC(this.lodFar);
 		}
 		render() {
 			let {
@@ -80078,30 +80078,30 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				rightElbowJoint: s,
 			} = this;
 			if (X.id != this.entity.id && !this.visible) {
-				this.entity.LwaaScoVPOfNcIxbROJjUc() &&
+				this.entity.kNEEZzyoPpvJTVIusbTKUY() &&
 					(this.entity.getCustomNameTag() !== this.prevCustomName &&
-						(this.RvHcRDrRAIbIs(),
+						(this.PrbMpuBrNYHbh(),
 						(this.prevCustomName = this.entity.getCustomNameTag())),
 					this.position.copy(this.entity.pos),
-					this.BVGSgjJmuoioF());
+					this.WmWxUxfXFzcVz());
 				return;
 			}
-			let c = this.teQAelaFCml();
-			c !== this.lodFar && this.dlFuTUHr(c),
+			let c = this.mYSINSNXORg();
+			c !== this.lodFar && this.FBMBRdiC(c),
 				this.entity.getCustomNameTag() !== this.prevCustomName &&
-					(this.RvHcRDrRAIbIs(),
+					(this.PrbMpuBrNYHbh(),
 					(this.prevCustomName = this.entity.getCustomNameTag()));
 			let l = this.entity.mesh,
 				u = this.entity.hurtTime > 0 || this.entity.deathTime > 0;
 			u !== this.prevHurtTint &&
-				(l.wLwnIENGQhxavQK(u ? qke : cI), (this.prevHurtTint = u)),
+				(l.CLrRevDwqQcXQhK(u ? qke : cI), (this.prevHurtTint = u)),
 				this.renderPositionAndRotation(),
-				this.BVGSgjJmuoioF();
+				this.WmWxUxfXFzcVz();
 			let d =
 					(this.entity.id === X.id && X.ridingEntity) ||
 					this.entity.ridingEntity,
 				f = this.entity.getPartialTicks(),
-				p = d ? 0 : this.CZabuqUiJvrvexu();
+				p = d ? 0 : this.arAeyqzXDWbWhCY();
 			if (d) {
 				let c = d instanceof bd ? d.yaw + Math.PI : d.yaw + Math.PI / 2;
 				this.body.quaternion.slerp(sI.setFromAxisAngle(aI, c), 0.1),
@@ -80129,7 +80129,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 							.sub(this.entity.pos)
 							.setY(0)
 							.normalize(),
-						a = this.AHdtLcvnrE(Qke),
+						a = this.jKMEzEmLSm(Qke),
 						o = Yke.setFromUnitVectors(a, i),
 						s = Xke.copy(this.body.quaternion).premultiply(o),
 						c = Math.abs(r - n) + 0.2;
@@ -80162,7 +80162,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			let ie = m ? te : 0;
 			(o.rotation.x = UF(C, p, x, ie)), (s.rotation.x = UF(ne, p, x, ie));
 		}
-		eMnLhcfaJhDwkKZrifH(e, t) {
+		TGaGKfuwDVajyQoYETA(e, t) {
 			return e.ticksExisted + t;
 		}
 	},
@@ -80242,13 +80242,13 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 	rAe = class e extends q {
 		constructor(t = -1) {
 			super(),
-				this.add(new or(this.generateGeometry(`arrow`), e.materialFor(t)));
+				this.add(new wn(this.generateGeometry(`arrow`), e.materialFor(t)));
 		}
 		static materialFor(e) {
 			let t = J.entityMaterials.arrow;
 			if (e < 0 || !t) return t;
 			let n = t.clone();
-			return (n.color = new _r(e)), n;
+			return (n.color = new vr(e)), n;
 		}
 		generateGeometry(e) {
 			let t = nAe,
@@ -80271,8 +80271,8 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 	},
 	iAe = class extends xF {
-		pitchObject = new Kn();
-		yawObject = new Kn();
+		pitchObject = new hn();
+		yawObject = new hn();
 		finalPitch = 0;
 		constructor(e, t, n) {
 			super(e);
@@ -80341,7 +80341,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.entity.setPosition(e.pos.x, e.pos.y, e.pos.z),
 				this.add(new aAe(this));
 		}
-		KmjZdhOsUlJ() {
+		XxRsPMfdqEC() {
 			let e = this.entity,
 				t = e.getPartialTicks();
 			t < 0 ? (t = 0) : t > 1 && (t = 1),
@@ -80354,10 +80354,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			this.quaternion.setFromAxisAngle(aI, e.prevYaw + n * t);
 		}
 		render() {
-			this.KmjZdhOsUlJ();
+			this.XxRsPMfdqEC();
 		}
-		UcBUYoltXtUIegz() {
-			this.KmjZdhOsUlJ();
+		XLjdktOkoYoSXhR() {
+			this.XxRsPMfdqEC();
 		}
 	},
 	sAe = class extends q {
@@ -80411,12 +80411,12 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 					e.meshes.earR,
 				),
 				e.headPivot.position.set(0, 0, 0),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, 0.5625, -0.5625);
 		}
 		addTorso(e) {
-			(this.bodyTilt = new Kn()),
+			(this.bodyTilt = new hn()),
 				this.bodyTilt.position.set(0, 0.4375, -0.2),
 				(e.bodyTilt = this.bodyTilt),
 				(e.meshes.torso = this.initMesh(`torso`)),
@@ -80426,7 +80426,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.bodyTilt.add(e.meshes.torso);
 		}
 		addTail(e) {
-			(this.tailJoint = new Kn()),
+			(this.tailJoint = new hn()),
 				this.tailJoint.position.set(0, 0.5625, 0.5),
 				(e.tailJoint = this.tailJoint),
 				(e.meshes.tail1 = this.initMesh(`tail1`)),
@@ -80446,16 +80446,16 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				e.meshes.rightArm.position.set(0, -0.3125, 0.0625),
 				e.meshes.leftLeg.position.set(0, -0.1875, 0.125),
 				e.meshes.rightLeg.position.set(0, -0.1875, 0.125),
-				(e.leftShoulder = new Kn()),
+				(e.leftShoulder = new hn()),
 				e.leftShoulder.add(e.meshes.leftArm),
 				e.leftShoulder.position.set(0.075, 0.619, -0.3125),
-				(e.rightShoulder = new Kn()),
+				(e.rightShoulder = new hn()),
 				e.rightShoulder.add(e.meshes.rightArm),
 				e.rightShoulder.position.set(-0.075, 0.619, -0.3125),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(0.069, 0.375, 0.3125),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(-0.069, 0.375, 0.3125);
 		}
@@ -80494,7 +80494,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 	},
 	cAe = `cat.tabby`,
-	pI = new ir(),
+	pI = new Vn(),
 	lAe = class extends uI {
 		collar;
 		bodyTilt;
@@ -80506,7 +80506,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.add(this.getModel()),
 				(this.collar = new fI(this)),
 				this.add(this.collar),
-				this.UGeqvvHiDCoUnTWWNxfOC();
+				this.tQTqewWjAdkhVcWOqBzbN();
 		}
 		getModel() {
 			return new sAe(this);
@@ -80515,12 +80515,12 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			super.recreate(),
 				(this.collar = new fI(this)),
 				this.add(this.collar),
-				this.UGeqvvHiDCoUnTWWNxfOC();
+				this.tQTqewWjAdkhVcWOqBzbN();
 		}
-		UGeqvvHiDCoUnTWWNxfOC() {
-			this.variantMaterials = Gg.map((e) => this.TNvpEWuQBPPzGNl(`cat.${e}`));
+		tQTqewWjAdkhVcWOqBzbN() {
+			this.variantMaterials = Gg.map((e) => this.XMUlEaMYUWUMftX(`cat.${e}`));
 		}
-		TNvpEWuQBPPzGNl(e) {
+		XMUlEaMYUWUMftX(e) {
 			let t = J.skinManager.getSkin(e)?.atlasMat;
 			return (
 				t && t.transparent && ((t.transparent = !1), (t.needsUpdate = !0)), t
@@ -80533,15 +80533,15 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			let e = this.skinnedRig[cAe];
 			if (e) {
 				let t =
-					this.variantMaterials[this.entity.eWEXoDYHTh()] ??
+					this.variantMaterials[this.entity.VMTbtrrrDs()] ??
 					this.variantMaterials[0];
 				t && e.material !== t && (e.material = t);
 			}
 			let t = this.skinnedRig[`cat.cat_collar`];
 			t && (t.visible = this.entity.isTamed() && e?.visible !== !1),
-				this.ifLCdyNEGhDJ(this.entity.isSitting());
+				this.qTvbesQnOZdx(this.entity.isSitting());
 		}
-		ifLCdyNEGhDJ(e) {
+		qTvbesQnOZdx(e) {
 			let {
 				leftShoulder: t,
 				rightShoulder: n,
@@ -80618,7 +80618,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				e.headPivot.clear(),
 				e.headPivot.add(e.meshes.head, e.meshes.bill, e.meshes.chin),
 				e.headPivot.position.set(0, 0.75, -0.25),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot);
 		}
 		addTorso(e) {
@@ -80635,10 +80635,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				(e.meshes.rightWing.position.y = -0.25),
 				(e.meshes.leftWing.position.x = -this.armOffsetX),
 				(e.meshes.rightWing.position.x = this.armOffsetX),
-				(e.leftShoulder = new Kn()),
+				(e.leftShoulder = new hn()),
 				e.leftShoulder.add(e.meshes.leftWing),
 				e.leftShoulder.position.set(0, this.armOffsetY + t, 0),
-				(e.rightShoulder = new Kn()),
+				(e.rightShoulder = new hn()),
 				e.rightShoulder.add(e.meshes.rightWing),
 				e.rightShoulder.position.set(0, this.armOffsetY + t, 0);
 		}
@@ -80649,10 +80649,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				(e.meshes.rightLeg.position.y = -this.legOffsetY),
 				(e.meshes.leftLeg.position.x = -this.legOffsetX),
 				(e.meshes.rightLeg.position.x = this.legOffsetX),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(0, this.legOffsetY * 2, 0),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(0, this.legOffsetY * 2, 0);
 		}
@@ -80672,8 +80672,8 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 	},
 	dAe = class extends uI {
-		leftWing = new Kn();
-		rightWing = new Kn();
+		leftWing = new hn();
+		rightWing = new hn();
 		constructor(e) {
 			super(e), this.add(this.getModel());
 		}
@@ -80727,7 +80727,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		addHead(e) {
 			(e.meshes.head = this.initMesh(`head`)),
 				e.meshes.head.position.set(0, 0.75, -0.75),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.meshes.head),
 				e.neck.position.set(0, -0.075, 0);
 		}
@@ -80744,14 +80744,14 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				(e.meshes.rightArm = this.initMesh(`rightArm`)),
 				(e.meshes.rightArm.position.y = -this.legOffsetY),
 				(e.meshes.rightArm.position.x = this.legOffsetX),
-				(e.leftShoulder = new Kn()),
+				(e.leftShoulder = new hn()),
 				e.leftShoulder.add(e.meshes.leftArm),
 				e.leftShoulder.position.set(
 					0,
 					this.legOffsetY * 2,
 					this.legOffsetZFront,
 				),
-				(e.rightShoulder = new Kn()),
+				(e.rightShoulder = new hn()),
 				e.rightShoulder.add(e.meshes.rightArm),
 				e.rightShoulder.position.set(
 					0,
@@ -80764,10 +80764,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				(e.meshes.rightLeg = this.initMesh(`rightLeg`)),
 				(e.meshes.rightLeg.position.y = -this.legOffsetY),
 				(e.meshes.rightLeg.position.x = this.legOffsetX),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(0, this.legOffsetY * 2, this.legOffsetZBack),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(0, this.legOffsetY * 2, this.legOffsetZBack);
 		}
@@ -80841,7 +80841,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 	},
 	hAe = class extends uI {
-		flashColor = new _r();
+		flashColor = new vr();
 		constructor(e) {
 			super(e), this.add(this.getModel());
 		}
@@ -80855,23 +80855,23 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		render() {
 			super.render();
 			let e = this.entity.getPartialTicks(),
-				t = this.entity.iqjOmkvnKceVxTUZWcTrFsxn(e),
+				t = this.entity.CqNNGKWVxpKEzhpMPbkNRGac(e),
 				n = 1 + Math.sin(t * 100) * t * 0.01;
 			(t = (0, M.clamp)(t, 0, 1)), (t *= t), (t *= t);
 			let r = (1 + t * 0.4) * n,
 				i = (1 + t * 0.1) / n;
 			if (
 				(this.scale.set(r, i, r),
-				(t = this.entity.iqjOmkvnKceVxTUZWcTrFsxn(e)),
+				(t = this.entity.CqNNGKWVxpKEzhpMPbkNRGac(e)),
 				t > 0)
 			) {
-				if ((0, M.toInteger)(t * 10) % 2 == 0) this.wLwnIENGQhxavQK(cI);
+				if ((0, M.toInteger)(t * 10) % 2 == 0) this.CLrRevDwqQcXQhK(cI);
 				else {
 					let e = (0, M.toInteger)(t * 0.2 * 255);
 					(e = (0, M.clamp)(e, 0, 255)),
 						(e /= 16),
 						(e += 1),
-						this.wLwnIENGQhxavQK(this.flashColor.setRGB(e, e, e));
+						this.CLrRevDwqQcXQhK(this.flashColor.setRGB(e, e, e));
 				}
 				this.prevHurtTint = null;
 			}
@@ -80882,7 +80882,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			super();
 			let t = e.block.getModelCached(e),
 				n = q.getGeometryData(t, e.block),
-				r = new or(q.setGeometry(n), J.materialTransparent);
+				r = new wn(q.setGeometry(n), J.materialTransparent);
 			this.add(r);
 		}
 	},
@@ -80910,15 +80910,15 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		camForward = new D();
 		constructor(e) {
 			super(e);
-			let t = new En(),
-				n = new or(new jn(hI, hI / 2, hI), new wn({ color: 13639712 }));
+			let t = new Dn(),
+				n = new wn(new An(hI, hI / 2, hI), new En({ color: 13639712 }));
 			n.position.y = hI / 4;
-			let r = new or(new jn(hI, hI / 2, hI), new wn({ color: 15790320 }));
+			let r = new wn(new An(hI, hI / 2, hI), new En({ color: 15790320 }));
 			(r.position.y = -0.12 / 4), t.add(n, r), this.add(t);
-			let i = new Jn();
-			(this.linePositions = new Yn(new Float32Array(6), 3)),
+			let i = new Xn();
+			(this.linePositions = new Zn(new Float32Array(6), 3)),
 				i.setAttribute(`position`, this.linePositions),
-				(this.line = new Qee(i, new jee({ color: 0 }))),
+				(this.line = new Nee(i, new Pee({ color: 0 }))),
 				(this.line.frustumCulled = !1),
 				this.add(this.line);
 		}
@@ -80933,8 +80933,8 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			let e = this.entity.angler;
 			e &&
 				(e.id === X.id && X.perspective === GY.Perspective.FIRST_PERSON
-					? this.SsUMBHnqJEduSd()
-					: (e.mesh instanceof lI && e.mesh.tnSHTCrTFdiTID(this.handWorld)) ||
+					? this.vmDgfFuWTtKotA()
+					: (e.mesh instanceof lI && e.mesh.wPGFpwMqkEzGTt(this.handWorld)) ||
 						(this.handWorld.copy(e.mesh?.position ?? e.pos),
 						(this.handWorld.y += e.getEyeHeight() - 0.3)),
 				this.linePositions.setXYZ(0, 0, 0, 0),
@@ -80946,7 +80946,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				),
 				(this.linePositions.needsUpdate = !0));
 		}
-		SsUMBHnqJEduSd() {
+		vmDgfFuWTtKotA() {
 			let e = $.gameScene.camera;
 			e.updateWorldMatrix(!0, !1);
 			let t = e.matrixWorld.elements;
@@ -81004,75 +81004,75 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		inner;
 		constructor(e) {
 			super(e),
-				(this.inner = new En()),
+				(this.inner = new Dn()),
 				this.add(this.inner),
-				this.dyTenbNiSG(e),
+				this.brvDXlceyQ(e),
 				this.add(this.inner),
 				this.position.copy(e.pos);
 		}
-		dyTenbNiSG(e) {
+		brvDXlceyQ(e) {
 			let t = e.getEntityItem().stackSize,
 				n = e.getEntityItem().item;
 			n.isItemBlock() && n.block.getRenderType() == Xd.TESR
-				? this.CsJgyThQvTE()
+				? this.rQiFcTonTzs()
 				: n instanceof Jm
-					? (this.rwScnhCcymU(),
+					? (this.gDxFzPRLsSw(),
 						t > 1 &&
 							this.inner.children.length < 3 &&
-							this.rwScnhCcymU(0.2, -0.6, 0.8),
+							this.gDxFzPRLsSw(0.2, -0.6, 0.8),
 						t > 16 &&
 							this.inner.children.length < 4 &&
-							this.rwScnhCcymU(-0.1, -1, -0.8),
+							this.gDxFzPRLsSw(-0.1, -1, -0.8),
 						t > 32 &&
 							this.inner.children.length < 5 &&
-							this.rwScnhCcymU(0.5, 0.5, 1.6),
+							this.gDxFzPRLsSw(0.5, 0.5, 1.6),
 						t > 48 &&
 							this.inner.children.length < 6 &&
-							this.rwScnhCcymU(-0.6, 0.2, -1.6))
+							this.gDxFzPRLsSw(-0.6, 0.2, -1.6))
 					: e.getEntityItem().item.drawAsBlock()
-						? (this.EjLlFNvpvqfA(),
+						? (this.POgGDldoZUxi(),
 							t > 1 &&
 								this.inner.children.length < 3 &&
-								this.EjLlFNvpvqfA(1, 0.5, -1),
+								this.POgGDldoZUxi(1, 0.5, -1),
 							t > 16 &&
 								this.inner.children.length < 4 &&
-								this.EjLlFNvpvqfA(0.5, -0.5, 1),
+								this.POgGDldoZUxi(0.5, -0.5, 1),
 							t > 32 &&
 								this.inner.children.length < 5 &&
-								this.EjLlFNvpvqfA(-0.5, 1, 0.5),
+								this.POgGDldoZUxi(-0.5, 1, 0.5),
 							t > 48 &&
 								this.inner.children.length < 6 &&
-								this.EjLlFNvpvqfA(-1, -1, -0.5))
-						: (this.vmtepSKamDb(),
+								this.POgGDldoZUxi(-1, -1, -0.5))
+						: (this.VBEvIAIbviT(),
 							t > 1 &&
 								this.inner.children.length < 3 &&
-								this.vmtepSKamDb(0.2, -0.6, 0.8),
+								this.VBEvIAIbviT(0.2, -0.6, 0.8),
 							t > 16 &&
 								this.inner.children.length < 4 &&
-								this.vmtepSKamDb(-0.1, -1, -0.8),
+								this.VBEvIAIbviT(-0.1, -1, -0.8),
 							t > 32 &&
 								this.inner.children.length < 5 &&
-								this.vmtepSKamDb(0.5, 0.5, 1.6),
+								this.VBEvIAIbviT(0.5, 0.5, 1.6),
 							t > 48 &&
 								this.inner.children.length < 6 &&
-								this.vmtepSKamDb(-0.6, 0.2, -1.6));
+								this.VBEvIAIbviT(-0.6, 0.2, -1.6));
 		}
-		CsJgyThQvTE() {
+		rQiFcTonTzs() {
 			let e = this.entity.getEntityItem().item,
 				t = EL.getTileEntityMesh(e.block);
 			t && (t.scale.setScalar(0.25), t.updateMatrix(), this.inner.add(t));
 		}
-		vmtepSKamDb(e = 0, t = 0, n = 0) {
+		VBEvIAIbviT(e = 0, t = 0, n = 0) {
 			let r = this.entity.getEntityItem(),
 				i = new vF(r, 0.5, void 0, r.hasEffect());
 			i.position.sub(new D(e / 16, t / 16 - 0.25, n / 16)), this.inner.add(i);
 		}
-		EjLlFNvpvqfA(e = 0, t = 0, n = 0) {
+		POgGDldoZUxi(e = 0, t = 0, n = 0) {
 			let r = new vF(this.entity.getEntityItem(), 0.25);
 			r.position.sub(new D(e / 16 + 0.125, t / 16, n / 16 + 0.125)),
 				this.inner.add(r);
 		}
-		rwScnhCcymU(e = 0, t = 0, n = 0) {
+		gDxFzPRLsSw(e = 0, t = 0, n = 0) {
 			let r = this.entity.getEntityItem(),
 				i = new vF(r, 0.25, void 0, r.hasEffect());
 			i.position.sub(new D(e / 16, t / 16 - 0.125, n / 16)), this.inner.add(i);
@@ -81099,7 +81099,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		constructor() {
 			super();
 			let e = new Ud(`item_frame`),
-				t = new or(
+				t = new wn(
 					q.setGeometry(q.getGeometryData(e, U.air)),
 					J.materialTransparent,
 				);
@@ -81107,20 +81107,20 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 	},
 	OAe = class extends xF {
-		frameGroup = new En();
-		itemHolder = new En();
+		frameGroup = new Dn();
+		itemHolder = new Dn();
 		constructor(e) {
 			super(e),
 				this.frameGroup.add(new DAe()),
 				this.itemHolder.position.set(0, 0, 0.0825),
 				this.frameGroup.add(this.itemHolder),
 				this.add(this.frameGroup),
-				this.PpQhkALWPunGXH(),
-				this.vXqMHMRnp(),
-				this.irywyzOAeiau(0.75, 0.75),
+				this.KjoWxXikzjHdrD(),
+				this.DGeymEAjg(),
+				this.fGKUOZDAResM(0.75, 0.75),
 				this.position.copy(e.pos);
 		}
-		PpQhkALWPunGXH() {
+		KjoWxXikzjHdrD() {
 			let e = this.entity.facingDirection;
 			e &&
 				(this.frameGroup.rotation.set(0, 0, 0),
@@ -81132,11 +81132,11 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 							e.getFrontOffsetZ(),
 						)));
 		}
-		vXqMHMRnp() {
+		DGeymEAjg() {
 			this.itemHolder.clear(),
 				(this.itemHolder.rotation.z =
-					-this.entity.cMlJmYArsuU() * (Math.PI / 4));
-			let e = this.entity.NVNVgHjLTdsPMeNV();
+					-this.entity.yGFeEGqqVDg() * (Math.PI / 4));
+			let e = this.entity.JJbRJJgpJmSLbQXn();
 			if (e == null) return;
 			let t = e.item.isItemBlock() && e.item.drawAsBlock(),
 				n = t ? 0.4 : 0.5,
@@ -81144,7 +81144,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			t && r.position.set(-n / 2, -n / 2, -n / 2), this.itemHolder.add(r);
 		}
 		recreate() {
-			this.PpQhkALWPunGXH(), this.vXqMHMRnp();
+			this.KjoWxXikzjHdrD(), this.DGeymEAjg();
 		}
 	},
 	kAe = class extends q {
@@ -81181,7 +81181,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				this.entity.setPosition(e.pos.x, e.pos.y, e.pos.z),
 				this.add(new kAe(this));
 		}
-		KmjZdhOsUlJ() {
+		XxRsPMfdqEC() {
 			let e = this.entity,
 				t = e.getPartialTicks();
 			t < 0 ? (t = 0) : t > 1 && (t = 1),
@@ -81220,7 +81220,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			super.assembleBody(e), e.body.add(e.neck);
 		}
 	},
-	gI = new ir(),
+	gI = new Vn(),
 	PAe = class extends uI {
 		constructor(e) {
 			super(e), this.add(this.getModel());
@@ -81324,9 +81324,9 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			super.recreate(), (this.layer = new vI(this)), this.add(this.layer);
 		}
 		render() {
-			super.render(), this.RjtGtFPQnstWIrugXJyN(!this.entity.JrGKAKVaRQ());
+			super.render(), this.dpdoCTmlzqZvZuvdMxhH(!this.entity.NwsAFmsjzi());
 		}
-		RjtGtFPQnstWIrugXJyN(e) {
+		dpdoCTmlzqZvZuvdMxhH(e) {
 			let t = this.skinnedRig[`sheep.sheep_fur`];
 			if (t) {
 				t.visible = e;
@@ -81379,7 +81379,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		}
 		addBodyParts(e) {
 			(e.meshes.body = this.initMesh(`body`)),
-				(e.meshes.body.position.y = e.entity.txRbCSeYQuMa() / 4);
+				(e.meshes.body.position.y = e.entity.tXUziKJklzaC() / 4);
 		}
 		assembleBody(e) {
 			e.body.clear(), e.body.add(e.meshes.body), e.add(e.body);
@@ -81395,7 +81395,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		render() {
 			super.render();
 			let e = this.entity.getPartialTicks(),
-				t = this.entity.txRbCSeYQuMa(),
+				t = this.entity.tXUziKJklzaC(),
 				n =
 					1 /
 					((this.entity.prevSquishFactor +
@@ -81473,10 +81473,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 		addHead(e) {
 			(e.meshes.head = this.initMesh(`head`)),
 				e.meshes.head.position.set(0, 0, -6 / 16),
-				(e.headPivot = new En()),
+				(e.headPivot = new Dn()),
 				e.headPivot.add(e.meshes.head),
 				(e.headPivot.position.z = -4 / 16),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, -0.075, 0);
 		}
@@ -81546,7 +81546,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 	UAe = class extends uI {
 		joints = Array(8)
 			.fill(null)
-			.map(() => new Kn());
+			.map(() => new hn());
 		constructor(e) {
 			super(e),
 				this.entity.setPosition(e.pos.x, e.pos.y, e.pos.z),
@@ -81562,12 +81562,12 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 			let e = U.fromName(`tnt`),
 				t = e.getModelCached(e.defaultState),
 				n = q.getGeometryData(t, U.tnt),
-				r = new or(q.setGeometry(n), J.material.clone());
+				r = new wn(q.setGeometry(n), J.material.clone());
 			(r.position.x -= 0.5), (r.position.z -= 0.5), this.add(r);
 		}
 	},
-	GAe = new _r(16777215),
-	KAe = new _r(0),
+	GAe = new vr(16777215),
+	KAe = new vr(0),
 	qAe = class extends xF {
 		constructor(e) {
 			super(e);
@@ -81623,7 +81623,7 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				e.headPivot.clear(),
 				e.headPivot.add(e.meshes.head, e.meshes.nose),
 				e.headPivot.position.set(0, 0, 0),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, 1.9375, -0.125);
 		}
@@ -81640,10 +81640,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				e.meshes.rightArm.position.set(-0.6875, -0.78125, 0),
 				(e.meshes.leftArm = this.initMesh(`leftArm`)),
 				e.meshes.leftArm.position.set(0.6875, -0.78125, 0),
-				(e.rightShoulder = new Kn()),
+				(e.rightShoulder = new hn()),
 				e.rightShoulder.add(e.meshes.rightArm),
 				e.rightShoulder.position.set(0, 1.9375, 0),
-				(e.leftShoulder = new Kn()),
+				(e.leftShoulder = new hn()),
 				e.leftShoulder.add(e.meshes.leftArm),
 				e.leftShoulder.position.set(0, 1.9375, 0);
 		}
@@ -81652,10 +81652,10 @@ var Hke = new D(-6.038, -2.18, -3.934).divideScalar(16),
 				e.meshes.leftLeg.position.set(-0.03125, -0.3125, -0.03125),
 				(e.meshes.rightLeg = this.initMesh(`rightLeg`)),
 				e.meshes.rightLeg.position.set(-0.03125, -0.3125, -0.03125),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(-0.25, 0.8125, 0),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(0.3125, 0.8125, 0);
 		}
@@ -82034,7 +82034,7 @@ var QAe = {
 				i = QAe[t.rig] ?? {};
 			e.body.clear();
 			let a = (t) => {
-					let n = new Kn();
+					let n = new hn();
 					return (e[t] = n), e.body.add(n), n;
 				},
 				o = !1;
@@ -82045,21 +82045,21 @@ var QAe = {
 				if (
 					(c === `head` && !o
 						? ((o = !0),
-							(e.neck = new Kn()),
-							(e.headPivot = new En()),
+							(e.neck = new hn()),
+							(e.headPivot = new Dn()),
 							e.neck.add(e.headPivot),
 							e.neck.position.set(t[0] * r, t[1] * r, t[2] * r),
 							(l = e.headPivot))
 						: c && c !== `head`
 							? ((l = a(c)), l.position.set(t[0] * r, t[1] * r, t[2] * r))
-							: ((l = new Kn()),
+							: ((l = new hn()),
 								l.position.set(t[0] * r, t[1] * r, t[2] * r),
 								e.body.add(l)),
 					(this.joints[n] = l),
 					s.rotation)
 				) {
 					let e = Math.PI / 180,
-						t = new En();
+						t = new Dn();
 					t.rotation.set(
 						s.rotation[0] * e,
 						s.rotation[1] * e,
@@ -82103,7 +82103,7 @@ var QAe = {
 		}
 	},
 	$Ae = class extends q {},
-	xI = new ir(),
+	xI = new Vn(),
 	SI = class extends uI {
 		headRidesBody = !1;
 		model = null;
@@ -82147,12 +82147,12 @@ var QAe = {
 				}
 				case `puffsheep`: {
 					let t = e.fluff;
-					t && t.scale.setScalar(this.entity.JrGKAKVaRQ() ? 1e-4 : 1);
+					t && t.scale.setScalar(this.entity.NwsAFmsjzi() ? 1e-4 : 1);
 					break;
 				}
 				case `gloop`: {
 					let e = this.entity,
-						t = e.txRbCSeYQuMa(),
+						t = e.tXUziKJklzaC(),
 						n =
 							1 /
 							((e.prevSquishFactor +
@@ -82190,7 +82190,7 @@ var QAe = {
 		}
 	},
 	eje = class extends q {},
-	CI = new ir(),
+	CI = new Vn(),
 	tje = class extends uI {
 		headRidesBody = !1;
 		constructor(e) {
@@ -82248,7 +82248,7 @@ var QAe = {
 				e.headPivot.clear(),
 				e.headPivot.add(e.meshes.head, e.meshes.nose),
 				e.headPivot.position.set(0, 0, 0),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot),
 				e.neck.position.set(0, 1.5, 0);
 		}
@@ -82261,7 +82261,7 @@ var QAe = {
 				e.meshes.robe.scale.set(1.125, 19 / 18, 7 / 6);
 		}
 		addArms(e) {
-			let t = new Kn();
+			let t = new hn();
 			t.position.set(0, 1.375, 0),
 				(t.rotation.x = 0.75),
 				(e.meshes.arms = this.initMesh(`arms`)),
@@ -82279,10 +82279,10 @@ var QAe = {
 				e.meshes.leftLeg.position.set(0, -0.375, 0),
 				(e.meshes.rightLeg = this.initMesh(`rightLeg`)),
 				e.meshes.rightLeg.position.set(0, -0.375, 0),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(0.125, 0.75, 0),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(-0.125, 0.75, 0);
 		}
@@ -82315,10 +82315,10 @@ var QAe = {
 		}
 		cacheProfessionMaterials() {
 			this.professionMaterials = o_.map((e) =>
-				this.TNvpEWuQBPPzGNl(`villager.${e}`),
+				this.XMUlEaMYUWUMftX(`villager.${e}`),
 			);
 		}
-		TNvpEWuQBPPzGNl(e) {
+		XMUlEaMYUWUMftX(e) {
 			let t = J.skinManager.getSkin(e)?.atlasMat;
 			return (
 				t && t.transparent && ((t.transparent = !1), (t.needsUpdate = !0)), t
@@ -82339,14 +82339,14 @@ var QAe = {
 	cje = 0.06,
 	wI = `#222222`,
 	lje = 3,
-	uje = class extends Kn {
+	uje = class extends hn {
 		maxLength;
 		quads;
 		settling = !1;
 		constructor(e) {
 			super(), (this.maxLength = EI(e?.length, sje, aje));
 			let t = EI(e?.width, cje, oje);
-			(this.quads = new or(fje(), mje(e?.color))),
+			(this.quads = new wn(fje(), mje(e?.color))),
 				this.quads.scale.set(t, t, 1e-4),
 				(this.quads.frustumCulled = !1),
 				this.add(this.quads);
@@ -82388,15 +82388,15 @@ function EI(e, t, n) {
 var DI;
 function fje() {
 	if (DI) return DI;
-	let e = new Jn(),
+	let e = new Xn(),
 		t = new Float32Array([
 			-0.5, 0, 0, 0.5, 0, 0, 0.5, 0, -1, -0.5, 0, -1, 0, -0.5, 0, 0, 0.5, 0, 0,
 			0.5, -1, 0, -0.5, -1,
 		]),
 		n = new Float32Array([0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0]);
 	return (
-		e.setAttribute(`position`, new Yn(t, 3)),
-		e.setAttribute(`uv`, new Yn(n, 2)),
+		e.setAttribute(`position`, new Zn(t, 3)),
+		e.setAttribute(`uv`, new Zn(n, 2)),
 		e.setIndex([0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7]),
 		(e.userData.sharedItemGeometry = !0),
 		(DI = e),
@@ -82412,7 +82412,7 @@ function pje() {
 		(e[t * 4] = e[t * 4 + 1] = e[t * 4 + 2] = 255),
 			(e[t * 4 + 3] = Math.round(255 * n * n));
 	}
-	return (OI = new Zee(e, 1, 64)), (OI.needsUpdate = !0), OI;
+	return (OI = new Yee(e, 1, 64)), (OI.needsUpdate = !0), OI;
 }
 var kI = new Map();
 function mje(e) {
@@ -82420,7 +82420,7 @@ function mje(e) {
 		n = kI.get(t);
 	return (
 		n ||
-			((n = new wn({
+			((n = new En({
 				map: pje(),
 				color: hje(t),
 				transparent: !0,
@@ -82434,9 +82434,9 @@ function mje(e) {
 }
 function hje(e) {
 	try {
-		return new _r(e);
+		return new vr(e);
 	} catch {
-		return new _r(wI);
+		return new vr(wI);
 	}
 }
 var AI = class extends xF {
@@ -82482,7 +82482,7 @@ var AI = class extends xF {
 						this.entity.motion,
 						this.position.distanceTo(this.streakOrigin),
 					),
-				this.inner.lookAt(this.entity.thrower.QaZTvSBzeUknrqkjEZUT());
+				this.inner.lookAt(this.entity.thrower.QoeMuARMmvZUdrELEclq());
 		}
 	},
 	gje = class extends q {
@@ -82535,11 +82535,11 @@ var AI = class extends xF {
 					e.meshes.earR,
 				),
 				e.headPivot.position.set(0, 0.7, -0.46),
-				(e.neck = new Kn()),
+				(e.neck = new hn()),
 				e.neck.add(e.headPivot);
 		}
 		addTorso(e) {
-			(this.bodyTilt = new Kn()),
+			(this.bodyTilt = new hn()),
 				this.bodyTilt.position.set(0, 0.5, -0.18),
 				(e.bodyTilt = this.bodyTilt),
 				(e.meshes.torso = this.initMesh(`torso`)),
@@ -82554,7 +82554,7 @@ var AI = class extends xF {
 		addTail(e) {
 			(e.meshes.tail = this.initMesh(`tail`)),
 				e.meshes.tail.position.set(0, -0.22, 0),
-				(this.tailPivot = new Kn()),
+				(this.tailPivot = new hn()),
 				this.tailPivot.position.set(0, 0.66, 0.42),
 				(this.tailPivot.rotation.x = -0.4),
 				this.tailPivot.add(e.meshes.tail),
@@ -82574,16 +82574,16 @@ var AI = class extends xF {
 				r = 0.5,
 				i = -0.22,
 				a = 0.3;
-			(e.leftShoulder = new Kn()),
+			(e.leftShoulder = new hn()),
 				e.leftShoulder.add(e.meshes.leftArm),
 				e.leftShoulder.position.set(-0.0938, r, i),
-				(e.rightShoulder = new Kn()),
+				(e.rightShoulder = new hn()),
 				e.rightShoulder.add(e.meshes.rightArm),
 				e.rightShoulder.position.set(n, r, i),
-				(e.leftHip = new Kn()),
+				(e.leftHip = new hn()),
 				e.leftHip.add(e.meshes.leftLeg),
 				e.leftHip.position.set(-0.0938, r, a),
-				(e.rightHip = new Kn()),
+				(e.rightHip = new hn()),
 				e.rightHip.add(e.meshes.rightLeg),
 				e.rightHip.position.set(n, r, a);
 		}
@@ -82635,7 +82635,7 @@ var AI = class extends xF {
 				this.add(this.getModel()),
 				(this.collar = new jI(this)),
 				this.add(this.collar),
-				this.YxEMdxJEmqXsLkTqdv();
+				this.RhmMqTFSoBfbINecza();
 		}
 		getModel() {
 			return new gje(this);
@@ -82644,16 +82644,16 @@ var AI = class extends xF {
 			super.recreate(),
 				(this.collar = new jI(this)),
 				this.add(this.collar),
-				this.YxEMdxJEmqXsLkTqdv();
+				this.RhmMqTFSoBfbINecza();
 		}
-		YxEMdxJEmqXsLkTqdv() {
+		RhmMqTFSoBfbINecza() {
 			this.bodyMaterials = {
-				normal: this.TNvpEWuQBPPzGNl(`wolf`),
-				angry: this.TNvpEWuQBPPzGNl(`wolf.wolf_angry`),
-				tame: this.TNvpEWuQBPPzGNl(`wolf.wolf_tame`),
+				normal: this.XMUlEaMYUWUMftX(`wolf`),
+				angry: this.XMUlEaMYUWUMftX(`wolf.wolf_angry`),
+				tame: this.XMUlEaMYUWUMftX(`wolf.wolf_tame`),
 			};
 		}
-		TNvpEWuQBPPzGNl(e) {
+		XMUlEaMYUWUMftX(e) {
 			let t = J.skinManager.getSkin(e)?.atlasMat;
 			return (
 				t && t.transparent && ((t.transparent = !1), (t.needsUpdate = !0)), t
@@ -82665,16 +82665,16 @@ var AI = class extends xF {
 			if (e) {
 				let t = this.entity.isTamed()
 					? this.bodyMaterials.tame
-					: this.entity.jRztfnD()
+					: this.entity.moqkYqJ()
 						? this.bodyMaterials.angry
 						: this.bodyMaterials.normal;
 				t && e.material !== t && (e.material = t);
 			}
 			let t = this.skinnedRig[`wolf.wolf_collar`];
 			t && (t.visible = this.entity.isTamed() && e?.visible !== !1),
-				this.ifLCdyNEGhDJ(this.entity.isSitting());
+				this.qTvbesQnOZdx(this.entity.isSitting());
 		}
-		ifLCdyNEGhDJ(e) {
+		qTvbesQnOZdx(e) {
 			let {
 				leftShoulder: t,
 				rightShoulder: n,
@@ -82741,7 +82741,7 @@ var AI = class extends xF {
 		}
 		render() {
 			super.render();
-			let e = this.entity.zPOrsqjJf();
+			let e = this.entity.PKljBJyCf();
 			e !== this.lastTrading &&
 				((this.lastTrading = e),
 				e
@@ -82767,18 +82767,18 @@ var AI = class extends xF {
 		);
 	})({}),
 	wje = class {
-		loader = new Bee();
+		loader = new Ree();
 		models = {};
 		constructor() {}
-		async FqviyyRBLD() {
+		async EKjBgPgcUe() {
 			let e = [];
-			for (let t of Object.values(MI)) e.push(this.KuMgjRe(t));
+			for (let t of Object.values(MI)) e.push(this.sIypigF(t));
 			await Promise.all(e);
 		}
-		async KuMgjRe(e) {
-			return this.qHdHfyfl(`hat`, e);
+		async sIypigF(e) {
+			return this.uGpQzZiB(`hat`, e);
 		}
-		async qHdHfyfl(e, t) {
+		async uGpQzZiB(e, t) {
 			return new Promise((n) => {
 				let r = `models/${e}/${t}.gltf`;
 				this.loader.load(r, (e) => {
@@ -82788,7 +82788,7 @@ var AI = class extends xF {
 		}
 		async getModel(e) {
 			return Object.values(MI).includes(e)
-				? (this.models[e] || (await this.KuMgjRe(e)), this.models[e])
+				? (this.models[e] || (await this.sIypigF(e)), this.models[e])
 				: null;
 		}
 	},
@@ -82855,8 +82855,8 @@ var Nje = 2 / 16,
 			this.generateGeometry(`wing`, e, n, r, i, a, 1);
 			let o = q.setGeometry({ positions: n, normals: r, uvs: i, indices: a });
 			o.translate(-0.625 / 2, -1.25 / 2, Nje / 2), t && o.scale(-1, 1, 1);
-			let s = new En();
-			return s.add(new or(o, e)), s;
+			let s = new Dn();
+			return s.add(new wn(o, e)), s;
 		}
 	},
 	Ije = `custom:`,
@@ -83073,49 +83073,49 @@ var iL = class e {
 	static glintTexture = null;
 	static getGlintTexture() {
 		if (!e.glintTexture) {
-			let t = new Vn().load(`textures/misc/enchanted_item_glint.png`);
-			(t.wrapS = er), (t.wrapT = er), (e.glintTexture = t);
+			let t = new yr().load(`textures/misc/enchanted_item_glint.png`);
+			(t.wrapS = Gn), (t.wrapT = Gn), (e.glintTexture = t);
 		}
 		return e.glintTexture;
 	}
-	loader = new Vn();
+	loader = new yr();
 	skins = {};
 	armor = {};
 	armorVersion = 0;
 	failedTextures = new Set();
 	capes = { none: { id: `none`, ratio: 1, pixels: new Uint8ClampedArray() } };
 	capeElytraMats = {};
-	async ZzmNenijQHJRVTpx() {
+	async SyFwQTRdSvQEprLW() {
 		return Promise.all([
 			this.downloadSkin(`alice`),
 			this.downloadSkin(`bob`),
-			this.ssdXsAXqw(`leather`),
-			this.ssdXsAXqw(`gold`),
-			this.ssdXsAXqw(`chainmail`),
-			this.ssdXsAXqw(`iron`),
-			this.ssdXsAXqw(`diamond`),
-			this.ssdXsAXqw(`emerald`),
-			this.ssdXsAXqw(`infernium`),
-			this.ssdXsAXqw(`azurite`),
-			this.ssdXsAXqw(`levium`),
+			this.EXEswkmtr(`leather`),
+			this.EXEswkmtr(`gold`),
+			this.EXEswkmtr(`chainmail`),
+			this.EXEswkmtr(`iron`),
+			this.EXEswkmtr(`diamond`),
+			this.EXEswkmtr(`emerald`),
+			this.EXEswkmtr(`infernium`),
+			this.EXEswkmtr(`azurite`),
+			this.EXEswkmtr(`levium`),
 		]);
 	}
-	async ttQCTYveWiFZchBAQr() {
+	async nxHlIEHqbFMoIOBZIp() {
 		return Promise.all(
 			JI.map((e) =>
 				e.mob
-					? this.fqkwbiP(e.folder)
-					: this.qHZvxhZrklwxIhIir(e.folder, e.name, e.ratioBase ?? 64),
+					? this.BUDOlQz(e.folder)
+					: this.bEJKYRqturHRNMWfA(e.folder, e.name, e.ratioBase ?? 64),
 			),
 		);
 	}
-	async RyeIHqOitZhX() {
-		await Promise.all([this.ZzmNenijQHJRVTpx(), this.ttQCTYveWiFZchBAQr()]);
+	async ulegFLmMBqzg() {
+		await Promise.all([this.SyFwQTRdSvQEprLW(), this.nxHlIEHqbFMoIOBZIp()]);
 	}
 	hasSkin(e) {
 		return !!this.skins[e];
 	}
-	pdLzZcY(e) {
+	wArUvcw(e) {
 		return !!this.capes[e];
 	}
 	getSkin(e) {
@@ -83131,10 +83131,10 @@ var iL = class e {
 			n
 		);
 	}
-	zjflVzI(e) {
+	oTGjFgM(e) {
 		return this.capes[e];
 	}
-	ybGchoox(e) {
+	ttcHCtch(e) {
 		let t = e.item;
 		return this.armor[t.material.name];
 	}
@@ -83146,7 +83146,7 @@ var iL = class e {
 		}
 		return !1;
 	}
-	async fqkwbiP(t) {
+	async BUDOlQz(t) {
 		if (!(this.isEntityOverridden(t) && this.skins[t]))
 			return new Promise((n, r) => {
 				this.loader.setPath(`textures/entity/` + t + `/`),
@@ -83154,7 +83154,7 @@ var iL = class e {
 						t + `.png`,
 						(r) => {
 							let i = { atlas: r, id: t, ratio: r.image.width / 64 };
-							e.LvBorXBswyGKXN(i), (this.skins[t] = i), n();
+							e.hpJQqEwYsjEulc(i), (this.skins[t] = i), n();
 						},
 						void 0,
 						function (e) {
@@ -83163,7 +83163,7 @@ var iL = class e {
 					);
 			});
 	}
-	async qHZvxhZrklwxIhIir(t, n, r = 64) {
+	async bEJKYRqturHRNMWfA(t, n, r = 64) {
 		if (!(this.isEntityOverridden(t + `.` + n) && this.skins[t + `.` + n]))
 			return new Promise((i, a) => {
 				this.loader.setPath(`textures/entity/` + t + `/`),
@@ -83171,7 +83171,7 @@ var iL = class e {
 						n + `.png`,
 						(a) => {
 							let o = { atlas: a, id: n, ratio: a.image.width / r };
-							e.LvBorXBswyGKXN(o), (this.skins[t + `.` + n] = o), i();
+							e.hpJQqEwYsjEulc(o), (this.skins[t + `.` + n] = o), i();
 						},
 						void 0,
 						function (e) {
@@ -83192,7 +83192,7 @@ var iL = class e {
 							(r) => {
 								let i = r.image,
 									a = { atlas: r, id: t, skinny: rL(i), ratio: i.width / 64 };
-								e.LvBorXBswyGKXN(a), (this.skins[t] = a), n();
+								e.hpJQqEwYsjEulc(a), (this.skins[t] = a), n();
 							},
 							void 0,
 							() => {
@@ -83211,7 +83211,7 @@ var iL = class e {
 						(n) => {
 							let a = n.image,
 								o = { atlas: n, id: t, skinny: rL(a), ratio: a.width / r };
-							e.LvBorXBswyGKXN(o), (this.skins[t] = o), i();
+							e.hpJQqEwYsjEulc(o), (this.skins[t] = o), i();
 						},
 						void 0,
 						() => {
@@ -83253,7 +83253,7 @@ var iL = class e {
 			delete this.skins[t],
 			this.failedTextures.delete(`skin:` + t);
 	}
-	async PUXJmpAENWOE(t) {
+	async paTgQsaOgmWo(t) {
 		if (this.failedTextures.has(`cape:` + t)) return;
 		let n = LI(t);
 		return n
@@ -83263,9 +83263,9 @@ var iL = class e {
 						this.loader.load(
 							t + `.png`,
 							(r) => {
-								let i = e.pJqTTYNQqrwCJRvnfxSlYZas(r),
+								let i = e.bAuyFAezcCUUrUxZVyQokXGc(r),
 									a = { atlas: i, id: t, ratio: i.image.width / 64 };
-								e.LvBorXBswyGKXN(a), (this.capes[t] = a), n();
+								e.hpJQqEwYsjEulc(a), (this.capes[t] = a), n();
 							},
 							void 0,
 							() => {
@@ -83283,9 +83283,9 @@ var iL = class e {
 					this.loader.load(
 						n,
 						(n) => {
-							let i = e.pJqTTYNQqrwCJRvnfxSlYZas(n),
+							let i = e.bAuyFAezcCUUrUxZVyQokXGc(n),
 								a = { atlas: i, id: t, ratio: i.image.width / 64 };
-							e.LvBorXBswyGKXN(a), (this.capes[t] = a), r();
+							e.hpJQqEwYsjEulc(a), (this.capes[t] = a), r();
 						},
 						void 0,
 						() => {
@@ -83295,7 +83295,7 @@ var iL = class e {
 			})
 		);
 	}
-	static pJqTTYNQqrwCJRvnfxSlYZas(e) {
+	static bAuyFAezcCUUrUxZVyQokXGc(e) {
 		let t = e.image;
 		if (!t || t.width >= 64 || t.width === t.height) return e;
 		let n = Math.max(1, Math.round(64 / t.width)),
@@ -83304,8 +83304,8 @@ var iL = class e {
 		let i = r.getContext(`2d`, { willReadFrequently: !0 });
 		if (!i) return e;
 		(i.imageSmoothingEnabled = !1), i.drawImage(t, 0, 0, r.width, r.height);
-		let a = new Rn(r);
-		return (a.minFilter = mn), (a.magFilter = mn), a;
+		let a = new Bn(r);
+		return (a.minFilter = Mn), (a.magFilter = Mn), a;
 	}
 	invalidateCape(t) {
 		let n = this.capes[t];
@@ -83316,18 +83316,18 @@ var iL = class e {
 			delete this.capeElytraMats[t],
 			this.failedTextures.delete(`cape:` + t);
 	}
-	rMzxNbdaeGctWZNgDxUrf(t) {
+	aQXJgkwPoaazsaqzSbiet(t) {
 		if (t in this.capeElytraMats) return this.capeElytraMats[t];
 		let n = this.capes[t],
 			r = null;
 		if (n)
-			if (n.compact) r = e.knRffBRGnpQcdMAeYszn(n) ? n.atlasMat?.map : null;
+			if (n.compact) r = e.kTLqVyhGXsAeADTGHcJd(n) ? n.atlasMat?.map : null;
 			else {
-				let t = e.eqIAJCYagKlRvR(n).elytra;
-				r = t ? e.cRTszrEZygOjEmfFYNqPPxr(n, t) : null;
+				let t = e.BeLnhpHYSEXNGt(n).elytra;
+				r = t ? e.YVEUKMLBRRJdEUHeVfqpEqf(n, t) : null;
 			}
 		let i = r
-			? new Ln({
+			? new or({
 					map: r,
 					transparent: !0,
 					depthWrite: !0,
@@ -83337,7 +83337,7 @@ var iL = class e {
 			: null;
 		return (this.capeElytraMats[t] = i), i;
 	}
-	static cRTszrEZygOjEmfFYNqPPxr(e, t) {
+	static YVEUKMLBRRJdEUHeVfqpEqf(e, t) {
 		let n = e.atlasMat?.map?.image;
 		if (!n) return null;
 		let r = document.createElement(`canvas`);
@@ -83347,18 +83347,18 @@ var iL = class e {
 		(i.imageSmoothingEnabled = !1),
 			i.drawImage(n, t.x, t.y, t.w, t.h, 24, 2, 10, 20),
 			i.drawImage(n, t.x, t.y, t.w, t.h, 36, 2, 10, 20);
-		let a = new Rn(r);
-		return (a.minFilter = mn), (a.magFilter = mn), a;
+		let a = new Bn(r);
+		return (a.minFilter = Mn), (a.magFilter = Mn), a;
 	}
 	hasElytraTexture(t) {
 		let n = this.capes[t];
 		return n
 			? n.compact
-				? e.knRffBRGnpQcdMAeYszn(n)
-				: e.eqIAJCYagKlRvR(n).elytra != null
+				? e.kTLqVyhGXsAeADTGHcJd(n)
+				: e.BeLnhpHYSEXNGt(n).elytra != null
 			: !1;
 	}
-	static eqIAJCYagKlRvR(e) {
+	static BeLnhpHYSEXNGt(e) {
 		if (e.capeRegions) return e.capeRegions;
 		let t = Math.round(64 * (e.ratio || 1)),
 			n = e.pixels,
@@ -83391,7 +83391,7 @@ var iL = class e {
 		}
 		return (e.capeRegions = s), s;
 	}
-	static knRffBRGnpQcdMAeYszn(e) {
+	static kTLqVyhGXsAeADTGHcJd(e) {
 		let t = e.ratio || 1,
 			n = Math.round(64 * t),
 			r = Math.floor(22 * t),
@@ -83402,17 +83402,17 @@ var iL = class e {
 				if (e.pixels[(a + t * n) * 4 + 3] > 0) return !0;
 		return !1;
 	}
-	kwNONanbbESuQCZ(e, t) {
+	MGsxBADheUGwIFd(e, t) {
 		return `textures/models/armor/${e}_layer_${t}.png`;
 	}
-	async ssdXsAXqw(
+	async EXEswkmtr(
 		t,
-		n = this.kwNONanbbESuQCZ(t, 1),
-		r = this.kwNONanbbESuQCZ(t, 2),
+		n = this.MGsxBADheUGwIFd(t, 1),
+		r = this.MGsxBADheUGwIFd(t, 2),
 	) {
 		let i = { id: t, isArmor: !0, ratio: 1 };
 		this.armor[t] = i;
-		let a = new Vn(),
+		let a = new yr(),
 			o = (e, t) =>
 				new Promise((n) => {
 					a.load(
@@ -83426,58 +83426,58 @@ var iL = class e {
 				});
 		await Promise.all([
 			o(n, (t) => {
-				(i.atlas = t), (i.ratio = t.image.width / 32), e.LvBorXBswyGKXN(i);
+				(i.atlas = t), (i.ratio = t.image.width / 32), e.hpJQqEwYsjEulc(i);
 			}),
 			o(r, (t) => {
-				(i.atlas2 = t), e.xyNPrIMETjBAWmw(i);
+				(i.atlas2 = t), e.oObRRpcfKDiGwvY(i);
 			}),
 		]);
 	}
 	armorOverrides = new Set();
-	async RnDEkehPMbjlMogHrtY(e) {
+	async snKhSuTXyZzREsSSjZv(e) {
 		let t = new Set([...this.armorOverrides, ...e.keys()]);
 		(this.armorOverrides = new Set(e.keys())),
 			await Promise.all(
 				[...t].map((t) => {
 					let n = e.get(t);
-					return this.ssdXsAXqw(
+					return this.EXEswkmtr(
 						t,
-						n?.layer1 ?? this.kwNONanbbESuQCZ(t, 1),
-						n?.layer2 ?? this.kwNONanbbESuQCZ(t, 2),
+						n?.layer1 ?? this.MGsxBADheUGwIFd(t, 1),
+						n?.layer2 ?? this.MGsxBADheUGwIFd(t, 2),
 					);
 				}),
 			),
 			this.armorVersion++;
 	}
-	oWfCpARIBjTwqPnf(e) {
+	oTdWjBepqcrSokKs(e) {
 		return `textures/entity/${e.folder}/${e.name}.png`;
 	}
 	entityOverrides = new Set();
-	async MTWHuYodlVBrqSWeqDxW(e) {
+	async xZDdCUyzKdrOvXDVRgtM(e) {
 		let t = new Set([...this.entityOverrides, ...e.keys()]);
 		(this.entityOverrides = new Set(e.keys())),
 			await Promise.all(
 				[...t].map((t) => {
 					let n = nL.get(t);
 					return n
-						? this.XpOKYuseYQnFOJXtfhA(n, e.get(t) ?? this.oWfCpARIBjTwqPnf(n))
+						? this.BCileqthQFYXyOWqXTT(n, e.get(t) ?? this.oTdWjBepqcrSokKs(n))
 						: Promise.resolve();
 				}),
 			);
 	}
-	XpOKYuseYQnFOJXtfhA(t, n) {
+	BCileqthQFYXyOWqXTT(t, n) {
 		let r = XI(t),
 			i = t.ratioBase ?? 64;
 		return new Promise((t) => {
-			new Vn().load(
+			new yr().load(
 				n,
 				(n) => {
 					let a = n.image,
 						o = this.skins[r];
-					if (o && e.ZanHGGFoiDlfRfusod(o, a, i)) o.atlas = n;
+					if (o && e.yyewfAlQCfKWcmfxBs(o, a, i)) o.atlas = n;
 					else {
 						let t = { atlas: n, id: r, ratio: a.width / i };
-						e.LvBorXBswyGKXN(t), (this.skins[r] = t);
+						e.hpJQqEwYsjEulc(t), (this.skins[r] = t);
 					}
 					t();
 				},
@@ -83486,7 +83486,7 @@ var iL = class e {
 			);
 		});
 	}
-	static ZanHGGFoiDlfRfusod(e, t, n) {
+	static yyewfAlQCfKWcmfxBs(e, t, n) {
 		let r = e.atlasMat?.map,
 			i = r?.image,
 			a = i?.getContext(`2d`, { willReadFrequently: !0 });
@@ -83504,7 +83504,7 @@ var iL = class e {
 			!0
 		);
 	}
-	static LvBorXBswyGKXN(t) {
+	static hpJQqEwYsjEulc(t) {
 		let n = document.createElement(`canvas`),
 			r = n.getContext(`2d`, { willReadFrequently: !0 }),
 			i = t.atlas;
@@ -83514,16 +83514,16 @@ var iL = class e {
 			(n.height = i.image.width),
 			r.drawImage(i.image, 0, 0),
 			(t.pixels = r.getImageData(0, 0, i.image.width, i.image.width).data);
-		let a = new Rn(n);
-		(a.minFilter = mn),
-			(a.magFilter = mn),
-			(t.atlasMat = new In({
+		let a = new Bn(n);
+		(a.minFilter = Mn),
+			(a.magFilter = Mn),
+			(t.atlasMat = new Tn({
 				map: a,
 				side: 0,
 				transparent: !0,
 				alphaTest: 0.1,
 			})),
-			(t.atlasMatEnchant = new In({
+			(t.atlasMatEnchant = new Tn({
 				map: a,
 				side: 0,
 				transparent: !0,
@@ -83531,7 +83531,7 @@ var iL = class e {
 			})),
 			QP.addEnchantedEffect(t.atlasMatEnchant, e.getGlintTexture(), 0.75);
 	}
-	static xyNPrIMETjBAWmw(t) {
+	static oObRRpcfKDiGwvY(t) {
 		let n = document.createElement(`canvas`),
 			r = n.getContext(`2d`),
 			i = t.atlas2;
@@ -83539,14 +83539,14 @@ var iL = class e {
 		(n.width = i.image.width),
 			(n.height = i.image.width),
 			r.drawImage(i.image, 0, 0);
-		let a = new Rn(n);
-		(a.minFilter = mn),
-			(a.magFilter = mn),
-			(t.atlasMat2 = new In({ map: a, side: 0, transparent: !1 })),
-			(t.atlasMat2Enchant = new In({ map: a, side: 0, transparent: !1 })),
+		let a = new Bn(n);
+		(a.minFilter = Mn),
+			(a.magFilter = Mn),
+			(t.atlasMat2 = new Tn({ map: a, side: 0, transparent: !1 })),
+			(t.atlasMat2Enchant = new Tn({ map: a, side: 0, transparent: !1 })),
 			QP.addEnchantedEffect(t.atlasMat2Enchant, e.getGlintTexture(), 0.75);
 	}
-	static JaLocDZpu(e, t, n, r, i, a = {}, o = {}) {
+	static ewWcOVfiA(e, t, n, r, i, a = {}, o = {}) {
 		let s = o.leggings ? e.atlas2 : e.atlas,
 			c = document.createElement(`canvas`),
 			l = c.getContext(`2d`);
@@ -83581,11 +83581,11 @@ var iL = class e {
 						c.width,
 						c.height,
 					));
-		let u = new Rn(c);
+		let u = new Bn(c);
 		return (
-			(u.minFilter = mn),
-			(u.magFilter = mn),
-			new Ln({ map: u, side: 0, transparent: !e.isArmor, depthWrite: !0 })
+			(u.minFilter = Mn),
+			(u.magFilter = Mn),
+			new or({ map: u, side: 0, transparent: !e.isArmor, depthWrite: !0 })
 		);
 	}
 	fixedUpdate() {
@@ -83648,7 +83648,7 @@ function rMe(e) {
 var iMe = class extends q {
 	constructor(e) {
 		super();
-		let t = J.skinManager.zjflVzI(e);
+		let t = J.skinManager.oTGjFgM(e);
 		if (!t || !t.atlasMat) return;
 		let n = t.atlasMat.map;
 		if (!n) return;
@@ -83658,11 +83658,11 @@ var iMe = class extends q {
 				textureWidth: r.width,
 				textureHeight: r.height,
 				compact: t.compact,
-				region: t.compact ? null : iL.eqIAJCYagKlRvR(t).cape,
+				region: t.compact ? null : iL.BeLnhpHYSEXNGt(t).cape,
 			}),
 			a = q.setGeometry(i),
 			o = t.atlasMat;
-		this.add(new or(a, o)),
+		this.add(new wn(a, o)),
 			(this.matrixAutoUpdate = !0),
 			(this.matrixWorldAutoUpdate = !0);
 	}
@@ -83680,9 +83680,9 @@ var aMe = class extends bF {
 		let t = e.entity.profile.cosmetics.cape;
 		if (!t || t === `none`) return;
 		let n = e.meshes;
-		J.skinManager.pdLzZcY(t) || (await J.skinManager.PUXJmpAENWOE(t)),
+		J.skinManager.wArUvcw(t) || (await J.skinManager.paTgQsaOgmWo(t)),
 			!aL(e, n) &&
-				J.skinManager.pdLzZcY(t) &&
+				J.skinManager.wArUvcw(t) &&
 				((e.capeMesh = new iMe(t)),
 				(e.capeMesh.position.z = 0.15),
 				ZN(e.capeMesh),
@@ -83694,8 +83694,8 @@ var aMe = class extends bF {
 			r = e.entity.profile.cosmetics.cape;
 		if (
 			(II(r) &&
-				(J.skinManager.pdLzZcY(r) || (await J.skinManager.PUXJmpAENWOE(r)),
-				(t = J.skinManager.rMzxNbdaeGctWZNgDxUrf(r) ?? void 0)),
+				(J.skinManager.wArUvcw(r) || (await J.skinManager.paTgQsaOgmWo(r)),
+				(t = J.skinManager.aQXJgkwPoaazsaqzSbiet(r) ?? void 0)),
 			(t ||= await J.getElytraMaterial()),
 			!t || aL(e, n))
 		)
@@ -83771,9 +83771,9 @@ function cMe(e) {
 		? { text: `${oL(a)}\\reset\\ ${o}`, color: n, opacity: r }
 		: { text: o, color: n, opacity: r };
 }
-var cL = new ir(),
+var cL = new Vn(),
 	lL = new D(),
-	uL = new ir(),
+	uL = new Vn(),
 	dL = new D(),
 	fL = class extends lI {
 		model;
@@ -83799,7 +83799,7 @@ var cL = new ir(),
 			);
 		}
 		render() {
-			this.RvHcRDrRAIbIs(), this.skeleton.quaternion.identity(), super.render();
+			this.PrbMpuBrNYHbh(), this.skeleton.quaternion.identity(), super.render();
 			let { leftHip: e, rightHip: t, leftShoulder: n, rightShoulder: r } = this,
 				i = this.entity.profile.cosmetics.skin ?? ``,
 				a = J.skinManager.skins[i] ? J.skinManager.skins[i].skinny : !1,
@@ -83842,12 +83842,12 @@ var cL = new ir(),
 				? u instanceof dh && (this.skeleton.position.y -= 4 / 16)
 				: ((e.rotation.y = 0), (t.rotation.y = 0));
 			let d = this.entity.getPartialTicks(),
-				f = this.eMnLhcfaJhDwkKZrifH(this.entity, d);
+				f = this.TGaGKfuwDVajyQoYETA(this.entity, d);
 			(r.rotation.z += Math.cos(f * 0.09) * 0.05 + 0.05),
 				(n.rotation.z -= Math.cos(f * 0.09) * 0.05 + 0.05),
 				(r.rotation.x -= Math.sin(f * 0.067) * 0.05),
 				(n.rotation.x += Math.sin(f * 0.067) * 0.05);
-			let p = this.CZabuqUiJvrvexu();
+			let p = this.arAeyqzXDWbWhCY();
 			this.capeMesh &&
 				((this.capeMesh.rotation.x -= p),
 				(this.capeMesh.rotation.x -= Math.cos(f * 0.09) * 0.05 + 0.05));
@@ -83856,14 +83856,14 @@ var cL = new ir(),
 			this.glideAmount += (+!!h - this.glideAmount) * Math.min(1, $.delta * 8);
 			let g = this.glideAmount;
 			if (
-				(h ? this.irywyzOAeiau(om, cm) : this.irywyzOAeiau(m.width, m.height),
+				(h ? this.fGKUOZDAResM(om, cm) : this.fGKUOZDAResM(m.width, m.height),
 				g > 0.001)
 			) {
 				this.body.getWorldQuaternion(cL),
 					lL.set(1, 0, 0).applyQuaternion(cL),
 					this.skeleton.rotateOnWorldAxis(lL, -g * (Math.PI / 2)),
 					(this.skeleton.position.y -= g * 0.6);
-				let i = xn.lerp;
+				let i = In.lerp;
 				(n.rotation.x = i(n.rotation.x, 0, g)),
 					(r.rotation.x = i(r.rotation.x, 0, g)),
 					(n.rotation.z = i(n.rotation.z, -0.15, g)),
@@ -83895,7 +83895,7 @@ var cL = new ir(),
 			}
 			let _ = m.mode == Hp.SPECTATOR;
 			if (this.elytraMesh) {
-				let e = m.AwxXRAKpVjsusDJ() && !_;
+				let e = m.piaOIMfnxkAWzhb() && !_;
 				if (
 					((this.elytraMesh.visible = e),
 					this.capeMesh && (this.capeMesh.visible = !e && !_),
@@ -83908,7 +83908,7 @@ var cL = new ir(),
 				}
 			}
 			if (this.backpackMesh) {
-				let e = m.AwxXRAKpVjsusDJ() && !_;
+				let e = m.piaOIMfnxkAWzhb() && !_;
 				this.backpackMesh.visible =
 					!!this.lastBackpackItemName && !_ && !e && !this.entity.isInvisible();
 			}
@@ -83916,7 +83916,7 @@ var cL = new ir(),
 				(this.capeMesh &&
 					this.entity.isInvisible() &&
 					(this.capeMesh.visible = !1),
-				this.yBlbUvCXNzxYMwYKcy(),
+				this.xYJtehUhGUaTSnYaAo(),
 				this.lodFar)
 			)
 				return;
@@ -83937,7 +83937,7 @@ var cL = new ir(),
 					v.grip !== `pistol` &&
 						(n.rotation.set(e, 0, 0.6), (this.leftElbowJoint.rotation.x = eI));
 			} else
-				this.entity.oTYLjJUI()
+				this.entity.vCMtQJLC()
 					? (this.usingOffHand() ? n : r).rotation.set(Math.PI / 3, 0, 0)
 					: this.entity.isBlocking() &&
 						(this.usingOffHand() ? n : r).rotation.set(Math.PI / 4, 0, 0);
@@ -83973,7 +83973,7 @@ var cL = new ir(),
 				return;
 			}
 			let { leftShoulder: i, rightShoulder: a, leftHip: o, rightHip: s } = this,
-				c = xn.lerp,
+				c = In.lerp,
 				l = (t - e.emoteStartMs) / 1e3;
 			switch (this.blendingEmote) {
 				case cP.WAVE:
@@ -84268,17 +84268,17 @@ var cL = new ir(),
 					this.neck.quaternion.copy(this.rotYaw),
 					this.headPivot.quaternion.copy(this.rotPitch));
 		}
-		AHdtLcvnrE(e = new D()) {
+		jKMEzEmLSm(e = new D()) {
 			return this.body.getWorldDirection(e), e;
 		}
 		applyCosmeticVisibility() {
-			let e = (this.entity.id === X.id ? X : this.entity).AwxXRAKpVjsusDJ();
+			let e = (this.entity.id === X.id ? X : this.entity).piaOIMfnxkAWzhb();
 			this.elytraMesh && (this.elytraMesh.visible = e),
 				this.capeMesh && (this.capeMesh.visible = !e),
 				this.backpackMesh &&
 					(this.backpackMesh.visible = !!this.lastBackpackItemName && !e);
 		}
-		NELcrdewsaPTSdrRvluk(e) {
+		uKrQFsfnwfHEGKXxvLmg(e) {
 			let t = this;
 			for (let n in t.meshes)
 				t.meshes[n].visible = t.skinnedBody && n !== `head` ? !1 : e;
@@ -84295,16 +84295,16 @@ var cL = new ir(),
 				this.backpackMesh &&
 					(this.backpackMesh.visible = e && !!this.lastBackpackItemName),
 				this.hatMesh && (this.hatMesh.visible = e),
-				this.lodFar && this.dlFuTUHr(!0);
+				this.lodFar && this.FBMBRdiC(!0);
 		}
-		wWYrRWAHixYPhn(e) {
+		IzipDtiTOqXvBg(e) {
 			let t = this;
 			this.entity.setGamemode(e),
 				this.entity.mode.isSpectator()
-					? (this.NELcrdewsaPTSdrRvluk(!1),
+					? (this.uKrQFsfnwfHEGKXxvLmg(!1),
 						t.meshes.head && (t.meshes.head.visible = !0),
-						this.wLwnIENGQhxavQK(null, 0.5))
-					: (this.NELcrdewsaPTSdrRvluk(!0), this.wLwnIENGQhxavQK(null, 1));
+						this.CLrRevDwqQcXQhK(null, 0.5))
+					: (this.uKrQFsfnwfHEGKXxvLmg(!0), this.CLrRevDwqQcXQhK(null, 1));
 			let n = t.meshes.head;
 			if (n) {
 				let e = n.material,
@@ -84313,7 +84313,7 @@ var cL = new ir(),
 			}
 			this.updateArmor();
 		}
-		RvHcRDrRAIbIs() {
+		PrbMpuBrNYHbh() {
 			let e = this.entity.getCustomNameTag(),
 				{ username: t, rank: n, discordBoosting: r } = this.entity.profile,
 				i = this.entity.profile.cosmetics.color,
@@ -84344,10 +84344,10 @@ var cL = new ir(),
 				(this.nameTagOpacity = c.opacity);
 		}
 		nameTagInputs = null;
-		ctEheuKsvXCUzf() {
+		GmsEtBNOhNIEqv() {
 			return 0.7 + un;
 		}
-		DfHkzhyesOEkSS() {
+		LKGqRxzOvNDhZv() {
 			return (
 				!this.entity.sneak &&
 				!E.streamerMode.value &&
@@ -84366,12 +84366,12 @@ var cL = new ir(),
 	pL = 16777215,
 	uMe = 4,
 	mL = new F(0, 0, 0),
-	hL = new hn(),
-	gL = new Tn(),
-	_L = new Tn(),
-	vL = new Xn(),
+	hL = new gn(),
+	gL = new Rn(),
+	_L = new Rn(),
+	vL = new tr(),
 	yL = new D(),
-	dMe = m_.LMWUIzhbERsxzIzAtSX();
+	dMe = m_.oLJBaVnPzTcEhUnjjmX();
 new D();
 var fMe = {
 		[z.ITEM]: EAe,
@@ -84421,35 +84421,35 @@ var fMe = {
 		_showHitboxes = !1;
 		hidePlayers = !1;
 		set debug(e) {
-			(this._debug = e), this.gijgqVcDkFGknMtaORdvG();
+			(this._debug = e), this.JHALiGsjhMYfEuaUCaTRF();
 		}
 		get debug() {
 			return this._debug;
 		}
 		set showHitboxes(e) {
-			(this._showHitboxes = e), this.gijgqVcDkFGknMtaORdvG();
+			(this._showHitboxes = e), this.JHALiGsjhMYfEuaUCaTRF();
 		}
 		get showHitboxes() {
 			return this._showHitboxes;
 		}
-		get sQFKVukSVCUWlBs() {
+		get BCYfCqcTHQBzsSK() {
 			return this._debug || this._showHitboxes;
 		}
-		gijgqVcDkFGknMtaORdvG() {
-			let e = this.sQFKVukSVCUWlBs;
+		JHALiGsjhMYfEuaUCaTRF() {
+			let e = this.BCYfCqcTHQBzsSK;
 			$.world.entities.forEach((t) => {
 				t.mesh && (t.mesh.debug = e);
 			});
 		}
-		vNuLRzTrJgCrmC() {
+		aeVyrWJxUrdTLQ() {
 			if (
-				(this.DtQRFXnOrkitHqJlvddG(),
-				eP.sQleUgwOMw(),
+				(this.UhMERPlrWDaTxyWiGJIg(),
+				eP.AFayCcdodx(),
 				xP.render($.gameScene.camera),
 				BP.render($.world),
 				yP.active)
 			) {
-				$.world.entities.forEach((e) => e.mesh?.UcBUYoltXtUIegz());
+				$.world.entities.forEach((e) => e.mesh?.XLjdktOkoYoSXhR());
 				return;
 			}
 			let e = $.gameScene.camera;
@@ -84457,14 +84457,14 @@ var fMe = {
 				_L.copy(e.matrixWorld).invert(),
 				gL.multiplyMatrices(e.projectionMatrix, _L),
 				hL.setFromProjectionMatrix(gL),
-				VP.sQleUgwOMw(),
+				VP.AFayCcdodx(),
 				$.world.entities.forEach((e) => {
 					let t = e.mesh;
 					if (!t) return;
 					if (e.id === X.id) {
 						if ((t.render(), X.perspective !== GY.Perspective.FIRST_PERSON)) {
 							lN(t);
-							let e = this.FNzVRN(X);
+							let e = this.mghrfb(X);
 							t.visible && e && eP.add(t, e.getColor() ?? pL, e.getAmplifier());
 						}
 						return;
@@ -84476,18 +84476,18 @@ var fMe = {
 							(vL.radius = n + 1),
 							!hL.intersectsSphere(vL))
 						) {
-							t.UcBUYoltXtUIegz();
+							t.XLjdktOkoYoSXhR();
 							return;
 						}
 					}
 					t.render(), lN(t);
-					let n = this.FNzVRN(e);
+					let n = this.mghrfb(e);
 					t.visible && n && eP.add(t, n.getColor() ?? pL, n.getAmplifier());
 				}),
-				VP.mBcvFMuU();
+				VP.bVAHEiEf();
 			let t = $.gameScene.debugHitboxRenderer;
-			t.sQleUgwOMw(),
-				this.sQFKVukSVCUWlBs &&
+			t.AFayCcdodx(),
+				this.BCYfCqcTHQBzsSK &&
 					$.world.entities.forEach((e) => {
 						let n = e.mesh;
 						e.dead ||
@@ -84496,28 +84496,28 @@ var fMe = {
 							!n.debugVisible ||
 							(e.id === X.id &&
 								X.perspective === GY.Perspective.FIRST_PERSON) ||
-							(e.id !== X.id && e.frBWwNwSSsEiFgafmpR(X)) ||
-							t.submit(n.position, n.tPyStNnayo, n.oeEVsLJTgjo);
+							(e.id !== X.id && e.KqUDxDpCpMjQqootjDL(X)) ||
+							t.submit(n.position, n.cPZxGmXIhf, n.KfwXoLqDnjo);
 					}),
-				t.mBcvFMuU();
+				t.bVAHEiEf();
 		}
-		FNzVRN(e) {
+		mghrfb(e) {
 			return !(e instanceof bd) || !e.isPotionActive(vd.glowing)
 				? null
 				: e.getActivePotionEffect(vd.glowing);
 		}
-		DtQRFXnOrkitHqJlvddG() {
+		UhMERPlrWDaTxyWiGJIg() {
 			$.gameScene.camera.getWorldPosition(yL),
 				J.beginHeldLights(yL.x, yL.y, yL.z),
 				E.dynamicLighting.value &&
 					E.lighting.value !== `Classic` &&
-					(this.hQlzLrrWGHkVfQ(X),
+					(this.cdyGcEktxiElRz(X),
 					$.world.entities.forEach((e) => {
-						e.id !== X.id && this.hQlzLrrWGHkVfQ(e);
+						e.id !== X.id && this.cdyGcEktxiElRz(e);
 					})),
 				J.commitHeldLights();
 		}
-		hQlzLrrWGHkVfQ(e) {
+		cdyGcEktxiElRz(e) {
 			if (!(e instanceof bd)) return;
 			let t = qN(e.getHeldItem()?.item);
 			e instanceof dm && (t = Math.max(t, qN(e.getOffhandItem()?.item))),
@@ -84529,26 +84529,26 @@ var fMe = {
 				e.ticksExisted++,
 					!(e instanceof dm) &&
 						e.mesh &&
-						(e.mesh.visible = this.QzKgHdCxvHNTblLhoa(e));
+						(e.mesh.visible = this.PKQUIdNagyhEWHPdco(e));
 			});
 			let e = E.fastRender.value;
 			for (let t of $.world.playersIterator()) {
 				if (t.id == X.id) continue;
-				let n = this.QzKgHdCxvHNTblLhoa(t, !0),
-					r = n && t.frBWwNwSSsEiFgafmpR(X);
-				(t.mesh.visible = n), t.mesh.PJDrstRccpxisrSiTV(r);
-				let i = !r && !e && !t.mesh.teQAelaFCml();
+				let n = this.PKQUIdNagyhEWHPdco(t, !0),
+					r = n && t.KqUDxDpCpMjQqootjDL(X);
+				(t.mesh.visible = n), t.mesh.aooZyGgzjtfGMkcecm(r);
+				let i = !r && !e && !t.mesh.mYSINSNXORg();
 				t.mesh.hatMesh && (t.mesh.hatMesh.visible = i),
 					t.mesh.capeMesh && (t.mesh.capeMesh.visible = i && !t.isSpectator());
 			}
 		}
-		QzKgHdCxvHNTblLhoa(e, t = !1) {
+		PKQUIdNagyhEWHPdco(e, t = !1) {
 			if (X.id == e.id) return !0;
 			if (
 				X.spectatingEntityId === e.id ||
 				this.hidePlayers ||
 				(mL.set(e.pos.x, e.pos.y, e.pos.z), !e.world.isBlockLoaded(mL)) ||
-				(!t && e.frBWwNwSSsEiFgafmpR(X)) ||
+				(!t && e.KqUDxDpCpMjQqootjDL(X)) ||
 				(e instanceof dm && e.isSpectator() && !X.isSpectator())
 			)
 				return !1;
@@ -84566,7 +84566,7 @@ var fMe = {
 			if (!n || r == null) return;
 			let i = t === X.id ? null : $.world.entities.get(t);
 			if (i === void 0) return;
-			let a = this.LorslqwWLe(n);
+			let a = this.REjdOwOlYu(n);
 			(n.mesh = a), a && $.world.attachEntityMesh(n), xP.start(r, i);
 		}
 		startDeathRagdoll(e) {
@@ -84577,23 +84577,23 @@ var fMe = {
 					e.isSpectator() &&
 					(e.hurtTime > 0 || e.getHealth() <= 0);
 			if (!(t instanceof lI) || t.parent === null || (!t.visible && !n)) return;
-			let r = this.LorslqwWLe(e);
+			let r = this.REjdOwOlYu(e);
 			(e.mesh = r), r && $.world.attachEntityMesh(e), BP.start(t, e);
 		}
 		addEntity(e, t) {
 			let n = $.world.entities.get(e.id);
 			n && $.world.removeEntity(n);
-			let r = this.BxRKypDjNVTW(e, t);
+			let r = this.hgScSpUcrfoz(e, t);
 			if (!r) return;
 			r.fromJSON(e), this.maybePlaySpawnSound(r);
-			let i = this.LorslqwWLe(r);
+			let i = this.REjdOwOlYu(r);
 			i && (r.mesh = i), $.world.spawnEntityInWorld(r);
 		}
 		addLocalEntity(e) {
-			let t = this.LorslqwWLe(e);
+			let t = this.REjdOwOlYu(e);
 			t && (e.mesh = t), $.world.spawnEntityInWorld(e);
 		}
-		BxRKypDjNVTW(e, t) {
+		hgScSpUcrfoz(e, t) {
 			let n = dMe[e.type];
 			if (n) return new n(t);
 			switch (e.type) {
@@ -84687,12 +84687,12 @@ var fMe = {
 					gt.play(t.name, t.volume ?? 1, t.pitch ?? 1, e.pos);
 			}
 		}
-		kamdrZJHRPLszg() {
+		pnkqYIMNuSjZYt() {
 			$.world.entities.forEach((e) => {
 				e.id !== X.id && e.mesh?.recreate();
 			});
 		}
-		LorslqwWLe(e) {
+		REjdOwOlYu(e) {
 			let t = e.identifier,
 				n = fMe[t];
 			if (n) return new n(e);
@@ -84722,7 +84722,7 @@ var fMe = {
 				case z.POTION:
 					return new AI(e, e.potionDamage);
 				case z.PLAYER:
-					return this.SsHRYscKrUKtckW(e);
+					return this.oVGvBTGsFawhgpq(e);
 				case z.FIREWORK_ROCKET:
 					return;
 				default:
@@ -84730,16 +84730,16 @@ var fMe = {
 			}
 		}
 		createDetachedMesh(e) {
-			return this.LorslqwWLe(e);
+			return this.REjdOwOlYu(e);
 		}
-		SsHRYscKrUKtckW(e) {
+		oVGvBTGsFawhgpq(e) {
 			let t = new fL(e);
 			return (
 				(e.mesh = t),
-				t.wWYrRWAHixYPhn(e.mode),
+				t.IzipDtiTOqXvBg(e.mode),
 				t.updateArmor(),
 				t.renderBackpack(e.inventory.getExtraSlot(`curios:backpack`)),
-				t.RvHcRDrRAIbIs(),
+				t.PrbMpuBrNYHbh(),
 				t
 			);
 		}
@@ -84756,9 +84756,9 @@ var fMe = {
 				}),
 				(t.profile.rank = e.rank ?? ``),
 				(t.profile.discordBoosting = e.discordBoosting ?? !1),
-				(t.mesh = this.SsHRYscKrUKtckW(t)),
+				(t.mesh = this.oVGvBTGsFawhgpq(t)),
 				(t.effects = new VN($.world, t)),
-				(t.mesh.visible = this.QzKgHdCxvHNTblLhoa(t)),
+				(t.mesh.visible = this.PKQUIdNagyhEWHPdco(t)),
 				$.world.addPlayer(t);
 		}
 	})(),
@@ -84766,8 +84766,8 @@ var fMe = {
 	mMe = (-30 * Math.PI) / 180,
 	hMe = 10,
 	gMe = class extends q {
-		spinPivot = new En();
-		anchor = new En();
+		spinPivot = new Dn();
+		anchor = new Dn();
 		displayName = null;
 		display = null;
 		constructor() {
@@ -84824,9 +84824,9 @@ var fMe = {
 		constructor(t, n) {
 			super();
 			let r = this.getGeometry(t);
-			(this.pistonHead = new or(r, e.getMaterial())),
+			(this.pistonHead = new wn(r, e.getMaterial())),
 				(this.pistonBase = n.shouldPistonHeadBeRendered()
-					? new or(r, e.getMaterial())
+					? new wn(r, e.getMaterial())
 					: null),
 				this.add(this.pistonHead),
 				this.pistonBase && this.add(this.pistonBase);
@@ -84899,7 +84899,7 @@ var fMe = {
 			this.generateGeometry(`head2`, r, a, o, s, c, i, !1, l, l, l);
 			let u = q.setGeometry({ positions: a, normals: o, uvs: s, indices: c });
 			this.applyTransform(u, e);
-			let d = new or(u, r);
+			let d = new wn(u, r);
 			(this.root = d), this.add(d);
 		}
 		applyTransform(e, t) {
@@ -85178,11 +85178,11 @@ var TL = class extends q {
 			}
 		}
 		initTextMesh(e) {
-			let t = new Rn(this.canvas);
-			(t.minFilter = mn), (t.magFilter = mn);
-			let n = new Ln({ map: t, side: 0, transparent: !0, alphaTest: 0.5 }),
-				r = new cr(1, 0.5);
-			(this.textMesh = new or(r, n)),
+			let t = new Bn(this.canvas);
+			(t.minFilter = Mn), (t.magFilter = Mn);
+			let n = new or({ map: t, side: 0, transparent: !0, alphaTest: 0.5 }),
+				r = new nr(1, 0.5);
+			(this.textMesh = new wn(r, n)),
 				(this.textMesh.matrixAutoUpdate = !1),
 				(this.textMesh.matrixWorldAutoUpdate = !0),
 				this.add(this.textMesh),
@@ -85419,12 +85419,12 @@ function OL() {
 	if (DL) return DL;
 	let e = document.createElement(`canvas`),
 		t = new fr({ canvas: e, alpha: !0 });
-	t.setClearColor(16777215, 0), t.setSize(128, 128), (t.outputColorSpace = Fn);
-	let n = new dr(-0.85, 0.85, 0.85, -0.85);
+	t.setClearColor(16777215, 0), t.setSize(128, 128), (t.outputColorSpace = Ln);
+	let n = new Jn(-0.85, 0.85, 0.85, -0.85);
 	n.lookAt(-1, -0.7, -1);
-	let r = new Gn();
-	r.add(n), r.add(new Wn(`#FFFFFF`, 1.5));
-	let i = new mr(`white`, 1.5);
+	let r = new pr();
+	r.add(n), r.add(new Kn(`#FFFFFF`, 1.5));
+	let i = new gr(`white`, 1.5);
 	return (
 		i.position.set(3, 5, 0.5),
 		r.add(i),
@@ -85489,7 +85489,7 @@ function DMe(e, t) {
 }
 function OMe(e, t) {
 	let n = q.getGeometryData(e, t);
-	return new or(q.setGeometry(n), J.materialTransparent);
+	return new wn(q.setGeometry(n), J.materialTransparent);
 }
 function kMe(e) {
 	return `#` + (e & 16777215).toString(16).padStart(6, `0`);
@@ -86048,8 +86048,8 @@ function rNe(e, t, n) {
 }
 var aR = uee,
 	J = new (class {
-		loader = new Vn();
-		fontLoader = new Uee();
+		loader = new yr();
+		fontLoader = new Hee();
 		miniblox_font;
 		old_miniblox_font;
 		atlas;
@@ -86091,17 +86091,17 @@ var aR = uee,
 		menuTexturesLoaded = !1;
 		menuTexturesPromise = null;
 		worldAssetsLoaded = !1;
-		async ZzmNenijQHJRVTpx(e = !0) {
+		async SyFwQTRdSvQEprLW(e = !0) {
 			try {
 				await Promise.all([
 					this.loadSpritesheet(),
 					this.loadFonts(),
-					this.skinManager.ZzmNenijQHJRVTpx(),
+					this.skinManager.SyFwQTRdSvQEprLW(),
 				]);
 			} catch (t) {
 				w.error(t),
 					w.error(`Failed to load menu textures. Retrying...`),
-					e && (await this.ZzmNenijQHJRVTpx(!1));
+					e && (await this.SyFwQTRdSvQEprLW(!1));
 			}
 		}
 		ensureWorldAssets() {
@@ -86114,7 +86114,7 @@ var aR = uee,
 		}
 		ensureMenuTextures() {
 			return (
-				(this.menuTexturesPromise ||= this.ZzmNenijQHJRVTpx().then(() => {
+				(this.menuTexturesPromise ||= this.SyFwQTRdSvQEprLW().then(() => {
 					this.menuTexturesLoaded = !0;
 				})),
 				this.menuTexturesPromise
@@ -86129,8 +86129,8 @@ var aR = uee,
 		async loadWorldAssets() {
 			try {
 				let e = [
-					this.skinManager.ttQCTYveWiFZchBAQr(),
-					this.gltfManager.FqviyyRBLD(),
+					this.skinManager.nxHlIEHqbFMoIOBZIp(),
+					this.gltfManager.EKjBgPgcUe(),
 					ake(),
 				];
 				PM.forEach((t) => {
@@ -86139,8 +86139,8 @@ var aR = uee,
 							(this.particles[t] = await this.loader.loadAsync(
 								`textures/particle/${t}.png`,
 							)),
-								(this.particles[t].minFilter = mn),
-								(this.particles[t].magFilter = mn);
+								(this.particles[t].minFilter = Mn),
+								(this.particles[t].magFilter = Mn);
 						})(),
 					);
 				}),
@@ -86153,15 +86153,15 @@ var aR = uee,
 									e = n;
 								}
 								let n = await this.loader.loadAsync(`textures/entity/${t}.png`);
-								(n.minFilter = mn),
-									(n.magFilter = mn),
+								(n.minFilter = Mn),
+									(n.magFilter = Mn),
 									(n.wrapS = void 0),
 									(n.wrapT = void 0),
 									(this.entityUVSize[e] = {
 										width: n.image.width,
 										height: n.image.height,
 									}),
-									(this.entityMaterials[t] = new Ln({
+									(this.entityMaterials[t] = new or({
 										map: n,
 										transparent: !0,
 										depthWrite: !0,
@@ -86180,8 +86180,8 @@ var aR = uee,
 					);
 			}
 		}
-		async RyeIHqOitZhX(e = !0) {
-			await this.ZzmNenijQHJRVTpx(e), await this.ensureWorldAssets();
+		async ulegFLmMBqzg(e = !0) {
+			await this.SyFwQTRdSvQEprLW(e), await this.ensureWorldAssets();
 		}
 		buildParticleAtlas() {
 			let e = [];
@@ -86210,13 +86210,13 @@ var aR = uee,
 					o.drawImage(n, s, c, 32, 32),
 						this.particleAtlasRects.set(
 							e,
-							new vn(s / r, c / i, 32 / r, 32 / i),
+							new Sn(s / r, c / i, 32 / r, 32 / i),
 						);
 				});
-			let s = new Rn(a);
+			let s = new Bn(a);
 			(s.flipY = !1),
-				(s.minFilter = mn),
-				(s.magFilter = mn),
+				(s.minFilter = Mn),
+				(s.magFilter = Mn),
 				(s.generateMipmaps = !1),
 				(s.needsUpdate = !0),
 				(this.particleAtlas = s),
@@ -86229,9 +86229,9 @@ var aR = uee,
 					try {
 						let r = await fetch(n);
 						if (!r.ok) throw Error(`${r.status} ${r.statusText}`);
-						let i = new vr(await createImageBitmap(await r.blob()));
-						(i.minFilter = mn),
-							(i.magFilter = mn),
+						let i = new hr(await createImageBitmap(await r.blob()));
+						(i.minFilter = Mn),
+							(i.magFilter = Mn),
 							(i.needsUpdate = !0),
 							(t[e] = i);
 					} catch (t) {
@@ -86249,9 +86249,9 @@ var aR = uee,
 				: ((this.elytraMaterialPromise ||= (async () => {
 						try {
 							let e = await this.loader.loadAsync(`textures/elytra.png`);
-							(e.minFilter = mn),
-								(e.magFilter = mn),
-								(this.elytraMaterial = new Ln({
+							(e.minFilter = Mn),
+								(e.magFilter = Mn),
+								(this.elytraMaterial = new or({
 									map: e,
 									transparent: !0,
 									depthWrite: !0,
@@ -86292,9 +86292,9 @@ var aR = uee,
 		async createAtlasTexture(e) {
 			let t = await this.loader.loadAsync(e);
 			return (
-				(t.minFilter = mn),
-				(t.magFilter = mn),
-				(t.colorSpace = Fn),
+				(t.minFilter = Mn),
+				(t.magFilter = Mn),
+				(t.colorSpace = Ln),
 				(t.generateMipmaps = !1),
 				await this.patchEngineSprites(t, e),
 				await this.injectDynamicSprites(t),
@@ -86415,10 +86415,10 @@ var aR = uee,
 				},
 				n = VEe.Lambert;
 			(this.material = new n(t)), (this.materialEnchanted = new n(t));
-			let r = new Vn();
+			let r = new yr();
 			(this.glintTexture = r.load(`textures/misc/enchanted_item_glint.png`)),
-				(this.glintTexture.wrapS = er),
-				(this.glintTexture.wrapT = er),
+				(this.glintTexture.wrapS = Gn),
+				(this.glintTexture.wrapT = Gn),
 				QP.addEnchantedEffect(this.materialEnchanted, this.glintTexture),
 				(this.materialTransparent = new n(t)),
 				(this.materialTransparent.transparent = !0),
@@ -86426,9 +86426,9 @@ var aR = uee,
 				(this.materialTransparent.alphaTest = 0.1),
 				(this.atlas = e.image),
 				(this.materialWorld = this.material.clone()),
-				QP.SydVJWwihRGgxyZiFnlKDePN(this.materialWorld),
+				QP.emuVyBHPoYBNMYILnLYbPKuS(this.materialWorld),
 				(this.materialTransparentWorld = this.materialTransparent.clone()),
-				QP.SydVJWwihRGgxyZiFnlKDePN(this.materialTransparentWorld),
+				QP.emuVyBHPoYBNMYILnLYbPKuS(this.materialTransparentWorld),
 				(this.materialTransparentWorld.depthWrite = !1);
 			let i = () => {
 				(this.materialWorld.needsUpdate = !0),
@@ -86437,7 +86437,7 @@ var aR = uee,
 			E.grassWave.onChange(i),
 				E.dynamicLighting.onChange(i),
 				E.globalIllumination.onChange(i),
-				(this.materialFluidWorld = new Ln({
+				(this.materialFluidWorld = new or({
 					map: e,
 					side: 0,
 					transparent: !0,
@@ -86486,8 +86486,8 @@ var aR = uee,
 				t && t !== e && t.dispose();
 		}
 		loadSprite(e) {
-			let t = new zee(
-				new Xee({
+			let t = new Bee(
+				new Lee({
 					map: this.loader.load(`textures/${e}`),
 					color: 16777215,
 					fog: !1,
@@ -86661,7 +86661,7 @@ var aR = uee,
 		duration;
 		constructor(e, t, n = 1) {
 			(this.position = e),
-				(this.rotation = t instanceof yn ? new ir().setFromEuler(t) : t),
+				(this.rotation = t instanceof xn ? new Vn().setFromEuler(t) : t),
 				(this.duration = n);
 		}
 	},
@@ -86694,66 +86694,66 @@ var aR = uee,
 	},
 	cR = new (class {
 		fireMesh;
-		camera = new nr(75, window.innerWidth / window.innerHeight, 0.01, 1e7);
-		scene = new Gn();
+		camera = new dr(75, window.innerWidth / window.innerHeight, 0.01, 1e7);
+		scene = new pr();
 		constructor() {
 			this.scene.add(this.camera);
-			let e = new Wn(16777215, 3);
+			let e = new Kn(16777215, 3);
 			this.scene.add(e);
 		}
 	})(),
 	iNe = r({ default: () => TR }),
 	lR = new D(),
-	uR = new ir(),
+	uR = new Vn(),
 	aNe = 1,
 	oNe = 0.7,
 	sNe = 0.35,
 	cNe = 0.25,
 	lNe = 0.08,
 	uNe = 0.12,
-	dR = new yn(),
-	dNe = new ir(),
-	fNe = new _r(1, 0.5, 0.5),
-	pNe = new _r(1, 1, 1),
+	dR = new xn(),
+	dNe = new Vn(),
+	fNe = new vr(1, 0.5, 0.5),
+	pNe = new vr(1, 1, 1),
 	fR = new D(1.357, -0.958, -1.642),
-	pR = new ir().setFromEuler(new yn(-0.463, -1.565, 0)),
+	pR = new Vn().setFromEuler(new xn(-0.463, -1.565, 0)),
 	mNe = new D(0.696, 0.894, -0.405),
-	hNe = new ir().setFromEuler(new yn(-1.67, 0.36, 1.467)),
+	hNe = new Vn().setFromEuler(new xn(-1.67, 0.36, 1.467)),
 	gNe = new D(0.15, -0.55, -2.5),
-	_Ne = new ir().setFromEuler(new yn(0.1, -1.15, 0.35)),
+	_Ne = new Vn().setFromEuler(new xn(0.1, -1.15, 0.35)),
 	vNe = new D(0.9, -2.35, -1.2),
-	yNe = new ir().setFromEuler(new yn(-0.5, -1.4, 0.2)),
+	yNe = new Vn().setFromEuler(new xn(-0.5, -1.4, 0.2)),
 	mR = new D(1.114, -2.674, -2.409),
-	hR = new ir().setFromEuler(new yn(-0.055, 0.775, 0.037)),
+	hR = new Vn().setFromEuler(new xn(-0.055, 0.775, 0.037)),
 	gR = new oR(lR, uR, 1),
-	_R = new oR(new D(-1.595, 1.555, -1.925), new yn(-0.77, -0.079, 0.267), 2),
-	vR = new oR(new D(-1.639, 0.806, -2.453), new yn(-0.955, 0, 0.406), 3),
+	_R = new oR(new D(-1.595, 1.555, -1.925), new xn(-0.77, -0.079, 0.267), 2),
+	vR = new oR(new D(-1.639, 0.806, -2.453), new xn(-0.955, 0, 0.406), 3),
 	bNe = new oR(lR, uR, 2),
-	xNe = new oR(new D(1.14, 0.31, 0), new yn(0, 0.03, -0.41)),
-	SNe = new oR(new D(-1.19, -0.01, 0), new yn(0.09, 0.83, -0.76)),
+	xNe = new oR(new D(1.14, 0.31, 0), new xn(0, 0.03, -0.41)),
+	SNe = new oR(new D(-1.19, -0.01, 0), new xn(0.09, 0.83, -0.76)),
 	CNe = new oR(lR, uR, 2),
-	wNe = new oR(new D(-2.92, -1.22, 0), new yn(-0.05, 0.01, 0.82)),
-	TNe = new oR(new D(-0.14, -0.82, -0.17), new yn(-0.6, -0.11, 0.98)),
+	wNe = new oR(new D(-2.92, -1.22, 0), new xn(-0.05, 0.01, 0.82)),
+	TNe = new oR(new D(-0.14, -0.82, -0.17), new xn(-0.6, -0.11, 0.98)),
 	ENe = new oR(lR, uR),
-	DNe = new oR(new D(0, -0.17, 0), new yn(-0.13, -0.02, 0.11)),
-	ONe = new oR(new D(-0.47, -0.11, -1.27), new yn(-0.51, 0.01, 0.61)),
+	DNe = new oR(new D(0, -0.17, 0), new xn(-0.13, -0.02, 0.11)),
+	ONe = new oR(new D(-0.47, -0.11, -1.27), new xn(-0.51, 0.01, 0.61)),
 	kNe = new oR(lR, uR),
-	ANe = new oR(new D(-0.09, 1, 0.6), new yn(0, 0, 0)),
-	jNe = new oR(new D(-1.595, 1.555, -1.925), new yn(-0.77, -0.079, 0.267)),
-	MNe = new oR(new D(-1.639, 0.806, -2.453), new yn(-0.955, 0, 0.406)),
+	ANe = new oR(new D(-0.09, 1, 0.6), new xn(0, 0, 0)),
+	jNe = new oR(new D(-1.595, 1.555, -1.925), new xn(-0.77, -0.079, 0.267)),
+	MNe = new oR(new D(-1.639, 0.806, -2.453), new xn(-0.955, 0, 0.406)),
 	yR = new D(1.199, -1.1, -1.379),
-	bR = new ir().setFromEuler(new yn(-2.999, 0.968, -3.109)),
+	bR = new Vn().setFromEuler(new xn(-2.999, 0.968, -3.109)),
 	NNe = (e) => new D(-e.x, e.y, e.z),
-	PNe = (e) => new ir(e.x, -e.y, -e.z, e.w),
+	PNe = (e) => new Vn(e.x, -e.y, -e.z, e.w),
 	xR = (e) => new oR(NNe(e.position), PNe(e.rotation), e.duration),
 	FNe = new D(0.8, -0.85, -1),
-	INe = new ir().setFromEuler(new yn(2.83, -0.54, 0.47)),
+	INe = new Vn().setFromEuler(new xn(2.83, -0.54, 0.47)),
 	LNe = new oR(lR, uR, 1),
-	RNe = new oR(new D(-0.24, -0.32, -0.44), new yn(0, 0.01, 0.5), 2),
-	zNe = new oR(new D(-0.34, -0.62, -0.62), new yn(-0.02, 0.2, 0.74)),
-	BNe = new oR(new D(-0.82, -1.04, -1.12), new yn(-0.41, -0.27, 1.05), 4),
-	SR = new oR(new D(0.567, -0.958, -1.642), new yn(-0.024, -0.024, 0.307), 1),
-	CR = new oR(new D(0.567, -1.658, -1.642), new yn(-0.024, -0.024, 0.307), 2),
+	RNe = new oR(new D(-0.24, -0.32, -0.44), new xn(0, 0.01, 0.5), 2),
+	zNe = new oR(new D(-0.34, -0.62, -0.62), new xn(-0.02, 0.2, 0.74)),
+	BNe = new oR(new D(-0.82, -1.04, -1.12), new xn(-0.41, -0.27, 1.05), 4),
+	SR = new oR(new D(0.567, -0.958, -1.642), new xn(-0.024, -0.024, 0.307), 1),
+	CR = new oR(new D(0.567, -1.658, -1.642), new xn(-0.024, -0.024, 0.307), 2),
 	VNe = xR(gR),
 	HNe = xR(_R),
 	UNe = xR(vR),
@@ -86762,11 +86762,11 @@ var aR = uee,
 function wR() {
 	return X.spectateTargetEntity() ?? X;
 }
-var TR = new (class extends En {
-		item = new En();
-		offHandSwing = new En();
-		offHandGroup = new En();
-		offHandMesh = new or();
+var TR = new (class extends Dn {
+		item = new Dn();
+		offHandSwing = new Dn();
+		offHandGroup = new Dn();
+		offHandMesh = new wn();
 		offHandTesr;
 		offHandCurrentItem = null;
 		lastOffHandPunch = 0;
@@ -86775,10 +86775,10 @@ var TR = new (class extends En {
 		offHandEat = new sR([WNe, GNe], this.offHandSwing);
 		bobX = 0;
 		bobY = 0;
-		fireGroup = new En();
-		suffocationGroup = new or();
+		fireGroup = new Dn();
+		suffocationGroup = new wn();
 		lastSuffocationBlock;
-		mesh = new or();
+		mesh = new wn();
 		tesr;
 		rightArm;
 		armSkin;
@@ -86823,8 +86823,8 @@ var TR = new (class extends En {
 				a = e.itemInUse != null && e.itemInUseHand === Tp.OFF_HAND;
 			if (
 				a &&
-				((e.oTYLjJUI() && r instanceof Ql) ||
-					(n.getItemUseAction() == Uc.DRINK && r instanceof ch))
+				((e.vCMtQJLC() && r instanceof $l) ||
+					(n.getItemUseAction() == Wc.DRINK && r instanceof ch))
 			) {
 				this.offHandGroup.position.copy(lR),
 					this.offHandGroup.quaternion.copy(uR);
@@ -86848,7 +86848,7 @@ var TR = new (class extends En {
 					: (this.offHandSwing.position.copy(lR),
 						this.offHandSwing.quaternion.copy(uR));
 			}
-			let o = a ? n.getMaxItemUseDuration() - e.VLOmRAhWineiHHpDB() : 0;
+			let o = a ? n.getMaxItemUseDuration() - e.gLsmzaMpgJpUnLvhN() : 0;
 			if (n.equals(this.offHandCurrentItem) && o === this.prevOffHandCharge)
 				return;
 			(this.offHandCurrentItem = n.clone()), (this.prevOffHandCharge = o);
@@ -86883,7 +86883,7 @@ var TR = new (class extends En {
 											n.hasEffect(),
 										)
 						: new vF(n, s, this.offHandMesh, n.hasEffect()),
-				this.offHandMesh instanceof Kn &&
+				this.offHandMesh instanceof hn &&
 					this.offHandGroup.add(this.offHandMesh);
 		}
 		getSpriteMesh(e) {
@@ -86904,7 +86904,7 @@ var TR = new (class extends En {
 			}
 			return (
 				a.push(u, u + 1, u + 2, u + 2, u + 1, u + 3),
-				new or(
+				new wn(
 					q.setGeometry({
 						positions: n,
 						normals: r,
@@ -86934,10 +86934,10 @@ var TR = new (class extends En {
 			let e = 0.6,
 				t = this.getSpriteMesh(`fire_0`);
 			t.position.set(e, -1, -0.8);
-			let n = new En();
+			let n = new Dn();
 			n.rotation.set(0, 0.15 + Math.PI / 2, 0), n.add(t);
 			let r = this.getSpriteMesh(`fire_0`),
-				i = new En();
+				i = new Dn();
 			r.position.set(e, -1, -0.2),
 				i.rotation.set(0, -0.15 + Math.PI / 2, 0),
 				i.add(r),
@@ -86946,7 +86946,7 @@ var TR = new (class extends En {
 		initSuffocationMesh() {
 			let e = this.getSpriteMesh(`stone`),
 				t = 0.4;
-			(e.material.color = new _r(t, t, t)),
+			(e.material.color = new vr(t, t, t)),
 				e.position.set(0.25, -0.5, -0.5),
 				this.suffocationGroup.add(e),
 				(this.suffocationGroup.rotation.y = Math.PI / 2);
@@ -87032,8 +87032,8 @@ var TR = new (class extends En {
 			if (
 				e.itemInUse &&
 				t &&
-				((e.oTYLjJUI() && t.item instanceof Ql) ||
-					(t.getItemUseAction() == Uc.DRINK && t.item instanceof ch))
+				((e.vCMtQJLC() && t.item instanceof $l) ||
+					(t.getItemUseAction() == Wc.DRINK && t.item instanceof ch))
 			) {
 				let t =
 						e === X ? performance.now() - X.lastItemUseTime : performance.now(),
@@ -87046,7 +87046,7 @@ var TR = new (class extends En {
 			else if (e.isSpearCharging()) {
 				let n =
 					t?.item instanceof ih
-						? t.item.chargeStage(e.KfrdUcmSkxCOBZdPsnph())
+						? t.item.chargeStage(e.xSFszOkQmdgvKZcucufN())
 						: `engaged`;
 				n === `disengaged`
 					? (this.position.copy(vNe), this.quaternion.copy(yNe))
@@ -87078,7 +87078,7 @@ var TR = new (class extends En {
 					? (this.swingLength.value = 0.04)
 					: (this.swingLength.value = 0);
 				let t = r.limbSwing - r.limbSwingAmount * (1 - r.getPartialTicks()),
-					n = r.mesh.CZabuqUiJvrvexu(),
+					n = r.mesh.arAeyqzXDWbWhCY(),
 					i = 0.8,
 					a = Math.sin(t * i) * n * this.swingLength.value,
 					o =
@@ -87098,7 +87098,7 @@ var TR = new (class extends En {
 		}
 		update(e) {
 			let t = wR(),
-				n = t === X ? X.CKIAkeURCZLgKt() : t.mesh;
+				n = t === X ? X.NjZhmEmwLeeVwM() : t.mesh;
 			if (!n || !n.model) return;
 			let r = n.model.skin,
 				i = J.skinManager.hasSkin(r);
@@ -87125,7 +87125,7 @@ var TR = new (class extends En {
 			let s =
 				(t === X && X.mode.isSpectator()) ||
 				E.f1Mode.value ||
-				Qo.hideHud ||
+				$o.hideHud ||
 				X.perspective !== 0 ||
 				t.getHealth() <= 0;
 			if ((this.updateOffHandItem(t, s), s)) {
@@ -87141,7 +87141,7 @@ var TR = new (class extends En {
 			let c = t.getActiveItemStack(),
 				l = c.item;
 			(this.rightArm.visible = !1), (this.item.visible = !0);
-			let u = c.getMaxItemUseDuration() - t.VLOmRAhWineiHHpDB(),
+			let u = c.getMaxItemUseDuration() - t.gLsmzaMpgJpUnLvhN(),
 				d = $.world.entities.get(t.id),
 				f = l.equals(H.fishing_rod) && d instanceof dm && d.fishEntity != null,
 				p = l instanceof mh ? IM.frameFor(c) : -1,
@@ -87169,7 +87169,7 @@ var TR = new (class extends En {
 						this.tesr && (this.tesr.visible = !0),
 						(this.mesh.visible = !1))
 					: l.equals(H.bow)
-						? t.BboRIoUnbxyu()
+						? t.ylKbiTCfFUVI()
 							? u >= 18
 								? new vF(xm.BOW_TEXTURES[3], h, this.mesh, c.hasEffect())
 								: u > 13
@@ -87181,8 +87181,8 @@ var TR = new (class extends En {
 							? new vF(Vm.CAST_TEXTURE, h, this.mesh, c.hasEffect())
 							: new vF(c, h, this.mesh, c.hasEffect()),
 				(this.mesh.rotation.z = l instanceof Vm ? -Math.PI / 4 : 0),
-				this.mesh instanceof Kn && this.item.add(this.mesh),
-				this.tesr instanceof Kn && this.item.add(this.tesr);
+				this.mesh instanceof hn && this.item.add(this.mesh),
+				this.tesr instanceof hn && this.item.add(this.tesr);
 		}
 	})(),
 	ER = (function (e) {
@@ -87365,7 +87365,7 @@ var OR = class e extends O {
 				{ no: 2, name: `slotId`, kind: `scalar`, T: 5 },
 				{ no: 4, name: `button`, kind: `scalar`, T: 5 },
 				{ no: 5, name: `mode`, kind: `scalar`, T: 5 },
-				{ no: 6, name: `itemStack`, kind: `message`, T: nu },
+				{ no: 6, name: `itemStack`, kind: `message`, T: ru },
 				{ no: 7, name: `transactionId`, kind: `scalar`, T: 5 },
 			]);
 		}
@@ -87499,7 +87499,7 @@ var JNe = 0.6,
 		z0 = 0;
 		wasOnGround = !0;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		beginRun() {
 			(this.looked = !1),
@@ -87601,7 +87601,7 @@ document.addEventListener(`wheel`, function (e) {
 	let i = E.invertScroll.value ? 1 : -1;
 	if (
 		(/^((?!chrome|android).)*safari/i.test(navigator.userAgent) &&
-			jc(`shift`) &&
+			Mc(`shift`) &&
 			(i *= -1),
 		E.enableZoom.value)
 	) {
@@ -87633,7 +87633,7 @@ function KR(e) {
 			Gq.leftClick(), (WR.event = 0);
 			break;
 		case 2:
-			Gq.DGzdLKvsMyG(), (WR.event = 2);
+			Gq.jUFtxNxeZuY(), (WR.event = 2);
 			break;
 		case 3:
 			(WR.event = 1),
@@ -87650,7 +87650,7 @@ function qR(e) {
 			Gq.leftClick(!0);
 			break;
 		case 2:
-			Gq.DGzdLKvsMyG(!0);
+			Gq.jUFtxNxeZuY(!0);
 			break;
 		case 3:
 			(Gq.rightClick = !1),
@@ -89074,16 +89074,16 @@ var Jz = new (class {
 		selected = null;
 		constructor() {
 			(this.controls = cFe(uFe())),
-				Xa(this, {
-					controls: Mi,
-					editing: Mi,
-					selected: Mi,
-					update: wa,
-					reset: wa,
-					resetAll: wa,
-					openEditor: wa,
-					closeEditor: wa,
-					select: wa,
+				Za(this, {
+					controls: Ni,
+					editing: Ni,
+					selected: Ni,
+					update: Ta,
+					reset: Ta,
+					resetAll: Ta,
+					openEditor: Ta,
+					closeEditor: Ta,
+					select: Ta,
 				});
 		}
 		get(e) {
@@ -89153,10 +89153,10 @@ function mFe(e, t, n, r, i, a, o, s) {
 		e.fillRect(c + u - 2 * d, l + d, d, u - 2 * d);
 }
 var hFe = class {
-	start = new Pn();
-	curr = new Pn();
-	prev = new Pn();
-	direction = new Pn();
+	start = new _r();
+	curr = new _r();
+	prev = new _r();
+	direction = new _r();
 	moveId = null;
 	lookId = null;
 	lookOnHud = !1;
@@ -89172,9 +89172,9 @@ var hFe = class {
 	lastLook = 0;
 	lookDragPx = 0;
 	initialLoad = !0;
-	prevTouchPos = new Pn();
+	prevTouchPos = new _r();
 	constructor() {
-		Xa(this, { sprintLock: Mi }), this.initializeEventListeners();
+		Za(this, { sprintLock: Ni }), this.initializeEventListeners();
 	}
 	toggleSprintLock() {
 		this.sprintLock = !this.sprintLock;
@@ -89359,12 +89359,12 @@ var hFe = class {
 				(GR.y = e.clientY),
 				!(E.mobileHitAnywhere.value && this.hitAnywhere())))
 		)
-			if ((Gq.PlxdmRUbFBprDwl(), Gq.objectMouseOver.block))
+			if ((Gq.lfjnFSYMmiIxLgp(), Gq.objectMouseOver.block))
 				this.prevTouchPos.set(e.clientX, e.clientY),
 					(this.startLook = Date.now());
 			else if (Gq.objectMouseOver.entity) {
 				let t = Gq.objectMouseOver.entity;
-				t.oKXqAJQgnWoQJhqfywd() || this.heldItemUsesOnEntity(t)
+				t.mgtinGMDLJjZAgPnMkB() || this.heldItemUsesOnEntity(t)
 					? (this.prevTouchPos.set(e.clientX, e.clientY),
 						(this.startLook = Date.now()))
 					: Gq.leftClick();
@@ -89375,7 +89375,7 @@ var hFe = class {
 	}
 	pressPickBlockButton() {
 		Gq.withCrosshair(() => {
-			Gq.PlxdmRUbFBprDwl(), Gq.sIqFhghVQ();
+			Gq.lfjnFSYMmiIxLgp(), Gq.JUxjfYsZU();
 		});
 	}
 	pressAttackButton(e) {
@@ -89401,9 +89401,9 @@ var hFe = class {
 		return Gq.heldWeapon()
 			? !1
 			: Gq.withCrosshair(() => {
-					Gq.PlxdmRUbFBprDwl();
+					Gq.lfjnFSYMmiIxLgp();
 					let e = Gq.objectMouseOver?.entity;
-					return !e || e.oKXqAJQgnWoQJhqfywd() || this.heldItemUsesOnEntity(e)
+					return !e || e.mgtinGMDLJjZAgPnMkB() || this.heldItemUsesOnEntity(e)
 						? !1
 						: (Gq.leftClick(), !0);
 				});
@@ -89498,7 +89498,7 @@ var hFe = class {
 		this.moveId === null &&
 			(this.direction.x !== 0 || this.direction.y !== 0) &&
 			(this.direction.setScalar(0), this.setSprint(!1));
-		let e = this.prevTouchPos.distanceTo(new Pn(GR.x, GR.y));
+		let e = this.prevTouchPos.distanceTo(new _r(GR.x, GR.y));
 		this.startLook && e > Xz && (this.startLook = 0),
 			this.startLook &&
 				Date.now() - this.startLook > 300 &&
@@ -91542,7 +91542,7 @@ var PB = class e extends O {
 				{ no: 4, name: `floatValue`, kind: `scalar`, T: 2, opt: !0 },
 				{ no: 5, name: `stringValue`, kind: `scalar`, T: 9, opt: !0 },
 				{ no: 6, name: `vector`, kind: `message`, T: du, opt: !0 },
-				{ no: 7, name: `itemStack`, kind: `message`, T: nu, opt: !0 },
+				{ no: 7, name: `itemStack`, kind: `message`, T: ru, opt: !0 },
 				{ no: 8, name: `blockPos`, kind: `message`, T: cu, opt: !0 },
 			]);
 		}
@@ -92527,7 +92527,7 @@ var nV = class e extends O {
 			this.fields = k.util.newFieldList(() => [
 				{ no: 1, name: `window_id`, kind: `scalar`, T: 5 },
 				{ no: 2, name: `slot`, kind: `scalar`, T: 5 },
-				{ no: 3, name: `slot_data`, kind: `message`, T: nu },
+				{ no: 3, name: `slot_data`, kind: `message`, T: ru },
 			]);
 		}
 		static fromBinary(t, n) {
@@ -92677,7 +92677,7 @@ var nV = class e extends O {
 				{ no: 4, name: `yaw`, kind: `scalar`, T: 2, opt: !0 },
 				{ no: 5, name: `pitch`, kind: `scalar`, T: 2, opt: !0 },
 				{ no: 6, name: `motion`, kind: `message`, T: fu, opt: !0 },
-				{ no: 7, name: `item`, kind: `message`, T: nu, opt: !0 },
+				{ no: 7, name: `item`, kind: `message`, T: ru, opt: !0 },
 				{ no: 8, name: `shooterId`, kind: `scalar`, T: 13, opt: !0 },
 				{ no: 9, name: `state`, kind: `scalar`, T: 5, opt: !0 },
 				{ no: 10, name: `texture`, kind: `scalar`, T: 9, opt: !0 },
@@ -92989,7 +92989,7 @@ var nV = class e extends O {
 		static {
 			this.fields = k.util.newFieldList(() => [
 				{ no: 1, name: `window_id`, kind: `scalar`, T: 13 },
-				{ no: 2, name: `items`, kind: `message`, T: nu, repeated: !0 },
+				{ no: 2, name: `items`, kind: `message`, T: ru, repeated: !0 },
 			]);
 		}
 		static fromBinary(t, n) {
@@ -93402,16 +93402,16 @@ var nV = class e extends O {
 				(this.x = 0),
 				(this.z = 0),
 				(this.dimension = 0),
-				$s.util.initPartial(e, this);
+				ec.util.initPartial(e, this);
 		}
 		static {
-			this.runtime = $s;
+			this.runtime = ec;
 		}
 		static {
 			this.typeName = `CPacketChunkUnchanged`;
 		}
 		static {
-			this.fields = $s.util.newFieldList(() => [
+			this.fields = ec.util.newFieldList(() => [
 				{ no: 1, name: `x`, kind: `scalar`, T: 17 },
 				{ no: 2, name: `z`, kind: `scalar`, T: 17 },
 				{ no: 3, name: `dimension`, kind: `scalar`, T: 5 },
@@ -93427,7 +93427,7 @@ var nV = class e extends O {
 			return new e().fromJsonString(t, n);
 		}
 		static equals(t, n) {
-			return $s.util.equals(e, t, n);
+			return ec.util.equals(e, t, n);
 		}
 	},
 	zV = class e extends O {
@@ -97067,7 +97067,7 @@ var nV = class e extends O {
 		SPacketEnchantItem: vH,
 		SPacketEntityAction: Kw,
 		SPacketHeldItemChange: dH,
-		SPacketLoginStart: ec,
+		SPacketLoginStart: tc,
 		SPacketMessage: fH,
 		SPacketOpenShop: CH,
 		SPacketPing: pH,
@@ -99401,23 +99401,23 @@ var NU = 32,
 		async run(e = 5) {
 			if (this.active) return console.warn(`[profiler] already running`), ``;
 			([this.game, this.masterRenderer, this.options] = await Promise.all([
-				yr(
+				br(
 					() =>
 						Promise.resolve()
 							.then(() => Q9)
 							.then((e) => e.default),
 					void 0,
 				),
-				yr(
+				br(
 					() =>
 						Promise.resolve()
 							.then(() => yHe)
 							.then((e) => e.default),
 					void 0,
 				),
-				yr(
+				br(
 					() =>
-						import(`./GuiToast-1OZmwR3J.js`)
+						import(`./GuiToast-7GNQc8DD.js`)
 							.then((e) => e.m)
 							.then((e) => e.default),
 					__vite__mapDeps([0, 1, 2, 3, 4]),
@@ -103207,9 +103207,9 @@ var vq = null;
 function yq() {
 	return (
 		vq ||
-			((vq = yr(
+			((vq = br(
 				() =>
-					import(`./decompress-CUqSwMF4.js`)
+					import(`./decompress-BlO-lhSi.js`)
 						.then((t) => e(t.default, 1))
 						.then((e) => e.default),
 				__vite__mapDeps([5, 1]),
@@ -103474,7 +103474,7 @@ var uBe = {
 			Object.assign(this.config, e),
 				w.info(`[NetworkSimulator] config updated`, this.config);
 		}
-		WlDHsHJD(e, t = `recv`) {
+		VqBUprxZ(e, t = `recv`) {
 			return this.config.enabled
 				? this.config.packetLoss > 0 && Math.random() < this.config.packetLoss
 					? !1
@@ -103492,7 +103492,7 @@ var uBe = {
 		}
 		enqueue(e, t) {
 			let n = Math.max(
-				performance.now() + this.TiDrQqlsTXGa(),
+				performance.now() + this.tcQtSVEeuAOv(),
 				this.lastDeliveryAt[e],
 			);
 			(this.lastDeliveryAt[e] = n),
@@ -103506,7 +103506,7 @@ var uBe = {
 			this.draining[e] = !0;
 			let n = Math.max(0, t[0].deliverAt - performance.now()),
 				r = setTimeout(() => {
-					this.ityeLWTcwVk(r), (this.draining[e] = !1);
+					this.RXLaFLWHGni(r), (this.draining[e] = !1);
 					let n = t.shift();
 					try {
 						n?.action();
@@ -103518,11 +103518,11 @@ var uBe = {
 		}
 		scheduleUnordered(e, t) {
 			let n = setTimeout(() => {
-				this.ityeLWTcwVk(n), t();
-			}, this.TiDrQqlsTXGa());
+				this.RXLaFLWHGni(n), t();
+			}, this.tcQtSVEeuAOv());
 			this.pendingTimers.push(n);
 		}
-		TiDrQqlsTXGa() {
+		tcQtSVEeuAOv() {
 			let { latencyMs: e, jitterMs: t } = this.config,
 				n = t > 0 ? (Math.random() * 2 - 1) * t : 0;
 			return Math.max(0, e + n);
@@ -103536,7 +103536,7 @@ var uBe = {
 				(this.lastDeliveryAt.recv = this.lastDeliveryAt.send =
 					performance.now());
 		}
-		ityeLWTcwVk(e) {
+		RXLaFLWHGni(e) {
 			let t = this.pendingTimers.indexOf(e);
 			t !== -1 && this.pendingTimers.splice(t, 1);
 		}
@@ -103762,7 +103762,7 @@ var DBe = {
 								);
 								return;
 							}
-							for (let e of t) Y.netSim.WlDHsHJD(() => this.emit(`decoded`, e));
+							for (let e of t) Y.netSim.VqBUprxZ(() => this.emit(`decoded`, e));
 						}),
 						(this.worker.onerror = (e) => {
 							w.error(`NetworkDecodeWorker crashed; decoding inline`, e),
@@ -103845,7 +103845,7 @@ var DBe = {
 										this.inlinePrimeCtx,
 									);
 								for (let e of r)
-									Y.netSim.WlDHsHJD(() => this.emit(`decoded`, e));
+									Y.netSim.VqBUprxZ(() => this.emit(`decoded`, e));
 							} catch (e) {
 								this.onDecodeFailure(e);
 							}
@@ -103984,7 +103984,7 @@ var DBe = {
 		}
 		static sendPacket(e) {
 			let t = e.constructor.typeName;
-			this.netSim.WlDHsHJD(() => {
+			this.netSim.VqBUprxZ(() => {
 				this.socket?.emit(t, e);
 			}, `send`);
 		}
@@ -103992,13 +103992,13 @@ var DBe = {
 	Vq = new (class {
 		lastSentSlot = -1;
 		isHittingBlock = !1;
-		OJbmdQcevRJvPJEBPOd() {
+		XHyPWLPnXmKrHpeOsPr() {
 			if (X.isSpectatingOtherPlayer()) return;
 			let e = X.inventory.currentItem;
 			e !== this.lastSentSlot &&
 				((this.lastSentSlot = e), Y.sendPacket(new dH({ slot: e })));
 		}
-		vqoRONdJGJMcS() {
+		OgxsSazTghDIT() {
 			return this.isHittingBlock;
 		}
 		sendEnchantPacket(e, t) {
@@ -104009,10 +104009,10 @@ var DBe = {
 		}
 	})(),
 	OBe = 80,
-	Hq = new Dn(),
+	Hq = new zn(),
 	Uq = new D(),
-	Wq = new Dn(),
-	kBe = new Dn(new D(0, 0, 0), new D(0, 0, 0)),
+	Wq = new zn(),
+	kBe = new zn(new D(0, 0, 0), new D(0, 0, 0)),
 	ABe = new D(),
 	jBe = new D(),
 	Gq = new (class {
@@ -104034,12 +104034,12 @@ var DBe = {
 		rightClickDelayTimer;
 		currBreakingLocation;
 		constructor() {
-			Qa(this, { objectMouseOver: !1 });
+			$a(this, { objectMouseOver: !1 });
 		}
 		reset() {
 			this.key.leftClick = 0;
 		}
-		AugAQpCPbdLtPEHTrmqMl() {
+		bNjHQjBVxIkKqAKbBiGpz() {
 			return X.abilities.creative ? 5 : 4.5;
 		}
 		crosshairOverride = 0;
@@ -104064,7 +104064,7 @@ var DBe = {
 						this.tryFireWeapon();
 					return;
 				}
-				this.PlxdmRUbFBprDwl();
+				this.lfjnFSYMmiIxLgp();
 				let t = this.punch();
 				X.abilities.creative && !e && !t && this.mine(!0);
 			}
@@ -104150,12 +104150,12 @@ var DBe = {
 			(ce.predicted = !0),
 				(ce.id = this.nextPredictedId--),
 				ce.setPosition(new D(g, _, v)),
-				ce.bcACWCwQcAw((ae / se) * p, (w / se) * p, (oe / se) * p),
+				ce.jLfIPmwobGc((ae / se) * p, (w / se) * p, (oe / se) * p),
 				bL.addLocalEntity(ce);
 		}
 		nextPredictedId = -1e6;
-		DGzdLKvsMyG(e) {
-			e || (Q.isActive() && this.sIqFhghVQ());
+		jUFtxNxeZuY(e) {
+			e || (Q.isActive() && this.JUxjfYsZU());
 		}
 		rightClickMouse(e = !1) {
 			if (
@@ -104174,7 +104174,7 @@ var DBe = {
 				this.objectMouseOver.typeOfHit === Ku.ENTITY &&
 				this.objectMouseOver.entity
 			)
-				this.yjgzepBbRIKvqthdoaOBlKHSmDVv(X, this.objectMouseOver.entity) &&
+				this.kHJqdGLbqXrNAaZYcjGUxNWXoexj(X, this.objectMouseOver.entity) &&
 					(r = !1);
 			else if (this.objectMouseOver.typeOfHit === Ku.BLOCK) {
 				let e = this.objectMouseOver,
@@ -104198,13 +104198,13 @@ var DBe = {
 				}
 			}
 			r &&
-				this.kGXyCHkaWRj(X, $.world, n, e, t) &&
+				this.tOiMTEdDXAa(X, $.world, n, e, t) &&
 				n != null &&
 				this.swingHand(t),
 				(X.pendingUseHand = Tp.MAIN_HAND);
 		}
 		swingHand(e) {
-			TR.swingArm(e), X.CKIAkeURCZLgKt()?.swingArm?.(e);
+			TR.swingArm(e), X.NjZhmEmwLeeVwM()?.swingArm?.(e);
 		}
 		hasRightClickUse(e) {
 			if (e == null || e.stackSize <= 0) return !1;
@@ -104212,9 +104212,9 @@ var DBe = {
 			return (
 				t.isItemBlock() ||
 				t.hasRightClick() ||
-				t.getItemUseAction(e) !== Uc.NONE ||
-				t.onItemUse !== qc.prototype.onItemUse ||
-				t.onItemRightClick !== qc.prototype.onItemRightClick
+				t.getItemUseAction(e) !== Wc.NONE ||
+				t.onItemUse !== Jc.prototype.onItemUse ||
+				t.onItemRightClick !== Jc.prototype.onItemRightClick
 			);
 		}
 		resolveUseHand() {
@@ -104229,7 +104229,7 @@ var DBe = {
 				: (e.inventory.main[e.inventory.currentItem] = n);
 		}
 		onPlayerRightClick(e, t, n, r, i, a, o = Tp.MAIN_HAND) {
-			Vq.OJbmdQcevRJvPJEBPOd();
+			Vq.XHyPWLPnXmKrHpeOsPr();
 			let s = a.x - r.x,
 				c = a.y - r.y,
 				l = a.z - r.z;
@@ -104264,14 +104264,14 @@ var DBe = {
 				return a && n.item.isItemBlock() && (RR.markPlaced(), Nt.light()), a;
 			}
 		}
-		kGXyCHkaWRj(e, t, n, r = !1, i = Tp.MAIN_HAND) {
+		tOiMTEdDXAa(e, t, n, r = !1, i = Tp.MAIN_HAND) {
 			if (
 				e.mode.isSpectator() ||
-				(r && n != null && n.getItemUseAction() === Uc.BLOCK) ||
+				(r && n != null && n.getItemUseAction() === Wc.BLOCK) ||
 				(n != null && !e.tryStartItemUseCooldown(n.item))
 			)
 				return !1;
-			Vq.OJbmdQcevRJvPJEBPOd(),
+			Vq.XHyPWLPnXmKrHpeOsPr(),
 				this.rightClickInitial &&
 					this.heldWeapon()?.adsFov != null &&
 					(this.scopeToggled = !this.scopeToggled);
@@ -104309,7 +104309,7 @@ var DBe = {
 			);
 		}
 		onStoppedUsingItem(e) {
-			Vq.OJbmdQcevRJvPJEBPOd(),
+			Vq.XHyPWLPnXmKrHpeOsPr(),
 				Y.sendPacket(
 					new NR({
 						position: F.ORIGIN.toProto(),
@@ -104317,7 +104317,7 @@ var DBe = {
 						action: ER.RELEASE_USE_ITEM,
 					}),
 				),
-				e.EZwsQGObyATgP();
+				e.DgnFmuwnKQsrb();
 		}
 		select() {
 			if (X.mode.isSpectator()) {
@@ -104380,7 +104380,7 @@ var DBe = {
 			}
 		}
 		attackEntity(e) {
-			Vq.OJbmdQcevRJvPJEBPOd(),
+			Vq.XHyPWLPnXmKrHpeOsPr(),
 				Y.sendPacket(
 					new PR({
 						id: e.id,
@@ -104399,9 +104399,9 @@ var DBe = {
 				X.attack(e),
 				Nt.hit();
 		}
-		yjgzepBbRIKvqthdoaOBlKHSmDVv(e, t) {
+		kHJqdGLbqXrNAaZYcjGUxNWXoexj(e, t) {
 			return t
-				? (Vq.OJbmdQcevRJvPJEBPOd(),
+				? (Vq.XHyPWLPnXmKrHpeOsPr(),
 					Y.sendPacket(
 						new PR({
 							id: t.id,
@@ -104413,10 +104413,10 @@ var DBe = {
 							}),
 						}),
 					),
-					e.ZWwiGFZCfndL(t))
+					e.ylRIudozcuAU(t))
 				: !1;
 		}
-		DFKCEtMMhmQcSiqtjUoaVrMETa(e) {
+		mRxEmYhEuSeCWywktxawHaWtCW(e) {
 			for (let t = 0; t < 9; t++)
 				if (X.inventory.main[t] && X.inventory.main[t].item.equals(e)) return t;
 			for (let e = 0; e < 9; e++) if (!X.inventory.main[e]) return e;
@@ -104431,20 +104431,20 @@ var DBe = {
 			let e = this.getTargetedBlockCoords();
 			return e ? $.world.getBlockState(e) : null;
 		}
-		mjxqEBMrfZeH(e, t, n) {
+		sSbSQPTeVsfr(e, t, n) {
 			let r = $.gameScene.camera;
 			r.updateWorldMatrix(!0, !1), r.getWorldPosition(t);
 			let i = ((GR.x - tP.rectLeft) / tP.rectWidth) * 2 - 1,
 				a = -(((GR.y - tP.rectTop) / tP.rectHeight) * 2 - 1),
 				o = jBe.set(i, a, 0.5).unproject(r).sub(t).normalize(),
-				s = t.distanceTo(X.keyepiqii());
+				s = t.distanceTo(X.EtDIypHvm());
 			n.copy(t).addScaledVector(o, e + s);
 		}
-		PlxdmRUbFBprDwl() {
+		lfjnFSYMmiIxLgp() {
 			if (!$.inGame() || X.getHealth() < 0) return;
-			let e = this.AugAQpCPbdLtPEHTrmqMl(),
+			let e = this.bNjHQjBVxIkKqAKbBiGpz(),
 				t = null,
-				n = X.keyepiqii(),
+				n = X.EtDIypHvm(),
 				r = X.getLook(),
 				i = n,
 				a = n.clone().add(r.multiplyScalar(e)),
@@ -104456,7 +104456,7 @@ var DBe = {
 			gP.enabled || o
 				? (this.objectMouseOver = Yu(X, $.world, e))
 				: ((i = ABe),
-					this.mjxqEBMrfZeH(e, i, a),
+					this.sSbSQPTeVsfr(e, i, a),
 					(this.objectMouseOver = Ju(i, a, !0, !1, !1, $.world)),
 					this.objectMouseOver &&
 						this.objectMouseOver.hitVec.distanceTo(n) > e &&
@@ -104519,7 +104519,7 @@ var DBe = {
 					((this.lastHoverKeyAt = e), (this.hoverKey = h));
 			}
 		}
-		sIqFhghVQ() {
+		JUxjfYsZU() {
 			if (!X.abilities.creative) {
 				if (
 					X.isSpectatingOtherPlayer() ||
@@ -104588,7 +104588,7 @@ var DBe = {
 			return null;
 		}
 		giveHotbarItem(e, t = null, n = !1) {
-			let r = this.DFKCEtMMhmQcSiqtjUoaVrMETa(e),
+			let r = this.mRxEmYhEuSeCWywktxawHaWtCW(e),
 				i = new V(e);
 			return (
 				t && (i.data = t),
@@ -104668,7 +104668,7 @@ var DBe = {
 						let e = X.getActiveItemStack();
 						e != null &&
 							(e.onBlockDestroyed($.world, s, i, X),
-							e.stackSize == 0 && X.PuQFIeswStIMmGBgARVnNMHAZb());
+							e.stackSize == 0 && X.quGuHilYczDKKIBbzmkmuwvjOi());
 					}
 					this.key.leftClick = Date.now();
 				} else
@@ -104718,7 +104718,7 @@ var DBe = {
 			X.getHealth() <= 0 ||
 				X.mode.isSpectator() ||
 				X.isSpectatingOtherPlayer() ||
-				(X.isUsingItem() && X.dibRUMEoHKZTik(),
+				(X.isUsingItem() && X.GUPNUTuDVjCsdh(),
 				X.swapHandItems(),
 				$.info.touchInventory(),
 				Y.sendPacket(
@@ -104813,7 +104813,7 @@ var DBe = {
 			IR.reticleSpread = Math.abs(s - a) < 0.05 ? a : s;
 		}
 		render() {
-			this.PlxdmRUbFBprDwl(), this.select(), this.mine();
+			this.lfjnFSYMmiIxLgp(), this.select(), this.mine();
 		}
 	})(),
 	Kq = {
@@ -104897,7 +104897,7 @@ var Qq = class extends Error {
 		_time = 0;
 		_intensity = eJ;
 		_occluderExclude = null;
-		_prevClearColor = new _r();
+		_prevClearColor = new vr();
 		constructor(e) {
 			super(),
 				(this._scene = e.scene),
@@ -104909,16 +104909,16 @@ var Qq = class extends Error {
 				(this._hudItemGroup = e.hudItemGroup),
 				(this._hudCamera = e.hudCamera),
 				(this.needsSwap = !0),
-				(this.occluderMaterial = new wn({
+				(this.occluderMaterial = new En({
 					colorWrite: !1,
 					depthWrite: !0,
 					depthTest: !0,
 					side: 0,
 				}));
-			let t = { minFilter: Sn, magFilter: Sn, type: An, wrapS: pr, wrapT: pr };
-			(this.emissiveTarget = new kn(1, 1, { ...t, depthBuffer: !0 })),
-				(this.blurTargetA = new kn(1, 1, { ...t, depthBuffer: !1 })),
-				(this.blurTargetB = new kn(1, 1, { ...t, depthBuffer: !1 })),
+			let t = { minFilter: _n, magFilter: _n, type: On, wrapS: mr, wrapT: mr };
+			(this.emissiveTarget = new bn(1, 1, { ...t, depthBuffer: !0 })),
+				(this.blurTargetA = new bn(1, 1, { ...t, depthBuffer: !1 })),
+				(this.blurTargetB = new bn(1, 1, { ...t, depthBuffer: !1 })),
 				(this.emissiveMaterial = new qn({
 					uniforms: {
 						map: { value: null },
@@ -104981,7 +104981,7 @@ var Qq = class extends Error {
       }
     `;
 			(this.blurMaterial = new qn({
-				uniforms: { tDiffuse: { value: null }, direction: { value: new Pn() } },
+				uniforms: { tDiffuse: { value: null }, direction: { value: new _r() } },
 				vertexShader: n,
 				fragmentShader: `
         uniform sampler2D tDiffuse;
@@ -105316,19 +105316,19 @@ var KBe = 64,
 		constructor() {
 			super(), (this.needsSwap = !0);
 			let e = {
-				minFilter: Sn,
-				magFilter: Sn,
-				type: An,
-				format: ur,
+				minFilter: _n,
+				magFilter: _n,
+				type: On,
+				format: ir,
 				depthBuffer: !1,
 				stencilBuffer: !1,
-				wrapS: pr,
-				wrapT: pr,
+				wrapS: mr,
+				wrapT: mr,
 			};
 			for (let t = KBe; t >= 1; t = Math.floor(t / 2))
-				this._lumTargets.push(new kn(t, t, e));
-			let t = { ...e, minFilter: mn, magFilter: mn };
-			(this._adaptTargets = [new kn(1, 1, t), new kn(1, 1, t)]),
+				this._lumTargets.push(new bn(t, t, e));
+			let t = { ...e, minFilter: Mn, magFilter: Mn };
+			(this._adaptTargets = [new bn(1, 1, t), new bn(1, 1, t)]),
 				(this._luminanceMaterial = new qn({
 					uniforms: { tDiffuse: { value: null } },
 					vertexShader: rJ,
@@ -105431,10 +105431,10 @@ var KBe = 64,
 				(this._quad = new rr(this._luminanceMaterial));
 		}
 		setStrength(e) {
-			this._applyMaterial.uniforms.strength.value = xn.clamp(e, 0, 1);
+			this._applyMaterial.uniforms.strength.value = In.clamp(e, 0, 1);
 		}
 		setDaylight(e) {
-			this._applyMaterial.uniforms.daylight.value = xn.clamp(e, 0, 1);
+			this._applyMaterial.uniforms.daylight.value = In.clamp(e, 0, 1);
 		}
 		reset() {
 			this._needsReset = !0;
@@ -105467,7 +105467,7 @@ var KBe = 64,
 				l = this._adaptMaterial.uniforms;
 			(l.tCurrentLum.value = o.texture),
 				(l.tPreviousAdapt.value = s.texture),
-				(l.deltaTime.value = xn.clamp(r, 0, 0.1)),
+				(l.deltaTime.value = In.clamp(r, 0, 0.1)),
 				(l.reset.value = +!!this._needsReset),
 				(this._quad.material = this._adaptMaterial),
 				e.setRenderTarget(c),
@@ -105635,26 +105635,26 @@ var lVe = 16,
 		_target;
 		_fullWidth = 1;
 		_fullHeight = 1;
-		_prevViewProj = new Tn();
-		_viewScratch = new Tn();
+		_prevViewProj = new Rn();
+		_viewScratch = new Rn();
 		_camPos = new D();
 		_prevCamPos = new D();
-		_quat = new ir();
-		_prevQuat = new ir();
+		_quat = new Vn();
+		_prevQuat = new Vn();
 		_prevValid = !1;
 		_hasMotion = !1;
 		constructor() {
 			super(),
 				(this.needsSwap = !0),
-				(this._target = new kn(1, 1, {
-					minFilter: Sn,
-					magFilter: Sn,
-					type: An,
-					format: ur,
+				(this._target = new bn(1, 1, {
+					minFilter: _n,
+					magFilter: _n,
+					type: On,
+					format: ir,
 					depthBuffer: !1,
 					stencilBuffer: !1,
-					wrapS: pr,
-					wrapT: pr,
+					wrapS: mr,
+					wrapT: mr,
 				})),
 				(this._blur = new qn({
 					vertexShader: aJ,
@@ -105664,9 +105664,9 @@ var lVe = 16,
 					uniforms: {
 						tDiffuse: { value: null },
 						tDepth: { value: null },
-						uInvProjection: { value: new Tn() },
-						uCameraMatrixWorld: { value: new Tn() },
-						uPrevViewProj: { value: new Tn() },
+						uInvProjection: { value: new Rn() },
+						uCameraMatrixWorld: { value: new Rn() },
+						uPrevViewProj: { value: new Rn() },
 						uVelocityScale: { value: 0 },
 						uMaxVelocity: { value: iJ },
 					},
@@ -105705,7 +105705,7 @@ var lVe = 16,
 				this._hasMotion
 					? (r.uPrevViewProj.value.copy(this._prevViewProj),
 						(r.uVelocityScale.value =
-							c * xn.clamp(uVe / Math.max(n, 1e-4), dVe, fVe)))
+							c * In.clamp(uVe / Math.max(n, 1e-4), dVe, fVe)))
 					: (r.uVelocityScale.value = 0),
 				this._prevViewProj.multiplyMatrices(
 					e.projectionMatrix,
@@ -105756,7 +105756,7 @@ var lVe = 16,
 					tDiffuse: { value: null },
 					time: { value: 0 },
 					intensity: { value: 0 },
-					tint: { value: new _r(16391446) },
+					tint: { value: new vr(16391446) },
 				},
 				vertexShader: `
         varying vec2 vUv;
@@ -105854,14 +105854,14 @@ var lVe = 16,
 			tLinearViewZ: { value: null },
 			reflectionNear: { value: 0.01 },
 			reflectionFar: { value: 256 },
-			reflectionResolution: { value: new Pn(1, 1) },
-			reflectionViewProjectionMatrix: { value: new Tn() },
-			reflectionViewMatrix: { value: new Tn() },
-			reflectionViewMatrixInverse: { value: new Tn() },
-			reflectionProjectionMatrixInverse: { value: new Tn() },
+			reflectionResolution: { value: new _r(1, 1) },
+			reflectionViewProjectionMatrix: { value: new Rn() },
+			reflectionViewMatrix: { value: new Rn() },
+			reflectionViewMatrixInverse: { value: new Rn() },
+			reflectionProjectionMatrixInverse: { value: new Rn() },
 			reflectionEnabled: { value: 0 },
 		};
-		_projInverse = new Tn();
+		_projInverse = new Rn();
 		_fluidVisibility = new Map();
 		_ambientWasVisible = !0;
 		_entityWasVisible = !0;
@@ -105869,29 +105869,29 @@ var lVe = 16,
 		_linearDepthCamera;
 		_linearDepthMaterial;
 		constructor() {
-			let e = new Mn(1, 1);
-			(e.type = hr),
+			let e = new Nn(1, 1);
+			(e.type = vn),
 				(this.depthTexture = e),
-				(e.wrapS = pr),
-				(e.wrapT = pr),
-				(this.target = new kn(1, 1, {
-					minFilter: Sn,
-					magFilter: Sn,
+				(e.wrapS = mr),
+				(e.wrapT = mr),
+				(this.target = new bn(1, 1, {
+					minFilter: _n,
+					magFilter: _n,
 					depthTexture: e,
 					depthBuffer: !0,
 				})),
-				(this.target.texture.colorSpace = Fn),
-				(this.target.texture.wrapS = pr),
-				(this.target.texture.wrapT = pr),
-				(this.linearViewZTarget = new kn(1, 1, {
-					minFilter: mn,
-					magFilter: mn,
-					type: On,
-					format: Un,
+				(this.target.texture.colorSpace = Ln),
+				(this.target.texture.wrapS = mr),
+				(this.target.texture.wrapT = mr),
+				(this.linearViewZTarget = new bn(1, 1, {
+					minFilter: Mn,
+					magFilter: Mn,
+					type: kn,
+					format: ur,
 					depthBuffer: !1,
 				})),
-				(this.linearViewZTarget.texture.wrapS = pr),
-				(this.linearViewZTarget.texture.wrapT = pr),
+				(this.linearViewZTarget.texture.wrapS = mr),
+				(this.linearViewZTarget.texture.wrapT = mr),
 				(this._linearDepthMaterial = new qn({
 					uniforms: {
 						tDepth: { value: e },
@@ -105903,15 +105903,15 @@ var lVe = 16,
 					depthTest: !1,
 					depthWrite: !1,
 				})),
-				(this._linearDepthScene = new Gn()),
+				(this._linearDepthScene = new pr()),
 				this._linearDepthScene.add(
-					new or(new cr(2, 2), this._linearDepthMaterial),
+					new wn(new nr(2, 2), this._linearDepthMaterial),
 				),
-				(this._linearDepthCamera = new dr(-1, 1, 1, -1, 0, 1));
+				(this._linearDepthCamera = new Jn(-1, 1, 1, -1, 0, 1));
 		}
 		configureDepthPrecision(e) {
 			e.capabilities.isWebGL2 &&
-				((this.depthTexture.type = On), (this.depthTexture.needsUpdate = !0));
+				((this.depthTexture.type = kn), (this.depthTexture.needsUpdate = !0));
 		}
 		resize(e, t) {
 			this.target.setSize(e, t),
@@ -105960,7 +105960,7 @@ var lVe = 16,
 			if (!n) {
 				this._fluidVisibility.clear();
 				for (let n of e.children)
-					n instanceof or &&
+					n instanceof wn &&
 						n.material === t &&
 						(this._fluidVisibility.set(n, n.visible), (n.visible = !1));
 				return;
@@ -106029,7 +106029,7 @@ var lVe = 16,
 function wVe() {
 	if (oJ) return;
 	oJ = !0;
-	let e = $n.shadowmap_pars_fragment,
+	let e = er.shadowmap_pars_fragment,
 		t = e.replace(CVe, SVe);
 	if (t === e) {
 		console.warn(
@@ -106037,7 +106037,7 @@ function wVe() {
 		);
 		return;
 	}
-	$n.shadowmap_pars_fragment = t;
+	er.shadowmap_pars_fragment = t;
 }
 var sJ = { submerged: !1, depthBelowSurface: 0, lava: !1 };
 function TVe(e, t = 0, n = !1) {
@@ -106099,12 +106099,12 @@ var FVe = class {
 			if (this.texture) return;
 			let e = this.N * this.N * this.N * 4;
 			(this.frontData = new Uint8Array(e)), (this.backData = new Uint8Array(e));
-			let t = new Bn(this.frontData, this.N, this.N, this.N);
-			(t.format = ur),
-				(t.type = gn),
-				(t.minFilter = Sn),
-				(t.magFilter = Sn),
-				(t.wrapS = t.wrapT = t.wrapR = pr),
+			let t = new Hn(this.frontData, this.N, this.N, this.N);
+			(t.format = ir),
+				(t.type = Pn),
+				(t.minFilter = _n),
+				(t.magFilter = _n),
+				(t.wrapS = t.wrapT = t.wrapR = mr),
 				(t.needsUpdate = !0),
 				(this.texture = t);
 		}
@@ -106805,7 +106805,7 @@ var _J = 1.05,
 	GVe = 0,
 	KVe = 0.15,
 	qVe = 0.5,
-	JVe = new _r(1, 0.95, 0.85),
+	JVe = new vr(1, 0.95, 0.85),
 	YVe = 0.9,
 	XVe = 1.4,
 	ZVe = 6,
@@ -106821,8 +106821,8 @@ var _J = 1.05,
 		_resolutionScale = uJ.resolutionScale;
 		_fullWidth = 1;
 		_fullHeight = 1;
-		_prevViewProj = new Tn();
-		_viewScratch = new Tn();
+		_prevViewProj = new Rn();
+		_viewScratch = new Rn();
 		_prevCamPos = new D();
 		_prevCamDir = new D(0, 0, -1);
 		_prevValid = !1;
@@ -106833,18 +106833,18 @@ var _J = 1.05,
 		constructor() {
 			super(), (this.needsSwap = !0);
 			let e = {
-				minFilter: Sn,
-				magFilter: Sn,
-				type: An,
-				format: ur,
+				minFilter: _n,
+				magFilter: _n,
+				type: On,
+				format: ir,
 				depthBuffer: !1,
 				stencilBuffer: !1,
-				wrapS: pr,
-				wrapT: pr,
+				wrapS: mr,
+				wrapT: mr,
 			};
-			(this._fogTargets = [new kn(1, 1, e), new kn(1, 1, e)]),
+			(this._fogTargets = [new bn(1, 1, e), new bn(1, 1, e)]),
 				(this._raymarch = new qn({
-					glslVersion: Qn,
+					glslVersion: $n,
 					vertexShader: RVe,
 					fragmentShader: zVe,
 					depthTest: !1,
@@ -106852,10 +106852,10 @@ var _J = 1.05,
 					uniforms: {
 						tDepth: { value: null },
 						tHistory: { value: null },
-						uInvProjection: { value: new Tn() },
-						uCameraMatrixWorld: { value: new Tn() },
-						uViewProj: { value: new Tn() },
-						uPrevViewProj: { value: new Tn() },
+						uInvProjection: { value: new Rn() },
+						uCameraMatrixWorld: { value: new Rn() },
+						uViewProj: { value: new Rn() },
+						uPrevViewProj: { value: new Rn() },
 						uCameraPos: { value: new D() },
 						uNear: { value: 0.01 },
 						uFar: { value: 1e3 },
@@ -106877,8 +106877,8 @@ var _J = 1.05,
 						uFogVolTex: { value: ZP() },
 						uFogVolOrigin: { value: new D() },
 						uFogVolInvExtent: { value: new D(1, 1, 1) },
-						uSkyColor: { value: new _r(0.6, 0.7, 0.9) },
-						uFogColor: { value: new _r(1, 1, 1) },
+						uSkyColor: { value: new vr(0.6, 0.7, 0.9) },
+						uFogColor: { value: new vr(1, 1, 1) },
 						uSunLight: { value: 1 },
 						uGodRayEnabled: { value: 0 },
 						uSunDir: { value: new D(0, 1, 0) },
@@ -106908,13 +106908,13 @@ var _J = 1.05,
 						tScene: { value: null },
 						tFog: { value: null },
 						tDepth: { value: null },
-						uFogTexel: { value: new Pn(1, 1) },
+						uFogTexel: { value: new _r(1, 1) },
 						uNear: { value: 0.01 },
 						uFar: { value: 1e3 },
 						uMinTransmittance: { value: KVe },
 						uDebugView: { value: 0 },
 						uGodRayEnabled: { value: 0 },
-						uSunScreenPos: { value: new Pn(-1, -1) },
+						uSunScreenPos: { value: new _r(-1, -1) },
 						uSunOnScreen: { value: 0 },
 						uSunIntensity: { value: 1 },
 						uAspect: { value: 1 },
@@ -107031,7 +107031,7 @@ var _J = 1.05,
 					(t.uPhasePower.value = r.phasePower),
 					(t.uDayGate.value = r.dayGate),
 					(n.uGodRayEnabled.value = 1),
-					(n.uSunIntensity.value = xn.clamp(r.sunIntensity, 0, 1)),
+					(n.uSunIntensity.value = In.clamp(r.sunIntensity, 0, 1)),
 					(n.uAspect.value = e.camera.aspect),
 					this._sunScreen.copy(r.sunWorldPos).project(e.camera),
 					(n.uSunOnScreen.value = +(this._sunScreen.z < 1)),
@@ -107322,12 +107322,12 @@ var oHe = 1,
 			(this.frontData = new Uint8Array(t)),
 				(this.backData = new Uint8Array(t)),
 				(this.blurScratch = null);
-			let n = new Bn(this.frontData, this.N, this.N, this.N);
-			(n.format = ur),
-				(n.type = gn),
-				(n.minFilter = Sn),
-				(n.magFilter = Sn),
-				(n.wrapS = n.wrapT = n.wrapR = pr),
+			let n = new Hn(this.frontData, this.N, this.N, this.N);
+			(n.format = ir),
+				(n.type = Pn),
+				(n.minFilter = _n),
+				(n.magFilter = _n),
+				(n.wrapS = n.wrapT = n.wrapR = mr),
 				(n.needsUpdate = !0),
 				(this.texture = n);
 		}
@@ -107614,15 +107614,15 @@ var oHe = 1,
 		static REBUILD_INTERVAL = 10;
 		static EMISSIVE_THRESHOLD = 0.25;
 		constructor(e, t) {
-			(this.gi = t), (this.geometry = new Jn());
-			let n = new zn({
+			(this.gi = t), (this.geometry = new Xn());
+			let n = new Qn({
 				size: 0.6,
 				vertexColors: !0,
 				sizeAttenuation: !0,
 				depthWrite: !1,
 				transparent: !0,
 			});
-			(this.points = new Zn(this.geometry, n)),
+			(this.points = new cr(this.geometry, n)),
 				(this.points.visible = !1),
 				(this.points.frustumCulled = !1),
 				e.add(this.points);
@@ -107664,8 +107664,8 @@ var oHe = 1,
 			this.positions.length !== c * 3 &&
 				((this.positions = new Float32Array(c * 3)),
 				(this.colors = new Float32Array(c * 3)),
-				this.geometry.setAttribute(`position`, new Yn(this.positions, 3)),
-				this.geometry.setAttribute(`color`, new Yn(this.colors, 3)));
+				this.geometry.setAttribute(`position`, new Zn(this.positions, 3)),
+				this.geometry.setAttribute(`color`, new Zn(this.colors, 3)));
 			let l = this.positions,
 				u = this.colors,
 				d = i / 2,
@@ -107778,17 +107778,17 @@ function OJ(e) {
 }
 function _He(e) {
 	let t = new Cn();
-	t.setAttribute(`position`, new Yn(TJ, 3)),
-		t.setAttribute(`uv`, new Yn(EJ, 2)),
-		t.setIndex(new Yn(DJ, 1)),
-		t.setAttribute(`aOffset`, new bn(new Float32Array(3), 3)),
-		t.setAttribute(`aScale`, new bn(new Float32Array(1), 1)),
-		t.setAttribute(`aColor`, new bn(new Float32Array(3), 3)),
-		t.setAttribute(`aAlpha`, new bn(new Float32Array(1), 1)),
-		t.setAttribute(`aUV`, new bn(new Float32Array(4), 4)),
+	t.setAttribute(`position`, new Zn(TJ, 3)),
+		t.setAttribute(`uv`, new Zn(EJ, 2)),
+		t.setIndex(new Zn(DJ, 1)),
+		t.setAttribute(`aOffset`, new jn(new Float32Array(3), 3)),
+		t.setAttribute(`aScale`, new jn(new Float32Array(1), 1)),
+		t.setAttribute(`aColor`, new jn(new Float32Array(3), 3)),
+		t.setAttribute(`aAlpha`, new jn(new Float32Array(1), 1)),
+		t.setAttribute(`aUV`, new jn(new Float32Array(4), 4)),
 		(t.instanceCount = 0),
-		(t.boundingSphere = new Xn(new D(), 1 / 0));
-	let n = new or(t, e);
+		(t.boundingSphere = new tr(new D(), 1 / 0));
+	let n = new wn(t, e);
 	return (n.frustumCulled = !1), n;
 }
 var vHe = class {
@@ -107818,19 +107818,19 @@ var vHe = class {
 			if (!e) return !1;
 			this.allocate(mHe);
 			let t = new Cn();
-			t.setAttribute(`position`, new Yn(TJ, 3)),
-				t.setAttribute(`uv`, new Yn(EJ, 2)),
-				t.setIndex(new Yn(DJ, 1)),
+			t.setAttribute(`position`, new Zn(TJ, 3)),
+				t.setAttribute(`uv`, new Zn(EJ, 2)),
+				t.setIndex(new Zn(DJ, 1)),
 				t.setAttribute(`aOffset`, this.aOffset),
 				t.setAttribute(`aScale`, this.aScale),
 				t.setAttribute(`aColor`, this.aColor),
 				t.setAttribute(`aAlpha`, this.aAlpha),
 				t.setAttribute(`aUV`, this.aUV),
 				(t.instanceCount = 0),
-				(t.boundingSphere = new Xn(new D(), 1 / 0));
+				(t.boundingSphere = new tr(new D(), 1 / 0));
 			let n = OJ(e);
 			this.builtAtlasEpoch = J.particleAtlasEpoch;
-			let r = new or(t, n);
+			let r = new wn(t, n);
 			return (
 				(r.frustumCulled = !1),
 				(r.matrixAutoUpdate = !1),
@@ -107851,11 +107851,11 @@ var vHe = class {
 				(this.colors = new Float32Array(e * 3)),
 				(this.alphas = new Float32Array(e)),
 				(this.uvs = new Float32Array(e * 4)),
-				(this.aOffset = new bn(this.offsets, 3).setUsage(Nn)),
-				(this.aScale = new bn(this.scales, 1).setUsage(Nn)),
-				(this.aColor = new bn(this.colors, 3).setUsage(Nn)),
-				(this.aAlpha = new bn(this.alphas, 1).setUsage(Nn)),
-				(this.aUV = new bn(this.uvs, 4).setUsage(Nn));
+				(this.aOffset = new jn(this.offsets, 3).setUsage(Fn)),
+				(this.aScale = new jn(this.scales, 1).setUsage(Fn)),
+				(this.aColor = new jn(this.colors, 3).setUsage(Fn)),
+				(this.aAlpha = new jn(this.alphas, 1).setUsage(Fn)),
+				(this.aUV = new jn(this.uvs, 4).setUsage(Fn));
 		}
 		grow() {
 			let e = Math.min(this.capacity * 2, wJ);
@@ -107964,7 +107964,7 @@ var vHe = class {
 		static composerPixelRatio = 0;
 		static game;
 		static reflectionBuffer;
-		static drawingBufferSize = new Pn();
+		static drawingBufferSize = new _r();
 		static voxelGI;
 		static voxelGIDebug;
 		static giFocus = new D();
@@ -107979,9 +107979,9 @@ var vHe = class {
 		static _fogParams = {
 			depthTexture: null,
 			camera: null,
-			skyColor: new _r(),
+			skyColor: new vr(),
 			sunLight: 1,
-			fogColor: new _r(1, 1, 1),
+			fogColor: new vr(1, 1, 1),
 			fogBaseHeight: 64,
 			heightFalloff: pJ,
 			heightDensity: 1,
@@ -108002,7 +108002,7 @@ var vHe = class {
 			strength: 1.5,
 			phasePower: 1.6,
 		};
-		static _fogSkyFallback = new _r(0.6, 0.72, 0.92);
+		static _fogSkyFallback = new vr(0.6, 0.72, 0.92);
 		static set renderUnderWater(e) {
 			(sJ.submerged = e), e || (sJ.depthBelowSurface = 0);
 		}
@@ -108034,7 +108034,7 @@ var vHe = class {
 				(this.renderer.shadowMap.autoUpdate = !0),
 				(this.renderer.autoClear = !1),
 				(this.renderer.info.autoReset = !1),
-				(this.renderer.outputColorSpace = Fn),
+				(this.renderer.outputColorSpace = Ln),
 				(this.reflectionBuffer = new xVe()),
 				this.reflectionBuffer.configureDepthPrecision(this.renderer),
 				J.setReflectionBuffer(this.reflectionBuffer),
@@ -108060,14 +108060,14 @@ var vHe = class {
 					uniforms: {
 						tDiffuse: { value: null },
 						tSceneDepth: { value: null },
-						underwaterTint: { value: new _r(3034466) },
+						underwaterTint: { value: new vr(3034466) },
 						time: { value: 0 },
 						useWaterAbsorption: { value: 0 },
 						useLightRefraction: { value: 0 },
 						reflectionNear: { value: 0.01 },
 						reflectionFar: { value: 256 },
-						reflectionProjectionMatrixInverse: { value: new Tn() },
-						reflectionViewMatrixInverse: { value: new Tn() },
+						reflectionProjectionMatrixInverse: { value: new Rn() },
+						reflectionViewMatrixInverse: { value: new Rn() },
 						murkVisibility: { value: 30 },
 						murkHaze: { value: 0.05 },
 						murkOpacityDepth: { value: 30 },
@@ -108195,15 +108195,15 @@ var vHe = class {
 				(this.portalPass.enabled = !1),
 				this.composer.addPass(this.portalPass);
 			let n = this.composer.renderTarget2;
-			(this.sceneDepthTexture = new Mn(
+			(this.sceneDepthTexture = new Nn(
 				Math.max(1, n.width),
 				Math.max(1, n.height),
 			)),
-				(this.sceneDepthTexture.type = On),
-				(this.sceneDepthTexture.minFilter = mn),
-				(this.sceneDepthTexture.magFilter = mn),
-				(this.sceneDepthTexture.wrapS = pr),
-				(this.sceneDepthTexture.wrapT = pr),
+				(this.sceneDepthTexture.type = kn),
+				(this.sceneDepthTexture.minFilter = Mn),
+				(this.sceneDepthTexture.magFilter = Mn),
+				(this.sceneDepthTexture.wrapS = mr),
+				(this.sceneDepthTexture.wrapT = mr),
 				(n.depthTexture = this.sceneDepthTexture),
 				(this.fogPass = new QVe()),
 				(this.fogPass.enabled = !1),
@@ -108252,7 +108252,7 @@ var vHe = class {
 							`WebGL context restored — reloading chunk and entity meshes`,
 						);
 						try {
-							e.chunkRenderManager?.reload(), bL.kamdrZJHRPLszg();
+							e.chunkRenderManager?.reload(), bL.pnkqYIMNuSjZYt();
 						} catch (e) {
 							w.warn(`WebGL context restore reload failed`, e);
 						}
@@ -108320,24 +108320,24 @@ var vHe = class {
 				}
 		}
 		static buildWorldWarmGroup(e) {
-			let t = new En(),
+			let t = new Dn(),
 				n = (e, n, r) => {
 					if (!e) return;
-					let i = new Jn();
-					i.setAttribute(`position`, new Yn(new Float32Array(9), 3)),
-						i.setAttribute(`normal`, new Yn(new Float32Array(9), 3)),
-						i.setAttribute(`uv`, new Yn(new Float32Array(6), 2)),
-						i.setAttribute(`overlayUV`, new Yn(new Float32Array(6), 2)),
-						i.setAttribute(`animation`, new Yn(new Float32Array(6), 2)),
-						i.setAttribute(`color`, new Yn(new Float32Array(12), 4)),
-						i.setAttribute(`light`, new Yn(new Float32Array(9), 3)),
-						i.setAttribute(`emissive`, new Yn(new Float32Array(3), 1)),
+					let i = new Xn();
+					i.setAttribute(`position`, new Zn(new Float32Array(9), 3)),
+						i.setAttribute(`normal`, new Zn(new Float32Array(9), 3)),
+						i.setAttribute(`uv`, new Zn(new Float32Array(6), 2)),
+						i.setAttribute(`overlayUV`, new Zn(new Float32Array(6), 2)),
+						i.setAttribute(`animation`, new Zn(new Float32Array(6), 2)),
+						i.setAttribute(`color`, new Zn(new Float32Array(12), 4)),
+						i.setAttribute(`light`, new Zn(new Float32Array(9), 3)),
+						i.setAttribute(`emissive`, new Zn(new Float32Array(3), 1)),
 						n
-							? (i.setAttribute(`fluidKind`, new Yn(new Float32Array(3), 1)),
-								i.setAttribute(`waveBlend`, new Yn(new Float32Array(3), 1)))
-							: i.setAttribute(`wave`, new Yn(new Float32Array(3), 1)),
+							? (i.setAttribute(`fluidKind`, new Zn(new Float32Array(3), 1)),
+								i.setAttribute(`waveBlend`, new Zn(new Float32Array(3), 1)))
+							: i.setAttribute(`wave`, new Zn(new Float32Array(3), 1)),
 						i.setIndex([0, 1, 2]);
-					let a = new or(i, e);
+					let a = new wn(i, e);
 					(a.receiveShadow = r), t.add(a);
 				};
 			return (
@@ -108373,9 +108373,9 @@ var vHe = class {
 				for (let e of this.fogPass?.warmupMaterials ?? []) s(e);
 			if (E.motionBlur.value)
 				for (let e of this.motionBlurPass?.warmupMaterials ?? []) s(e);
-			let c = new En(),
-				l = new cr(2, 2);
-			for (let e of o) c.add(new or(l, e));
+			let c = new Dn(),
+				l = new nr(2, 2);
+			for (let e of o) c.add(new wn(l, e));
 			let u = performance.now(),
 				d = this.renderer.info.programs?.length ?? 0,
 				f = i.sunlight.castShadow,
@@ -108489,13 +108489,13 @@ var vHe = class {
 			]);
 		}
 		static buildItemWarmMesh() {
-			let e = new Jn();
-			e.setAttribute(`position`, new Yn(new Float32Array(9), 3)),
-				e.setAttribute(`normal`, new Yn(new Float32Array(9), 3)),
-				e.setAttribute(`uv`, new Yn(new Float32Array(6), 2)),
-				e.setAttribute(`color`, new Yn(new Float32Array(12), 4)),
+			let e = new Xn();
+			e.setAttribute(`position`, new Zn(new Float32Array(9), 3)),
+				e.setAttribute(`normal`, new Zn(new Float32Array(9), 3)),
+				e.setAttribute(`uv`, new Zn(new Float32Array(6), 2)),
+				e.setAttribute(`color`, new Zn(new Float32Array(12), 4)),
 				e.setIndex([0, 1, 2]);
-			let t = new or(e);
+			let t = new wn(e);
 			return (t.frustumCulled = !1), t;
 		}
 		static async warmItemMaterials() {
@@ -108507,7 +108507,7 @@ var vHe = class {
 			);
 			if (n.length === 0) return;
 			let r = this.buildItemWarmMesh(),
-				i = new En();
+				i = new Dn();
 			i.add(r);
 			try {
 				for (let a of n)
@@ -108528,13 +108528,13 @@ var vHe = class {
 			let { camera: n, scene: r, sun: i } = t,
 				a = this.buildSkinnedWarmMesh();
 			(a.material = WY), (a.castShadow = !0);
-			let o = new Jn();
-			o.setAttribute(`position`, new Yn(new Float32Array(9), 3)),
-				o.setAttribute(`normal`, new Yn(new Float32Array(9), 3)),
+			let o = new Xn();
+			o.setAttribute(`position`, new Zn(new Float32Array(9), 3)),
+				o.setAttribute(`normal`, new Zn(new Float32Array(9), 3)),
 				o.setIndex([0, 1, 2]);
-			let s = new or(o, WY);
+			let s = new wn(o, WY);
 			(s.castShadow = !0), (s.frustumCulled = !1);
-			let c = new En();
+			let c = new Dn();
 			c.add(a, s);
 			let l = i.sunlight.castShadow;
 			try {
@@ -108576,10 +108576,10 @@ var vHe = class {
 			let t = this.renderer,
 				n = this.game?.gameScene?.camera;
 			if (!t || !n) return;
-			let r = new Gn();
+			let r = new pr();
 			r.add(e);
-			let i = new Wn(16777215, 1),
-				a = new mr(16777215, 1);
+			let i = new Kn(16777215, 1),
+				a = new gr(16777215, 1);
 			a.position.set(0, 10, 0), (a.castShadow = !0);
 			let o = a.shadow.camera;
 			(o.left = -4),
@@ -108593,7 +108593,7 @@ var vHe = class {
 			let s = t.getRenderTarget(),
 				c = t.shadowMap.autoUpdate,
 				l = t.shadowMap.needsUpdate,
-				u = new kn(1, 1, { depthBuffer: !0 });
+				u = new bn(1, 1, { depthBuffer: !0 });
 			try {
 				t.setRenderTarget(u),
 					(t.shadowMap.autoUpdate = !1),
@@ -108623,7 +108623,7 @@ var vHe = class {
 				o = e.shadowMap.autoUpdate,
 				s = e.shadowMap.needsUpdate,
 				c = i.sunlight.castShadow,
-				l = new kn(1, 1, { depthBuffer: !0 });
+				l = new bn(1, 1, { depthBuffer: !0 });
 			try {
 				(i.sunlight.castShadow = !0),
 					e.setRenderTarget(l),
@@ -108653,9 +108653,9 @@ var vHe = class {
 		static async warmPasses(e) {
 			let t = e.filter((e) => !!e);
 			if (t.length === 0 || !this.renderer || !this.game?.gameScene) return;
-			let n = new En(),
-				r = new cr(2, 2);
-			for (let e of t) n.add(new or(r, e));
+			let n = new Dn(),
+				r = new nr(2, 2);
+			for (let e of t) n.add(new wn(r, e));
 			try {
 				await this.renderer.compileAsync(n, this.game.gameScene.camera),
 					this.touchProgramIntrospection();
@@ -108697,11 +108697,11 @@ var vHe = class {
 			if (i.length === 0) return;
 			let a = E.worldShadowsEnabled(),
 				o = E.bloom.value > 0 && !!this.bloomPass,
-				s = new Gn();
+				s = new pr();
 			s.add(e);
-			let c = new Wn(16777215, 1),
-				l = new mr(16777215, 1),
-				u = new mr(16777215, 1);
+			let c = new Kn(16777215, 1),
+				l = new gr(16777215, 1),
+				u = new gr(16777215, 1);
 			if ((l.position.set(0, 10, 0), (l.castShadow = a), a)) {
 				let e = l.shadow.camera;
 				(e.left = -4),
@@ -108721,7 +108721,7 @@ var vHe = class {
 			let p = t.getRenderTarget(),
 				m = t.shadowMap.autoUpdate,
 				h = t.shadowMap.needsUpdate,
-				g = new kn(1, 1, { depthBuffer: !0 });
+				g = new bn(1, 1, { depthBuffer: !0 });
 			try {
 				if (
 					(t.setRenderTarget(g),
@@ -108757,18 +108757,18 @@ var vHe = class {
 			}
 		}
 		static buildSkinnedWarmMesh() {
-			let e = new Jn();
-			e.setAttribute(`position`, new Yn(new Float32Array(9), 3)),
-				e.setAttribute(`normal`, new Yn(new Float32Array(9), 3)),
-				e.setAttribute(`uv`, new Yn(new Float32Array(6), 2)),
-				e.setAttribute(`skinIndex`, new gr(new Uint16Array(12), 4)),
-				e.setAttribute(`skinWeight`, new Yn(new Float32Array(12), 4)),
+			let e = new Xn();
+			e.setAttribute(`position`, new Zn(new Float32Array(9), 3)),
+				e.setAttribute(`normal`, new Zn(new Float32Array(9), 3)),
+				e.setAttribute(`uv`, new Zn(new Float32Array(6), 2)),
+				e.setAttribute(`skinIndex`, new Un(new Uint16Array(12), 4)),
+				e.setAttribute(`skinWeight`, new Zn(new Float32Array(12), 4)),
 				e.setIndex([0, 1, 2]);
-			let t = new tr(e),
+			let t = new ar(e),
 				n = new qee();
 			return (
 				t.add(n),
-				t.bind(new ar([n])),
+				t.bind(new Yn([n])),
 				(t.receiveShadow = !0),
 				(t.castShadow = !0),
 				(t.frustumCulled = !1),
@@ -108796,7 +108796,7 @@ var vHe = class {
 			)
 				return;
 			let l = this.buildSkinnedWarmMesh(),
-				u = new En();
+				u = new Dn();
 			u.add(l);
 			let d = E.shadowsEnabled(),
 				f = E.bloom.value > 0 && !!this.bloomPass,
@@ -108824,11 +108824,11 @@ var vHe = class {
 			let a = this.renderer,
 				o = this.game?.gameScene?.camera;
 			if (!a || !o) return;
-			let s = new Gn();
+			let s = new pr();
 			s.add(t);
-			let c = new Wn(16777215, 1),
-				l = new mr(16777215, 1),
-				u = new mr(16777215, 1);
+			let c = new Kn(16777215, 1),
+				l = new gr(16777215, 1),
+				u = new gr(16777215, 1);
 			if ((l.position.set(0, 10, 0), (l.castShadow = r), r)) {
 				let e = l.shadow.camera;
 				(e.left = -4),
@@ -108843,7 +108843,7 @@ var vHe = class {
 			let d = a.getRenderTarget(),
 				f = a.shadowMap.autoUpdate,
 				p = a.shadowMap.needsUpdate,
-				m = new kn(1, 1, { depthBuffer: !0 });
+				m = new bn(1, 1, { depthBuffer: !0 });
 			try {
 				if ((a.setRenderTarget(m), (a.shadowMap.autoUpdate = !1), r))
 					for (let t of n)
@@ -108872,9 +108872,9 @@ var vHe = class {
 					m.dispose();
 			}
 		}
-		static _cullFrustum = new hn();
-		static _cullMatrix = new Tn();
-		static _cullSphere = new Xn();
+		static _cullFrustum = new gn();
+		static _cullMatrix = new Rn();
+		static _cullSphere = new tr();
 		static anyFluidMeshOnScreen() {
 			let e = J.materialFluidWorld;
 			if (!e) return !1;
@@ -108941,7 +108941,7 @@ var vHe = class {
 				this.bloomPass.enabled)
 			) {
 				this.bloomPass.setStrength(E.bloom.value / 100);
-				let e = X.CKIAkeURCZLgKt();
+				let e = X.NjZhmEmwLeeVwM();
 				this.bloomPass.update(u, l?.userData?.time?.value ?? 0, e ?? null);
 			}
 			if (J.materialFluidWorld)
@@ -108996,7 +108996,7 @@ var vHe = class {
 							e.reflectionProjectionMatrixInverse.value,
 						);
 				} else this.reflectionBuffer.uniforms.reflectionEnabled.value = 0;
-			let d = xn.clamp(c.offset.y / c.sunDist, 0, 1),
+			let d = In.clamp(c.offset.y / c.sunDist, 0, 1),
 				f = o && c.offset.y > 0,
 				p = null;
 			if (f) {
@@ -109004,7 +109004,7 @@ var vHe = class {
 				e.sunDirWorld.copy(J.sunDirection),
 					e.sunWorldPos.copy(c.sun.position),
 					(e.sunIntensity = c.sunIntensity.value),
-					(e.dayGate = xn.smoothstep(d, 0, 0.12)),
+					(e.dayGate = In.smoothstep(d, 0, 0.12)),
 					(e.strength = sVe(E.godRaysIntensity.value) * a),
 					(e.phasePower = cVe(E.godRaysSpread.value)),
 					(p = e);
@@ -109023,7 +109023,7 @@ var vHe = class {
 			h &&
 				this.motionBlurPass.update(r, this.sceneDepthTexture, this.game.delta),
 				(this.motionBlurPass.enabled = h && this.motionBlurPass.hasMotion);
-			let g = xn.clamp(X.timeInPortal / 100, 0, 1),
+			let g = In.clamp(X.timeInPortal / 100, 0, 1),
 				_ = g <= 0 ? 0 : 1 - (1 - g) * (1 - g);
 			(this.portalPass.enabled = _ > 0.001),
 				this.portalPass.enabled &&
@@ -109105,7 +109105,7 @@ var vHe = class {
 							(n.heightDensity = hJ),
 							(n.timeDensity = 1)),
 				(n.caveFactor = this.sampleCaveFactor()),
-				(n.tauCap = xn.lerp(UVe, _J, n.caveFactor)),
+				(n.tauCap = In.lerp(UVe, _J, n.caveFactor)),
 				this.fogPass.fogEnabled && r && this.game.world
 					? (e.getWorldPosition(this._fogFocus),
 						FU.measure(`render`, `fogVolume`, () =>
@@ -109252,9 +109252,9 @@ var vHe = class {
 			let l = t.getRenderTarget(),
 				u = [];
 			try {
-				let e = new Mn(a, o);
-				e.type = t.capabilities.isWebGL2 ? On : hr;
-				let i = new kn(a, o, { depthTexture: e });
+				let e = new Nn(a, o);
+				e.type = t.capabilities.isWebGL2 ? kn : vn;
+				let i = new bn(a, o, { depthTexture: e });
 				u.push(i, e), t.setRenderTarget(i), t.clear(), t.render(r, n);
 				let s = new qn({
 						uniforms: {
@@ -109284,11 +109284,11 @@ var vHe = class {
 						depthTest: !1,
 						depthWrite: !1,
 					}),
-					c = new Gn(),
-					l = new cr(2, 2);
-				c.add(new or(l, s));
-				let d = new dr(-1, 1, 1, -1, 0, 1),
-					f = new kn(a, o);
+					c = new pr(),
+					l = new nr(2, 2);
+				c.add(new wn(l, s));
+				let d = new Jn(-1, 1, 1, -1, 0, 1),
+					f = new bn(a, o);
 				u.push(f, l, s), t.setRenderTarget(f), t.render(c, d);
 				let p = new Uint8Array(a * o * 4);
 				t.readRenderTargetPixels(f, 0, 0, a, o, p);
@@ -109849,7 +109849,7 @@ var IJ = class extends PJ {
 					t == 0 &&
 					this.inventorySlots.canMergeSlot(null, e))
 			) {
-				if (jc(`shift`)) {
+				if (Mc(`shift`)) {
 					if (e != null && e.inventory != null && this.shiftClickedSlot != null)
 						for (let n of this.inventorySlots.inventorySlots)
 							n != null &&
@@ -109894,7 +109894,7 @@ var IJ = class extends PJ {
 				} else if (X.inventory.getItemStack() != null)
 					if (t == 2) this.handleMouseClick(e, r, t, 3);
 					else {
-						let n = r != -999 && jc(`shift`);
+						let n = r != -999 && Mc(`shift`);
 						n &&
 							(this.shiftClickedSlot =
 								e != null && e.getHasStack() ? e.getStack() : null),
@@ -109922,7 +109922,7 @@ var IJ = class extends PJ {
 					n == 0 &&
 					this.inventorySlots.canMergeSlot(null, r))
 			) {
-				if (jc(`shift`)) {
+				if (Mc(`shift`)) {
 					if (r != null && r.inventory != null && this.shiftClickedSlot != null)
 						for (let e of this.inventorySlots.inventorySlots)
 							e != null &&
@@ -109967,7 +109967,7 @@ var IJ = class extends PJ {
 				} else if (X.inventory.getItemStack() != null)
 					if (n == 2) this.handleMouseClick(r, s, n, 3);
 					else {
-						let e = s != -999 && jc(`shift`);
+						let e = s != -999 && Mc(`shift`);
 						e &&
 							(this.shiftClickedSlot =
 								r != null && r.getHasStack() ? r.getStack() : null),
@@ -112369,7 +112369,7 @@ var uY = new (class {
 		byIngredient = null;
 		builtAtVersion = -1;
 		constructor() {
-			Qa(this, { byOutput: !1, byIngredient: !1 });
+			$a(this, { byOutput: !1, byIngredient: !1 });
 		}
 		show(e, t) {
 			e != null &&
@@ -112478,8 +112478,8 @@ var uY = new (class {
 			return ($.inGame() && kJ.captureDataURL(`image/png`)) || null;
 		}
 		async compositeFullScreen(e, t = {}) {
-			let { domToPng: n } = await yr(async () => {
-					let { domToPng: e } = await import(`./dist-DC_IbkUV.js`);
+			let { domToPng: n } = await br(async () => {
+					let { domToPng: e } = await import(`./dist-6MZc2o87.js`);
 					return { domToPng: e };
 				}, []),
 				r = kJ.renderer.domElement,
@@ -112569,7 +112569,7 @@ var uY = new (class {
 		oldMouseX;
 		oldMouseY;
 		constructor(e) {
-			super(e.inventoryContainer), X.ZCfbPOIfXpLQjA();
+			super(e.inventoryContainer), X.izYnXVNXuiDhzN();
 		}
 		updateScreen() {}
 		initGui() {
@@ -112582,10 +112582,10 @@ function pY(e) {
 	Y.sendPacket(new fH({ text: `/emote ${e.key}` })), X.beginEmoteLocally(e.id);
 }
 function mY(e) {
-	return jc(e) && Q.isActive(!1);
+	return Mc(e) && Q.isActive(!1);
 }
 function hY(e, t) {
-	Ac(e, t, { handler: `keydown`, preventDefault: !1 });
+	jc(e, t, { handler: `keydown`, preventDefault: !1 });
 }
 function gY() {
 	let e = document.activeElement;
@@ -112604,7 +112604,7 @@ hY(`space`, (e) => {
 	e.repeat;
 }),
 	hY([`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`], (e) => {
-		let t = parseInt(Oc[e.code]) - 1;
+		let t = parseInt(kc[e.code]) - 1;
 		if ($.info.menus.isOpen(`inventory`) && !gY()) {
 			let e = jJ.hoveredSlot;
 			e != null &&
@@ -112636,7 +112636,7 @@ hY(`space`, (e) => {
 				navigator.keyboard.unlock();
 			} catch {}
 		}),
-	Ac(
+	jc(
 		`esc`,
 		(e) => {
 			e.preventDefault(), $.unfocus();
@@ -112686,7 +112686,7 @@ hY(`space`, (e) => {
 		Q.isActive() &&
 			(e.repeat || (E.zoomLevel.reset(), (E.enableZoom.value = !0)));
 	}),
-	Ac(
+	jc(
 		`x`,
 		() => {
 			E.enableZoom.value = !1;
@@ -112779,7 +112779,7 @@ hY(`space`, (e) => {
 				X.getHealth() > 0 &&
 				mP.show(!1, X.profile?.cosmetics?.emotes));
 	}),
-	Ac(
+	jc(
 		`v`,
 		() => {
 			if (!mP.open || mP.tapMode) return;
@@ -112842,21 +112842,21 @@ hY(`r`, (e) => vY(e, `recipes`)),
 		(!Q.isActive() && !t) ||
 			($.requestQueue(), t && $.info.menus.close(`gameSummary`));
 	}),
-	Ac(
+	jc(
 		`tab`,
 		(e) => {
 			Q.isActive() && (e.preventDefault(), ($.info.displayPlayerTab = !0));
 		},
 		{ handler: `keydown`, preventDefault: !1 },
 	),
-	Ac(
+	jc(
 		`tab`,
 		(e) => {
 			Q.isActive() && (e.preventDefault(), ($.info.displayPlayerTab = !1));
 		},
 		{ handler: `keyup`, preventDefault: !1 },
 	),
-	Ac(
+	jc(
 		`f1`,
 		(e) => {
 			Q.isChatting() ||
@@ -112865,14 +112865,14 @@ hY(`r`, (e) => vY(e, `recipes`)),
 		},
 		{ preventDefault: !1 },
 	),
-	Ac(
+	jc(
 		`f2`,
 		(e) => {
 			Q.isActive(!1) && (e.preventDefault(), dY.takeScreenshot());
 		},
 		{ preventDefault: !1 },
 	),
-	Ac(
+	jc(
 		`f3`,
 		(e) => {
 			Q.isActive() &&
@@ -112892,13 +112892,13 @@ hY(`r`, (e) => vY(e, `recipes`)),
 		},
 		{ preventDefault: !1 },
 	),
-	Ac(
+	jc(
 		`f5`,
 		(e) => {
 			Q.isActive() &&
 				(e.preventDefault(),
 				!X.isSpectatingOtherPlayer() &&
-					(sre() ||
+					(ore() ||
 						((X.perspective = (X.perspective + 1) % 3),
 						X.toggleCameraPerspective())));
 		},
@@ -113002,7 +113002,7 @@ var SY = new (class {
 	offer = fUe();
 	lastLiveAt = 0;
 	constructor() {
-		Qa(this, { lastLiveAt: !1 });
+		$a(this, { lastLiveAt: !1 });
 	}
 	noteGamemode(e, t, n = Date.now()) {
 		yY(e) && t === Hp.SURVIVAL && (this.lastLiveAt = n);
@@ -113100,7 +113100,7 @@ var gUe = 200,
 				(this.pendingInputs = []),
 				this.predictedStates.clear();
 		}
-		mqqWulHRBcJOksipXveulc() {
+		XmpHHqzuGykuIzVopCLZSV() {
 			(this.pendingInputs = []), this.predictedStates.clear();
 		}
 		serverUsesInputMovement() {
@@ -113121,8 +113121,8 @@ var gUe = 200,
 		}
 		updatePlayerMoveState() {
 			(this.sentInputThisTick = !1),
-				(this.nalQLFhXmt = 0),
-				(this.SAiaolPzQzx = 0);
+				(this.mOUOoYUCqt = 0),
+				(this.ncFrHEJfboy = 0);
 			let e = X.isSpectatingOtherPlayer(),
 				t = hP,
 				n = !e && (mY(`d`) || mY(`right`) || eB.direction.x > 0 || t.right),
@@ -113186,7 +113186,7 @@ var gUe = 200,
 				this.applyInput(this.currentInput),
 				(this.sentInputThisTick = s);
 		}
-		LBeMiYLPHLyhaezAN() {
+		iKlOuseenaccLSLsa() {
 			if (
 				this.sentInputThisTick &&
 				(this.predictedStates.set(this.inputSequenceNumber, pUe(this)),
@@ -113196,14 +113196,14 @@ var gUe = 200,
 				e !== void 0 && this.predictedStates.delete(e);
 			}
 		}
-		SVIBXBcaXDaXwjAm(e, t, n) {
+		MdzwIDjGvffSKVav(e, t, n) {
 			(this.renderOffset.x += e - this.pos.x),
 				(this.renderOffset.y += t - this.pos.y),
 				(this.renderOffset.z += n - this.pos.z);
 			let r = this.renderOffset.length();
 			r > DY && this.renderOffset.multiplyScalar(DY / r);
 		}
-		OYRKCBjjBNySsecCzTQWcQH(e) {
+		wMLApQVtkBvZnjViuuqUslJ(e) {
 			if (
 				(e.ackId != null &&
 					(e.ackId > this.lastServerAckId ||
@@ -113215,7 +113215,7 @@ var gUe = 200,
 					n = this.pos.y,
 					r = this.pos.z;
 				this.setPosition(e.x, e.y, e.z),
-					this.SVIBXBcaXDaXwjAm(t, n, r),
+					this.MdzwIDjGvffSKVav(t, n, r),
 					this.motion.set(0, 0, 0),
 					e.onGround != null && (this.onGround = e.onGround),
 					(this.jumpTicks = 0),
@@ -113285,7 +113285,7 @@ var gUe = 200,
 			let n = this.jumping,
 				r = this.sneak,
 				i = -0.8,
-				a = this.SAiaolPzQzx <= i;
+				a = this.ncFrHEJfboy <= i;
 			this.isUsingItem() &&
 				!this.isRiding() &&
 				this.isSprinting() &&
@@ -113293,27 +113293,27 @@ var gUe = 200,
 				this.updatePlayerMoveState(),
 				this.isUsingItem() && !this.isRiding() && (this.sprintToggleTimer = 0);
 			let o = this.width * 0.35;
-			this.HwbymBIxwEaQBoF(
+			this.wxfVJHNTsiTvGiq(
 				this.pos.x - o,
 				this.getEntityBoundingBox().min.y + 0.5,
 				this.pos.z + o,
 			),
-				this.HwbymBIxwEaQBoF(
+				this.wxfVJHNTsiTvGiq(
 					this.pos.x - o,
 					this.getEntityBoundingBox().min.y + 0.5,
 					this.pos.z - o,
 				),
-				this.HwbymBIxwEaQBoF(
+				this.wxfVJHNTsiTvGiq(
 					this.pos.x + o,
 					this.getEntityBoundingBox().min.y + 0.5,
 					this.pos.z - o,
 				),
-				this.HwbymBIxwEaQBoF(
+				this.wxfVJHNTsiTvGiq(
 					this.pos.x + o,
 					this.getEntityBoundingBox().min.y + 0.5,
 					this.pos.z + o,
 				),
-				this.LBeMiYLPHLyhaezAN();
+				this.iKlOuseenaccLSLsa();
 			let s =
 					this.getFoodStats().getFoodLevel() > 6 ||
 					this.abilities.mayFly ||
@@ -113324,14 +113324,14 @@ var gUe = 200,
 				(c &&
 					!this.sprintKeyWasDown &&
 					(this.sprintToggled = !this.sprintToggled),
-				a && this.SAiaolPzQzx > i && (this.sprintToggled = !1),
+				a && this.ncFrHEJfboy > i && (this.sprintToggled = !1),
 				(l = this.sprintToggled)),
 				(this.sprintKeyWasDown = c);
 			let u = l || eB.sprinting || hP.sprint;
 			this.onGround &&
 				!r &&
 				!a &&
-				this.SAiaolPzQzx <= i &&
+				this.ncFrHEJfboy <= i &&
 				!this.isSprinting() &&
 				s &&
 				!this.isUsingItem() &&
@@ -113339,13 +113339,13 @@ var gUe = 200,
 					? (this.sprintToggleTimer = 7)
 					: this.setSprinting(!0)),
 				!this.isSprinting() &&
-					this.SAiaolPzQzx <= i &&
+					this.ncFrHEJfboy <= i &&
 					s &&
 					!this.isUsingItem() &&
 					u &&
 					this.setSprinting(!0),
 				this.isSprinting() &&
-					(this.SAiaolPzQzx > i || this.isCollidedHorizontally || !s) &&
+					(this.ncFrHEJfboy > i || this.isCollidedHorizontally || !s) &&
 					this.setSprinting(!1),
 				this.flyToggleTimer > 0 && this.flyToggleTimer--,
 				this.abilities.mayFly &&
@@ -113367,33 +113367,33 @@ var gUe = 200,
 					!this.mode.isSpectator() &&
 					(this.abilities.flying = !1);
 		}
-		HwbymBIxwEaQBoF(e, t, n) {
+		wxfVJHNTsiTvGiq(e, t, n) {
 			return this.noPhysics || $.serverInfo.serverCategory === `blockhunt`
 				? !1
-				: super.HwbymBIxwEaQBoF(e, t, n);
+				: super.wxfVJHNTsiTvGiq(e, t, n);
 		}
 		updateFallState(e, t, n, r) {
-			this.inWater || this.JMRkiekrhfXhWBPlGkz(),
+			this.inWater || this.TefuQdvOuuDtaMXfckV(),
 				super.updateFallState(e, t, n, r);
 		}
-		YKdItfEkJxiXekmEIKXaQFBsW(e) {
+		jeQjEBrGHjBVuHiSPSkTMgqFs(e) {
 			let t = e.up();
 			for (; t.y < 256; ) {
 				if (!$.world.getBlockState(t).getBlock().equals(U.water))
-					return t.y - gP.sOTgvM.y;
+					return t.y - gP.bTtjiy.y;
 				t = t.up();
 			}
-			return 256 - gP.sOTgvM.y;
+			return 256 - gP.bTtjiy.y;
 		}
-		IBPnGLQnaSswLjBk() {
+		cWaBQYHniMMYnlSK() {
 			X.headInBlock = null;
-			let e = F.fromVector(gP.sOTgvM),
+			let e = F.fromVector(gP.bTtjiy),
 				t = $.world.getBlockState(e),
 				n = t.getBlock();
 			n.setBlockBoundsBasedOnState($.world, e);
 			let r = n.equals(U.water),
 				i = n.material === L.lava;
-			TVe(r || i, r ? this.YKdItfEkJxiXekmEIKXaQFBsW(e) : 0, i),
+			TVe(r || i, r ? this.jeQjEBrGHjBVuHiSPSkTMgqFs(e) : 0, i),
 				n.isFullCube(t) &&
 					(n.blocksMovement() &&
 						n
@@ -113402,16 +113402,16 @@ var gUe = 200,
 						(X.headInBlock = n),
 					(X.lastHeadInBlock = n));
 		}
-		lDmPwpfukWkwxu() {
+		LIptyFGtqeEBbI() {
 			let e = 1;
 			this.abilities.flying && (e *= 1.1);
-			let t = this.getEntityAttribute(Mu.wvmJRVXmepgde);
+			let t = this.getEntityAttribute(Mu.WqXjPNwiTplFZ);
 			if (
-				((e *= (t.getAttributeValue() / this.abilities.fRSnyDRkGDjP() + 1) / 2),
+				((e *= (t.getAttributeValue() / this.abilities.wLMwmttHGYXA() + 1) / 2),
 				(isNaN(e) || !isFinite(e)) && (e = 1),
-				this.isUsingItem() && this.BboRIoUnbxyu().getItem() == H.bow)
+				this.isUsingItem() && this.ylKbiTCfFUVI().getItem() == H.bow)
 			) {
-				let t = this.KfrdUcmSkxCOBZdPsnph() / 20;
+				let t = this.xSFszOkQmdgvKZcucufN() / 20;
 				t > 1 ? (t = 1) : (t *= t), (e *= 1 - t * 0.15);
 			}
 			return Math.min(e, 2);
@@ -113420,10 +113420,10 @@ var gUe = 200,
 			!$.inGame() ||
 				this.getHealth() <= 0 ||
 				$.info.awaitingRespawn ||
-				(Vq.OJbmdQcevRJvPJEBPOd(),
-				this.WhajiAREZhCkwL(),
+				(Vq.XHyPWLPnXmKrHpeOsPr(),
+				this.gZewKXUubQTwhV(),
 				this.onLivingUpdate(),
-				this.IBPnGLQnaSswLjBk(),
+				this.cWaBQYHniMMYnlSK(),
 				this.renderOffset.multiplyScalar(_Ue),
 				this.renderOffset.lengthSq() < 1e-6 && this.renderOffset.set(0, 0, 0),
 				this.renderPos.copy(this.pos).add(this.renderOffset),
@@ -113459,10 +113459,10 @@ var gUe = 200,
 	AY = { x: 0, y: 0, z: 0, yaw: 0, pitch: 0 },
 	jY = new D(),
 	MY = new D(),
-	NY = new yn(),
-	PY = new ir(),
-	FY = new Tn(),
-	SUe = new Tn(),
+	NY = new xn(),
+	PY = new Vn(),
+	FY = new Rn(),
+	SUe = new Rn(),
 	CUe = new D(),
 	wUe = new D(1, 1, 1),
 	TUe = 30,
@@ -113478,7 +113478,7 @@ var gUe = 200,
 	HY = new D(),
 	UY = new D(),
 	kUe = new D(),
-	WY = new wn({ colorWrite: !1, depthWrite: !1 }),
+	WY = new En({ colorWrite: !1, depthWrite: !1 }),
 	GY = class e extends vUe {
 		static Perspective = kY;
 		perspective = e.Perspective.FIRST_PERSON;
@@ -113490,7 +113490,7 @@ var gUe = 200,
 		spectateCamAttached = !1;
 		spectateStream = new vBe();
 		spectateSavedHeldSlot = null;
-		portalTint = new _r(16391446);
+		portalTint = new vr(16391446);
 		emoteCameraAutoSwitched = !1;
 		deathCameraActive = !1;
 		scriptCamPrevPerspective = null;
@@ -113504,7 +113504,7 @@ var gUe = 200,
 		lastHeadInBlock;
 		biome = `WIP`;
 		lastReportedPos = new D();
-		kQDAGPyTZhgUqSu;
+		sSxSwgPUlCPdHRL;
 		lastReportedPitch;
 		serverSneakState;
 		serverSprintState;
@@ -113541,7 +113541,7 @@ var gUe = 200,
 				(this.dimension = t.dimension ?? 0),
 				(this.game.world.dimensionId = this.dimension);
 		}
-		uMppGBSQPPTGbAUqpBdE(e = !1) {
+		uTIaEFbjUeNJNQYotMEE(e = !1) {
 			if (!(this.openContainer instanceof wp) && !e) return;
 			let t = !1,
 				n = !1;
@@ -113623,18 +113623,18 @@ var gUe = 200,
 							Nt.death(),
 							this.beginDeathCamera())
 						: e > 0 && e < t && Nt.hurt(),
-				this.BFhsgktrDCBTBdtYvEHI();
+				this.cZsWuPszHIdARcAlYDmh();
 		}
 		lowHealthPulse = null;
 		static LOW_HEALTH = 6;
-		BFhsgktrDCBTBdtYvEHI() {
+		cZsWuPszHIdARcAlYDmh() {
 			let t = this.getHealth(),
 				n = t > 0 && t <= e.LOW_HEALTH;
 			n && this.lowHealthPulse == null
 				? (this.lowHealthPulse = setInterval(() => {
 						let t = this.getHealth();
 						if (!this.game.inGame() || t <= 0 || t > e.LOW_HEALTH) {
-							this.BFhsgktrDCBTBdtYvEHI();
+							this.cZsWuPszHIdARcAlYDmh();
 							return;
 						}
 						Nt.lowHealth();
@@ -113643,8 +113643,8 @@ var gUe = 200,
 					this.lowHealthPulse != null &&
 					(clearInterval(this.lowHealthPulse), (this.lowHealthPulse = null));
 		}
-		vtpFnEQBeCqDbwKAgbh(e) {
-			e == 17 && (this.game.info.absorption = this.NPKPYnddrgorGyFDeJx());
+		GIhVbnXPTkcLbViVnWC(e) {
+			e == 17 && (this.game.info.absorption = this.bFZZNUyVWtpILJIXPio());
 		}
 		setGamemode(e) {
 			return (
@@ -113656,7 +113656,7 @@ var gUe = 200,
 				!0
 			);
 		}
-		wLxfcviBBPMoqVVBW(e = !1) {
+		flhNVznRDTiLGVamC(e = !1) {
 			(this.pos.x = (this.boundingBox.min.x + this.boundingBox.max.x) / 2),
 				(this.pos.y = this.boundingBox.min.y),
 				(this.pos.z = (this.boundingBox.min.z + this.boundingBox.max.z) / 2),
@@ -113667,14 +113667,14 @@ var gUe = 200,
 						this.pos.z,
 					);
 		}
-		FLwyQGSlQgjE() {
+		yIgVaRxcHlHU() {
 			if (this.selectBox) return;
-			let e = new Dn(new D(), new D(1, 1, 1));
-			(this.selectBox = new Gee(e, new _r(`white`))),
+			let e = new zn(new D(), new D(1, 1, 1));
+			(this.selectBox = new Gee(e, new vr(`white`))),
 				(this.selectBox.name = `wireframe`),
 				this.game.gameScene.scene.add(this.selectBox);
 		}
-		rGbyMdQRdOkUt() {
+		OTFKRQdGIBOvr() {
 			return !0;
 		}
 		onFootstep(e) {
@@ -113685,31 +113685,31 @@ var gUe = 200,
 		}
 		respawn(e) {
 			(!e || !e.notDeath) &&
-				(this.setHealth(this.getMaxHealth()), this.dibRUMEoHKZTik()),
-				this.game.world.getPlayerById(this.id)?.gksrzJROCYCWbqcESabA();
+				(this.setHealth(this.getMaxHealth()), this.GUPNUTuDVjCsdh()),
+				this.game.world.getPlayerById(this.id)?.aitOoizjMhxPOgnzAVdl();
 		}
 		sendRespawnPacket() {
 			Y.sendPacket(new lUe());
 		}
 		setPosition(e, t, n) {
 			super.setPosition(e, t, n),
-				this.wLxfcviBBPMoqVVBW(!0),
+				this.flhNVznRDTiLGVamC(!0),
 				(this.fallDistance = 0);
 		}
-		uHWzZqRxvUUEHkm() {
+		PSBVwHsBfNalZKy() {
 			let e = this.game.gameScene.camera,
 				t;
 			E.dynamicFOV.value
-				? ((this.deltaFov.value = E.fov.value * this.lDmPwpfukWkwxu()),
+				? ((this.deltaFov.value = E.fov.value * this.LIptyFGtqeEBbI()),
 					(t = this.deltaFov.value))
 				: (t = E.fov.value);
-			let n = lre();
+			let n = cre();
 			n > 0 && (t = n),
 				(t *= IR.adsFovMul),
 				(t = cUe(t, e.aspect)),
 				e.fov !== t && ((e.fov = t), e.updateProjectionMatrix());
 		}
-		YSkmpxDMrGRkfeIQpEnIeGD(e) {}
+		dmxQCmLABRwqFUgVrgVQVAO(e) {}
 		isSpectatingOtherPlayer() {
 			return this.spectatingEntityId != null;
 		}
@@ -113787,7 +113787,7 @@ var gUe = 200,
 		beginDeathCamera() {
 			if (this.spectatingEntityId != null) return;
 			(this.deathCameraActive = !0), (this.deathYaw = gP.yaw);
-			let e = gP.sOTgvM,
+			let e = gP.bTtjiy,
 				t = Math.cos(gP.pitch);
 			this.deathCamPos.copy(e),
 				this.deathCamFocus.set(
@@ -113843,9 +113843,9 @@ var gUe = 200,
 				(gP.yawObject.rotation.y = u),
 				(gP.pitchObject.rotation.x = d);
 		}
-		rnYMLllKNZBo(e) {
+		AHjVaLctrspq(e) {
 			if (
-				(this.uHWzZqRxvUUEHkm(),
+				(this.PSBVwHsBfNalZKy(),
 				!this.renderSpectateCamera(e) &&
 					(gP.update(), !this.renderScriptCamera()))
 			) {
@@ -113869,10 +113869,10 @@ var gUe = 200,
 						this.game.gameScene.camera.getWorldPosition(yUe);
 					let t = bUe;
 					this.game.gameScene.camera.getWorldDirection(t), t.negate();
-					let n = gP.sOTgvM,
+					let n = gP.bTtjiy,
 						r = Ju(
 							n,
-							xUe.copy(gP.sOTgvM).add(t.multiplyScalar(8)),
+							xUe.copy(gP.bTtjiy).add(t.multiplyScalar(8)),
 							!1,
 							!0,
 							!0,
@@ -113887,13 +113887,13 @@ var gUe = 200,
 			}
 		}
 		renderScriptCamera() {
-			let e = gP.sOTgvM;
+			let e = gP.bTtjiy;
 			(AY.x = e.x),
 				(AY.y = e.y),
 				(AY.z = e.z),
 				(AY.yaw = gP.yaw),
 				(AY.pitch = gP.pitch);
-			let t = dre(performance.now(), {
+			let t = ure(performance.now(), {
 				eye: AY,
 				target: this.scriptCameraTarget(),
 				clampToTerrain: (e, t) => {
@@ -113934,7 +113934,7 @@ var gUe = 200,
 			);
 		}
 		scriptCameraTarget() {
-			let e = cre();
+			let e = sre();
 			if (!e || e === this.id) return null;
 			let t = this.game.world.getEntityIncludingQueued(e);
 			if (!t) return null;
@@ -113995,14 +113995,14 @@ var gUe = 200,
 				(this.punching || !dP(this.emote, this.emoteStartMs, Date.now())) &&
 				this.endEmoteLocally();
 		}
-		cUChsuPQFAOmddRgpqffRwT() {
+		mBcLYSrMTNDKeVwrfGFSQFP() {
 			let e = this.world.getVoxelBrightness(
 				this.pos.x,
 				this.pos.y + this.getEyeHeight(),
 				this.pos.z,
 			);
 			if (E.dynamicLighting.value && E.lighting.value !== `Classic`) {
-				let t = this.bhvKltZqzAzScD();
+				let t = this.GusYTKmqfeZaoI();
 				if (t > 0) {
 					let n = MM + (1 - MM) * (t / 15);
 					e = Math.max(e, n);
@@ -114010,13 +114010,13 @@ var gUe = 200,
 			}
 			cN(TR, e);
 		}
-		bhvKltZqzAzScD() {
+		GusYTKmqfeZaoI() {
 			return Math.max(
 				qN(this.getActiveItemStack()?.item),
 				qN(this.getOffhandItem()?.item),
 			);
 		}
-		YONBodjMgQqXNlWB() {
+		jVRyuvSofyJvFjnr() {
 			let e = this.game.world.getPlayerById(this.id);
 			if (!e?.mesh) return;
 			let t = this.perspective === 0,
@@ -114048,26 +114048,26 @@ var gUe = 200,
 						}
 				});
 		}
-		JrKjNkGdTsUAbgED() {
+		SWHQfDyCgyQoLqhB() {
 			(this.punching = (Date.now() - TR.lastPunch) / 120 < 1),
 				(this.yaw = gP.yaw),
 				(this.pitch = gP.pitch);
-			let e = mY(`ctrl`) && Oc.ControlLeft === `ctrl` && Q.isFullscreen();
+			let e = mY(`ctrl`) && kc.ControlLeft === `ctrl` && Q.isFullscreen();
 			this.sneak =
 				mY(`alt`) ||
 				e ||
-				(mY(`ctrl`) && Oc.ControlLeft != `ctrl`) ||
+				(mY(`ctrl`) && kc.ControlLeft != `ctrl`) ||
 				eB.sneaking ||
 				hP.sneak;
 		}
-		BSNvXcZBRlcBTmcaLocEQCe() {
+		mDdnfIsSztjaxITMZBQJkcJ() {
 			if (!this.serverUsesPosLookMovement()) return;
 			let e = this.pos.x - this.lastReportedPos.x,
 				t = this.getEntityBoundingBox().min.y - this.lastReportedPos.y,
 				n = this.pos.z - this.lastReportedPos.z,
 				r = e * e + t * t + n * n > 9e-4,
 				i =
-					this.yaw - this.kQDAGPyTZhgUqSu !== 0 ||
+					this.yaw - this.sSxSwgPUlCPdHRL !== 0 ||
 					this.pitch - this.lastReportedPitch !== 0;
 			if (
 				!r &&
@@ -114093,11 +114093,11 @@ var gUe = 200,
 				i &&
 					((a.yaw = X.yaw),
 					(a.pitch = X.pitch),
-					(this.kQDAGPyTZhgUqSu = this.yaw),
+					(this.sSxSwgPUlCPdHRL = this.yaw),
 					(this.lastReportedPitch = this.pitch)),
 				Y.sendPacket(new gH(a));
 		}
-		lCvKfkogpjQ() {
+		lINtNykzcrR() {
 			let e = { id: X.id, abilityChannels: [] },
 				t = !1;
 			X.sneak !== X.serverSneakState &&
@@ -114110,30 +114110,30 @@ var gUe = 200,
 					((X.serverPunchState = X.punching),
 					(e.punching = X.punching),
 					(t = !0)),
-				X.nalQLFhXmt !== X.serverMoveStrafe &&
-					((X.serverMoveStrafe = X.nalQLFhXmt),
-					(e.nalQLFhXmt = X.nalQLFhXmt),
+				X.mOUOoYUCqt !== X.serverMoveStrafe &&
+					((X.serverMoveStrafe = X.mOUOoYUCqt),
+					(e.mOUOoYUCqt = X.mOUOoYUCqt),
 					(t = !0)),
-				X.SAiaolPzQzx !== X.serverMoveForward &&
-					((X.serverMoveForward = X.SAiaolPzQzx),
-					(e.SAiaolPzQzx = X.SAiaolPzQzx),
+				X.ncFrHEJfboy !== X.serverMoveForward &&
+					((X.serverMoveForward = X.ncFrHEJfboy),
+					(e.ncFrHEJfboy = X.ncFrHEJfboy),
 					(t = !0)),
 				t && Y.sendPacket(new Kw(e));
 		}
-		fIgeRBthOEHet() {
+		zkOhjthRyagkw() {
 			let e = {};
 			X.abilities.flying != X.serverFlyState &&
 				((X.serverFlyState = X.abilities.flying),
 				(e.isFlying = X.abilities.flying)),
 				Object.keys(e).length && Y.sendPacket(new mH(e));
 		}
-		rMYCOtJWSHwRwoHdtgSSc() {
-			this.BSNvXcZBRlcBTmcaLocEQCe(), this.fIgeRBthOEHet();
+		SjGHwWUpDhBEwJsDgRkIz() {
+			this.mDdnfIsSztjaxITMZBQJkcJ(), this.zkOhjthRyagkw();
 		}
 		fixedUpdate() {
 			super.fixedUpdate(),
 				Gq.update(),
-				this.IuiGIHEWsnMRNsO(),
+				this.ykjUznfIlEQFEqB(),
 				this.isRiding()
 					? this.serverUsesPosLookMovement() &&
 						Y.sendPacket(
@@ -114144,8 +114144,8 @@ var gUe = 200,
 								onGround: this.onGround,
 							}),
 						)
-					: this.rMYCOtJWSHwRwoHdtgSSc(),
-				this.lCvKfkogpjQ(),
+					: this.SjGHwWUpDhBEwJsDgRkIz(),
+				this.lINtNykzcrR(),
 				this.tickLocalEmote(),
 				this.effects.update(this.perspective !== e.Perspective.FIRST_PERSON);
 			let t = F.fromVector(this.pos),
@@ -114164,13 +114164,13 @@ var gUe = 200,
 							: this.timeInPortal === 80 && Nt.heavy())
 				: (this.timeInPortal = Math.max(0, this.timeInPortal - 8));
 		}
-		KdhOVSvohsdZ() {
+		xmBqGbpDSMtN() {
 			this.ridingEntity != null &&
 				(this.motion.set(0, 0, 0),
 				(this.fallDistance = 0),
-				this.ridingEntity.wSczbtTUTKyZxHOMYtx(),
+				this.ridingEntity.KXGWRvrozDzTWQDDuTW(),
 				gP.fixedUpdate(this.pos),
-				this.IBPnGLQnaSswLjBk(),
+				this.cWaBQYHniMMYnlSK(),
 				this.game.world
 					.getPlayerById(this.id)
 					?.setPositionAndRotation2(
@@ -114182,9 +114182,9 @@ var gUe = 200,
 						1,
 					));
 		}
-		dQmxNqgYXQPrkWdw(e) {
-			let t = this.nalQLFhXmt,
-				n = this.SAiaolPzQzx,
+		XGtFYxYVawoMWwzJ(e) {
+			let t = this.mOUOoYUCqt,
+				n = this.ncFrHEJfboy,
 				r = t * t + n * n;
 			if (r >= 1e-4) {
 				(r = Math.sqrt(r)), r < 1 && (r = 1), (r = 1 / r), (t *= r), (n *= r);
@@ -114194,7 +114194,7 @@ var gUe = 200,
 			}
 			return new D(0, 0, 0);
 		}
-		jZycRLiiCiAA(e) {
+		caxgWAsDoLQB(e) {
 			if (this.getHealth() <= 0) {
 				this.deathCameraActive && this.renderDeathCamera(e);
 				return;
@@ -114203,28 +114203,28 @@ var gUe = 200,
 				IM.update(),
 				FM.update(),
 				TR.update(),
-				this.cUChsuPQFAOmddRgpqffRwT(),
-				this.rnYMLllKNZBo(e),
-				this.JrKjNkGdTsUAbgED(),
-				this.zrmiqJoJXfLqROQCxaOXyy(),
-				this.uMppGBSQPPTGbAUqpBdE(),
-				this.YONBodjMgQqXNlWB();
+				this.mBcLYSrMTNDKeVwrfGFSQFP(),
+				this.AHjVaLctrspq(e),
+				this.SWHQfDyCgyQoLqhB(),
+				this.QEnbDClObmGQHzRlgXjAwn(),
+				this.uTIaEFbjUeNJNQYotMEE(),
+				this.jVRyuvSofyJvFjnr();
 		}
-		zrmiqJoJXfLqROQCxaOXyy() {
-			let e = gP.sOTgvM;
+		QEnbDClObmGQHzRlgXjAwn() {
+			let e = gP.bTtjiy;
 			isFinite(e.x) &&
 				isFinite(e.y) &&
 				isFinite(e.z) &&
 				wY.Howler.pos(e.x, e.y, e.z),
 				wY.Howler.orientation(-Math.cos(gP.yaw), 0, -Math.sin(gP.yaw), 0, 1, 0);
 		}
-		keyepiqii() {
-			return gP.sOTgvM;
+		EtDIypHvm() {
+			return gP.bTtjiy;
 		}
 		attackEntityFrom(e, t) {
 			if (e === pm.FALL && this.mode.isSurvival() && this.getHealth() > 0) {
-				let n = this.dDOzzxbXMJCGBRFvnSAEtEJyOsMrz(e, t);
-				n = Math.max(0, n - this.NPKPYnddrgorGyFDeJx());
+				let n = this.AHnZPIofOnDoMZTbdlJTPAtbdlejH(e, t);
+				n = Math.max(0, n - this.bFZZNUyVWtpILJIXPio());
 				let r = this.getHealth() - n;
 				n > 0 && r > 0 && this.setHealth(r);
 			}
@@ -114257,7 +114257,7 @@ var gUe = 200,
 										? MJ.displayGuiScreen(new LHe(this.inventory, e))
 										: MJ.displayGuiScreen(new LJ(this.inventory, e));
 		}
-		YJgywbSguOrdw(e) {
+		RAfLbnrSFqLfm(e) {
 			MJ.displayGuiScreen(new jHe(e));
 		}
 		displayVillagerTradeGui(e, t = `Villager`) {
@@ -114274,13 +114274,13 @@ var gUe = 200,
 		}
 		closeScreen() {
 			Y.sendPacket(new lH({ windowId: this.openContainer.windowId })),
-				this.AsiwtkmzMHEImTQeJCzGAfG(),
-				this.ZCfbPOIfXpLQjA();
+				this.CfHjGxidtosdyBjOdtaKWhu(),
+				this.izYnXVNXuiDhzN();
 		}
-		ZCfbPOIfXpLQjA() {
+		izYnXVNXuiDhzN() {
 			this.game && this.game.info.touchInventory();
 		}
-		AsiwtkmzMHEImTQeJCzGAfG() {
+		CfHjGxidtosdyBjOdtaKWhu() {
 			this.inventory.setItemStack(null),
 				this.game &&
 					((this.game.info.machineGui = null),
@@ -114292,14 +114292,14 @@ var gUe = 200,
 		setItemInUse(e, t) {
 			(this.lastItemUseTime = performance.now()), super.setItemInUse(e, t);
 		}
-		zezgzGvJLFbdo(e) {
+		xrquawDRajKkN(e) {
 			this.game.gameScene.effectRenderer.emitParticleAtEntity(
 				this.game.world,
 				e,
 				I.CRIT,
 			);
 		}
-		wgPblwmQQhVJlNTyIPziF(e) {
+		EHeloyZMnAtPVNJdAQuiD(e) {
 			this.game.gameScene.effectRenderer.emitParticleAtEntity(
 				this.game.world,
 				e,
@@ -114308,7 +114308,7 @@ var gUe = 200,
 				Nt.strong();
 		}
 		xpInitialized = !1;
-		YIGyCnbRsM(e, t, n) {
+		MhqadzyBFm(e, t, n) {
 			let r = this.experienceLevel;
 			(this.experience = e),
 				(this.experienceTotal = t),
@@ -114319,14 +114319,14 @@ var gUe = 200,
 		openShop() {
 			Y.sendPacket(new CH({}));
 		}
-		SnamIPXwswYwLnmZUUfF(e) {
+		ovtsTtipBuAQzKsIKdja(e) {
 			if (this.game.serverInfo.serverCategory === `creative`) return;
 			let t = e.getPosition(),
 				n = this.world.getTileEntity(t);
 			n && (this.currentTile = n),
 				this.game.info.menus.open(`commandBlockEditor`, t);
 		}
-		CKIAkeURCZLgKt() {
+		NjZhmEmwLeeVwM() {
 			for (let e of this.world.playersIterator())
 				if (e.id === this.id) return e.mesh;
 		}
@@ -114895,7 +114895,7 @@ var iX = s[ve].atlasImage,
 		pending = null;
 		constructor() {
 			for (let e of Object.values(s)) this.packs.set(e.id, e);
-			Xa(this, { epoch: Mi, bumpEpoch: wa });
+			Za(this, { epoch: Ni, bumpEpoch: Ta });
 		}
 		listPacks() {
 			let e = { builtin: 0, default: 1, user: 2 };
@@ -115074,7 +115074,7 @@ var iX = s[ve].atlasImage,
 			let r = t ?? this.armorOverridesForPack(e);
 			n?.length && (this.activeArmorBlobUrls = n);
 			try {
-				await J.skinManager.RnDEkehPMbjlMogHrtY(r), sX();
+				await J.skinManager.snKhSuTXyZzREsSSjZv(r), sX();
 			} catch (e) {
 				w.warn(`Failed to apply texture pack armor.`, e);
 			}
@@ -115100,7 +115100,7 @@ var iX = s[ve].atlasImage,
 			let r = t ?? this.entityOverridesForPack(e);
 			n?.length && (this.activeEntityBlobUrls = n);
 			try {
-				await J.skinManager.MTWHuYodlVBrqSWeqDxW(r);
+				await J.skinManager.xZDdCUyzKdrOvXDVRgtM(r);
 			} catch (e) {
 				w.warn(`Failed to apply texture pack entity textures.`, e);
 			}
@@ -115245,8 +115245,8 @@ function oX(e) {
 async function sX() {
 	try {
 		let [{ default: e }, { default: t }] = await Promise.all([
-				yr(() => Promise.resolve().then(() => Q9), void 0),
-				yr(() => Promise.resolve().then(() => OY), void 0),
+				br(() => Promise.resolve().then(() => Q9), void 0),
+				br(() => Promise.resolve().then(() => OY), void 0),
 			]),
 			n = e?.world;
 		if (n) {
@@ -115259,9 +115259,9 @@ async function sX() {
 async function TWe() {
 	try {
 		let [{ default: e }, { default: t }, { default: n }] = await Promise.all([
-				yr(() => Promise.resolve().then(() => Q9), void 0),
-				yr(() => Promise.resolve().then(() => OY), void 0),
-				yr(() => Promise.resolve().then(() => iNe), void 0),
+				br(() => Promise.resolve().then(() => Q9), void 0),
+				br(() => Promise.resolve().then(() => OY), void 0),
+				br(() => Promise.resolve().then(() => iNe), void 0),
 			]),
 			r = (e) => {
 				let t = e?.lastActiveItem;
@@ -115445,7 +115445,7 @@ var bX = new (class {
 		blockedUuids = new Set();
 		epoch = 0;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		isBlocked(e) {
 			return e != null && this.blockedUuids.has(e);
@@ -115459,22 +115459,22 @@ var bX = new (class {
 		async refresh() {
 			let e = ++this.epoch;
 			if (!De() && localStorage.getItem(`session_v1`) == null) {
-				Ea(() => this.apply([]));
+				Da(() => this.apply([]));
 				return;
 			}
 			this.loading = !0;
 			try {
 				let t = await de.userRequest(`/block/list`, {});
 				if (e !== this.epoch) return;
-				Ea(() => this.apply(t.blocked));
+				Da(() => this.apply(t.blocked));
 			} catch (t) {
 				if (e !== this.epoch) return;
-				Ea(() => {
+				Da(() => {
 					this.error = t;
 				}),
 					w.error(`Failed to load blocked players`, t);
 			} finally {
-				e === this.epoch && Ea(() => (this.loading = !1));
+				e === this.epoch && Da(() => (this.loading = !1));
 			}
 		}
 		async block(e) {
@@ -115502,7 +115502,7 @@ var bX = new (class {
 	xX = new (class {
 		uuids = new Set();
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		isFriend(e) {
 			return e != null && this.uuids.has(e);
@@ -115794,8 +115794,8 @@ var ZWe = 300 * 1e3,
 		}
 		async promote(e) {
 			try {
-				let { default: t } = await yr(async () => {
-					let { default: e } = await import(`./fp.esm-B3BRCxHt.js`);
+				let { default: t } = await br(async () => {
+					let { default: e } = await import(`./fp.esm-DzLCseP8.js`);
 					return { default: e };
 				}, []);
 				window.__fpjs_d_m = !0;
@@ -116177,8 +116177,8 @@ function vZ() {
 }
 var yZ = class {
 		static signUp = async (e) => {
-			let { default: t } = await yr(async () => {
-				let { default: e } = await import(`./fp.esm-B3BRCxHt.js`);
+			let { default: t } = await br(async () => {
+				let { default: e } = await import(`./fp.esm-DzLCseP8.js`);
 				return { default: e };
 			}, []);
 			window.__fpjs_d_m = !0;
@@ -116192,7 +116192,7 @@ var yZ = class {
 		static signIn = async (e) => {
 			let t;
 			if (Q.isDiscordActivity) {
-				let { default: e } = await yr(
+				let { default: e } = await br(
 					async () => {
 						let { default: e } = await Promise.resolve().then(() => SGe);
 						return { default: e };
@@ -116574,8 +116574,8 @@ var SGe = r({ DISCORD_CLIENT_ID: () => xZ, default: () => SZ }),
 		static async setupDiscordSdk() {
 			let e, t;
 			try {
-				({ DiscordSDK: e, patchUrlMappings: t } = await yr(
-					() => import(`./output-Bms1p5R6.js`),
+				({ DiscordSDK: e, patchUrlMappings: t } = await br(
+					() => import(`./output-DwCsaM_y.js`),
 					__vite__mapDeps([6, 1]),
 				));
 			} catch (e) {
@@ -116746,7 +116746,7 @@ var SGe = r({ DISCORD_CLIENT_ID: () => xZ, default: () => SZ }),
 		metadata = {};
 		frameDictHash = null;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		handlePacket(e) {
 			(this.serverId = e.serverId),
@@ -118290,7 +118290,7 @@ var qGe = n(() => {
 						}
 						return r;
 					}),
-					(g.prototype.eWEXoDYHTh = function (t) {
+					(g.prototype.VMTbtrrrDs = function (t) {
 						var n = this.toggles.find(function (e) {
 								return e.name === t;
 							}),
@@ -119164,54 +119164,87 @@ var fQ = class e {
 			return Math.abs(r) % 100 < t;
 		}
 		static SLIDER_PLACEMENT = `miniblox.io_preroll`;
-		playAiptagSlider(t) {
-			let n = window;
-			if (
-				typeof n.aipDisplayTag?.display != `function` ||
-				typeof n.aiptag?.cmd?.display?.push != `function`
-			) {
-				w.warn(`Slider ad could not be loaded`), t(!1);
+		playAiptagSlider(e) {
+			if (!this.sliderAvailable()) {
+				w.warn(`Slider ad could not be loaded`), e(!1);
 				return;
 			}
 			w.info(`Playing slider ad`);
 			try {
-				n.aiptag.cmd.display.push(() => {
-					try {
-						n.aipDisplayTag.destroySlot?.(e.SLIDER_PLACEMENT);
-					} catch {}
-					n.aipDisplayTag.display(e.SLIDER_PLACEMENT);
-				}),
-					this.reportAd(`interstitial`, `shown`);
-				try {
-					mM(
-						pM({ isEmbed: aQ(), hostname: window.location.hostname }),
-						`slider`,
-					);
-				} catch {}
+				this.requestSlider(), this.reportAd(`interstitial`, `shown`);
 			} catch (e) {
 				w.warn(`Slider ad failed to start`, e);
 			}
-			t(!0);
+			e(!0);
 		}
-		playAiptagPreroll(e, t, n, r) {
-			let i = document.getElementById(`preroll`);
-			i && (i.style.left = `0px`),
-				w.info(`Playing video ad (fullscreen: ${n})`),
-				(e.adplayer.aipConfig.AD_FULLSCREEN = n),
-				e.cmd.player.push(() => {
-					this.reportAd(r, `shown`), e.adplayer.startPreRoll();
+		sliderAvailable() {
+			let e = window;
+			return (
+				typeof e.aipDisplayTag?.display == `function` &&
+				typeof e.aiptag?.cmd?.display?.push == `function`
+			);
+		}
+		sliderLive = !1;
+		requestSlider() {
+			if (!this.sliderAvailable()) return !1;
+			let t = window;
+			t.aiptag.cmd.display.push(() => {
+				try {
+					t.aipDisplayTag.destroySlot?.(e.SLIDER_PLACEMENT);
+				} catch {}
+				t.aipDisplayTag.display(e.SLIDER_PLACEMENT);
+			}),
+				(this.sliderLive = !0);
+			try {
+				mM(pM({ isEmbed: aQ(), hostname: window.location.hostname }), `slider`);
+			} catch {}
+			return !0;
+		}
+		clearSlider() {
+			if (!this.sliderLive) return;
+			this.sliderLive = !1;
+			let t = window;
+			typeof t.aipDisplayTag?.destroySlot != `function` ||
+				typeof t.aiptag?.cmd?.display?.push != `function` ||
+				t.aiptag.cmd.display.push(() => {
+					try {
+						t.aipDisplayTag.destroySlot(e.SLIDER_PLACEMENT);
+					} catch {}
+				});
+		}
+		static SLIDER_ON_EMPTY_PREROLL = !0;
+		playAiptagPreroll(t, n, r, i) {
+			let a = document.getElementById(`preroll`);
+			a && (a.style.left = `0px`),
+				w.info(`Playing video ad (fullscreen: ${r})`);
+			try {
+				this.clearSlider();
+			} catch {}
+			let o = e.SLIDER_ON_EMPTY_PREROLL && i === `interstitial` && !r;
+			(t.adplayer.aipConfig.AD_FULLSCREEN = r),
+				t.cmd.player.push(() => {
+					this.reportAd(i, `shown`), t.adplayer.startPreRoll();
 				}),
-				(e.adplayer.aipConfig.AIP_COMPLETE = (e) => {
+				(t.adplayer.aipConfig.AIP_COMPLETE = (e) => {
 					document.activeElement?.blur();
-					let n = e === `video-ad-completed`;
+					let t = e === `video-ad-completed`;
 					try {
 						mM(
 							pM({ isEmbed: aQ(), hostname: window.location.hostname }),
 							TEe(String(e)),
 						);
 					} catch {}
-					(r !== `rewarded` || n) && this.reportAd(r, `completed`),
-						t(r === `rewarded` ? n : !0);
+					if (
+						((i !== `rewarded` || t) && this.reportAd(i, `completed`),
+						o && e === `video-ad-empty`)
+					)
+						try {
+							this.requestSlider() &&
+								w.info(`Preroll came back empty; requested the slider instead`);
+						} catch (e) {
+							w.warn(`Slider fallback failed to start`, e);
+						}
+					n(i === `rewarded` ? t : !0);
 				});
 		}
 		async playVideoAd(t = !1, n = !1, r = !1, i = `interstitial`) {
@@ -119713,7 +119746,7 @@ var bQ = class e {
 		static tryExecuteClientside(t, n) {
 			let r = t.removeExtraSpaces().split(` `);
 			if (r[0] == `reload`)
-				return n.chunkRenderManager.reload(), bL.kamdrZJHRPLszg(), !0;
+				return n.chunkRenderManager.reload(), bL.pnkqYIMNuSjZYt(), !0;
 			if (r[0] == `screenshot` || r[0] == `ss`) {
 				let e = r[1];
 				return (
@@ -120533,7 +120566,7 @@ var EKe = class e {
 		interactingWithLog = !1;
 		lastOpenedAt = 0;
 		constructor() {
-			Qa(this), eee((e) => this.runCommand(e));
+			$a(this), eee((e) => this.runCommand(e));
 		}
 		setAutoCompleteDefault() {
 			(this.autoComplete.active = !1),
@@ -121505,7 +121538,7 @@ var KKe = class extends Zd {
 		}
 		getBoundingBox(e) {
 			let t = RQ(this.baseBounds, this.facingTurns(e));
-			return new Dn(
+			return new zn(
 				new D(t.min[0], t.min[1], t.min[2]),
 				new D(t.max[0], t.max[1], t.max[2]),
 			);
@@ -121516,7 +121549,7 @@ var KKe = class extends Zd {
 		}
 		addCollisionBoxesToList(e, t, n, r, i, a) {
 			for (let e of this.rotatedCollision(n)) {
-				let n = new Dn(
+				let n = new zn(
 					new D(t.x + e.min[0], t.y + e.min[1], t.z + e.min[2]),
 					new D(t.x + e.max[0], t.y + e.max[1], t.z + e.max[2]),
 				);
@@ -121526,7 +121559,7 @@ var KKe = class extends Zd {
 		getCollisionBoundingBox(e, t, n) {
 			let r = this.rotatedCollision(n);
 			if (r.length === 0) return null;
-			let i = new Dn(new D(1 / 0, 1 / 0, 1 / 0), new D(-1 / 0, -1 / 0, -1 / 0));
+			let i = new zn(new D(1 / 0, 1 / 0, 1 / 0), new D(-1 / 0, -1 / 0, -1 / 0));
 			for (let e of r)
 				i.min.set(
 					Math.min(i.min.x, t.x + e.min[0]),
@@ -121754,7 +121787,7 @@ function QKe(e, t, n, r) {
 	let m;
 	a ||
 		((m = r == null ? Mse(e.name) : Nse(e.name, r)),
-		Gc({
+		Kc({
 			id: m,
 			name: e.name,
 			displayName: e.displayName,
@@ -121788,7 +121821,7 @@ function QKe(e, t, n, r) {
 		for (let t of WQ) Hd(`${e.name}${t}`);
 		if (a && e.crop)
 			for (let t = 0; t <= e.crop.maxAge; t++) Hd(`${e.name}#age${t}`);
-		throw (m != null && Kc(e.name), t);
+		throw (m != null && qc(e.name), t);
 	}
 }
 function $Ke(e) {
@@ -121848,7 +121881,7 @@ function tqe() {
 		for (let e of WQ) Hd(`${t.name}${e}`);
 		if (t.def.crop)
 			for (let e = 0; e <= t.def.crop.maxAge; e++) Hd(`${t.name}#age${e}`);
-		Kc(t.name);
+		qc(t.name);
 	}
 	e.size > 0 && (Qoe(e), Ep.removeDynamicSmeltingForIds(e)),
 		(t$.length = 0),
@@ -121902,7 +121935,7 @@ function m$(e) {
 var h$ = new (class {
 		players = [];
 		constructor() {
-			Qa(this), this.load();
+			$a(this), this.load();
 		}
 		load() {
 			try {
@@ -121934,7 +121967,7 @@ var h$ = new (class {
 			if (!t) return;
 			let n = m$(e.name ?? ``);
 			n !== `` &&
-				(Ea(() => {
+				(Da(() => {
 					let r = {
 							uuid: t,
 							username: n,
@@ -121951,13 +121984,13 @@ var h$ = new (class {
 				this.persist());
 		}
 		remove(e) {
-			Ea(() => {
+			Da(() => {
 				this.players = this.players.filter((t) => t.uuid !== e);
 			}),
 				this.persist();
 		}
 		clear() {
-			Ea(() => {
+			Da(() => {
 				this.players = [];
 			}),
 				this.persist();
@@ -121978,7 +122011,7 @@ var h$ = new (class {
 		playerDataMap = new Map();
 		sortedPlayerData = [];
 		constructor(e) {
-			(this.game = e), Qa(this);
+			(this.game = e), $a(this);
 		}
 		handlePacket(e) {
 			this.playerDataMap.clear();
@@ -122000,7 +122033,7 @@ var h$ = new (class {
 						: t?.profile.username;
 			n && (e.name = n),
 				this.playerDataMap.set(e.id, e),
-				t && e.name && ((t.name = e.name), t.mesh.RvHcRDrRAIbIs()),
+				t && e.name && ((t.name = e.name), t.mesh.PrbMpuBrNYHbh()),
 				e.uuid === this.game.player.profile.uuid
 					? (this.game.serverInfo.permissionLevel = e.permissionLevel)
 					: e.persistent &&
@@ -122371,7 +122404,7 @@ var R$ = new (class {
 		pendingInvite = null;
 		pendingUsernameInvite = null;
 		constructor() {
-			Qa(this), R$.start(() => this.reportAway());
+			$a(this), R$.start(() => this.reportAway());
 		}
 		reportAway() {
 			!this.io ||
@@ -123328,14 +123361,14 @@ var tJe = class {
 		constructor(e = 1024, t = 16777215) {
 			(this.capacity = e),
 				(this.geometry = new Cn()),
-				this.geometry.setAttribute(`position`, new Yn(eJe(), 3)),
-				(this.offsets = this.TAtxoPzFUgfjYBKQrgINXD(e)),
-				(this.scales = this.TAtxoPzFUgfjYBKQrgINXD(e)),
+				this.geometry.setAttribute(`position`, new Zn(eJe(), 3)),
+				(this.offsets = this.CEpyEOWNruGJlVQnsthkzv(e)),
+				(this.scales = this.CEpyEOWNruGJlVQnsthkzv(e)),
 				this.geometry.setAttribute(`instanceOffset`, this.offsets),
 				this.geometry.setAttribute(`instanceScale`, this.scales),
 				(this.geometry.instanceCount = 0);
 			let n = new qn({
-				uniforms: { color: { value: new _r(t) } },
+				uniforms: { color: { value: new vr(t) } },
 				vertexShader: `
         attribute vec3 instanceOffset;
         attribute vec3 instanceScale;
@@ -123349,16 +123382,16 @@ var tJe = class {
         void main() { gl_FragColor = vec4(color, 1.0); }
       `,
 			});
-			(this.object = new Iee(this.geometry, n)),
+			(this.object = new Zee(this.geometry, n)),
 				(this.object.frustumCulled = !1),
 				(this.object.matrixAutoUpdate = !1),
 				(this.object.renderOrder = 999);
 		}
-		TAtxoPzFUgfjYBKQrgINXD(e) {
-			let t = new bn(new Float32Array(e * 3), 3);
-			return t.setUsage(Nn), t;
+		CEpyEOWNruGJlVQnsthkzv(e) {
+			let t = new jn(new Float32Array(e * 3), 3);
+			return t.setUsage(Fn), t;
 		}
-		sQleUgwOMw() {
+		AFayCcdodx() {
 			this.count = 0;
 		}
 		submit(e, t, n) {
@@ -123372,7 +123405,7 @@ var tJe = class {
 				(this.scales.array[r + 2] = t),
 				this.count++;
 		}
-		mBcvFMuU() {
+		bVAHEiEf() {
 			(this.geometry.instanceCount = this.count),
 				(this.object.visible = this.count > 0),
 				this.count !== 0 &&
@@ -123383,8 +123416,8 @@ var tJe = class {
 		}
 		grow() {
 			let e = this.capacity * 2,
-				t = this.TAtxoPzFUgfjYBKQrgINXD(e),
-				n = this.TAtxoPzFUgfjYBKQrgINXD(e);
+				t = this.CEpyEOWNruGJlVQnsthkzv(e),
+				n = this.CEpyEOWNruGJlVQnsthkzv(e);
 			t.array.set(this.offsets.array),
 				n.array.set(this.scales.array),
 				(this.offsets = t),
@@ -124411,10 +124444,10 @@ var xJe = class {
 				(this.colors = new Uint8Array(e * 4)),
 				(this.indices = new Uint32Array(Math.floor(e / 4) * 6)),
 				bJe(this.indices, e),
-				(this.posAttr = new Yn(this.positions, 3).setUsage(Nn)),
-				(this.normAttr = new Yn(this.normals, 3).setUsage(Nn)),
-				(this.uvAttr = new Yn(this.uvs, 2).setUsage(Nn)),
-				(this.colAttr = new Yn(this.colors, 4).setUsage(Nn)),
+				(this.posAttr = new Zn(this.positions, 3).setUsage(Fn)),
+				(this.normAttr = new Zn(this.normals, 3).setUsage(Fn)),
+				(this.uvAttr = new Zn(this.uvs, 2).setUsage(Fn)),
+				(this.colAttr = new Zn(this.colors, 4).setUsage(Fn)),
 				(this.colAttr.normalized = !0);
 		}
 		ensureMesh() {
@@ -124422,15 +124455,15 @@ var xJe = class {
 			let e = J.materialTransparent;
 			if (!e || !e.map) return !1;
 			this.allocate(yJe);
-			let t = new Jn();
+			let t = new Xn();
 			t.setAttribute(`position`, this.posAttr),
 				t.setAttribute(`normal`, this.normAttr),
 				t.setAttribute(`uv`, this.uvAttr),
 				t.setAttribute(`color`, this.colAttr),
-				t.setIndex(new Yn(this.indices, 1)),
+				t.setIndex(new Zn(this.indices, 1)),
 				t.setDrawRange(0, 0),
-				(t.boundingSphere = new Xn(new D(), 1 / 0));
-			let n = new or(t, e);
+				(t.boundingSphere = new tr(new D(), 1 / 0));
+			let n = new wn(t, e);
 			return (
 				(n.frustumCulled = !1),
 				(n.matrixAutoUpdate = !1),
@@ -124464,7 +124497,7 @@ var xJe = class {
 					this.geometry.setAttribute(`normal`, this.normAttr),
 					this.geometry.setAttribute(`uv`, this.uvAttr),
 					this.geometry.setAttribute(`color`, this.colAttr),
-					this.geometry.setIndex(new Yn(this.indices, 1))),
+					this.geometry.setIndex(new Zn(this.indices, 1))),
 				!0
 			);
 		}
@@ -124883,13 +124916,13 @@ function wJe() {
 			}
 		}
 	}
-	let c = new Bn(o, t, t, t);
+	let c = new Hn(o, t, t, t);
 	return (
-		(c.format = Un),
-		(c.type = gn),
-		(c.minFilter = Sn),
-		(c.magFilter = Sn),
-		(c.wrapS = c.wrapT = c.wrapR = er),
+		(c.format = ur),
+		(c.type = Pn),
+		(c.minFilter = _n),
+		(c.magFilter = _n),
+		(c.wrapS = c.wrapT = c.wrapR = Gn),
 		(c.unpackAlignment = 1),
 		(c.needsUpdate = !0),
 		(l1 = c),
@@ -125071,16 +125104,16 @@ var TJe = `
 		mode = `None`;
 		_camPos = new D();
 		_sunDir = new D();
-		_dayColor = new _r(0.95, 0.97, 1);
-		_nightColor = new _r(0.19, 0.23, 0.33);
-		_dayShadow = new _r(0.58, 0.64, 0.76);
-		_nightShadow = new _r(0.07, 0.09, 0.16);
-		_sunsetColor = new _r(0.98, 0.72, 0.52);
-		_sunsetShadow = new _r(0.46, 0.33, 0.47);
-		_sunGlowColor = new _r(1, 0.56, 0.3);
-		_duskColor = new _r(0.4, 0.11, 0.12);
-		_duskShadow = new _r(0.18, 0.07, 0.12);
-		_moonGlowColor = new _r(0.42, 0.48, 0.62);
+		_dayColor = new vr(0.95, 0.97, 1);
+		_nightColor = new vr(0.19, 0.23, 0.33);
+		_dayShadow = new vr(0.58, 0.64, 0.76);
+		_nightShadow = new vr(0.07, 0.09, 0.16);
+		_sunsetColor = new vr(0.98, 0.72, 0.52);
+		_sunsetShadow = new vr(0.46, 0.33, 0.47);
+		_sunGlowColor = new vr(1, 0.56, 0.3);
+		_duskColor = new vr(0.4, 0.11, 0.12);
+		_duskShadow = new vr(0.18, 0.07, 0.12);
+		_moonGlowColor = new vr(0.42, 0.48, 0.62);
 		constructor(e) {
 			(this.gameScene = e),
 				(this.material = new qn({
@@ -125088,8 +125121,8 @@ var TJe = `
 						uNoiseTex: { value: wJe() },
 						uCameraPos: { value: new D() },
 						uSunDir: { value: new D(0, 1, 0) },
-						uCloudColor: { value: new _r(1, 1, 1) },
-						uShadowColor: { value: new _r(0.6, 0.65, 0.75) },
+						uCloudColor: { value: new vr(1, 1, 1) },
+						uShadowColor: { value: new vr(0.6, 0.65, 0.75) },
 						uTime: { value: 0 },
 						uCloudY: { value: 0 },
 						uThickness: { value: CJe },
@@ -125100,22 +125133,22 @@ var TJe = `
 						uFadeStart: { value: 700 },
 						uFadeEnd: { value: 1600 },
 						uVolumetric: { value: 0 },
-						uSunsetColor: { value: new _r(1, 0.56, 0.3) },
+						uSunsetColor: { value: new vr(1, 0.56, 0.3) },
 						uSunsetFactor: { value: 0 },
-						uMoonColor: { value: new _r(0.42, 0.48, 0.62) },
+						uMoonColor: { value: new vr(0.42, 0.48, 0.62) },
 						uMoonFactor: { value: 0 },
 					},
 					vertexShader: EJe,
 					fragmentShader: DJe,
-					glslVersion: Qn,
+					glslVersion: $n,
 					transparent: !0,
 					depthWrite: !1,
 					side: 2,
 					fog: !1,
 				}));
-			let t = new cr(o1, o1);
+			let t = new nr(o1, o1);
 			t.rotateX(-Math.PI / 2),
-				(this.mesh = new or(t, this.material)),
+				(this.mesh = new wn(t, this.material)),
 				(this.mesh.name = `clouds`),
 				(this.mesh.frustumCulled = !1),
 				(this.mesh.renderOrder = -1),
@@ -125141,13 +125174,13 @@ var TJe = `
 				this._sunDir.lengthSq() < 1e-6 && this._sunDir.set(0, 1, 0),
 				this._sunDir.normalize(),
 				n.uSunDir.value.copy(this._sunDir);
-			let o = xn.clamp(a.sunIntensity.value, 0, 1);
+			let o = In.clamp(a.sunIntensity.value, 0, 1);
 			n.uCloudColor.value.lerpColors(this._nightColor, this._dayColor, o),
 				n.uShadowColor.value.lerpColors(this._nightShadow, this._dayShadow, o);
-			let s = xn.clamp(a.offset.y / a.sunDist, -1, 1),
-				c = xn.smoothstep(s, -0.25, 0) * (1 - xn.smoothstep(s, 0.04, 0.32)),
-				l = xn.smoothstep(s, -0.5, -0.18) * (1 - xn.smoothstep(s, -0.18, 0.05)),
-				u = 1 - xn.smoothstep(s, -0.3, 0);
+			let s = In.clamp(a.offset.y / a.sunDist, -1, 1),
+				c = In.smoothstep(s, -0.25, 0) * (1 - In.smoothstep(s, 0.04, 0.32)),
+				l = In.smoothstep(s, -0.5, -0.18) * (1 - In.smoothstep(s, -0.18, 0.05)),
+				u = 1 - In.smoothstep(s, -0.3, 0);
 			n.uCloudColor.value.lerp(this._sunsetColor, c * 0.7),
 				n.uShadowColor.value.lerp(this._sunsetShadow, c * 0.6),
 				n.uCloudColor.value.lerp(this._duskColor, l * 0.75),
@@ -125214,9 +125247,9 @@ var TJe = `
 		color;
 		atmosphere;
 		uniforms = {
-			horizonColor: { value: new _r() },
-			zenithColor: { value: new _r() },
-			sunGlowColor: { value: new _r() },
+			horizonColor: { value: new vr() },
+			zenithColor: { value: new vr() },
+			sunGlowColor: { value: new vr() },
 			sunDirection: { value: new D(0, 1, 0) },
 			dayFactor: { value: 1 },
 			horizonDip: { value: 0 },
@@ -125232,7 +125265,7 @@ var TJe = `
 				depthTest: !1,
 				fog: !1,
 			});
-			(this.atmosphere = new or(new Hee(5e3, 32, 16), n)),
+			(this.atmosphere = new wn(new Vee(5e3, 32, 16), n)),
 				(this.atmosphere.renderOrder = -1),
 				(this.atmosphere.frustumCulled = !1),
 				(this.atmosphere.visible = E.atmosphericSky.value),
@@ -125242,8 +125275,8 @@ var TJe = `
 			let e =
 				(Math.abs(this.sun.offset.y) ** 0.3 / this.sun.sunDist ** 0.3) * 100;
 			this.sun.offset.y > 0
-				? (this.color = new _r(g1.findColorBetween(v1, WJe, e).asRgbCss()))
-				: (this.color = new _r(g1.findColorBetween(v1, UJe, e).asRgbCss()));
+				? (this.color = new vr(g1.findColorBetween(v1, WJe, e).asRgbCss()))
+				: (this.color = new vr(g1.findColorBetween(v1, UJe, e).asRgbCss()));
 			let t = this.gameScene.game.world;
 			if (t) {
 				let e = t.getRainStrength(1);
@@ -125261,7 +125294,7 @@ var TJe = `
 					: (this.gameScene.scene.background = this.color);
 		}
 		updateAtmosphere(e) {
-			let t = xn.clamp(e, 0, 1),
+			let t = In.clamp(e, 0, 1),
 				n = this.sun.offset.y > 0;
 			this.atmosphere.position.set(X.pos.x, X.pos.y, X.pos.z),
 				this.uniforms.horizonColor.value.copy(this.color),
@@ -125272,7 +125305,7 @@ var TJe = `
 				(this.uniforms.zenithColor.value.lerp(p1, r * 0.7),
 				this.uniforms.sunGlowColor.value.lerp(p1, r * 0.85)),
 				this.uniforms.sunDirection.value.copy(this.sun.offset).normalize(),
-				(this.uniforms.dayFactor.value = xn.clamp(
+				(this.uniforms.dayFactor.value = In.clamp(
 					(this.sun.offset.y / this.sun.sunDist) * 2 + 0.5,
 					0,
 					1,
@@ -125286,22 +125319,22 @@ var TJe = `
 	},
 	u1 = 2,
 	d1 = 0.45,
-	MJe = new _r(0.78, 0.9, 1),
-	NJe = new _r(0.45, 0.68, 1),
-	f1 = new _r(0.2, 0.2, 0.38),
-	p1 = new _r(`#6B7280`),
-	PJe = new _r(`#06081E`),
-	FJe = new _r(`#2E3D6B`),
-	IJe = new _r(`#6FA8DC`),
-	LJe = new _r(`#10142E`),
-	RJe = new _r(`#FF9A5C`),
-	zJe = new _r(`#FFF3D6`),
-	BJe = new _r(`#03040E`),
+	MJe = new vr(0.78, 0.9, 1),
+	NJe = new vr(0.45, 0.68, 1),
+	f1 = new vr(0.2, 0.2, 0.38),
+	p1 = new vr(`#6B7280`),
+	PJe = new vr(`#06081E`),
+	FJe = new vr(`#2E3D6B`),
+	IJe = new vr(`#6FA8DC`),
+	LJe = new vr(`#10142E`),
+	RJe = new vr(`#FF9A5C`),
+	zJe = new vr(`#FFF3D6`),
+	BJe = new vr(`#03040E`),
 	m1 = 64,
 	VJe = 256,
 	HJe = 0.3;
 function h1(e) {
-	return xn.clamp((e - m1) / (VJe - m1), 0, 1);
+	return In.clamp((e - m1) / (VJe - m1), 0, 1);
 }
 var g1 = {
 		convertHexToRgb: function (e) {
@@ -125361,16 +125394,16 @@ var g1 = {
 					u = r * Math.cos(s);
 				n.push(c, l, u);
 			}
-			let r = new Jn();
-			r.setAttribute(`position`, new _n(n, 3));
-			let i = new zn({
+			let r = new Xn();
+			r.setAttribute(`position`, new yn(n, 3));
+			let i = new Qn({
 				transparent: !0,
 				color: 16777215,
 				size: 300,
 				fog: !1,
 				depthWrite: !1,
 			});
-			(this.stars = new Zn(r, i)),
+			(this.stars = new cr(r, i)),
 				this.gameScene.ambientMeshes.add(this.stars),
 				(this.stars.visible = E.stars.value),
 				E.stars.onChange((e) => {
@@ -125383,8 +125416,8 @@ var g1 = {
 				return;
 			}
 			let e = Math.sin(A1.tick.value * this.sun.daySpeed),
-				t = 1 - xn.smoothstep(e, -0.12, 0),
-				n = xn.smoothstep(h1(X.pos.y), KJe, 1),
+				t = 1 - In.smoothstep(e, -0.12, 0),
+				n = In.smoothstep(h1(X.pos.y), KJe, 1),
 				r = Math.max(t, n);
 			(this.stars.material.opacity = r),
 				(this.stars.visible = r > 0.001),
@@ -125415,7 +125448,7 @@ var g1 = {
 		ambi;
 		sunlight;
 		moonlight;
-		shadowTarget = new Kn();
+		shadowTarget = new hn();
 		shadowCenter = new D();
 		shadowCenterReady = !1;
 		shadowTexel = (T1 * 2) / E1;
@@ -125424,9 +125457,9 @@ var g1 = {
 		moonIntensity = Yw(0.5, 1e3);
 		constructor(e) {
 			(this.gameScene = e),
-				(this.ambi = new Wn(16777215, 2)),
+				(this.ambi = new Kn(16777215, 2)),
 				this.gameScene.ambientMeshes.add(this.ambi),
-				(this.sunlight = new mr(16777140, 1)),
+				(this.sunlight = new gr(16777140, 1)),
 				this.gameScene.ambientMeshes.add(this.sunlight),
 				this.shadowTarget.position.set(0, 0, 0),
 				this.gameScene.ambientMeshes.add(this.shadowTarget),
@@ -125447,7 +125480,7 @@ var g1 = {
 				E.shadowSoftness.onChange(() => this.applyShadowLook()),
 				this.applyShadowQuality(),
 				E.shadows.onChange(() => this.applyShadowQuality()),
-				(this.moonlight = new mr(`white`, 0.5)),
+				(this.moonlight = new gr(`white`, 0.5)),
 				this.gameScene.ambientMeshes.add(this.moonlight),
 				(this.sun = J.loadSprite(`sun.png`)),
 				(this.moon = J.loadSprite(`moon.png`)),
@@ -125534,7 +125567,7 @@ var g1 = {
 		constructor(e, t) {
 			(this.scene = e),
 				(this.game = t),
-				(this.material = new wn({
+				(this.material = new En({
 					map: J.material?.map ?? null,
 					transparent: !0,
 					alphaTest: 0.05,
@@ -125545,14 +125578,14 @@ var g1 = {
 					side: 2,
 				}));
 		}
-		mcbqsXdld(e, t) {
+		rrfslmfsX(e, t) {
 			if ((this.clearAt(e), t < 0)) return;
 			let n = this.game.world.getBlockState(e).getBlock();
 			if (n.getRenderType() !== Xd.TESR) return;
 			let r = n.getSelectedBoundingBox(this.game.world, e);
 			if (r == null) return;
 			this.material.map = J.material?.map ?? null;
-			let i = new or(this.buildCrackBox(r, t), this.material);
+			let i = new wn(this.buildCrackBox(r, t), this.material);
 			(i.renderOrder = 999), this.scene.add(i), this.overlays.set(e, i);
 		}
 		clearAt(e) {
@@ -125627,10 +125660,10 @@ var g1 = {
 					[s, c, o],
 					[i, c, o],
 				]);
-			let g = new Jn();
+			let g = new Xn();
 			return (
-				g.setAttribute(`position`, new _n(u, 3)),
-				g.setAttribute(`uv`, new _n(d, 2)),
+				g.setAttribute(`position`, new yn(u, 3)),
+				g.setAttribute(`uv`, new yn(d, 2)),
 				g.setIndex(f),
 				g
 			);
@@ -125702,18 +125735,18 @@ var tYe = 8,
 		scratch = new F(0, 0, 0);
 		constructor(e) {
 			this.gameScene = e;
-			let t = new Vn(),
+			let t = new yr(),
 				n = (e, n, r) => {
 					let i = t.load(`textures/environment/${e}.png`);
-					(i.wrapS = er),
-						(i.wrapT = er),
-						(i.magFilter = mn),
-						(i.minFilter = mn);
+					(i.wrapS = Gn),
+						(i.wrapT = Gn),
+						(i.magFilter = Mn),
+						(i.minFilter = Mn);
 					let a = {
 							map: { value: i },
 							uTime: { value: 0 },
 							uOpacity: { value: 0 },
-							uTint: { value: new _r(1, 1, 1) },
+							uTint: { value: new vr(1, 1, 1) },
 							uFallSpeed: { value: n },
 							uSway: { value: r },
 						},
@@ -125726,16 +125759,16 @@ var tYe = 8,
 							side: 2,
 						}),
 						s = sYe * k1,
-						c = new Yn(new Float32Array(s * 3), 3),
-						l = new Yn(new Float32Array(s * 2), 2),
-						u = new Yn(new Float32Array(s), 1);
-					c.setUsage(Nn), l.setUsage(Nn), u.setUsage(Nn);
-					let d = new Jn();
+						c = new Zn(new Float32Array(s * 3), 3),
+						l = new Zn(new Float32Array(s * 2), 2),
+						u = new Zn(new Float32Array(s), 1);
+					c.setUsage(Fn), l.setUsage(Fn), u.setUsage(Fn);
+					let d = new Xn();
 					d.setAttribute(`position`, c),
 						d.setAttribute(`uv`, l),
 						d.setAttribute(`phase`, u),
 						d.setDrawRange(0, 0);
-					let f = new or(d, o);
+					let f = new wn(d, o);
 					return (
 						(f.frustumCulled = !1),
 						(f.matrixAutoUpdate = !1),
@@ -125869,9 +125902,9 @@ var tYe = 8,
 		addBolt(e, t, n) {
 			let r = Math.max(256 - t, 40),
 				i = (i, a) => {
-					let o = new or(
-						new jn(i, r, i),
-						new wn({
+					let o = new wn(
+						new An(i, r, i),
+						new En({
 							color: 14543103,
 							transparent: !0,
 							opacity: a,
@@ -125920,13 +125953,13 @@ var tYe = 8,
 	},
 	A1 = class e {
 		game;
-		camera = new nr(85, window.innerWidth / window.innerHeight, 0.1, 1e7);
-		scene = new Gn();
-		axesHelper = new Vee(0.01);
-		entityMeshes = new En();
-		chunkMeshes = new En();
-		ambientMeshes = new En();
-		leaderboardMeshes = new En();
+		camera = new dr(85, window.innerWidth / window.innerHeight, 0.1, 1e7);
+		scene = new pr();
+		axesHelper = new zee(0.01);
+		entityMeshes = new Dn();
+		chunkMeshes = new Dn();
+		ambientMeshes = new Dn();
+		leaderboardMeshes = new Dn();
 		sun;
 		stars;
 		sky;
@@ -126078,44 +126111,44 @@ var P1 = 64,
 		constructor(e) {
 			super(e);
 			let t = J.entityMaterials[vYe];
-			(this.orbMaterial = new wn({
+			(this.orbMaterial = new En({
 				map: t?.map ?? null,
 				transparent: !0,
 				alphaTest: 0.1,
 				depthWrite: !0,
 				side: 2,
 			})),
-				(this.inner = new or(
-					this.URurwOLze(e.WRGRYZdxXuSgjR()),
+				(this.inner = new wn(
+					this.QsOQsQrei(e.LUJFZqlACxXMzs()),
 					this.orbMaterial,
 				)),
 				(this.inner.position.y = L1),
 				this.add(this.inner);
 		}
-		URurwOLze(e) {
+		QsOQsQrei(e) {
 			let t = e % I1,
 				n = Math.floor(e / I1),
 				r = (t * F1) / P1,
 				i = (t * F1 + F1) / P1,
 				a = 1 - (n * F1) / P1,
 				o = 1 - (n * F1 + F1) / P1,
-				s = new Jn();
+				s = new Xn();
 			return (
 				s.setAttribute(
 					`position`,
-					new _n([-0.25, -0.25, 0, L1, -0.25, 0, L1, L1, 0, -0.25, L1, 0], 3),
+					new yn([-0.25, -0.25, 0, L1, -0.25, 0, L1, L1, 0, -0.25, L1, 0], 3),
 				),
-				s.setAttribute(`uv`, new _n([r, o, i, o, i, a, r, a], 2)),
+				s.setAttribute(`uv`, new yn([r, o, i, o, i, a, r, a], 2)),
 				s.setAttribute(
 					`normal`,
-					new _n([0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1], 3),
+					new yn([0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1], 3),
 				),
 				s.setIndex([0, 1, 2, 0, 2, 3]),
 				s
 			);
 		}
 		render() {
-			super.render(), this.inner.lookAt(X.QaZTvSBzeUknrqkjEZUT());
+			super.render(), this.inner.lookAt(X.QoeMuARMmvZUdrELEclq());
 			let e = (this.entity.xpColor + this.entity.getPartialTicks()) / 2;
 			(this.orbMaterial.color.r = (Math.sin(e) + 1) * 0.5),
 				(this.orbMaterial.color.g = 1),
@@ -126130,11 +126163,11 @@ var P1 = 64,
 		textMesh;
 		lines = [];
 		initTextMesh(e) {
-			let t = new Rn(this.canvas);
-			(t.minFilter = mn), (t.magFilter = mn);
-			let n = new Ln({ map: t, side: 0, transparent: !0, alphaTest: 0.5 }),
-				r = new cr(5, 6 * 0.25);
-			(this.textMesh = new or(r, n)),
+			let t = new Bn(this.canvas);
+			(t.minFilter = Mn), (t.magFilter = Mn);
+			let n = new or({ map: t, side: 0, transparent: !0, alphaTest: 0.5 }),
+				r = new nr(5, 6 * 0.25);
+			(this.textMesh = new wn(r, n)),
 				this.add(this.textMesh),
 				this.textMesh.rotateY(Math.PI);
 		}
@@ -127426,13 +127459,13 @@ var U1 = [1, -1, 0, 0, 0, 0],
 			let n = this.chunkTileEntityMap.get(e) ?? null;
 			return n == null && t && (n = this.createNewTileEntity(e)), n;
 		}
-		lalMbnAdCSE() {
+		HGwmfQHYCZX() {
 			(this.isChunkLoaded = !0),
 				this.world.addTileEntities(
 					Array.from(this.chunkTileEntityMap.values()),
 				);
 			for (let e = 0; e < this.entityLists.length; ++e) {
-				for (let t of this.entityLists[e]) t.lalMbnAdCSE();
+				for (let t of this.entityLists[e]) t.HGwmfQHYCZX();
 				this.world.loadEntities(this.entityLists[e]);
 			}
 		}
@@ -127672,7 +127705,7 @@ var U1 = [1, -1, 0, 0, 0, 0],
 			for (let e of i) r.cells[e.getYLocation() >> 4] = e;
 			return (
 				n.tileEntities.forEach((e) => {
-					let n = jYe.fromNBT(ql(Wl((0, AYe.default)(e.nbt))));
+					let n = jYe.fromNBT(Jl(Gl((0, AYe.default)(e.nbt))));
 					n &&
 						((n.world = t), r.chunkTileEntityMap.set(new F(e.x, e.y, e.z), n));
 				}),
@@ -127710,7 +127743,7 @@ var U1 = [1, -1, 0, 0, 0, 0],
 		}
 		addTileEntity(e, t) {}
 		removeTileEntity(e) {}
-		lalMbnAdCSE() {}
+		HGwmfQHYCZX() {}
 		onChunkUnload() {}
 		getEntitiesWithinAABBForEntity(e, t, n, r) {}
 		isEmpty() {
@@ -127835,7 +127868,7 @@ var U1 = [1, -1, 0, 0, 0, 0],
 				if (i instanceof gv || t.block instanceof gv) {
 					let t = this.game.gameScene.tileEntityRenderer;
 					t.refreshChest(e);
-					for (let n of tu.getHorizontal()) t.refreshChest(e.offset(n));
+					for (let n of nu.getHorizontal()) t.refreshChest(e.offset(n));
 				}
 			}
 			return a;
@@ -128196,7 +128229,7 @@ Reason: the server has crashed`)
 		}),
 		Y.on(`CPacketTabComplete`, (t) => e.chat.autoCompleteReceived(t)),
 		Y.on(`CPacketPlayerReconciliation`, (t) => {
-			e.player.OYRKCBjjBNySsecCzTQWcQH(t);
+			e.player.wMLApQVtkBvZnjViuuqUslJ(t);
 		}),
 		Y.on(`CPacketRespawn`, async (t) => {
 			if (t.client) await e.cubicBezier.playVideoAd(!0), X.sendRespawnPacket();
@@ -128233,16 +128266,16 @@ Reason: the server has crashed`)
 			let n = t.data.map((e) => sd.fromProto(e));
 			if (X.id === t.id)
 				for (let e of n)
-					e.xVwNiJhwcaiUbl() === 0 &&
+					e.lzyvFdbkHugVKX() === 0 &&
 						typeof e.getObject() == `number` &&
-						e.hVldukuNd((e.getObject() & -9) | (X.isSprinting() ? 8 : 0));
+						e.CmisiOnaQ((e.getObject() & -9) | (X.isSprinting() ? 8 : 0));
 			let r = e.world.entities.get(t.id);
 			if (r != null && t.data != null)
-				r.getDataWatcher().rvemoSCKFAdfvaJnxpMszrFhgHMp(n);
+				r.getDataWatcher().qaLfJRJxnyagROlEsroXoDwRLSte(n);
 			else
 				for (let r of e.world.entitySpawnQueue)
-					r.id == t.id && r.getDataWatcher().rvemoSCKFAdfvaJnxpMszrFhgHMp(n);
-			X.id === t.id && X.getDataWatcher().rvemoSCKFAdfvaJnxpMszrFhgHMp(n);
+					r.id == t.id && r.getDataWatcher().qaLfJRJxnyagROlEsroXoDwRLSte(n);
+			X.id === t.id && X.getDataWatcher().qaLfJRJxnyagROlEsroXoDwRLSte(n);
 		}),
 		Y.on(`CPacketSoundEffect`, (e) => {
 			gt.play(
@@ -128380,7 +128413,7 @@ Reason: the server has crashed`)
 				X.displayGUIChest(e), (X.openContainer.windowId = t.windowId);
 			} else if (t.guiID === `invsee`) {
 				let e = new _p(t.title ?? `Inventory`, t.size ?? 36);
-				X.YJgywbSguOrdw(e), (X.openContainer.windowId = t.windowId);
+				X.RAfLbnrSFqLfm(e), (X.openContainer.windowId = t.windowId);
 			} else if (t.guiID === `villager`)
 				X.displayVillagerTradeGui(new Wqe(X), t.title ?? `Villager`),
 					(X.openContainer.windowId = t.windowId);
@@ -128474,7 +128507,7 @@ Reason: the server has crashed`)
 			(e.info.machineGui = null),
 				(e.info.machineProgress = 0),
 				(e.info.machineFuel = 0),
-				X.AsiwtkmzMHEImTQeJCzGAfG();
+				X.CfHjGxidtosdyBjOdtaKWhu();
 		}),
 		Y.on(`CPacketWindowProperty`, (t) => {
 			t.varIndex == null ||
@@ -128504,7 +128537,7 @@ Reason: the server has crashed`)
 		Y.on(`CPacketConfirmTransaction`, (t) => {
 			let n = null;
 			t.windowId == 0
-				? ((n = X.inventoryContainer), X.ZCfbPOIfXpLQjA())
+				? ((n = X.inventoryContainer), X.izYnXVNXuiDhzN())
 				: t.windowId == X.openContainer.windowId &&
 					((n = X.openContainer), e.info.touchInventory(), RR.markBought()),
 				n != null &&
@@ -128574,12 +128607,12 @@ Reason: the server has crashed`)
 			if (n != null) {
 				if (t.mode != null) {
 					let e = Hp.fromId(t.mode);
-					n.mesh.wWYrRWAHixYPhn(e), t.id == X.id && X.setGamemode(e);
+					n.mesh.IzipDtiTOqXvBg(e), t.id == X.id && X.setGamemode(e);
 				}
 				t.rank != null && (n.profile.rank = t.rank),
 					t.color !== void 0 && (n.profile.cosmetics.color = t.color),
 					t.hidePlayers != null && (bL.hidePlayers = t.hidePlayers),
-					n.mesh.RvHcRDrRAIbIs();
+					n.mesh.PrbMpuBrNYHbh();
 			}
 		}),
 		Y.on(`CPacketEntityPositionAndRotation`, (t) => {
@@ -128651,11 +128684,11 @@ Reason: the server has crashed`)
 		Y.on(`CPacketEntityVelocity`, (t) => {
 			let n = e.world.getEntityIncludingQueued(t.id);
 			n != null &&
-				(n.bcACWCwQcAw(t.motion.x, t.motion.y, t.motion.z),
+				(n.jLfIPmwobGc(t.motion.x, t.motion.y, t.motion.z),
 				(n.lastVelocityPacketAt = Date.now()),
 				n.id == X.id &&
-					(X.bcACWCwQcAw(t.motion.x, t.motion.y, t.motion.z),
-					e.player.mqqWulHRBcJOksipXveulc()));
+					(X.jLfIPmwobGc(t.motion.x, t.motion.y, t.motion.z),
+					e.player.XmpHHqzuGykuIzVopCLZSV()));
 		}),
 		Y.on(`CPacketEntityAction`, (t) => {
 			let n = e.world.getPlayerById(t.id);
@@ -128726,10 +128759,10 @@ Reason: the server has crashed`)
 			qq(e.color ?? 16777215, e.durationTicks ?? 20, e.maxAlpha ?? 1);
 		}),
 		Y.on(`CPacketScriptCamera`, (e) => {
-			let t = gP.sOTgvM,
+			let t = gP.bTtjiy,
 				n = (e, t, n) =>
 					e == null || t == null || n == null ? null : { x: e, y: t, z: n };
-			ure(
+			lre(
 				{
 					mode: e.mode,
 					pos: n(e.x, e.y, e.z),
@@ -128759,17 +128792,17 @@ Reason: the server has crashed`)
 		}),
 		Y.on(`CPacketScriptScreen`, (e) => {
 			if (e.reset) {
-				Uo(), Qo.reset();
+				Wo(), $o.reset();
 				return;
 			}
-			Qo.applyScreen(e);
+			$o.applyScreen(e);
 		}),
 		Y.on(`CPacketScriptDialogue`, (e) => {
 			if (e.id === 0 || e.pages.length === 0) {
-				Qo.closeDialogue(e.id);
+				$o.closeDialogue(e.id);
 				return;
 			}
-			Qo.openDialogue({
+			$o.openDialogue({
 				id: e.id,
 				speaker: e.speaker ?? ``,
 				speakerColor: e.speakerColor ?? null,
@@ -128924,7 +128957,7 @@ Reason: the server has crashed`)
 					? n.mesh?.swingArm?.(+(t.type == 3))
 					: t.type == 1 ||
 						(t.type == 2
-							? (X.vRVGFBFEXggz(!1, !1, !1), MJ.displayGuiScreen(null))
+							? (X.GhrJPopuIbZw(!1, !1, !1), MJ.displayGuiScreen(null))
 							: t.type == 4
 								? e.gameScene.effectRenderer.emitParticleAtEntity(
 										e.world,
@@ -128951,7 +128984,7 @@ Reason: the server has crashed`)
 				((X.motion.x += t.playerPos.x ?? 0),
 				(X.motion.y += t.playerPos.y ?? 0),
 				(X.motion.z += t.playerPos.z ?? 0),
-				e.player.mqqWulHRBcJOksipXveulc());
+				e.player.XmpHHqzuGykuIzVopCLZSV());
 		}),
 		Y.on(`CPacketChangeServers`, (t) => {
 			if (t.url != null) {
@@ -129010,7 +129043,7 @@ Reason: the server has crashed`)
 		Y.on(`CPacketUseBed`, (e) => {
 			if (!(e.id == null || e.bedPos == null) && e.id === X.id) {
 				let t = F.fromProto(e.bedPos);
-				X.ZZaLXPsT(t), MJ.displayGuiScreen(new SYe());
+				X.hjJSSyOt(t), MJ.displayGuiScreen(new SYe());
 			}
 		}),
 		Y.on(`CPacketQueueNext`, (t) => {
@@ -129039,7 +129072,7 @@ Reason: the server has crashed`)
 			t.experience == null ||
 				t.experienceTotal == null ||
 				t.level == null ||
-				(X.YIGyCnbRsM(t.experience, t.experienceTotal, t.level),
+				(X.MhqadzyBFm(t.experience, t.experienceTotal, t.level),
 				(e.info.xp = {
 					experience: t.experience,
 					experienceTotal: t.experienceTotal,
@@ -129074,14 +129107,14 @@ Reason: the server has crashed`)
 				i = X.id == t.id,
 				a = bd.sprintingSpeedBoostModifier.getName();
 			for (let e of t.data) {
-				let t = r.SrVxBjiWcuJUnDCwUuWojakZsa(e.id);
+				let t = r.bpLDNJjusCqIJGnwNgGaWKfPKh(e.id);
 				(t ??= r.registerAttribute(new ju(null, e.id, 0, 0, Number.MAX_VALUE))),
 					t.setBaseValue(e.value),
-					t.FWqRYaWYLpBvNmPefe();
+					t.AGSgrSUEMrttDjjTMc();
 				let n = i && e.id == `generic.movementSpeed`;
 				for (let r of e.modifiers) {
 					if (n && r.id == a) continue;
-					let e = new Yl(
+					let e = new Xl(
 						r.id,
 						`Unknown synced attribute modifier`,
 						r.amount,
@@ -129102,7 +129135,7 @@ Reason: the server has crashed`)
 				!r || !(r instanceof bd))
 			)
 				return;
-			let i = new Zl(n.effectId, n.duration, n.amplifier, !1, n.hideParticles);
+			let i = new Ql(n.effectId, n.duration, n.amplifier, !1, n.hideParticles);
 			i.setPotionDurationMax(n.duration === 32767),
 				i.setColor(n.color),
 				r.addPotionEffect(i),
@@ -129118,7 +129151,7 @@ Reason: the server has crashed`)
 				X.id == n.id && (r = X),
 				r &&
 					r instanceof bd &&
-					(r.dWtZlGBLrXAvHpvUkluveNks(n.effectId),
+					(r.cIuXZrjoirmnbjISOchPePQI(n.effectId),
 					r.activePotionsMap.size === 0 && clearInterval(t),
 					(e.info.effectsUpdate += 1));
 		}),
@@ -129203,13 +129236,13 @@ Reason: the server has crashed`)
 						? ((n = X),
 							i instanceof dh
 								? (X.ridingEntity !== i && e.info.boatExitHintNonce++,
-									i.aGDlcxFphjMMYp(!1))
+									i.MhMRAcQwwHozjb(!1))
 								: X.ridingEntity instanceof dh &&
-									X.ridingEntity.aGDlcxFphjMMYp(!0),
+									X.ridingEntity.MhMRAcQwwHozjb(!0),
 							X.ridingEntity instanceof wh &&
-								X.ridingEntity.WUqGWNCWaBvyKrmVi(!1),
-							i instanceof wh && i.WUqGWNCWaBvyKrmVi(!0))
-						: i instanceof dh && i.aGDlcxFphjMMYp(!0),
+								X.ridingEntity.jFUmveqEjSxQUxQFV(!1),
+							i instanceof wh && i.jFUmveqEjSxQUxQFV(!0))
+						: i instanceof dh && i.MhMRAcQwwHozjb(!0),
 					n == null)
 				)
 					return;
@@ -129368,7 +129401,7 @@ Reason: the server has crashed`)
 				t.armor.length > 0 &&
 					Promise.all(
 						t.armor.map((e) =>
-							J.skinManager.ssdXsAXqw(
+							J.skinManager.EXEswkmtr(
 								e.key,
 								r(e.layer1Url),
 								e.layer2Url ? r(e.layer2Url) : void 0,
@@ -130056,7 +130089,7 @@ var S0 = `friendLinkTarget`,
 	C0 = new (class {
 		username = null;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		open(e) {
 			this.username = e;
@@ -130471,7 +130504,7 @@ var E0 = i((e, t) => {
 							return d.current.isEnabled(e);
 						},
 						ee = function (e) {
-							return d.current.eWEXoDYHTh(e);
+							return d.current.VMTbtrrrDs(e);
 						},
 						x = function (e, t, n) {
 							return d.current.on(e, t, n);
@@ -130482,7 +130515,7 @@ var E0 = i((e, t) => {
 									on: x,
 									updateContext: y,
 									isEnabled: b,
-									eWEXoDYHTh: ee,
+									VMTbtrrrDs: ee,
 									client: d.current,
 									flagsReady: p,
 									flagsError: g,
@@ -130555,7 +130588,7 @@ var E0 = i((e, t) => {
 				},
 				d = function (e) {
 					var t = (0, i.useContext)(a),
-						n = t.eWEXoDYHTh,
+						n = t.VMTbtrrrDs,
 						r = t.client,
 						o = (0, i.useState)(n(e)),
 						s = o[0],
@@ -130605,7 +130638,7 @@ var E0 = i((e, t) => {
 	D0 = E0();
 if (!A.useState)
 	throw Error(`mobx-react-lite requires React with Hooks support`);
-if (!Xa)
+if (!Za)
 	throw Error(
 		`mobx-react-lite@3 requires mobx at least version 6 to be available`,
 	);
@@ -130613,10 +130646,10 @@ function sXe(e) {
 	e();
 }
 function cXe(e) {
-	(e ||= sXe), ja({ reactionScheduler: e });
+	(e ||= sXe), Ma({ reactionScheduler: e });
 }
 function lXe(e) {
-	return Nne(e);
+	return Mne(e);
 }
 var uXe = !1;
 function O0() {
@@ -130770,7 +130803,7 @@ var dXe = 1e4,
 	})(),
 	gXe = function () {};
 function A0(e) {
-	e.reaction = new pa(`observer${e.name}`, function () {
+	e.reaction = new ma(`observer${e.name}`, function () {
 		var t;
 		(e.stateVersion = Symbol()), (t = e.onStoreChange) == null || t.call(e);
 	});
@@ -131675,15 +131708,15 @@ function eZe(e, t = {}) {
 		(n.domElement.style.height = `100%`),
 		(n.domElement.style.display = `block`),
 		e.appendChild(n.domElement);
-	let r = new Gn(),
-		i = new nr(JXe, 1, 0.1, 20);
+	let r = new pr(),
+		i = new dr(JXe, 1, 0.1, 20);
 	i.position.set(
 		u2 * Math.cos(c2) * Math.sin(l2),
 		u2 * Math.sin(c2),
 		u2 * Math.cos(c2) * Math.cos(l2),
 	),
 		i.lookAt(0, 0, 0);
-	let a = new En();
+	let a = new Dn();
 	r.add(a);
 	let o = [],
 		s = !1,
@@ -131694,20 +131727,20 @@ function eZe(e, t = {}) {
 					(s = !1), n.render(r, i);
 				}));
 		},
-		l = new Vn(),
+		l = new yr(),
 		u = (e) => {
 			let t = l.load(e, c);
-			return (t.colorSpace = Yee), o.push(t), t;
+			return (t.colorSpace = Wee), o.push(t), t;
 		},
 		d = u(GXe),
 		f = u(KXe),
 		p = u(qXe),
 		m = (e) => {
-			let t = new wn({ map: e });
+			let t = new En({ map: e });
 			return o.push(t), t;
 		},
-		h = new jn(1, 1, 1);
-	o.push(h), a.add(new or(h, [m(p), m(f), m(d), m(d), m(f), m(p)]));
+		h = new An(1, 1, 1);
+	o.push(h), a.add(new wn(h, [m(p), m(f), m(d), m(d), m(f), m(p)]));
 	let g = 1 / 16,
 		_ = 0.5275,
 		v = [
@@ -131737,15 +131770,15 @@ function eZe(e, t = {}) {
 				[d2, g, g],
 			],
 		],
-		y = new wn({ color: QXe }),
-		b = new wn({ color: $Xe });
+		y = new En({ color: QXe }),
+		b = new En({ color: $Xe });
 	o.push(y, b);
-	let ee = new jn(1, 1, 1);
+	let ee = new An(1, 1, 1);
 	o.push(ee);
 	let x = v.reduce((e, [t]) => e + t.length, 0),
-		te = new Nee(ee, [b, b, y, b, b, b], x);
+		te = new Mee(ee, [b, b, y, b, b, b], x);
 	o.push(te);
-	let S = new Tn(),
+	let S = new Rn(),
 		C = 0;
 	for (let [e, t, n] of v)
 		for (let [r, i] of e) {
@@ -138541,7 +138574,7 @@ function S$e() {
 	let [e, t] = (0, A.useState)(e6.getSnapshot());
 	return (0, A.useEffect)(() => e6.subscribe(() => t(e6.getSnapshot())), []), e;
 }
-var C$e = Y3(() => yr(() => Promise.resolve().then(() => N6e), void 0), {
+var C$e = Y3(() => br(() => Promise.resolve().then(() => N6e), void 0), {
 		fallback: (0, W.jsx)(X3, {}),
 	}),
 	w$e = () => {
@@ -138989,7 +139022,7 @@ var V$e = F0(function () {
 					return;
 				let e = !1;
 				return (
-					Vo().then((t) => {
+					Ho().then((t) => {
 						e || !t || (sessionStorage.setItem(a6, `1`), i(!0));
 					}),
 					() => {
@@ -139215,8 +139248,8 @@ var u6 = (function (e) {
 	},
 	G$e = new (class {
 		renderer = null;
-		scene = new Gn();
-		camera = new nr(40, 1, 0.01, 100);
+		scene = new pr();
+		camera = new dr(40, 1, 0.01, 100);
 		cache = {};
 		size = 128;
 		init() {
@@ -139231,9 +139264,9 @@ var u6 = (function (e) {
 					preserveDrawingBuffer: !0,
 				})),
 				this.renderer.setClearColor(0, 0),
-				(this.renderer.outputColorSpace = Fn),
-				this.scene.add(new Wn(16777215, 2.2));
-			let t = new mr(16777215, 1.1);
+				(this.renderer.outputColorSpace = Ln),
+				this.scene.add(new Kn(16777215, 2.2));
+			let t = new gr(16777215, 1.1);
 			t.position.set(1, 1.5, 2), this.scene.add(t);
 		}
 		async render(e) {
@@ -139246,10 +139279,10 @@ var u6 = (function (e) {
 				let n = this.renderer;
 				if (!n) return null;
 				let r = t.clone(!0),
-					i = new Dn().setFromObject(r),
+					i = new zn().setFromObject(r),
 					a = new D();
 				i.getCenter(a), r.position.sub(a);
-				let o = new Xn();
+				let o = new tr();
 				i.getBoundingSphere(o);
 				let s = o.radius || 0.5;
 				this.scene.add(r);
@@ -139275,7 +139308,7 @@ var u6 = (function (e) {
 		display = u6.SKIN;
 		running = !1;
 		previewElytra = !1;
-		positionOnScreen = new Pn();
+		positionOnScreen = new _r();
 		fakePlayer;
 		constructor(e, t) {
 			let n = new VF(`account3d`, ``, new Z1($, e, 0));
@@ -139331,7 +139364,7 @@ var u6 = (function (e) {
 					(this.headPivot.rotation.x = 0);
 				return;
 			}
-			let t = new Pn(0, 0);
+			let t = new _r(0, 0);
 			Q.isMobile ||
 				(t.set(WR.x, WR.y).sub(this.positionOnScreen),
 				(t.x /= tP.width),
@@ -139346,11 +139379,11 @@ var u6 = (function (e) {
 	K$e = 500,
 	q$e = 0.22,
 	g6 = class {
-		scene = new Gn();
-		entityMeshes = new En();
+		scene = new pr();
+		entityMeshes = new Dn();
 		effectRenderer = new a1(this.entityMeshes, !0);
 		accountRenderer;
-		camera = new nr(90, 1);
+		camera = new dr(90, 1);
 		defaultProfile;
 		guiPlayer;
 		offscreen = null;
@@ -139366,7 +139399,7 @@ var u6 = (function (e) {
 		lastEffectTickTime = 0;
 		trailScroll = 0;
 		constructor(e) {
-			this.scene.add(new Wn(`white`, 2.5)),
+			this.scene.add(new Kn(`white`, 2.5)),
 				this.scene.add(this.entityMeshes),
 				(e ??= new zF()),
 				(this.defaultProfile = e.copy()),
@@ -139424,7 +139457,7 @@ var u6 = (function (e) {
 			a != null &&
 				((this.accountRenderer = a),
 				this.accountRenderer.setPixelRatio(window.devicePixelRatio),
-				(this.accountRenderer.outputColorSpace = Fn),
+				(this.accountRenderer.outputColorSpace = Ln),
 				(this.camera.aspect = r / i),
 				this.applyFramingZoom(e, i),
 				this.camera.updateProjectionMatrix(),
@@ -139521,7 +139554,7 @@ var u6 = (function (e) {
 			}
 			(this.accountRenderer = e),
 				this.accountRenderer.setPixelRatio(1),
-				(this.accountRenderer.outputColorSpace = Fn);
+				(this.accountRenderer.outputColorSpace = Ln);
 		}
 		syncToVisible(e) {
 			if (this.accountRenderer == null || this.offscreen == null) return !1;
@@ -139681,7 +139714,7 @@ var t1e = new (class {
 					antialias: !0,
 					preserveDrawingBuffer: !0,
 				});
-				t.setClearColor(0, 0), (t.outputColorSpace = Fn);
+				t.setClearColor(0, 0), (t.outputColorSpace = Ln);
 				let n = new g6(null);
 				return (
 					(n.simulateEffects = !0),
@@ -139734,12 +139767,12 @@ var t1e = new (class {
 async function n1e(e) {
 	if (!e || e === `none`) return null;
 	if (b6[e]) return b6[e];
-	J.skinManager.pdLzZcY(e) || (await J.skinManager.PUXJmpAENWOE(e));
-	let t = J.skinManager.zjflVzI(e),
+	J.skinManager.wArUvcw(e) || (await J.skinManager.paTgQsaOgmWo(e));
+	let t = J.skinManager.oTGjFgM(e),
 		n = t?.atlas?.image;
 	if (!n) return null;
 	let r = t.ratio || 1,
-		i = t.compact ? null : iL.eqIAJCYagKlRvR(t).cape,
+		i = t.compact ? null : iL.BeLnhpHYSEXNGt(t).cape,
 		a = i ? i.x : 1 * r,
 		o = i ? i.y : 1 * r,
 		s = i ? i.w : 10 * r,
@@ -149969,8 +150002,8 @@ var w4e = 900 * 1e3,
 	D4e = 4320 * 60 * 1e3,
 	O4e = Y3(
 		() =>
-			yr(
-				() => import(`./PlanetsModal-CsVJp4gu.js`),
+			br(
+				() => import(`./PlanetsModal-Cg9Vpa9-.js`),
 				__vite__mapDeps([
 					7, 1, 0, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
 					21,
@@ -149980,15 +150013,15 @@ var w4e = 900 * 1e3,
 	),
 	k4e = Y3(
 		() =>
-			yr(
-				() => import(`./PlanetSettingsModal-CAN1uNKx.js`).then((e) => e.n),
+			br(
+				() => import(`./PlanetSettingsModal-B4rWiU3L.js`).then((e) => e.n),
 				__vite__mapDeps([17, 1, 2, 0, 3, 4, 9, 11, 18, 19, 14, 16, 13, 20]),
 			),
 		{ fallback: (0, W.jsx)(X3, {}) },
 	),
 	A4e = Y3(() =>
-		yr(
-			() => import(`./SandboxPlanetModal-C2tGWplz.js`),
+		br(
+			() => import(`./SandboxPlanetModal-CcxbVFPp.js`),
 			__vite__mapDeps([
 				22, 1, 0, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 16, 20, 21,
 			]),
@@ -151674,8 +151707,8 @@ var q7 = new Set(),
 	$4e = ({ setShowUpdatePopup: e }) => (0, W.jsx)(W.Fragment, {}),
 	e3e = `/textures/lootchest/0001.webp`,
 	t3e = Y3(() =>
-		yr(
-			() => import(`./AccountAvatarHead-679wlBF3.js`),
+		br(
+			() => import(`./AccountAvatarHead-AxNiuupB.js`),
 			__vite__mapDeps([23, 1, 0, 2, 3, 4]),
 		),
 	);
@@ -152858,26 +152891,26 @@ var _3e = `rgba(18, 18, 22, 0.97)`,
 	},
 	o9 = (e) => Y3(e, { fallback: (0, W.jsx)(X3, {}) }),
 	S3e = o9(() =>
-		yr(
-			() => import(`./Leaderboards-Bu8R5zjE.js`),
+		br(
+			() => import(`./Leaderboards-CPAjIi4I.js`),
 			__vite__mapDeps([24, 1, 0, 2, 3, 4, 15]),
 		),
 	),
 	C3e = o9(() =>
-		yr(
-			() => import(`./ReportsModal-BnuTnFAN.js`),
+		br(
+			() => import(`./ReportsModal-Cp2GOhEP.js`),
 			__vite__mapDeps([25, 1, 0, 2, 3, 4, 26]),
 		),
 	),
 	w3e = o9(() =>
-		yr(
-			() => import(`./NewsModal-BRlXo6Xl.js`),
+		br(
+			() => import(`./NewsModal-3TfJzv12.js`),
 			__vite__mapDeps([27, 1, 0, 2, 3, 4, 26, 14, 28]),
 		),
 	),
 	T3e = o9(() =>
-		yr(
-			() => import(`./MirrorsModal-B3T41KTk.js`),
+		br(
+			() => import(`./MirrorsModal-ehVmacyn.js`),
 			__vite__mapDeps([29, 1, 0, 2, 3, 4, 28]),
 		),
 	);
@@ -153958,7 +153991,7 @@ var g9 = new (class {
 	target = null;
 	anchor = null;
 	constructor() {
-		Qa(this);
+		$a(this);
 	}
 	open(e, t) {
 		(this.target = e), (this.anchor = t);
@@ -155914,7 +155947,7 @@ var c6e = ({ skin: e, uuid: t, level: n, onClick: r }) => {
 						}),
 						` | `,
 						(0, W.jsx)(Tt, {
-							onClick: pte,
+							onClick: fte,
 							cursor: `pointer`,
 							role: `button`,
 							children: e(`title.footer.privacySettings`),
@@ -159917,38 +159950,38 @@ function R8e(e, t, n, r) {
 }
 var W9 = (e) => Y3(e, { fallback: (0, W.jsx)(X3, {}) }),
 	z8e = W9(() =>
-		yr(
-			() => import(`./Account-av6H4bu8.js`),
+		br(
+			() => import(`./Account-DmDGdJE1.js`),
 			__vite__mapDeps([30, 1, 0, 2, 3, 4, 10, 31, 15, 32, 14, 16, 33]),
 		),
 	),
 	B8e = W9(() =>
-		yr(
-			() => import(`./Shop-CTaXW45r.js`),
+		br(
+			() => import(`./Shop-D21dUDds.js`),
 			__vite__mapDeps([34, 1, 0, 2, 3, 4, 15, 16, 33]),
 		),
 	),
 	V8e = W9(() =>
-		yr(
-			() => import(`./Friends-DZWUundF.js`).then((e) => e.n),
+		br(
+			() => import(`./Friends-B2fZxEV9.js`).then((e) => e.n),
 			__vite__mapDeps([35, 1, 0, 2, 3, 4, 15]),
 		),
 	),
 	H8e = W9(() =>
-		yr(
-			() => import(`./SettingsModal-CnXEz4i7.js`).then((e) => e.n),
+		br(
+			() => import(`./SettingsModal-CsG3oedJ.js`).then((e) => e.n),
 			__vite__mapDeps([36, 1, 0, 2, 3, 4, 9, 37, 19, 15, 32, 14, 16]),
 		),
 	),
 	U8e = W9(() =>
-		yr(
-			() => import(`./AchievementsModal-CyR293iK.js`).then((e) => e.n),
+		br(
+			() => import(`./AchievementsModal-X3TztLWN.js`).then((e) => e.n),
 			__vite__mapDeps([38, 1, 0, 2, 3, 4, 32]),
 		),
 	),
 	W8e = W9(() =>
-		yr(
-			() => import(`./ModShareModal-CKWqO9o9.js`),
+		br(
+			() => import(`./ModShareModal-CFKSNzG5.js`),
 			__vite__mapDeps([39, 1, 0, 2, 3, 4, 11, 12, 8, 9, 10, 13, 14]),
 		),
 	),
@@ -159995,7 +160028,7 @@ var W9 = (e) => Y3(e, { fallback: (0, W.jsx)(X3, {}) }),
 			le = ce.connectionState >= 6;
 		(0, A.useEffect)(() => {
 			let e = (e) => {
-				if (e.repeat || Oc[e.code] !== `m` || se.chat.showInput) return;
+				if (e.repeat || kc[e.code] !== `m` || se.chat.showInput) return;
 				let t = document.activeElement;
 				(t &&
 					(t.tagName === `INPUT` ||
@@ -160359,8 +160392,8 @@ var W9 = (e) => Y3(e, { fallback: (0, W.jsx)(X3, {}) }),
 		});
 	},
 	J8e = Y3(() =>
-		yr(
-			() => import(`./GuiHud-DB8Ic9U2.js`),
+		br(
+			() => import(`./GuiHud-CcN8K8Hs.js`),
 			__vite__mapDeps([
 				40, 1, 2, 0, 3, 4, 9, 35, 15, 36, 37, 19, 32, 14, 16, 41, 42, 38, 31,
 				10, 18, 13,
@@ -160368,39 +160401,39 @@ var W9 = (e) => Y3(e, { fallback: (0, W.jsx)(X3, {}) }),
 		),
 	),
 	Y8e = Y3(() =>
-		yr(
-			() => import(`./ReferralInvite-BQ0rAKcZ.js`),
+		br(
+			() => import(`./ReferralInvite-p5sb5CGe.js`),
 			__vite__mapDeps([43, 1, 0, 2, 3, 4]),
 		),
 	),
-	X8e = Y3(() => yr(() => Promise.resolve().then(() => nZe), void 0)),
+	X8e = Y3(() => br(() => Promise.resolve().then(() => nZe), void 0)),
 	Z8e = Y3(() =>
-		yr(
-			() => import(`./EULA-DquHqCDQ.js`),
+		br(
+			() => import(`./EULA-jhzYFBwt.js`),
 			__vite__mapDeps([44, 1, 0, 2, 3, 4]),
 		),
 	),
 	Q8e = Y3(() =>
-		yr(
-			() => import(`./Privacy-DObgPo4v.js`),
+		br(
+			() => import(`./Privacy-CqoEW2E_.js`),
 			__vite__mapDeps([45, 1, 0, 2, 3, 4]),
 		),
 	),
 	$8e = Y3(() =>
-		yr(
-			() => import(`./Rules-H5zEFMdR.js`),
+		br(
+			() => import(`./Rules-DWLZCYlg.js`),
 			__vite__mapDeps([46, 1, 0, 2, 3, 4]),
 		),
 	),
 	e5e = Y3(() =>
-		yr(
-			() => import(`./ScriptingDocs-BU4UjkrZ.js`).then((e) => e.n),
+		br(
+			() => import(`./ScriptingDocs-QS4I0Z70.js`).then((e) => e.n),
 			__vite__mapDeps([47, 1, 0, 2, 3, 4]),
 		),
 	),
 	t5e = Y3(() =>
-		yr(
-			() => import(`./Tutorial-Cb2VsiVI.js`),
+		br(
+			() => import(`./Tutorial-pUQ7PIt2.js`),
 			__vite__mapDeps([48, 1, 0, 2, 3, 4]),
 		),
 	),
@@ -160713,7 +160746,7 @@ var u5e = class e {
 		readTimers = new Map();
 		static ACTIVE_SESSION_MS = 600 * 1e3;
 		constructor() {
-			Qa(this);
+			$a(this);
 		}
 		get list() {
 			let e = (e) =>
@@ -160858,7 +160891,7 @@ var u5e = class e {
 			try {
 				let e = await de.userRequest(`/dm/history`, {});
 				if (t !== this.hydrateEpoch) return;
-				Ea(() => {
+				Da(() => {
 					let t = new Map(this.conversations);
 					this.conversations.clear();
 					for (let n of e.conversations) {
@@ -161253,7 +161286,7 @@ var F5e = 20,
 		static tickTimeGraphUpdate = null;
 		constructor(e) {
 			(this.game = e),
-				Xa(this, { monitorRefreshRate: Mi, gpuInfo: Mi, OSInfo: Mi }),
+				Za(this, { monitorRefreshRate: Ni, gpuInfo: Ni, OSInfo: Ni }),
 				c0().then((e) => (this.gpuInfo = e)),
 				aP(this.dynamicResolution.scale),
 				E.resolution.onChange(() => {
@@ -161835,9 +161868,9 @@ var Q = class e {
 		boot() {
 			return (
 				(X.game = this),
-				(this.bootPromise ||= yr(
+				(this.bootPromise ||= br(
 					async () => {
-						let { bootEngine: e } = await import(`./bootEngine-Co4jDijC.js`);
+						let { bootEngine: e } = await import(`./bootEngine-DaBTd2MD.js`);
 						return { bootEngine: e };
 					},
 					__vite__mapDeps([49, 0, 1, 2, 3, 4, 50, 42, 37, 51, 52]),
@@ -161907,7 +161940,7 @@ var Q = class e {
 			for (let e of this.playerList.playerDataMap.values()) n(e.skin);
 			let i = this.gameScene?.tileEntityRenderer?.tileEntityModels;
 			if (i) for (let e of i.values()) n(e.skinName);
-			for (let e of X.inventory.jAhGXcPXoiK()) n(e?.data?.skinOwner);
+			for (let e of X.inventory.esyfgbBigrf()) n(e?.data?.skinOwner);
 			e.evictUnreferencedSessionSkins(t);
 		}
 		get currentPlanetId() {
@@ -162005,7 +162038,7 @@ var Q = class e {
 				E.acrylicEffect.onChange((e) => this.applyAcrylicEffect(e)),
 				this.applyGuiScale(E.guiScale.value),
 				E.guiScale.onChange((e) => this.applyGuiScale(e)),
-				(0, uie.createRoot)(document.getElementById(`react`)).render(
+				(0, lie.createRoot)(document.getElementById(`react`)).render(
 					A.createElement(i5e, { game: this }),
 				),
 				requestAnimationFrame(() => e.loadingStatus.finish()),
@@ -162018,7 +162051,7 @@ var Q = class e {
 				(this.menuLoad = Y9.initPhase(`textures_ms`, async () => {
 					await J.ensureMenuTextures(), await cX.reconcileInitialLoad();
 				})),
-				Yre(document.createElement(`canvas`)),
+				Jre(document.createElement(`canvas`)),
 				this.prepareEngineWhenIdle(),
 				this.loadAudioWhenReady();
 			let r = Date.now() - t;
@@ -162102,9 +162135,9 @@ var Q = class e {
 					i = performance.now();
 				if (
 					(FU.measure(`frame`, `player.update`, () =>
-						X.jZycRLiiCiAA(this.delta),
+						X.caxgWAsDoLQB(this.delta),
 					),
-					FU.measure(`frame`, `entities.render`, () => bL.vNuLRzTrJgCrmC()),
+					FU.measure(`frame`, `entities.render`, () => bL.aeVyrWJxUrdTLQ()),
 					yP.active ||
 						(FU.measure(`frame`, `tileEntities.render`, () =>
 							this.gameScene.tileEntityRenderer.renderTileEntities(),
@@ -162361,7 +162394,7 @@ var Q = class e {
 							: await de.gameJoinCredential();
 					(this.joinedWithCredential = !!t),
 						Y.sendPacket(
-							new ec({
+							new tc({
 								requestedUuid: t ? void 0 : iZ(),
 								session: t,
 								hydration: localStorage.getItem(`hydration`) ?? `0`,
@@ -162632,8 +162665,8 @@ Reason: decode error`);
 				X8(),
 				i2e(),
 				DWe(),
-				Uo(),
-				Qo.reset(),
+				Wo(),
+				$o.reset(),
 				m4e(),
 				(window.onbeforeunload = null),
 				rB(),
@@ -163001,10 +163034,10 @@ try {
 	performance.measure(`mb:bundle-import-eval`, `mb:bundle-eval-start`);
 } catch {}
 if (
-	((window.Buffer = ite.Buffer),
-	(globalThis.process = ate.default),
-	ja({ enforceActions: `never` }),
-	(globalThis.toJS = zne),
+	((window.Buffer = rte.Buffer),
+	(globalThis.process = ite.default),
+	Ma({ enforceActions: `never` }),
+	(globalThis.toJS = Rne),
 	!new (class {
 		x;
 	})().hasOwnProperty(`x`))
@@ -163069,7 +163102,7 @@ async function S7e() {
 			.then(() => {
 				if (!$.unleash.isEnabled(`adblock-detector`)) return;
 				let e = localStorage.getItem(`metrics_id`) ?? ``;
-				Vo()
+				Ho()
 					.then((t) => OEe(e, t))
 					.catch(() => {});
 			})
@@ -163386,7 +163419,7 @@ export {
 	q6e as _,
 	gZe as _a,
 	PI as _c,
-	Cr as _d,
+	wr as _d,
 	zZe as _i,
 	uw as _l,
 	N6 as _n,
@@ -163433,7 +163466,7 @@ export {
 	i8e as d,
 	uQe as da,
 	RI as dc,
-	Ql as dd,
+	$l as dd,
 	s4 as di,
 	bw as dl,
 	U6 as dn,
@@ -163456,7 +163489,7 @@ export {
 	t8e as f,
 	R4 as fa,
 	Vje as fc,
-	Zl as fd,
+	Ql as fd,
 	RZe as fi,
 	yw as fl,
 	H6 as fn,
@@ -163468,7 +163501,7 @@ export {
 	M9 as g,
 	mZe as ga,
 	NI as gc,
-	Qo as gd,
+	$o as gd,
 	d4 as gi,
 	dw as gl,
 	M6 as gn,
@@ -163480,7 +163513,7 @@ export {
 	e8e as h,
 	uZe as ha,
 	Oje as hc,
-	Oc as hd,
+	kc as hd,
 	u4 as hi,
 	hw as hl,
 	j6 as hn,
@@ -163538,7 +163571,7 @@ export {
 	n8e as m,
 	E2 as ma,
 	VI as mc,
-	sie as md,
+	oie as md,
 	l4 as mi,
 	mw as ml,
 	R6 as mn,
@@ -163574,7 +163607,7 @@ export {
 	r8e as p,
 	dQe as pa,
 	zje as pc,
-	Xl as pd,
+	Zl as pd,
 	c4 as pi,
 	gw as pl,
 	L6 as pn,
@@ -163698,4 +163731,4 @@ export {
 	L8 as zt,
 	Hse as zu,
 };
-//# sourceMappingURL=index-Da7rZYCv.js.map
+//# sourceMappingURL=index-HmLT-zYy.js.map
